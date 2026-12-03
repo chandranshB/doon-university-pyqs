@@ -1,0 +1,151 @@
+{
+  "has_university_crest": false,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "END Semester Examination, 2024",
+  "academic_year": "Academic Year 2023-24 (Even Semester)",
+  "school_department": "School of Technology Computer Science",
+  "program": "B. Tech (CSE)/ B.Sc (Computer Science)",
+  "course_code": "CEC152/ CSC152",
+  "course_title": "Discrete Mathematics",
+  "time_allowed": "2:00 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Note: (Each question carry 3 marks).",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What is the difference between linearly ordered set and well-ordered set?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Define isomorphic ordered sets in detail?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What is Group? Define with an example?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "What is the difference between Complemented lattice and Distributed lattice? Explain with an example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "We have a graph that has edges 35, 4 vertices of degree 5, 5 vertices of degree 4 and 4 vertices of degree 3. Find out number of vertices with degree 2 in the graph?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Find UB(B), LUB(B), LB(B), GLB(B) of the following graph if B = {10,15}, B={d,e}, B={b,c}?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Note: (Each question carry 4 marks).",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What is POSET? Define Hasse diagram of POSET, if a POSET is ({1,2,3,4}, ≤) then convert it into Hasse diagram.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Let R be a relation on set {1,2,3,4} with R= {(1,1), (1,4, (2,3), (3,1), (3,4)}. Find the reflexive, symmetric and transitive closure of R?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Explain Bounded lattice with its properties.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Define Dijkstra algorithm with example?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "What is Topological Sort? Explain with an example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "Note: (Each question carry 6 marks).",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What is Spanning tree? Define Prim’s algorithm and Kruskal algorithm with an example.?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Solve $a_{n+2} - 2a_{n+1} + a_n = 2^n$ where $a_0 = 2, a_1 = 1$ by using generating function.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "has_diagrams": true,
+  "diagram_notes": [
+    "Two graphs are visible below Section A Question 6.",
+    "Left graph: Diamond shape with vertices labeled 10, 22, 32, 42, 52, 62."
+  ],
+  "handwritten_notes": [
+    "30/5/24"
+  ],
+  "page_count": 1,
+  "id": "6b699888c105",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 02/Discrete Mathematics [CEC-152].pdf",
+  "model": "qwen3.5:4b",
+  "processed_at": "2026-12-03T18:05:00",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEND Semester Examination, 2024\nAcademic Year 2023-24 (Even Semester)\nSchool of Technology Computer Science\nB. Tech (CSE)/ B.Sc (Computer Science)\nCEC152/ CSC152\nDiscrete Mathematics\n2:00 Hours\n50\nSECTION: A\nNote: (Each question carry 3 marks).\n1. What is the difference between linearly ordered set and well-ordered set?\n2. Define isomorphic ordered sets in detail?\n3. What is Group? Define with an example?\n4. What is the difference between Complemented lattice and Distributed lattice? Explain with an example.\n5. We have a graph that has edges 35, 4 vertices of degree 5, 5 vertices of degree 4 and 4 vertices of degree 3. Find out number of vertices with degree 2 in the graph?\n6. Find UB(B), LUB(B), LB(B), GLB(B) of the following graph if B = {10,15}, B={d,e}, B={b,c}?\nSECTION: B\nNote: (Each question carry 4 marks).\n1. What is POSET? Define Hasse diagram of POSET, if a POSET is ({1,2,3,4}, ≤) then convert it into Hasse diagram.\n2. Let R be a relation on set {1,2,3,4} with R= {(1,1), (1,4, (2,3), (3,1), (3,4)}. Find the reflexive, symmetric and transitive closure of R?\n3. Explain Bounded lattice with its properties.\n4. Define Dijkstra algorithm with example?\n5. What is Topological Sort? Explain with an example.\nSECTION: C\nNote: (Each question carry 6 marks).\n1. What is Spanning tree? Define Prim’s algorithm and Kruskal algorithm with an example.?\n2. Solve $a_{n+2} - 2a_{n+1} + a_n = 2^n$ where $a_0 = 2, a_1 = 1$ by using generating function.",
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 13,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 13 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  }
+}

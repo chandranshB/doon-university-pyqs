@@ -1,0 +1,103 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Paper: Stage Acting-II",
+  "academic_year": "2024/ May 2014",
+  "school_department": null,
+  "program": null,
+  "course_code": "DUV 108",
+  "course_title": "Stage Acting-II",
+  "time_allowed": "Two Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "It is Compulsory to attempt 4 questions from section A in the question paper, any 1 question from section B. All question carry equal marks."
+  ],
+  "sections": [
+    {
+      "heading": "Section -A (Marks 4X5=20)",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "what is the important role of concentration , Imagination in the acting",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "How do you see acting in your life.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What is the difference between stage acting and film acting.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Discuss what the role of Rasa principle in acting.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "what you know about Text, Audiance , space, Actor .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section-B (Marks 1X10=30)",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Have you ever participated in any play. If yes, what was the process.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Give your arguments in favor of why Stage Acting should be included in education.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "21/5/24"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "72c3f95b2fac",
+  "source_path": "01_Question_Papers (PYQs)/AECC and Value Added Courses/Semester 04/Stage Acting-II [DUV-108-VAD].pdf",
+  "backend": "ollama",
+  "model": "qwen3.5:4b",
+  "processed_at": "2026-12-04T00:19:29",
+  "plain_text": "Doon University\nPaper: Stage Acting-II\n2024/ May 2014\nDUV 108\nStage Acting-II\nTwo Hours\n30\nIt is Compulsory to attempt 4 questions from section A in the question paper, any 1 question from section B. All question carry equal marks.\nSection -A (Marks 4X5=20)\n1. what is the important role of concentration , Imagination in the acting\n2. How do you see acting in your life.\n3. What is the difference between stage acting and film acting.\n4. Discuss what the role of Rasa principle in acting.\n5. what you know about Text, Audiance , space, Actor .\nSection-B (Marks 1X10=30)\n1. Have you ever participated in any play. If yes, what was the process.\n2. Give your arguments in favor of why Stage Acting should be included in education."
+}

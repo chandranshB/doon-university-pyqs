@@ -1,0 +1,112 @@
+name: Vision-OCR Cron Pipeline
+
+on:
+  schedule:
+    # Wakes up every 3 hours and resumes from data/ocr_data/ocr_state.json
+    - cron: "0 */3 * * *"
+  workflow_dispatch:
+    inputs:
+      dept:
+        description: "Optional department filter (leave empty for priority queue)"
+        required: false
+        default: ""
+      limit:
+        description: "Max PDFs to process in this run (optional)"
+        required: false
+        default: ""
+      max_minutes:
+        description: "Soft time budget in minutes before saving and exiting"
+        required: false
+        default: "45"
+      backend:
+        description: "Backend (auto, ollama, gemini, openai-compat)"
+        required: false
+        default: "auto"
+      model:
+        description: "Vision model name (qwen3.5:9b on Ollama, gemini-2.5-flash on Gemini, or 72B via OpenAI-compat)"
+        required: false
+        default: "qwen3.5:9b"
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: ocr-pipeline
+  cancel-in-progress: false
+
+jobs:
+  run-ocr:
+    runs-on: ${{ vars.OCR_RUNNER || 'ubuntu-latest' }}
+    timeout-minutes: 58
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      OCR_API_BASE: ${{ secrets.OCR_API_BASE }}
+      OCR_API_KEY: ${{ secrets.OCR_API_KEY }}
+      PYQ_GEMINI_MODEL: ${{ vars.PYQ_GEMINI_MODEL || 'gemini-2.5-flash' }}
+      PYQ_OPENAI_MODEL: ${{ vars.PYQ_OPENAI_MODEL || 'qwen/qwen2.5-vl-72b-instruct' }}
+      PYQ_OCR_MODEL: ${{ github.event.inputs.model || vars.PYQ_OCR_MODEL || 'qwen3.5:9b' }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: "pip"
+
+      - name: Install Python dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Cache Ollama models (CPU fallback mode)
+        if: env.GEMINI_API_KEY == '' && env.OCR_API_KEY == '' && runner.os == 'Linux'
+        uses: actions/cache@v4
+        with:
+          path: ~/.ollama
+          key: ollama-qwen35-9b-${{ runner.os }}
+
+      - name: Install and start Ollama (Linux CPU runner)
+        if: env.GEMINI_API_KEY == '' && env.OCR_API_KEY == '' && runner.os == 'Linux'
+        run: |
+          if ! command -v ollama >/dev/null 2>&1; then
+            curl -fsSL https://ollama.com/install.sh | sh
+          fi
+          nohup ollama serve > /tmp/ollama.log 2>&1 &
+          for i in $(seq 1 30); do
+            if curl -sf http://127.0.0.1:11434/api/tags >/dev/null; then
+              break
+            fi
+            sleep 1
+          done
+          ollama pull "${PYQ_OCR_MODEL}"
+
+      - name: Run resumable Vision-OCR batch
+        run: |
+          ARGS="--backend ${{ github.event.inputs.backend || 'auto' }} --model ${PYQ_OCR_MODEL} --max-minutes ${{ github.event.inputs.max_minutes || '35' }}"
+          if [ -n "${{ github.event.inputs.dept }}" ]; then
+            ARGS="$ARGS --dept \"${{ github.event.inputs.dept }}\""
+          fi
+          if [ -n "${{ github.event.inputs.limit }}" ]; then
+            ARGS="$ARGS --limit ${{ github.event.inputs.limit }}"
+          fi
+          eval python scripts/ocr_pipeline.py $ARGS
+          python scripts/ocr_pipeline.py --status
+
+      - name: Commit and push OCR progress
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/ocr_data/
+          if git diff --cached --quiet; then
+            echo "No new OCR changes to commit."
+            exit 0
+          fi
+          DONE_COUNT=$(python -c "import json; s=json.load(open('data/ocr_data/ocr_state.json')); print(sum(1 for v in s['papers'].values() if v.get('status')=='done'))")
+          git commit -m "chore(ocr): update progress (${DONE_COUNT} papers transcribed)"
+          git pull --rebase origin main || true
+          git push origin HEAD:main

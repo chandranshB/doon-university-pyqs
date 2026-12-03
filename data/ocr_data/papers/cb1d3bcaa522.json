@@ -1,0 +1,166 @@
+{
+  "has_university_crest": true,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "Mid Semester Examination, Sixth Semester, 2025",
+  "academic_year": "Academic Year 2024-2025",
+  "school_department": "School of Technology",
+  "program": "B. Sc. (CS)",
+  "course_code": "CSE 456",
+  "course_title": "Cloud Architecture",
+  "time_allowed": "1.30 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Each question contains two parts a & b. Attempt any one part of your choice from each question."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Q1. Fill in the blanks/True-False. Each question is of one mark. (1X 6 = 6 Marks)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Fill in the blanks/True-False. Each question is of one mark.",
+          "marks": "(1X 6 = 6 Marks)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "A cluster is a type of parallel and distributed processing system, which consists of a collection of interconnected stand-alone computers cooperatively working together as a single, integrated computing resource [True/False]",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Massively parallel is the term for using a large number of computer processors (or separate computers) to simultaneously perform a set of coordinated computations in parallel [True/False].",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Google Compute Engine is a PaaS cloud service [True/False]",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "In the case of ...... parallelism, a given operation has multiple (but distinct) activities that can be processed on multiple processors.",
+              "marks": null
+            },
+            {
+              "label": "e)",
+              "text": "The ......... model allows users to use virtualized IT resources for computing, storage, and networking.",
+              "marks": null
+            },
+            {
+              "label": "f)",
+              "text": ".................. computing system is a multiprocessor machine capable of executing the same instruction on different processing elements (PEs) which operate on different data streams.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Q2. Attempt any three questions out of five. Each question is of four marks. (4 X 3 = 12 Marks)",
+      "questions": [
+        {
+          "num": "Q2.",
+          "text": "Attempt any three questions out of five. Each question is of four marks.",
+          "marks": "(4 X 3 = 12 Marks)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Explain the IaaS model with the service provider names and associated cloud service examples with diagram.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Explain the difference between Symmetric Multi-Processing (SMP) and Massively Parallel Processing with suitable diagram.",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Differentiate between shared memory and distributed memory architecture with suitable diagram.",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Define TCO. Describe qualitative and quantitative parameters of TCO.",
+              "marks": null
+            },
+            {
+              "label": "e)",
+              "text": "Describe the approaches to parallel programming.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q3.",
+          "text": "Define cloud computing as per NIST. Explain cloud deployment models with suitable example scenarios.\nOR\nExplain the MISD hardware architecture with suitable diagram.",
+          "marks": "(6X 1 = 6 Marks)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Define cloud computing as per NIST. Explain cloud deployment models with suitable example scenarios.",
+              "marks": "(3)"
+            },
+            {
+              "label": "b.",
+              "text": "Explain the MISD hardware architecture with suitable diagram.",
+              "marks": "(3)"
+            }
+          ]
+        },
+        {
+          "num": "Q4.",
+          "text": "Define grain size. Explain levels of parallelism with suitable diagram.\nOR\nExplain cluster computing with suitable diagram. What are the design objectives of the computer cluster?",
+          "marks": "(6X 1 = 6 Marks)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Define grain size. Explain levels of parallelism with suitable diagram.",
+              "marks": "(3)"
+            },
+            {
+              "label": "b.",
+              "text": "Explain cluster computing with suitable diagram. What are the design objectives of the computer cluster?",
+              "marks": "(3)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "handwritten_notes": [
+    "25/3/25",
+    "123"
+  ],
+  "page_count": 2,
+  "id": "cb1d3bcaa522",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 06/Cloud Architecture [B.Sc. Computer Science 6th Sem 2025].pdf",
+  "backend": "ollama",
+  "model": "qwen3.5:4b",
+  "processed_at": "2026-12-03T22:30:56",
+  "plain_text": "DOON UNIVERSITY\nMid Semester Examination, Sixth Semester, 2025\nAcademic Year 2024-2025\nSchool of Technology\nB. Sc. (CS)\nCSE 456\nCloud Architecture\n1.30 Hours\n30\nEach question contains two parts a & b. Attempt any one part of your choice from each question.\nSECTION: A\nQ1. Fill in the blanks/True-False. Each question is of one mark. (1X 6 = 6 Marks)\nQ1. Fill in the blanks/True-False. Each question is of one mark.\na) A cluster is a type of parallel and distributed processing system, which consists of a collection of interconnected stand-alone computers cooperatively working together as a single, integrated computing resource [True/False]\nb) Massively parallel is the term for using a large number of computer processors (or separate computers) to simultaneously perform a set of coordinated computations in parallel [True/False].\nc) Google Compute Engine is a PaaS cloud service [True/False]\nd) In the case of ...... parallelism, a given operation has multiple (but distinct) activities that can be processed on multiple processors.\ne) The ......... model allows users to use virtualized IT resources for computing, storage, and networking.\nf) .................. computing system is a multiprocessor machine capable of executing the same instruction on different processing elements (PEs) which operate on different data streams.\nSECTION: B\nQ2. Attempt any three questions out of five. Each question is of four marks. (4 X 3 = 12 Marks)\nQ2. Attempt any three questions out of five. Each question is of four marks.\na) Explain the IaaS model with the service provider names and associated cloud service examples with diagram.\nb) Explain the difference between Symmetric Multi-Processing (SMP) and Massively Parallel Processing with suitable diagram.\nc) Differentiate between shared memory and distributed memory architecture with suitable diagram.\nd) Define TCO. Describe qualitative and quantitative parameters of TCO.\ne) Describe the approaches to parallel programming.\nSECTION: C\nQ3. Define cloud computing as per NIST. Explain cloud deployment models with suitable example scenarios.\nOR\nExplain the MISD hardware architecture with suitable diagram.\na. Define cloud computing as per NIST. Explain cloud deployment models with suitable example scenarios.\nb. Explain the MISD hardware architecture with suitable diagram.\nQ4. Define grain size. Explain levels of parallelism with suitable diagram.\nOR\nExplain cluster computing with suitable diagram. What are the design objectives of the computer cluster?\na. Define grain size. Explain levels of parallelism with suitable diagram.\nb. Explain cluster computing with suitable diagram. What are the design objectives of the computer cluster?",
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  }
+}

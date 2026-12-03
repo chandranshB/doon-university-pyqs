@@ -1,0 +1,71 @@
+name: Prioritize Requested Vision-OCR
+
+on:
+  repository_dispatch:
+    types: [ocr-request]
+  issues:
+    types: [opened, labeled]
+  workflow_dispatch:
+    inputs:
+      paper_path:
+        description: Relative path under data/
+        required: true
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: priority-queue
+  cancel-in-progress: false
+
+jobs:
+  enqueue:
+    if: github.event_name != 'issues' || contains(github.event.issue.labels.*.name, 'ocr-request')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Record request in priority queue
+        env:
+          REQ_PATH: ${{ github.event.client_payload.path || github.event.inputs.paper_path || '' }}
+          REQ_TITLE: ${{ github.event.client_payload.title || github.event.issue.title || '' }}
+          ISSUE_BODY: ${{ github.event.issue.body || '' }}
+        run: |
+          python - << 'PY'
+          import os, re, sys
+          sys.path.insert(0, "scripts")
+          import ocr_pipeline
+          path = os.environ.get("REQ_PATH", "").strip()
+          if not path and os.environ.get("ISSUE_BODY"):
+              m = re.search(r"### Archive Paper Path\s+([^\r\n]+)", os.environ["ISSUE_BODY"])
+              if m:
+                  path = m.group(1).strip()
+          if not path:
+              raise SystemExit("No paper_path found in event payload or issue body")
+          rec = ocr_pipeline.add_priority_request(path, os.environ.get("REQ_TITLE", ""))
+          print("Queued priority OCR:", rec)
+          PY
+
+      - name: Commit priority queue
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/ocr_data/priority_queue.json
+          if git diff --cached --quiet; then
+            echo "Priority queue unchanged."
+            exit 0
+          fi
+          git commit -m "chore(ocr): prioritize requested paper"
+          git pull --rebase origin main || true
+          git push origin HEAD:main

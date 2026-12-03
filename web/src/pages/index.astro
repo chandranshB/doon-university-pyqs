@@ -1,0 +1,118 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import archive from "../data/archive.json";
+import { withBase, shortSem, type ArchiveData } from "../lib/archive";
+
+const data = archive as ArchiveData;
+const spotlight = data.papers.filter((p) => Boolean(p.oid)).slice(0, 3);
+const totalDepts = data.departments.length;
+---
+<BaseLayout title="Doon University — Question Paper Archive">
+  <section class="home-view" aria-label="Archive Home">
+    <div class="home-corner-bar">
+      <a class="pill-btn subtle js-saved-btn" href={withBase("browse/?saved=1")} aria-label="Saved papers">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 3H7c-1.1 0-2 .9-2 2v16l7-3 7 3V5c0-1.1-.9-2-2-2z"/></svg>
+        <span class="saved-label">Saved</span>
+        <span class="saved-count js-saved-count">0</span>
+      </a>
+      <button class="icon-circle js-theme-btn" type="button" aria-label="Switch light or dark theme" aria-pressed="false">
+        <svg class="icon js-theme-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.389 5.389 0 0 1-4.4 2.26 5.403 5.403 0 0 1-3.14-9.8c-.44-.06-.9-.1-1.36-.1z"/></svg>
+      </button>
+    </div>
+
+    <div class="hero">
+      <img class="hero-crest" src={withBase("crest.png")} alt="Doon University Crest" width="76" height="76" />
+      <h1 class="hero-title">Question Paper Archive</h1>
+      <p class="hero-sub">
+        Search {data.total.toLocaleString()} papers across {totalDepts} departments.
+      </p>
+      <form class="search-pill hero-search" id="heroSearchForm" action={withBase("browse/")} method="get">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+        <label class="sr-only" for="qInput">Search question papers</label>
+        <input id="qInput" name="q" type="search" placeholder="Search course code (CSC-151), subject, or question..." autocomplete="off" />
+        <kbd class="kbd-hint" aria-hidden="true">/</kbd>
+      </form>
+    </div>
+
+    {spotlight.length > 0 && (
+      <div class="home-block">
+        <div class="block-head">
+          <h2 class="block-title">Cleanly transcribed papers</h2>
+          <a class="text-btn" href={withBase("browse/?ocr=1")}>See all ({data.ocrTotal}) &rarr;</a>
+        </div>
+        <div class="spot-grid">
+          {spotlight.map((p) => (
+            <a class="spot-card" href={withBase(`paper/${p.id}/`)}>
+              <div class="spot-title">{p.t}</div>
+              <div class="spot-meta">
+                <span>{p.code || "PYQ"}{p.s ? ` · ${shortSem(p.s)}` : ""}</span>
+                <span class="ocr-tag">OCR</span>
+              </div>
+            </a>
+          ))}
+        </div>
+      </div>
+    )}
+
+    <div class="home-block">
+      <div class="block-head">
+        <h2 class="block-title">Browse by department</h2>
+        {totalDepts > 9 && (
+          <button class="text-btn" id="allDeptsToggle" type="button" aria-expanded="false" data-total={totalDepts}>
+            Show all {totalDepts}
+          </button>
+        )}
+      </div>
+      <div class="dept-grid" id="deptGrid">
+        {data.departments.map((d, idx) => (
+          <a
+            class={`dept-card${idx >= 9 ? " dept-extra" : ""}`}
+            href={withBase(`dept/${d.slug}/`)}
+            hidden={idx >= 9}
+          >
+            <span class="dept-name">{d.shortName}</span>
+            <span class="dept-count">{d.count}</span>
+          </a>
+        ))}
+      </div>
+    </div>
+
+    <nav class="home-foot" aria-label="Community">
+      <a href={withBase("contribute/")}>Contribute a Paper</a>
+      <a href={withBase("contributors/")}>
+        Contributors {data.contributors?.length ? `(${data.contributors.length})` : ""}
+      </a>
+    </nav>
+  </section>
+
+  <script>
+    import { navigate } from "astro:transitions/client";
+
+    document.addEventListener("astro:page-load", () => {
+      const form = document.getElementById("heroSearchForm") as HTMLFormElement | null;
+      const inp = document.getElementById("qInput") as HTMLInputElement | null;
+      if (form && inp) {
+        form.onsubmit = (e) => {
+          e.preventDefault();
+          const q = inp.value.trim();
+          const base = form.getAttribute("action") || "/browse/";
+          navigate(q ? `${base}?q=${encodeURIComponent(q)}` : base);
+        };
+      }
+
+      const toggleBtn = document.getElementById("allDeptsToggle") as HTMLButtonElement | null;
+      if (toggleBtn) {
+        let expanded = false;
+        const total = toggleBtn.dataset.total || "";
+        toggleBtn.onclick = () => {
+          expanded = !expanded;
+          document.querySelectorAll<HTMLElement>(".dept-extra").forEach((card) => {
+            card.hidden = !expanded;
+          });
+          toggleBtn.setAttribute("aria-expanded", expanded ? "true" : "false");
+          toggleBtn.textContent = expanded ? "Show fewer" : `Show all ${total}`;
+        };
+      }
+    });
+  </script>
+</BaseLayout>

@@ -1,0 +1,252 @@
+{
+  "has_university_crest": true,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, Second Semester, 2023",
+  "academic_year": "Academic Year 2023-24 (Even Semester)",
+  "school_department": "School of Languages",
+  "program": null,
+  "course_code": "100523",
+  "course_title": "Aecc DUA-201 संस्कृतभाषा-2 प्रश्नपत्रम्",
+  "time_allowed": "2.00 Hours",
+  "max_marks": "80",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "7×2=14",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "इत्त संज्ञा विधायकं सूत्रं लिखत?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "वाक्यं पूर्ण करोतु - सः कवितान्...(लिख्) , ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "अनुदात संज्ञा केन सूत्रे भवित?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "यद+अपि संयोग्यतु?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "हितोपदेशश्य लेखकः कः:?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "शिववृत्त्या विच्छेदं कुह?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "संस्कृतवर्णमालायः कणठवर्णनि लिखत?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "5×6=30",
+      "questions": [
+        {
+          "num": "8.",
+          "text": "माहेन्द्राणि सुत्राणि लिखत?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9.",
+          "text": "अत्तु प्रत्यहार लिखत?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10.",
+          "text": "हितोपदेशश्य एकां कथा लिखत?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "11.",
+          "text": "संदिध कति विधा विवेचयत ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "12.",
+          "text": "क, च, ट, त, प, वर्गणां उच्चारणस्थानं लिखत",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "4×9=36",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "संस्कृततस्य महत्वम् इति विषये लिखत",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "संस्कृतोदन वाक्यानि लिखत",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "वह पदता है।",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "तुम फल खाते हो",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "हम दोनों खेलते हैं।",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "हम सब मंदिर जाते है",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "मैं गांव रहा हूं।",
+              "marks": null
+            },
+            {
+              "label": "6.",
+              "text": "तुम सब हसते हो।",
+              "marks": null
+            },
+            {
+              "label": "7.",
+              "text": "वह पेन से लिखता है।",
+              "marks": null
+            },
+            {
+              "label": "8.",
+              "text": "वह राम का घर है।",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3.",
+          "text": "संस्कृतोदन लिखत उद्यान, पुस्तकः, घर , मेज, गिलास , पेन, दर्पण, मंदिर, स्कूल",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "संस्कृतोदन शुद्धवाक्यं लिखत",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "रामः ग्रामः गच्छति।",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "तौ प्रत्यं पठित",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "युवाम् कुत्र पश्यति।",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "सः कार्यालयेन आगच्छति",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "त्वं किं करोति",
+              "marks": null
+            },
+            {
+              "label": "6.",
+              "text": "अहं पुस्तकं पठित",
+              "marks": null
+            },
+            {
+              "label": "7.",
+              "text": "स नेत्रात् पश्यति",
+              "marks": null
+            },
+            {
+              "label": "8.",
+              "text": "सः अहं पच्छिति",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "handwritten_notes": [
+    "23/12/23"
+  ],
+  "page_count": 1,
+  "id": "419933487df5",
+  "source_path": "01_Question_Papers (PYQs)/AECC and Value Added Courses/Semester 01 & 03/Sanskrit Bhasha -2 Prasanptra.pdf",
+  "backend": "ollama",
+  "model": "qwen3.5:4b",
+  "processed_at": "2026-12-03T23:15:58",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, Second Semester, 2023\nAcademic Year 2023-24 (Even Semester)\nSchool of Languages\n100523\nAecc DUA-201 संस्कृतभाषा-2 प्रश्नपत्रम्\n2.00 Hours\n80\nSECTION: A\n7×2=14\n1. इत्त संज्ञा विधायकं सूत्रं लिखत?\n2. वाक्यं पूर्ण करोतु - सः कवितान्...(लिख्) , ?\n3. अनुदात संज्ञा केन सूत्रे भवित?\n4. यद+अपि संयोग्यतु?\n5. हितोपदेशश्य लेखकः कः:?\n6. शिववृत्त्या विच्छेदं कुह?\n7. संस्कृतवर्णमालायः कणठवर्णनि लिखत?\nSECTION: B\n5×6=30\n8. माहेन्द्राणि सुत्राणि लिखत?\n9. अत्तु प्रत्यहार लिखत?\n10. हितोपदेशश्य एकां कथा लिखत?\n11. संदिध कति विधा विवेचयत ?\n12. क, च, ट, त, प, वर्गणां उच्चारणस्थानं लिखत\nSECTION: C\n4×9=36\n1. संस्कृततस्य महत्वम् इति विषये लिखत\n2. संस्कृतोदन वाक्यानि लिखत\n1. वह पदता है।\n2. तुम फल खाते हो\n3. हम दोनों खेलते हैं।\n4. हम सब मंदिर जाते है\n5. मैं गांव रहा हूं।\n6. तुम सब हसते हो।\n7. वह पेन से लिखता है।\n8. वह राम का घर है।\n3. संस्कृतोदन लिखत उद्यान, पुस्तकः, घर , मेज, गिलास , पेन, दर्पण, मंदिर, स्कूल\n4. संस्कृतोदन शुद्धवाक्यं लिखत\n1. रामः ग्रामः गच्छति।\n2. तौ प्रत्यं पठित\n3. युवाम् कुत्र पश्यति।\n4. सः कार्यालयेन आगच्छति\n5. त्वं किं करोति\n6. अहं पुस्तकं पठित\n7. स नेत्रात् पश्यति\n8. सः अहं पच्छिति",
+  "integrity": {
+    "verdict": "minor_errata",
+    "score": 94,
+    "accounted_marks": 80,
+    "declared_max_marks": 80,
+    "header_errata": [
+      "Date suggests Odd Semester (month 12), whereas printed template reads 'Academic Year 2023-24 (Even Semester)'."
+    ],
+    "warnings": []
+  }
+}

@@ -1,0 +1,301 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import archive from "../data/archive.json";
+import { withBase, type ArchiveData } from "../lib/archive";
+
+const data = archive as ArchiveData;
+const repoSlug = "chandranshB/doon-university-pyqs";
+---
+<BaseLayout title="Contribute a Paper — Doon University PYQs">
+  <section class="browse-view" id="contributeRoot" data-api={withBase("api/upload")} data-repo={repoSlug} aria-label="Upload question paper">
+    <div class="browse-head">
+      <a class="pill-btn subtle" href={withBase("")}>
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
+        <span>Home</span>
+      </a>
+      <div class="browse-title-wrap">
+        <h1 class="browse-title">Contribute a Paper</h1>
+        <p class="browse-sub">Verified by SHA-256 deduplication and Vision-OCR authenticity check.</p>
+      </div>
+      <div class="view-actions">
+        <a class="pill-btn subtle" href={withBase("contributors/")}>Leaderboard</a>
+        <button class="icon-circle js-theme-btn" type="button" aria-label="Switch light or dark theme" aria-pressed="false">
+          <svg class="icon js-theme-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.389 5.389 0 0 1-4.4 2.26 5.403 5.403 0 0 1-3.14-9.8c-.44-.06-.9-.1-1.36-.1z"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <form class="contrib-card" id="uploadForm">
+      <label class="dropzone" id="dropzone" for="pdfFile">
+        <input id="pdfFile" type="file" accept="application/pdf,.pdf" required />
+        <strong id="fileTitle">Drop a scanned PDF here or click to browse</strong>
+        <p class="browse-sub" id="fileSub" style="margin-top:6px">PDF up to 3.2 MB · Checked locally before upload</p>
+      </label>
+
+      <div class="form-grid">
+        <div class="field full">
+          <label for="fDept">Department / School</label>
+          <select class="clean-input" id="fDept" required>
+            {data.departments.map((d) => <option value={d.name}>{d.name}</option>)}
+          </select>
+        </div>
+        <div class="field">
+          <label for="fTitle">Subject / Paper Title</label>
+          <input class="clean-input" id="fTitle" type="text" required placeholder="e.g. Operating Systems" />
+        </div>
+        <div class="field">
+          <label for="fCode">Course Code</label>
+          <input class="clean-input" id="fCode" type="text" placeholder="e.g. CSC-201" />
+        </div>
+        <div class="field">
+          <label for="fProg">Program (optional)</label>
+          <input class="clean-input" id="fProg" type="text" placeholder="e.g. B.Sc. Computer Science" />
+        </div>
+        <div class="field">
+          <label for="fSem">Semester</label>
+          <select class="clean-input" id="fSem">
+            <option value="">Unspecified</option>
+            {[1, 2, 3, 4, 5, 6, 7, 8].map((n) => <option value={`Semester 0${n}`}>Semester 0{n}</option>)}
+          </select>
+        </div>
+        <div class="field">
+          <label for="fYear">Exam Year</label>
+          <input class="clean-input" id="fYear" type="text" value="2025" pattern="20\d{2}" />
+        </div>
+      </div>
+
+      <div class="id-box">
+        <div class="id-row">
+          <div>
+            <strong>Contributor Identity</strong>
+            <div class="browse-sub" id="keyBadge">Preparing passwordless browser key...</div>
+          </div>
+          <div style="display:flex;gap:6px;">
+            <button class="text-btn" id="backupKeyBtn" type="button">Backup Key</button>
+            <button class="text-btn" id="importKeyBtn" type="button">Import Key</button>
+          </div>
+        </div>
+
+        <div class="form-grid">
+          <div class="field full">
+            <label for="fAlias">Display Name or Anonymous Alias</label>
+            <input class="clean-input" id="fAlias" type="text" required maxlength="48" placeholder="e.g. Ananya_CSE or Anonymous_Doon" />
+          </div>
+        </div>
+
+        <label style="display:flex;align-items:center;gap:8px;font-size:13.5px;cursor:pointer;">
+          <input id="creditGithubChk" type="checkbox" />
+          <span>Add my email to the Git commit (appears in GitHub Contributors)</span>
+        </label>
+
+        <div class="form-grid" id="emailFields" hidden>
+          <div class="field">
+            <label for="fEmail">Email for Git Attribution</label>
+            <input class="clean-input" id="fEmail" type="email" placeholder="you@example.com" />
+          </div>
+          <div class="field">
+            <label for="fGhUser">GitHub Username (optional)</label>
+            <input class="clean-input" id="fGhUser" type="text" placeholder="@username" />
+          </div>
+        </div>
+      </div>
+
+      <div id="uploadStatus" hidden class="id-box">
+        <strong id="statusTitle">Uploading...</strong>
+        <p class="browse-sub" id="statusMsg"></p>
+      </div>
+
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+        <span class="browse-sub">Passwordless key locks your alias so others cannot upload under it.</span>
+        <button class="pill-btn primary" id="submitBtn" type="submit">Submit Paper</button>
+      </div>
+    </form>
+  </section>
+
+  <script>
+    const ID_STORAGE_KEY = "du_pyq_identity_v1";
+
+    async function ensureIdentityKey() {
+      const raw = localStorage.getItem(ID_STORAGE_KEY);
+      if (raw) {
+        try {
+          const parsed = JSON.parse(raw);
+          if (parsed?.pubJwk && parsed?.privJwk && parsed?.keyId) return parsed;
+        } catch {}
+      }
+      const kp = await crypto.subtle.generateKey({ name: "ECDSA", namedCurve: "P-256" }, true, ["sign", "verify"]);
+      const pubJwk = await crypto.subtle.exportKey("jwk", kp.publicKey);
+      const privJwk = await crypto.subtle.exportKey("jwk", kp.privateKey);
+      const thumbBuf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(JSON.stringify({ crv: pubJwk.crv, kty: pubJwk.kty, x: pubJwk.x, y: pubJwk.y })));
+      const keyId = [...new Uint8Array(thumbBuf)].map((b) => b.toString(16).padStart(2, "0")).join("").slice(0, 12);
+      const record = { pubJwk, privJwk, keyId, alias: "" };
+      localStorage.setItem(ID_STORAGE_KEY, JSON.stringify(record));
+      return record;
+    }
+
+    function arrayBufToB64(buf: ArrayBuffer) {
+      const bytes = new Uint8Array(buf);
+      let bin = "";
+      for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+      return btoa(bin);
+    }
+
+    document.addEventListener("astro:page-load", async () => {
+      const root = document.getElementById("contributeRoot");
+      if (!root) return;
+      const du = (window as any).__duArchive;
+      const apiUrl = root.dataset.api || "/api/upload";
+
+      const dropzone = document.getElementById("dropzone") as HTMLLabelElement;
+      const fileInp = document.getElementById("pdfFile") as HTMLInputElement;
+      const fileTitle = document.getElementById("fileTitle") as HTMLElement;
+      const fileSub = document.getElementById("fileSub") as HTMLElement;
+      const keyBadge = document.getElementById("keyBadge") as HTMLElement;
+      const fAlias = document.getElementById("fAlias") as HTMLInputElement;
+      const creditChk = document.getElementById("creditGithubChk") as HTMLInputElement;
+      const emailFields = document.getElementById("emailFields") as HTMLElement;
+      const statusBox = document.getElementById("uploadStatus") as HTMLElement;
+      const statusTitle = document.getElementById("statusTitle") as HTMLElement;
+      const statusMsg = document.getElementById("statusMsg") as HTMLElement;
+      const submitBtn = document.getElementById("submitBtn") as HTMLButtonElement;
+
+      let identity = await ensureIdentityKey();
+      if (identity.alias && !fAlias.value) fAlias.value = identity.alias;
+      keyBadge.textContent = `Key ID: ${identity.keyId} · Passwordless alias lock active`;
+
+      creditChk.onchange = () => {
+        emailFields.hidden = !creditChk.checked;
+        (document.getElementById("fEmail") as HTMLInputElement).required = creditChk.checked;
+      };
+
+      function inspectFile(file: File | undefined) {
+        if (!file) return;
+        const mb = (file.size / (1024 * 1024)).toFixed(2);
+        fileTitle.textContent = file.name;
+        fileSub.textContent = `${mb} MB${file.size > 3_400_000 ? " — Exceeds 3.2 MB direct upload limit" : " · Ready to verify & upload"}`;
+      }
+
+      fileInp.onchange = () => inspectFile(fileInp.files?.[0]);
+      dropzone.ondragover = (e) => { e.preventDefault(); dropzone.classList.add("drag-over"); };
+      dropzone.ondragleave = () => dropzone.classList.remove("drag-over");
+      dropzone.ondrop = (e) => {
+        e.preventDefault();
+        dropzone.classList.remove("drag-over");
+        if (e.dataTransfer?.files?.length) {
+          fileInp.files = e.dataTransfer.files;
+          inspectFile(fileInp.files[0]);
+        }
+      };
+
+      (document.getElementById("backupKeyBtn") as HTMLButtonElement).onclick = () => {
+        identity.alias = fAlias.value.trim();
+        localStorage.setItem(ID_STORAGE_KEY, JSON.stringify(identity));
+        const blob = new Blob([JSON.stringify(identity, null, 2)], { type: "application/json" });
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = `doon-pyqs-key-${identity.keyId}.json`;
+        a.click();
+        du.showToast("Saved recovery key file");
+      };
+
+      (document.getElementById("importKeyBtn") as HTMLButtonElement).onclick = () => {
+        const picker = document.createElement("input");
+        picker.type = "file";
+        picker.accept = "application/json,.json";
+        picker.onchange = async () => {
+          const f = picker.files?.[0];
+          if (!f) return;
+          try {
+            const parsed = JSON.parse(await f.text());
+            if (!parsed?.pubJwk || !parsed?.privJwk || !parsed?.keyId) throw new Error("Invalid key file");
+            identity = parsed;
+            localStorage.setItem(ID_STORAGE_KEY, JSON.stringify(parsed));
+            if (parsed.alias) fAlias.value = parsed.alias;
+            keyBadge.textContent = `Key ID: ${identity.keyId} · Recovery key imported`;
+            du.showToast("Recovery key imported");
+          } catch (err: any) {
+            du.showToast(err.message || "Invalid key file");
+          }
+        };
+        picker.click();
+      };
+
+      (document.getElementById("uploadForm") as HTMLFormElement).onsubmit = async (e) => {
+        e.preventDefault();
+        const file = fileInp.files?.[0];
+        if (!file) { du.showToast("Please select a PDF file"); return; }
+        if (file.size > 3_400_000) { du.showToast("PDF must be under 3.2 MB for direct upload"); return; }
+
+        const alias = fAlias.value.trim();
+        identity.alias = alias;
+        localStorage.setItem(ID_STORAGE_KEY, JSON.stringify(identity));
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = "Verifying & Uploading...";
+        statusBox.hidden = false;
+        statusTitle.textContent = "Checking PDF & signing upload...";
+        statusMsg.textContent = "";
+
+        try {
+          const buf = await file.arrayBuffer();
+          const hdr = new TextDecoder("latin1").decode(buf.slice(0, 12)).trimStart();
+          if (!hdr.startsWith("%PDF-")) throw new Error("Selected file is not a valid PDF document.");
+
+          const hashBuf = await crypto.subtle.digest("SHA-256", buf);
+          const pdfSha = [...new Uint8Array(hashBuf)].map((b) => b.toString(16).padStart(2, "0")).join("");
+          const signedAt = new Date().toISOString();
+          const privKey = await crypto.subtle.importKey("jwk", identity.privJwk, { name: "ECDSA", namedCurve: "P-256" }, false, ["sign"]);
+          const sigBuf = await crypto.subtle.sign(
+            { name: "ECDSA", hash: "SHA-256" },
+            privKey,
+            new TextEncoder().encode(`${pdfSha}|${alias}|${signedAt}`)
+          );
+
+          statusTitle.textContent = "Sending to automated verification queue...";
+          const payload = {
+            department: (document.getElementById("fDept") as HTMLSelectElement).value,
+            title: (document.getElementById("fTitle") as HTMLInputElement).value.trim(),
+            course_code: (document.getElementById("fCode") as HTMLInputElement).value.trim(),
+            program: (document.getElementById("fProg") as HTMLInputElement).value.trim(),
+            semester: (document.getElementById("fSem") as HTMLSelectElement).value,
+            year: (document.getElementById("fYear") as HTMLInputElement).value.trim(),
+            pdfBase64: arrayBufToB64(buf),
+            contributor: {
+              alias,
+              anonymous: !creditChk.checked,
+              email: creditChk.checked ? (document.getElementById("fEmail") as HTMLInputElement).value.trim() : "",
+              githubUsername: creditChk.checked ? (document.getElementById("fGhUser") as HTMLInputElement).value.trim() : "",
+              pubJwk: identity.pubJwk,
+              signatureB64: arrayBufToB64(sigBuf),
+              signedAt,
+            },
+          };
+
+          const resp = await fetch(apiUrl, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload),
+          });
+          const data = await resp.json().catch(() => ({}));
+          if (!resp.ok || !data.ok) {
+            throw new Error(data.error || `Upload failed (${resp.status})`);
+          }
+          statusTitle.textContent = "Queued for automated verification!";
+          statusMsg.textContent = `${data.message} Upload ID: ${data.uploadId}`;
+          du.showToast("Uploaded cleanly!");
+          (document.getElementById("uploadForm") as HTMLFormElement).reset();
+          fAlias.value = alias;
+          fileTitle.textContent = "Drop a scanned PDF here or click to browse";
+          fileSub.textContent = "PDF up to 3.2 MB · Checked locally before upload";
+        } catch (err: any) {
+          statusTitle.textContent = "Upload could not complete";
+          statusMsg.textContent = err?.message || "Server unavailable";
+          du.showToast(err?.message || "Upload error");
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = "Submit Paper";
+        }
+      };
+    });
+  </script>
+</BaseLayout>

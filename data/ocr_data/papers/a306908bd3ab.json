@@ -1,0 +1,216 @@
+{
+  "has_university_crest": true,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Semester Examination, 2025",
+  "academic_year": "Academic Year 2024-25 (Even Semester)",
+  "school_department": "School of Technology | Computer Science",
+  "program": "Program Name: B.Sc. (Hons.)",
+  "course_code": "Course Name: Computer Architecture (CSC-151) | Code:722111",
+  "course_title": null,
+  "time_allowed": "Time Allowed 1 Hour 30 min",
+  "max_marks": "Maximum Marks: 30",
+  "general_instructions": [
+    "Note: Attempt all questions",
+    "Note: Attempt all questions."
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": "(Very short answer type questions)",
+      "instructions": "(5X2=10)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Determine the control word corresponding to the following microoperations.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Output ← R3+ R2 (ADD 00010, TRFA 00000)",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "R2 ← Input (SUB 00011)",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q2.",
+          "text": "Determine the microoperations corresponding to the following control words. (use instruction codes given in Q1)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "00000000000000",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "00101000000010",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q3.",
+          "text": "Convert the following infix expressions to Reverse polish notation. (Follow BODMAS for precedence rule)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "A+B*[C*D+E*(F+G)]",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "A*B+A*(B*D+C*E)",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q4.",
+          "text": "Convert the following Reverse polish expressions to infix notation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "ABCDE*/-+",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "ABC*/D-EF/",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q5",
+          "text": "Interpret the following microoperations.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "R2 ← M[AR]",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "M[AR] ← R3",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": "(Short answer type questions)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Perform the arithmetic operations below with binary numbers and with negative numbers in signed-2’s complement representation. Use eight bits to accommodate each number together with its sign.",
+          "marks": "(4)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "(+16) + (+9)",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "(-16) - (-9)",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q2",
+          "text": "Write the microoperations for solving the following expression using single accumulator organization.\n\nX=(A+B)*(C+D)",
+          "marks": "(3)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3",
+          "text": "List the various Instruction formats with the help of an example.\n\nOR\n\nQ3. A binary floating-point number has seven bits for a biased exponent. The Constant used for the bias is 64. List the biased representation of all exponents from -64 to +63.",
+          "marks": "(3)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q1",
+          "text": "Explain Von-Neumann architecture with the help of Block diagram.\n\nOR\n\nQ1. Explain Multilevel Bus architecture for Computer System Interconnection with the help of a diagram. Also explain how the levels are decided.",
+          "marks": "(5)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2",
+          "text": "Interpret the operands for the given instruction for the following addressing modes. (R1=400, XR=100, PC=200)\n\na) Indirect Addressing\nb) Relative Addressing\nc) Auto decrement\nd) Indexed addressing\ne) Register indirect",
+          "marks": "(5)",
+          "table_markdown": "| 200 | LOAD | mode | 500 |\n|---|---|---|---|\n| 201 | Next Instruction |\n| 399 | 450 |\n| 400 | 700 |\n| 500 | 800 |\n| 600 | 900 |\n| 701 | 115 |\n| 800 | 300 |",
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Indirect Addressing",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Relative Addressing",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Auto decrement",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Indexed addressing",
+              "marks": null
+            },
+            {
+              "label": "e)",
+              "text": "Register indirect",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "has_diagrams": true,
+  "diagram_notes": [
+    "Block diagram mentioned in Q1 (Von-Neumann architecture)",
+    "Diagram mentioned in Q1 (Multilevel Bus architecture)"
+  ],
+  "handwritten_notes": [
+    "17/3/25"
+  ],
+  "page_count": 2,
+  "id": "a306908bd3ab",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 02/Computer Architecture [B.Sc. Computer Science 2ndSem 2025].pdf",
+  "model": "qwen3.5:4b",
+  "processed_at": "2026-12-03T18:02:09",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Semester Examination, 2025\nAcademic Year 2024-25 (Even Semester)\nSchool of Technology | Computer Science\nProgram Name: B.Sc. (Hons.)\nCourse Name: Computer Architecture (CSC-151) | Code:722111\nTime Allowed 1 Hour 30 min\nMaximum Marks: 30\nNote: Attempt all questions\nNote: Attempt all questions.\nSection A\n(Very short answer type questions)\n(5X2=10)\nQ1. Determine the control word corresponding to the following microoperations.\na) Output ← R3+ R2 (ADD 00010, TRFA 00000)\nb) R2 ← Input (SUB 00011)\nQ2. Determine the microoperations corresponding to the following control words. (use instruction codes given in Q1)\na) 00000000000000\nb) 00101000000010\nQ3. Convert the following infix expressions to Reverse polish notation. (Follow BODMAS for precedence rule)\na) A+B*[C*D+E*(F+G)]\nb) A*B+A*(B*D+C*E)\nQ4. Convert the following Reverse polish expressions to infix notation.\na) ABCDE*/-+\nb) ABC*/D-EF/\nQ5 Interpret the following microoperations.\na) R2 ← M[AR]\nb) M[AR] ← R3\nSection B\n(Short answer type questions)\nQ1. Perform the arithmetic operations below with binary numbers and with negative numbers in signed-2’s complement representation. Use eight bits to accommodate each number together with its sign.\na) (+16) + (+9)\nb) (-16) - (-9)\nQ2 Write the microoperations for solving the following expression using single accumulator organization.\n\nX=(A+B)*(C+D)\nQ3 List the various Instruction formats with the help of an example.\n\nOR\n\nQ3. A binary floating-point number has seven bits for a biased exponent. The Constant used for the bias is 64. List the biased representation of all exponents from -64 to +63.\nQ1 Explain Von-Neumann architecture with the help of Block diagram.\n\nOR\n\nQ1. Explain Multilevel Bus architecture for Computer System Interconnection with the help of a diagram. Also explain how the levels are decided.\nQ2 Interpret the operands for the given instruction for the following addressing modes. (R1=400, XR=100, PC=200)\n\na) Indirect Addressing\nb) Relative Addressing\nc) Auto decrement\nd) Indexed addressing\ne) Register indirect\n| 200 | LOAD | mode | 500 |\n|---|---|---|---|\n| 201 | Next Instruction |\n| 399 | 450 |\n| 400 | 700 |\n| 500 | 800 |\n| 600 | 900 |\n| 701 | 115 |\n| 800 | 300 |\na) Indirect Addressing\nb) Relative Addressing\nc) Auto decrement\nd) Indexed addressing\ne) Register indirect",
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  }
+}

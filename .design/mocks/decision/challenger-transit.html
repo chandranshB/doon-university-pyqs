@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1440px; height: 900px; overflow: hidden; font-family: system-ui, -apple-system, sans-serif; background: #F8FAFC; color: #0F2238; }
+  .top { background: #0F2238; color: #FFFFFF; padding: 16px 28px; display: flex; justify-content: space-between; align-items: center; }
+  .logo { font-size: 18px; font-weight: 700; }
+  .lines { background: #16304D; padding: 12px 28px; display: flex; gap: 10px; }
+  .line-pill { padding: 6px 14px; border-radius: 999px; font-size: 12px; font-weight: 700; color: #FFFFFF; border: 2px solid transparent; }
+  .l-red { background: #D93829; }
+  .l-blue { background: #0284C7; }
+  .l-amber { background: #D97706; }
+  .l-teal { background: #0D9488; }
+  .body { display: grid; grid-template-columns: 1fr 520px; height: 790px; }
+  .index { padding: 22px 28px; display: flex; flex-direction: column; gap: 14px; }
+  .search { background: #FFFFFF; border: 2px solid #CBD5E1; border-radius: 10px; padding: 12px 16px; font-size: 14px; }
+  .stations { background: #FFFFFF; border: 1px solid #CBD5E1; border-radius: 10px; flex: 1; overflow: hidden; }
+  .st { display: grid; grid-template-columns: 28px 90px 1fr 110px; align-items: center; padding: 12px 16px; border-bottom: 1px solid #E2E8F0; font-size: 13.5px; }
+  .st.on { background: #EFF6FF; }
+  .node { width: 12px; height: 12px; border-radius: 50%; border: 3px solid #D93829; background: #FFFFFF; }
+  .pane { background: #FFFFFF; border-left: 1px solid #CBD5E1; padding: 22px; display: flex; flex-direction: column; gap: 12px; }
+  .pane-head { font-weight: 700; font-size: 16px; border-bottom: 2px solid #0F2238; padding-bottom: 10px; }
+  .doc { background: #F8FAFC; border: 1px solid #CBD5E1; border-radius: 8px; padding: 20px; flex: 1; font-family: Georgia, serif; font-size: 13px; }
+</style>
+</head>
+<body>
+  <header class="top"><div class="logo">Doon University Wayfinder Archive</div><div>3,729 Documents · 2,357 PYQs</div></header>
+  <div class="lines">
+    <span class="line-pill l-red">Physical Sciences &amp; CS</span>
+    <span class="line-pill l-blue">Languages</span>
+    <span class="line-pill l-amber">Management &amp; Social</span>
+    <span class="line-pill l-teal">AECC &amp; Value Added</span>
+  </div>
+  <div class="body">
+    <section class="index">
+      <div class="search">Search department, semester, course code, or question text...</div>
+      <div class="stations">
+        <div class="st on"><span class="node"></span><strong>CSS-101</strong><span>Introduction to IoT · Sem 01</span><span>OCR Ready</span></div>
+        <div class="st"><span class="node"></span><strong>CEC-152</strong><span>Discrete Mathematics · Sem 02</span><span>OCR Ready</span></div>
+        <div class="st"><span class="node"></span><strong>CSC-151</strong><span>Computer Architecture · Sem 02</span><span>OCR Ready</span></div>
+        <div class="st"><span class="node"></span><strong>CSC-252</strong><span>Operating Systems · Sem 04</span><span>OCR Ready</span></div>
+      </div>
+    </section>
+    <aside class="pane">
+      <div class="pane-head">CSS-101 · Reconstructed Exam Paper</div>
+      <div class="doc"><strong>DOON UNIVERSITY, DEHRADUN</strong><br>End Semester Examination, First Semester, 2023<br><br>Q1. What is Internet of Things? Write its applications. (2)</div>
+    </aside>
+  </div>
+</body>
+</html>

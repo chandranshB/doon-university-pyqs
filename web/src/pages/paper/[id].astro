@@ -1,0 +1,308 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import archive from "../../data/archive.json";
+import { withBase, encodeAssetPath, shortDept, shortSem, type ArchiveData, type PaperRecord } from "../../lib/archive";
+import { renderCleanPaperHtml } from "../../lib/renderExam";
+
+export function getStaticPaths() {
+  const data = archive as ArchiveData;
+  return data.papers.map((paper) => ({
+    params: { id: paper.id },
+    props: {
+      paper,
+      ocrDoc: paper.oid ? data.ocrDocs[paper.oid] || null : null,
+    },
+  }));
+}
+
+interface Props {
+  paper: PaperRecord;
+  ocrDoc: any;
+}
+
+const { paper, ocrDoc } = Astro.props;
+const title = `${paper.code ? `${paper.code} · ` : ""}${paper.t}`;
+const meta = [shortDept(paper.d), paper.p, shortSem(paper.s), paper.dt].filter(Boolean).join(" · ");
+const rawPdfUrl = encodeAssetPath(paper.path);
+const hasOcr = Boolean(ocrDoc);
+const isQueued = ((archive as ArchiveData).priorityQueue || []).includes(paper.path);
+const cleanHtml = hasOcr ? renderCleanPaperHtml(ocrDoc, withBase("crest.png")) : "";
+const plainText = hasOcr ? String(ocrDoc.plain_text || "") : "";
+const initialMode = hasOcr ? "clean" : "scan";
+---
+<BaseLayout title={`${title} — Doon University PYQs`}>
+  <section class="reader-view" id="readerRoot" data-path={paper.path} data-has-ocr={hasOcr ? "1" : "0"} aria-label={title}>
+    <div class="reader-bar">
+      <button class="pill-btn subtle" id="backBtn" type="button" data-fallback={withBase(`dept/${paper.dSlug}/`)}>
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
+        <span>Back</span>
+      </button>
+
+      <div class="reader-meta-head">
+        <h1 class="reader-title">{title}</h1>
+        <p class="reader-sub">{meta}</p>
+      </div>
+
+      <div class="reader-controls">
+        {hasOcr && (
+          <div class="seg-group" id="viewSeg" role="tablist" aria-label="View mode">
+            <button class="seg-btn active" type="button" role="tab" aria-selected="true" data-mode="clean" id="segClean">Clean Paper</button>
+            <button class="seg-btn" type="button" role="tab" aria-selected="false" data-mode="split" id="segSplit">Side by Side</button>
+            <button class="seg-btn" type="button" role="tab" aria-selected="false" data-mode="scan" id="segScan">Original PDF</button>
+          </div>
+        )}
+        <button class="icon-circle" id="readerStarBtn" type="button" aria-label="Bookmark this document" aria-pressed="false">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 3H7c-1.1 0-2 .9-2 2v16l7-3 7 3V5c0-1.1-.9-2-2-2z"/></svg>
+        </button>
+        {hasOcr && <button class="pill-btn subtle" id="copyBtn" type="button">Copy</button>}
+        {hasOcr && <button class="pill-btn subtle" id="printBtn" type="button">Print</button>}
+        {hasOcr && (
+          <button
+            class="pill-btn subtle"
+            id="reportOcrBtn"
+            type="button"
+            data-api={withBase("api/report-ocr")}
+            data-id={paper.id}
+            data-path={paper.path}
+            data-code={paper.code}
+            data-title={paper.t}
+          >
+            Report
+          </button>
+        )}
+        {!hasOcr && paper.ext === "pdf" && (
+          <button
+            class="pill-btn toggle"
+            id="reqOcrBtn"
+            type="button"
+            aria-pressed={isQueued ? "true" : "false"}
+            disabled={isQueued}
+            data-api={withBase("api/request-ocr")}
+            data-path={paper.path}
+            data-code={paper.code}
+            data-title={paper.t}
+          >
+            {isQueued ? "Queued for OCR" : "Request Vision-OCR"}
+          </button>
+        )}
+        <a class="pill-btn primary" href={rawPdfUrl} target="_blank" rel="noopener">Open PDF</a>
+        <button class="icon-circle js-theme-btn" type="button" aria-label="Switch light or dark theme" aria-pressed="false">
+          <svg class="icon js-theme-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.389 5.389 0 0 1-4.4 2.26 5.403 5.403 0 0 1-3.14-9.8c-.44-.06-.9-.1-1.36-.1z"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class={`reader-body mode-${initialMode}`} id="inspBody">
+      <div class="pane scan-pane" id="scanContainer">
+        {paper.ext === "pdf" ? (
+          <>
+            <div class="mobile-pdf-banner">
+              <span>Tap to view PDF full screen:</span>
+              <a class="pill-btn primary" href={rawPdfUrl} target="_blank" rel="noopener">Open PDF</a>
+            </div>
+            <iframe class="pdf-frame" data-src={rawPdfUrl} src={hasOcr ? undefined : rawPdfUrl} title="Original PDF scan"></iframe>
+          </>
+        ) : (
+          <div class="ocr-empty">
+            <h2>{paper.ext.toUpperCase()} File</h2>
+            <p>Inline preview is unavailable for .{paper.ext} files.</p>
+            <a class="pill-btn primary" href={rawPdfUrl} download>Download</a>
+          </div>
+        )}
+      </div>
+      {hasOcr && <div class="pane ocr-pane" id="ocrContent" set:html={cleanHtml} />}
+    </div>
+
+    {hasOcr && <script type="application/json" id="ocrPlainData" set:html={JSON.stringify(plainText)} />}
+
+    {hasOcr && (
+      <dialog class="report-modal" id="reportModal" aria-labelledby="reportModalTitle">
+        <h2 id="reportModalTitle">Report OCR Mismatch</h2>
+        <p class="browse-sub">Compare against Original PDF — reported issues queue a review automatically.</p>
+        <form class="report-form" id="reportForm">
+          <div class="field">
+            <label for="repCategory">What needs fixing?</label>
+            <select class="clean-input" id="repCategory" required>
+              <option value="Text typo / missing question">Text typo / missing question</option>
+              <option value="Missing diagram or wrong figure crop">Missing diagram or wrong figure crop</option>
+              <option value="Wrong page order / split sections">Wrong page order / split sections</option>
+              <option value="Table or math formatting mismatch">Table or math formatting mismatch</option>
+              <option value="Incomplete / cropped scan or errata">Incomplete / cropped scan or errata</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="repNotes">Details (optional)</label>
+            <textarea class="clean-textarea" id="repNotes" placeholder="e.g., Q3 diagram is cut off or Q2(b) has a typo..."></textarea>
+          </div>
+          <div class="modal-actions">
+            <button class="pill-btn subtle" id="repCancelBtn" type="button">Cancel</button>
+            <button class="pill-btn primary" id="repSubmitBtn" type="submit">Submit Report</button>
+          </div>
+        </form>
+      </dialog>
+    )}
+  </section>
+
+  <script>
+    import { navigate } from "astro:transitions/client";
+
+    document.addEventListener("astro:page-load", () => {
+      const root = document.getElementById("readerRoot") as HTMLElement | null;
+      if (!root) return;
+      const du = (window as any).__duArchive;
+      const paperPath = root.dataset.path || "";
+
+      const backBtn = document.getElementById("backBtn") as HTMLButtonElement;
+      backBtn.onclick = () => {
+        if ((window as any).__duInternalNavCount > 0) {
+          history.back();
+        } else {
+          navigate(backBtn.dataset.fallback || "/");
+        }
+      };
+
+      const starBtn = document.getElementById("readerStarBtn") as HTMLButtonElement;
+      const syncStar = () => {
+        const saved = du.getSavedSet().has(paperPath);
+        starBtn.classList.toggle("saved", saved);
+        starBtn.setAttribute("aria-pressed", saved ? "true" : "false");
+      };
+      syncStar();
+      starBtn.onclick = () => {
+        const saved = du.toggleSaved(paperPath);
+        syncStar();
+        du.showToast(saved ? "Saved for later" : "Removed from saved");
+      };
+
+      const body = document.getElementById("inspBody") as HTMLDivElement;
+      const viewSeg = document.getElementById("viewSeg");
+      if (viewSeg) {
+        viewSeg.querySelectorAll<HTMLButtonElement>(".seg-btn").forEach((b) => {
+          b.onclick = () => {
+            const mode = b.dataset.mode || "clean";
+            body.classList.remove("mode-clean", "mode-scan", "mode-split");
+            body.classList.add("mode-" + mode);
+            viewSeg.querySelectorAll(".seg-btn").forEach((x) => {
+              const on = x === b;
+              x.classList.toggle("active", on);
+              x.setAttribute("aria-selected", on ? "true" : "false");
+            });
+            if (mode === "split" || mode === "scan") {
+              const frame = root.querySelector<HTMLIFrameElement>("iframe[data-src]");
+              if (frame && !frame.getAttribute("src") && frame.dataset.src) {
+                frame.src = frame.dataset.src;
+              }
+            }
+          };
+        });
+      }
+
+      const copyBtn = document.getElementById("copyBtn");
+      const plainEl = document.getElementById("ocrPlainData");
+      if (copyBtn && plainEl) {
+        copyBtn.onclick = async () => {
+          try {
+            const txt = JSON.parse(plainEl.textContent || '""');
+            await navigator.clipboard.writeText(txt);
+            du.showToast("Copied question text");
+          } catch {
+            du.showToast("Clipboard unavailable");
+          }
+        };
+      }
+
+      const printBtn = document.getElementById("printBtn");
+      if (printBtn) {
+        printBtn.onclick = () => window.print();
+      }
+
+      const repBtn = document.getElementById("reportOcrBtn") as HTMLButtonElement | null;
+      const repModal = document.getElementById("reportModal") as HTMLDialogElement | null;
+      const repForm = document.getElementById("reportForm") as HTMLFormElement | null;
+      if (repBtn && repModal && repForm) {
+        repBtn.onclick = () => repModal.showModal();
+        const cancelBtn = document.getElementById("repCancelBtn") as HTMLButtonElement;
+        cancelBtn.onclick = () => repModal.close();
+        repModal.onclick = (e) => { if (e.target === repModal) repModal.close(); };
+
+        repForm.onsubmit = async (e) => {
+          e.preventDefault();
+          const submitBtn = document.getElementById("repSubmitBtn") as HTMLButtonElement;
+          const catEl = document.getElementById("repCategory") as HTMLSelectElement;
+          const notesEl = document.getElementById("repNotes") as HTMLTextAreaElement;
+          submitBtn.disabled = true;
+          submitBtn.textContent = "Submitting...";
+          try {
+            const resp = await fetch(repBtn.dataset.api || "/api/report-ocr", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({
+                paperId: repBtn.dataset.id,
+                path: repBtn.dataset.path,
+                code: repBtn.dataset.code,
+                title: repBtn.dataset.title,
+                category: catEl.value,
+                notes: notesEl.value.trim(),
+              }),
+            });
+            const data = await resp.json().catch(() => ({}));
+            if (resp.ok && data.reported) {
+              repModal.close();
+              notesEl.value = "";
+              du.showToast(`Reported (#${data.issueNumber}) & queued for review`);
+              return;
+            }
+            if (data.fallbackIssueUrl) {
+              repModal.close();
+              window.open(data.fallbackIssueUrl, "_blank", "noopener");
+              return;
+            }
+            throw new Error(data.error || "Report failed");
+          } catch (err: any) {
+            du.showToast("Report error: " + (err?.message || "unavailable"));
+          } finally {
+            submitBtn.disabled = false;
+            submitBtn.textContent = "Submit Report";
+          }
+        };
+      }
+
+      const reqBtn = document.getElementById("reqOcrBtn") as HTMLButtonElement | null;
+      if (reqBtn) {
+        reqBtn.onclick = async () => {
+          reqBtn.disabled = true;
+          reqBtn.textContent = "Requesting...";
+          try {
+            const resp = await fetch(reqBtn.dataset.api || "/api/request-ocr", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({
+                path: reqBtn.dataset.path,
+                code: reqBtn.dataset.code,
+                title: reqBtn.dataset.title,
+              }),
+            });
+            const data = await resp.json().catch(() => ({}));
+            if (resp.ok && data.queued) {
+              reqBtn.setAttribute("aria-pressed", "true");
+              reqBtn.textContent = "Queued for OCR";
+              du.showToast("Added to Vision-OCR priority queue!");
+              return;
+            }
+            if (data.fallbackIssueUrl) {
+              window.open(data.fallbackIssueUrl, "_blank", "noopener");
+              reqBtn.disabled = false;
+              reqBtn.textContent = "Request Vision-OCR";
+              return;
+            }
+            throw new Error(data.error || "Request failed");
+          } catch (err: any) {
+            reqBtn.disabled = false;
+            reqBtn.textContent = "Request Vision-OCR";
+            du.showToast("OCR request error: " + (err?.message || "unavailable"));
+          }
+        };
+      }
+    });
+  </script>
+</BaseLayout>

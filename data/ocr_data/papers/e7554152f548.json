@@ -1,0 +1,172 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "End Semester Examination, Semester IV, 2024",
+  "academic_year": "Academic Year 2023-2024",
+  "school_department": null,
+  "program": null,
+  "course_code": "DUA 207 AEC",
+  "course_title": "Bengali Language",
+  "time_allowed": "2 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "1.",
+      "subheading": "Match the স্বরবর্ণ (Swaravarna) with the corresponding মাত্র of the Bengali Alphabets",
+      "instructions": "(6 x 1 = 6 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "",
+          "marks": null,
+          "table_markdown": "| 1 | ই | A | ু |\n|---|---|---|---|\n| 2 | এ | B | ো |\n| 3 | উ | C | া |\n| 4 | আ | D | ে |\n| 5 | ও | E | ি |\n| 6 | ঁ | F | ় |",
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "",
+          "marks": null,
+          "table_markdown": "| | Bengali ব্যঞ্জন বর্ণ | | Same Sounding Hindi Vyanjan Varna or Similar English Sound |\n|---|---|---|---|\n| 1 | খ | A | ম, M |\n| 2 | ম | B | ঠ, T |\n| 3 | ট | C | র, R |\n| 4 | ব | D | খ, KH |\n| 5 | র | E | দ, TH |\n| 6 | দ | F | ব, B |",
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "বাবা, মা, ঘর, ভাই",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "ফল, ফুল, গাছ, পড়া",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "তুমি, আমি, আছি, আমরা",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "লেখা, পড়া, পড়া, বলা",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "4",
+          "text": "",
+          "marks": null,
+          "table_markdown": "| Questions in Bengali | Answers in Bengali |\n|---|---|\n| | |",
+          "subquestions": []
+        },
+        {
+          "num": "1",
+          "text": "তুমি কেমন আছো?",
+          "marks": null,
+          "table_markdown": "| 1 | তুমি কেমন আছো? | A | আমার নাম স্বাগতা বসু |\n|---|---|---|---|\n| 2 | তোমার নাম কি? | B | আমি বাংলা ভাষা পড়ি |\n| 3 | তুমি বাংলা বলতে পারো ? | C | আমার মা বাবা দিল্লিতে থাকে |\n| 4 | তোমার মা বাবা কোথায় থাকে | D | না, আমি বাংলা বলতে পারিনা |\n| 5 | তুমি কি করো? | E | আমি দেরাদুনে থাকি |\n| 6 | তুমি কোথায় থাকো? | F | আমি ভালো আছি |",
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "True or False Only Write True or False in the answer script.\n(5 X1= 5)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "In Bengali language the verbs change as per the gender of the speaker like in Hindi.",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "\"আমি স্বাগতা\" is a complete and correct sentence in Bengali.",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "The Hindi sentence \"मैं अन्धत्री लड़की हूँ\" if translated to Bengali language will also have 4 words : আমি ভালো মেয়ে আছি.",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "The pronunciation of স, শ, ষ in Bengali are different from each other just like in Hindi स, ष, ष are all pronounced differently.",
+              "marks": null
+            },
+            {
+              "label": "e.",
+              "text": "There are three ways of addressing someone in Bengali, তুই, তুমি, আপনি",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "6",
+          "text": "Arrange the Benali numbers in proper order from lowest to highest\n5 Marks",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Answer the following questions in Bengali in your answer script.\nMarks: 2 X 4 = 8",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "তোমার কি করতে ভালা লাগে?",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "তুমি বাংলা ভাষা বুঝতে পারো ?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "location": "header",
+      "printed_text": "24/5/24",
+      "corrected_text": null,
+      "kind": "handwritten_override",
+      "likely_intent": "genuine_correction"
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24/5/24"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 55,
+    "accounted_marks": 6,
+    "declared_max_marks": 50,
+    "header_errata": [
+      "'24/5/24' struck out in scan (header)"
+    ],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 6 of 50 marks (a section or page may be missing or cropped).",
+      "Non-contiguous question sequence: skipped Q2, Q3, Q4."
+    ]
+  },
+  "id": "e7554152f548",
+  "source_path": "01_Question_Papers (PYQs)/AECC and Value Added Courses/Semester 04/Bangali Language [DUA-207].pdf",
+  "backend": "ollama",
+  "model": "qwen3.5:4b",
+  "processed_at": "2026-12-04T00:22:32",
+  "plain_text": "Doon University\nEnd Semester Examination, Semester IV, 2024\nAcademic Year 2023-2024\nDUA 207 AEC\nBengali Language\n2 Hours\n50\n1.\nMatch the স্বরবর্ণ (Swaravarna) with the corresponding মাত্র of the Bengali Alphabets\n(6 x 1 = 6 Marks)\n1\n| 1 | ই | A | ু |\n|---|---|---|---|\n| 2 | এ | B | ো |\n| 3 | উ | C | া |\n| 4 | আ | D | ে |\n| 5 | ও | E | ি |\n| 6 | ঁ | F | ় |\n2\n| | Bengali ব্যঞ্জন বর্ণ | | Same Sounding Hindi Vyanjan Varna or Similar English Sound |\n|---|---|---|---|\n| 1 | খ | A | ম, M |\n| 2 | ম | B | ঠ, T |\n| 3 | ট | C | র, R |\n| 4 | ব | D | খ, KH |\n| 5 | র | E | দ, TH |\n| 6 | দ | F | ব, B |\n3\na. বাবা, মা, ঘর, ভাই\nb. ফল, ফুল, গাছ, পড়া\nc. তুমি, আমি, আছি, আমরা\nd. লেখা, পড়া, পড়া, বলা\n4\n| Questions in Bengali | Answers in Bengali |\n|---|---|\n| | |\n1 তুমি কেমন আছো?\n| 1 | তুমি কেমন আছো? | A | আমার নাম স্বাগতা বসু |\n|---|---|---|---|\n| 2 | তোমার নাম কি? | B | আমি বাংলা ভাষা পড়ি |\n| 3 | তুমি বাংলা বলতে পারো ? | C | আমার মা বাবা দিল্লিতে থাকে |\n| 4 | তোমার মা বাবা কোথায় থাকে | D | না, আমি বাংলা বলতে পারিনা |\n| 5 | তুমি কি করো? | E | আমি দেরাদুনে থাকি |\n| 6 | তুমি কোথায় থাকো? | F | আমি ভালো আছি |\n5 True or False Only Write True or False in the answer script.\n(5 X1= 5)\na. In Bengali language the verbs change as per the gender of the speaker like in Hindi.\nb. \"আমি স্বাগতা\" is a complete and correct sentence in Bengali.\nc. The Hindi sentence \"मैं अन्धत्री लड़की हूँ\" if translated to Bengali language will also have 4 words : আমি ভালো মেয়ে আছি.\nd. The pronunciation of স, শ, ষ in Bengali are different from each other just like in Hindi स, ष, ष are all pronounced differently.\ne. There are three ways of addressing someone in Bengali, তুই, তুমি, আপনি\n6 Arrange the Benali numbers in proper order from lowest to highest\n5 Marks\n7 Answer the following questions in Bengali in your answer script.\nMarks: 2 X 4 = 8\na. তোমার কি করতে ভালা লাগে?\nb. তুমি বাংলা ভাষা বুঝতে পারো ?"
+}

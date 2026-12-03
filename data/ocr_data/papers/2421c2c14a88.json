@@ -1,0 +1,133 @@
+{
+  "has_university_crest": true,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "END-TERM Examination",
+  "academic_year": "Academic Year 2024-2025 (Even Semester)",
+  "school_department": "School of SOT",
+  "program": "B.Sc. 6th sem",
+  "course_code": "CSE131",
+  "course_title": "Research Methodology",
+  "time_allowed": "2.00 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Very Short Answer Type Questions each carry 2 marks)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "What are the key steps in scientific research?",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "What is the Creative Thinking?",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "How do you formulate a scientific problem and develop a hypothesis?",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "Differentiate between basic and applied research.",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q5.",
+          "text": "Compare different types of research presentations (oral, poster, written).",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Short Answer Type Questions each carry 5 marks)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "What is the purpose of a literature review, and how is it conducted?",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Explain the different Sampling Methods.",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Explain the role of hypothesis testing in research.",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "Compare random sampling vs. non-random sampling techniques.",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Long Answer Type Questions each carry 10 marks)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Explain the layout of a research report (abstract, introduction, methodology, etc.).",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "What are the essential requirements of a good dissertation?",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "handwritten_notes": [
+    "21/5/25"
+  ],
+  "page_count": 1,
+  "id": "2421c2c14a88",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 06/Research Methodology [B.Sc Computer Science 6th Sem 2025].pdf",
+  "backend": "ollama",
+  "model": "qwen3.5:4b",
+  "processed_at": "2026-12-03T22:29:04",
+  "plain_text": "DOON UNIVERSITY\nEND-TERM Examination\nAcademic Year 2024-2025 (Even Semester)\nSchool of SOT\nB.Sc. 6th sem\nCSE131\nResearch Methodology\n2.00 Hours\n50\nSECTION: A\n(Very Short Answer Type Questions each carry 2 marks)\nQ1. What are the key steps in scientific research?\nQ2. What is the Creative Thinking?\nQ3. How do you formulate a scientific problem and develop a hypothesis?\nQ4. Differentiate between basic and applied research.\nQ5. Compare different types of research presentations (oral, poster, written).\nSECTION: B\n(Short Answer Type Questions each carry 5 marks)\nQ1. What is the purpose of a literature review, and how is it conducted?\nQ2. Explain the different Sampling Methods.\nQ3. Explain the role of hypothesis testing in research.\nQ4. Compare random sampling vs. non-random sampling techniques.\nSECTION: C\n(Long Answer Type Questions each carry 10 marks)\nQ1. Explain the layout of a research report (abstract, introduction, methodology, etc.).\nQ2. What are the essential requirements of a good dissertation?",
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  }
+}

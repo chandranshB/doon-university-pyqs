@@ -1,0 +1,71 @@
+name: Log & Queue Reported OCR Issues
+
+on:
+  repository_dispatch:
+    types: [ocr-report]
+  issues:
+    types: [opened, labeled]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ocr-reports
+  cancel-in-progress: false
+
+jobs:
+  record-report:
+    if: github.event_name != 'issues' || contains(github.event.issue.labels.*.name, 'ocr-bug')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Save report and prioritize review
+        env:
+          REP_PATH: ${{ github.event.client_payload.path || '' }}
+          REP_TITLE: ${{ github.event.client_payload.title || github.event.issue.title || '' }}
+          REP_CAT: ${{ github.event.client_payload.category || 'OCR bug report' }}
+          REP_NOTES: ${{ github.event.client_payload.notes || '' }}
+          ISSUE_BODY: ${{ github.event.issue.body || '' }}
+        run: |
+          python - << 'PY'
+          import os, re, sys
+          sys.path.insert(0, "scripts")
+          import ocr_pipeline
+          path = os.environ.get("REP_PATH", "").strip()
+          notes = os.environ.get("REP_NOTES", "").strip()
+          cat = os.environ.get("REP_CAT", "OCR bug report").strip()
+          body = os.environ.get("ISSUE_BODY", "")
+          if not path and body:
+              m = re.search(r"(?:Archive Paper Path|\*\*Archive Path:\*\*)\s*`?([^\r\n`]+)`?", body)
+              if m: path = m.group(1).strip()
+              m2 = re.search(r"### Issue Category\s+([^\r\n]+)", body)
+              if m2: cat = m2.group(1).strip()
+              if not notes: notes = body[:600]
+          if not path:
+              raise SystemExit("No archive path in report event")
+          entry = ocr_pipeline.save_ocr_report(path, cat, notes=notes, title=os.environ.get("REP_TITLE", ""))
+          print("Recorded OCR report:", entry)
+          PY
+
+      - name: Commit report and priority queue
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/ocr_data/reports.json data/ocr_data/priority_queue.json
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m "chore(ocr): record issue report for review"
+          git pull --rebase origin main || true
+          git push origin HEAD:main

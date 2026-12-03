@@ -1,0 +1,270 @@
+{
+  "has_university_crest": true,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "Mid Semester Examination, VI Semester, 2025",
+  "academic_year": "Academic Year 2024-2025 (Even Semester)",
+  "school_department": "School of Technology",
+  "program": "B.Sc. (CS) hons.",
+  "course_code": "CSG 353",
+  "course_title": "Programming in Java",
+  "time_allowed": "1.30 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "(1X 6 = 06 Marks)"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "I Attempt all questions. Each question is of one mark.",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Which of the following is NOT a primitive data type in Java?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "int",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Boolean",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "String",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "double",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.2",
+          "text": "Which of the following is the correct way to declare a long variable?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "long myLong = 10;",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "long myLong = 10L;",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Long myLong = 10;",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "long myLong = 10l;",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.3",
+          "text": "The java bytecode is executed by:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "The OS",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "The Compiler",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "The JVM",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "The JRE",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.4",
+          "text": "Which operator is used for checking equality in Java?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "=",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "==",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "!=",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "===",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.5",
+          "text": "What is the result of 10 % 3?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "3",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "1",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "0",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "3.33",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.6",
+          "text": "What is the range of a byte data type?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "0 to 255",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "-128 to 127",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "-32768 to 32767",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "-2147483648 to 2147483647",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "II Attempt any three questions. Each question is of four marks. (3 X 4 = 12 Marks)",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Write a java program to check for palindrome numbers.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Write a Program to print Fibonacci series upto 100 terms.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "Write a java program to check weather a given number is even or odd.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.4",
+          "text": "Write a Java Program to Print Pattern.\n\n1\n\n1 2\n\n1 2 3\n\n1 2 3 4\n\n1 2 3 4 5",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "III Attempt all questions. Each question is of six marks. (2 X 6=12 Marks)",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "What are Arrays? How will you search an element in an array?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Write algorithm for bubble sort and sort the following array with the help of bubble sort: 12, 2,5,8,1,15,10,40,50,23.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "handwritten_notes": [
+    "25/3/25"
+  ],
+  "page_count": 2,
+  "id": "555581e4189f",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 06/Programming in Java [B.Sc. Computer Science 6th Sem 2025].pdf",
+  "backend": "ollama",
+  "model": "qwen3.5:4b",
+  "processed_at": "2026-12-03T22:31:41",
+  "plain_text": "DOON UNIVERSITY\nMid Semester Examination, VI Semester, 2025\nAcademic Year 2024-2025 (Even Semester)\nSchool of Technology\nB.Sc. (CS) hons.\nCSG 353\nProgramming in Java\n1.30 Hours\n30\n(1X 6 = 06 Marks)\nSECTION: A\nI Attempt all questions. Each question is of one mark.\nQ.1 Which of the following is NOT a primitive data type in Java?\na) int\nb) Boolean\nc) String\nd) double\nQ.2 Which of the following is the correct way to declare a long variable?\na) long myLong = 10;\nb) long myLong = 10L;\nc) Long myLong = 10;\nd) long myLong = 10l;\nQ.3 The java bytecode is executed by:\n(a) The OS\n(b) The Compiler\n(c) The JVM\n(d) The JRE\nQ.4 Which operator is used for checking equality in Java?\na) =\nb) ==\nc) !=\nd) ===\nQ.5 What is the result of 10 % 3?\na) 3\nb) 1\nc) 0\nd) 3.33\nQ.6 What is the range of a byte data type?\na) 0 to 255\nb) -128 to 127\nc) -32768 to 32767\nd) -2147483648 to 2147483647\nSECTION: B\nII Attempt any three questions. Each question is of four marks. (3 X 4 = 12 Marks)\nQ.1 Write a java program to check for palindrome numbers.\nQ.2 Write a Program to print Fibonacci series upto 100 terms.\nQ.3 Write a java program to check weather a given number is even or odd.\nQ.4 Write a Java Program to Print Pattern.\n\n1\n\n1 2\n\n1 2 3\n\n1 2 3 4\n\n1 2 3 4 5\nSECTION: C\nIII Attempt all questions. Each question is of six marks. (2 X 6=12 Marks)\nQ.1 What are Arrays? How will you search an element in an array?\nQ.2 Write algorithm for bubble sort and sort the following array with the help of bubble sort: 12, 2,5,8,1,15,10,40,50,23.",
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 24,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 24 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  }
+}

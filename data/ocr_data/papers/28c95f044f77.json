@@ -1,0 +1,126 @@
+{
+  "has_university_crest": true,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, Semester 2025",
+  "academic_year": "Academic Year 2024-25 (Even Semester)",
+  "school_department": "School of Technology | Computer Science",
+  "program": "B.Sc. (Hons./ With Research) | Semester: 4",
+  "course_code": "Course Name: Design and Analysis of Algorithms (724113) | Code: CSC-253",
+  "course_title": null,
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt all Questions."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "(6×1= 6)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "(Multiple Choice Questions)",
+          "marks": "(6×1= 6)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Which of the following is NOT an application of the Greedy Algorithm?\n\na) Huffman coding\nb) Dijkstra's shortest path\nc) Fractional Knapsack\nd) 0/1 Knapsack",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Which notation provides an upper bound on the growth of an algorithm?\n\na) Θ (Theta)\nb) Ω (Omega)\nc) O (Big Oh)\nd) π (Pi)",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Merge Sort is an example of which algorithm design technique?\n\na) Brute Force\nb) Greedy\nc) Divide and Conquer\nd) Dynamic Programming",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Which of the following correctly orders asymptotic notations in increasing order (for growing input size)?\n\na) O < Θ < Ω\nb) Ω < Θ < O\nc) O = Θ = Ω\nd) Depends on the function",
+              "marks": null
+            },
+            {
+              "label": "e)",
+              "text": "In the context of MST, which algorithms can be used?\n\na) Kruskal's and Prim's\nb) Dijkstra's and Bellman-Ford\nc) Quick Sort and Merge Sort\nd) Floyd-Warshall and DFS",
+              "marks": null
+            },
+            {
+              "label": "f)",
+              "text": "Which of the following is NOT a characteristic of Quick Sort?\n\na) In-place sorting\nb) Recursive algorithm\nc) Worst-case time of O(n log n)\nd) Uses a pivot for partitioning",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q2.",
+          "text": "(Short Answer Type Questions)",
+          "marks": "(4×3= 12)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Differentiate between Dynamic Programming and Divide and Conquer techniques with suitable examples.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "What is Kruskal's Algorithm? Apply both Kruskal's Algorithm and Prim's algorithm to find the minimum spanning tree step by step for the given graph.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "Q3. (Long Answer Type Questions)",
+      "instructions": "(2×6=12)",
+      "questions": [
+        {
+          "num": "a)",
+          "text": "Solve the Job Sequencing with Deadlines problem and determine what is the maximum profit obtained? Each job takes 1 unit of time and only one job can be scheduled at a time.",
+          "marks": null,
+          "table_markdown": "| Jobs | J1 | J4 | J3 | J2 |\n|---|---|---|---|---|\n| Deadline | 2 | 1 | 2 | 1 |\n| Profit | 100 | 27 | 15 | 10 |",
+          "subquestions": []
+        },
+        {
+          "num": "b)",
+          "text": "Solve the Single Source Shortest Path problem for the following directed weighted graph. For each destination node, provide the shortest path and the total distance from S.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "has_diagrams": true,
+  "diagram_notes": [
+    "Graph for c) shows nodes 1-7 with edge weights (e.g., 1-2:28, 1-6:10, etc.)",
+    "Graph for d) is a directed graph with nodes 1-4 and bidirectional edges with weights (e.g., 1-2:10, 1-3:5, etc.)",
+    "Graph for Q3b) shows nodes S,a,b,c,d,e with directed edges and weights (e.g., S-a:1, a-c:2, c-e:1, etc.)"
+  ],
+  "handwritten_notes": [
+    "31/5/25"
+  ],
+  "page_count": 2,
+  "id": "28c95f044f77",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 04/Design and Analysis of Algorithms [B.Sc Computer Science Hons 4th Sem].pdf",
+  "model": "qwen3.5:4b",
+  "processed_at": "2026-12-03T18:08:09",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, Semester 2025\nAcademic Year 2024-25 (Even Semester)\nSchool of Technology | Computer Science\nB.Sc. (Hons./ With Research) | Semester: 4\nCourse Name: Design and Analysis of Algorithms (724113) | Code: CSC-253\n2 Hours\n30\nNote: Attempt all Questions.\nSECTION: A\n(6×1= 6)\nQ1. (Multiple Choice Questions)\na) Which of the following is NOT an application of the Greedy Algorithm?\n\na) Huffman coding\nb) Dijkstra's shortest path\nc) Fractional Knapsack\nd) 0/1 Knapsack\nb) Which notation provides an upper bound on the growth of an algorithm?\n\na) Θ (Theta)\nb) Ω (Omega)\nc) O (Big Oh)\nd) π (Pi)\nc) Merge Sort is an example of which algorithm design technique?\n\na) Brute Force\nb) Greedy\nc) Divide and Conquer\nd) Dynamic Programming\nd) Which of the following correctly orders asymptotic notations in increasing order (for growing input size)?\n\na) O < Θ < Ω\nb) Ω < Θ < O\nc) O = Θ = Ω\nd) Depends on the function\ne) In the context of MST, which algorithms can be used?\n\na) Kruskal's and Prim's\nb) Dijkstra's and Bellman-Ford\nc) Quick Sort and Merge Sort\nd) Floyd-Warshall and DFS\nf) Which of the following is NOT a characteristic of Quick Sort?\n\na) In-place sorting\nb) Recursive algorithm\nc) Worst-case time of O(n log n)\nd) Uses a pivot for partitioning\nQ2. (Short Answer Type Questions)\na) Differentiate between Dynamic Programming and Divide and Conquer techniques with suitable examples.\nb) What is Kruskal's Algorithm? Apply both Kruskal's Algorithm and Prim's algorithm to find the minimum spanning tree step by step for the given graph.\nSECTION: C\nQ3. (Long Answer Type Questions)\n(2×6=12)\na) Solve the Job Sequencing with Deadlines problem and determine what is the maximum profit obtained? Each job takes 1 unit of time and only one job can be scheduled at a time.\n| Jobs | J1 | J4 | J3 | J2 |\n|---|---|---|---|---|\n| Deadline | 2 | 1 | 2 | 1 |\n| Profit | 100 | 27 | 15 | 10 |\nb) Solve the Single Source Shortest Path problem for the following directed weighted graph. For each destination node, provide the shortest path and the total distance from S.",
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 18,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 18 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "has_university_crest": true,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "End-term Examination, Academic Year: 2023-2024(Even Semester)",
+  "academic_year": "2023-2024(Even Semester)",
+  "school_department": "Department of Mathematics, School of Physical Sciences",
+  "program": "Integrated M.Sc. 1st Year, 2nd semester",
+  "course_code": "MAG:152",
+  "course_title": "Generic Mathematics (Econometrics)",
+  "time_allowed": "1:30 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt all five questions in Section A. Each question carries 2 mark."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Very Short Answer Type Questions)",
+      "instructions": "(Marks:5X2=10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What is Gauss-Markov theorem.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What does mean by sampling distribution of mean?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Write the equation of the multiple regression linear model for the case of 2 and k independent or explanatory variables.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Write short note on t-test.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Define partial correlation coefficients and write their formulas for two explanatory variablesX1, X2 and one Dependent variable Y.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Short Answer Type Questions)",
+      "instructions": "(Marks: 4X5=20)",
+      "questions": [
+        {
+          "num": "6.",
+          "text": "Let x be a random variable having probability density function as f(x) = \\frac{1}{\\sigma\\sqrt{2\\pi}}e^{-\\frac{1}{2}(\\frac{x-\\mu}{\\sigma})^2}, -\\infty < x < \\infty. Find the mean and variance of the x; and show that the area under the normal curve is one.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "State each of the five assumptions of the classical regression model (OLS) and give an intuitive explanation of the meaning of them.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "Find R^2 and hence r for the OLS regression equation estimated in Problem using \\sum\\hat{y}_t^2 = 3568.7428, \\sum y_t^2 = 3684.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9.",
+          "text": "Write short notes on multicollinearity, heteroscedasticity.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "10.",
+      "subheading": "Determine whether the following models are linear in the parameters, or the variables, or both. Which of these models are linear regression models?",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "10.",
+          "text": "Determine whether the following models are linear in the parameters, or the variables, or both. Which of these models are linear regression models?\n\n| Model | Descriptive Title |\n|---|---|\n| a. $Y_i = \\beta_1 + \\beta_2(1/X_i) + u_i$ | Reciprocal |\n| b. $Y_i = \\beta_1 + \\beta_2 \\ln X_i + u_i$ | Semilogarithmic |\n| c. $\\ln Y_i = \\beta_1 + \\beta_2 X_i + u_i$ | Inverse semilogarithmic |\n| d. $\\ln Y_i = \\ln \\beta_1 + \\beta_2 \\ln X_i + u_i$ | Logarithmic or double logarithmic |\n| e. $\\ln Y_i = \\beta_1 - \\beta_2(1/X_i) + u_i$ | Logarithmic reciprocal |",
+          "marks": null,
+          "table_markdown": "| Model | Descriptive Title |\n|---|---|\n| a. $Y_i = \\beta_1 + \\beta_2(1/X_i) + u_i$ | Reciprocal |\n| b. $Y_i = \\beta_1 + \\beta_2 \\ln X_i + u_i$ | Semilogarithmic |\n| c. $\\ln Y_i = \\beta_1 + \\beta_2 X_i + u_i$ | Inverse semilogarithmic |\n| d. $\\ln Y_i = \\ln \\beta_1 + \\beta_2 \\ln X_i + u_i$ | Logarithmic or double logarithmic |\n| e. $\\ln Y_i = \\beta_1 - \\beta_2(1/X_i) + u_i$ | Logarithmic reciprocal |",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Long Answer Type Questions)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "11.",
+          "text": "A random sample of n = 10 flashlight batteries with a mean operating life $\\bar{X} = 5$ h and a sample standard deviation s = 1 h is picked from a production line known to produce batteries with normally distributed operating lives. find the 95% confidence interval for the unknown mean of the working life of the entire population of batteries. The value of $\\pm t_{0.025}$ so that 2.5% of the area is within each tail for n - 1 = 9 df (degrees of freedom) = $\\pm 2.262$.",
+          "marks": "2X10=20",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "12.",
+          "text": "Define the coefficient of determination. Show that TSS=ESS+RSS, and prove that $R^2 = 1 - \\frac{RSS}{TSS}$.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "13.",
+          "text": "Following table gives the bushels of corn per acre, Y, resulting from the use of various amounts of fertilizer $X_1$, and insecticides $X_2$ both in pounds per acre, from 1971 to 1980.\n\n| Year | 1971 | 1972 | 1973 | 1974 | 1975 | 1976 | 1977 | 1978 | 1979 | 1980 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Y | 40 | 44 | 46 | 48 | 52 | 58 | 60 | 68 | 74 | 80 |\n| $X_1$ | 6 | 10 | 12 | 14 | 16 | 18 | 22 | 24 | 26 | 32 |\n| $X_2$ | 4 | 4 | 5 | 7 | 9 | 12 | 14 | 20 | 21 | 24 |\n\nFind the estimators $\\hat{\\beta}_1$, $\\hat{\\beta}_2$, $\\hat{\\beta}_0$, and three variable linear regression model.",
+          "marks": null,
+          "table_markdown": "| Year | 1971 | 1972 | 1973 | 1974 | 1975 | 1976 | 1977 | 1978 | 1979 | 1980 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Y | 40 | 44 | 46 | 48 | 52 | 58 | 60 | 68 | 74 | 80 |\n| $X_1$ | 6 | 10 | 12 | 14 | 16 | 18 | 22 | 24 | 26 | 32 |\n| $X_2$ | 4 | 4 | 5 | 7 | 9 | 12 | 14 | 20 | 21 | 24 |",
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "handwritten_notes": [
+    "25/5/24",
+    "151"
+  ],
+  "page_count": 2,
+  "id": "edb9c70cc4af",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 02/Generic Mathematics (Econometrics) [MAG-151 2ND SEM].pdf",
+  "model": "qwen3.5:4b",
+  "processed_at": "2026-12-03T18:05:57",
+  "plain_text": "DOON UNIVERSITY\nEnd-term Examination, Academic Year: 2023-2024(Even Semester)\n2023-2024(Even Semester)\nDepartment of Mathematics, School of Physical Sciences\nIntegrated M.Sc. 1st Year, 2nd semester\nMAG:152\nGeneric Mathematics (Econometrics)\n1:30 Hours\n50\nAttempt all five questions in Section A. Each question carries 2 mark.\nSECTION: A\n(Very Short Answer Type Questions)\n(Marks:5X2=10)\n1. What is Gauss-Markov theorem.\n2. What does mean by sampling distribution of mean?\n3. Write the equation of the multiple regression linear model for the case of 2 and k independent or explanatory variables.\n4. Write short note on t-test.\n5. Define partial correlation coefficients and write their formulas for two explanatory variablesX1, X2 and one Dependent variable Y.\nSECTION: B\n(Short Answer Type Questions)\n(Marks: 4X5=20)\n6. Let x be a random variable having probability density function as f(x) = \\frac{1}{\\sigma\\sqrt{2\\pi}}e^{-\\frac{1}{2}(\\frac{x-\\mu}{\\sigma})^2}, -\\infty < x < \\infty. Find the mean and variance of the x; and show that the area under the normal curve is one.\n7. State each of the five assumptions of the classical regression model (OLS) and give an intuitive explanation of the meaning of them.\n8. Find R^2 and hence r for the OLS regression equation estimated in Problem using \\sum\\hat{y}_t^2 = 3568.7428, \\sum y_t^2 = 3684.\n9. Write short notes on multicollinearity, heteroscedasticity.\n10.\nDetermine whether the following models are linear in the parameters, or the variables, or both. Which of these models are linear regression models?\n10. Determine whether the following models are linear in the parameters, or the variables, or both. Which of these models are linear regression models?\n\n| Model | Descriptive Title |\n|---|---|\n| a. $Y_i = \\beta_1 + \\beta_2(1/X_i) + u_i$ | Reciprocal |\n| b. $Y_i = \\beta_1 + \\beta_2 \\ln X_i + u_i$ | Semilogarithmic |\n| c. $\\ln Y_i = \\beta_1 + \\beta_2 X_i + u_i$ | Inverse semilogarithmic |\n| d. $\\ln Y_i = \\ln \\beta_1 + \\beta_2 \\ln X_i + u_i$ | Logarithmic or double logarithmic |\n| e. $\\ln Y_i = \\beta_1 - \\beta_2(1/X_i) + u_i$ | Logarithmic reciprocal |\n| Model | Descriptive Title |\n|---|---|\n| a. $Y_i = \\beta_1 + \\beta_2(1/X_i) + u_i$ | Reciprocal |\n| b. $Y_i = \\beta_1 + \\beta_2 \\ln X_i + u_i$ | Semilogarithmic |\n| c. $\\ln Y_i = \\beta_1 + \\beta_2 X_i + u_i$ | Inverse semilogarithmic |\n| d. $\\ln Y_i = \\ln \\beta_1 + \\beta_2 \\ln X_i + u_i$ | Logarithmic or double logarithmic |\n| e. $\\ln Y_i = \\beta_1 - \\beta_2(1/X_i) + u_i$ | Logarithmic reciprocal |\nSECTION: C\n(Long Answer Type Questions)\n11. A random sample of n = 10 flashlight batteries with a mean operating life $\\bar{X} = 5$ h and a sample standard deviation s = 1 h is picked from a production line known to produce batteries with normally distributed operating lives. find the 95% confidence interval for the unknown mean of the working life of the entire population of batteries. The value of $\\pm t_{0.025}$ so that 2.5% of the area is within each tail for n - 1 = 9 df (degrees of freedom) = $\\pm 2.262$.\n12. Define the coefficient of determination. Show that TSS=ESS+RSS, and prove that $R^2 = 1 - \\frac{RSS}{TSS}$.\n13. Following table gives the bushels of corn per acre, Y, resulting from the use of various amounts of fertilizer $X_1$, and insecticides $X_2$ both in pounds per acre, from 1971 to 1980.\n\n| Year | 1971 | 1972 | 1973 | 1974 | 1975 | 1976 | 1977 | 1978 | 1979 | 1980 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Y | 40 | 44 | 46 | 48 | 52 | 58 | 60 | 68 | 74 | 80 |\n| $X_1$ | 6 | 10 | 12 | 14 | 16 | 18 | 22 | 24 | 26 | 32 |\n| $X_2$ | 4 | 4 | 5 | 7 | 9 | 12 | 14 | 20 | 21 | 24 |\n\nFind the estimators $\\hat{\\beta}_1$, $\\hat{\\beta}_2$, $\\hat{\\beta}_0$, and three variable linear regression model.\n| Year | 1971 | 1972 | 1973 | 1974 | 1975 | 1976 | 1977 | 1978 | 1979 | 1980 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Y | 40 | 44 | 46 | 48 | 52 | 58 | 60 | 68 | 74 | 80 |\n| $X_1$ | 6 | 10 | 12 | 14 | 16 | 18 | 22 | 24 | 26 | 32 |\n| $X_2$ | 4 | 4 | 5 | 7 | 9 | 12 | 14 | 20 | 21 | 24 |",
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  }
+}

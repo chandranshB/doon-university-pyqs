@@ -1,0 +1,142 @@
+{
+  "has_university_crest": true,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 4th Semester 2025",
+  "academic_year": "Academic Year 2024-25 (Even Semester)",
+  "school_department": "School of Technology, Department of Computer Science",
+  "program": "Programme Name B.Tech. CSE / B.Sc. (Hons. / With Research) Generic",
+  "course_code": "CSE111",
+  "course_title": "Introduction to Data Science",
+  "time_allowed": "1.5 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "SECTION: A (Very Short Answer Type Questions) (Attempt any three question each carry two marks)",
+    "SECTION: B (Short Answer Type Questions) (Attempt all questions each carry three marks)",
+    "SECTION: C (Long Answer Type Questions) (Attempt all questions each carry six marks)"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Very Short Answer Type Questions)",
+      "instructions": "(Attempt any three question each carry two marks)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Write the formula of Cost Function.",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Write the convergence algorithm.",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "List the five data analysis python library name.",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "What is the core definition of Data SCIENCE?",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Short Answer Type Questions)",
+      "instructions": "(Attempt all questions each carry three marks)",
+      "questions": [
+        {
+          "num": "5.",
+          "text": "Explain Linear Regression and Multiple Linear Regression with mathematical intuition.",
+          "marks": "3",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "What is the difference between a population and a sample in statistical inference?",
+          "marks": "3",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "How are Big Data and Data Science related to each other?",
+          "marks": "3",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "Define Statistical Modelling. List and briefly describe the major types of statistical models.",
+          "marks": "3",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Long Answer Type Questions)",
+      "instructions": "(Attempt all questions each carry six marks)",
+      "questions": [
+        {
+          "num": "9.",
+          "text": "What is machine learning, and what are its different types? Provide an example for each.",
+          "marks": "6",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10.",
+          "text": "A company wants to segment its customers based on their annual income and spending score. The dataset contains the following four customers with their respective values:\n\n| Customer | Annual Income | Spending Score |\n|---|---|---|\n| A | 15 | 39 |\n| B | 20 | 50 |\n| C | 35 | 80 |\n| D | 50 | 60 |\n\nThe company decides to use the K-Means clustering algorithm with K = 2 and initializes the cluster centroids as follows:\n* Centroid 1 (C1): (15, 39)\n* Centroid 2 (C2): (50, 60)\n\nPerform one iteration of the K-Means algorithm by:\n1. Assigning each customer to the nearest centroid using Euclidean distance.\n2. Recalculating the new centroids after the assignments.\n\nProvide the new centroids after one iteration. Also explain K-Means clustering algorithm.",
+          "marks": "6",
+          "table_markdown": "| Customer | Annual Income | Spending Score |\n|---|---|---|\n| A | 15 | 39 |\n| B | 20 | 50 |\n| C | 35 | 80 |\n| D | 50 | 60 |",
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Assigning each customer to the nearest centroid using Euclidean distance.",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Recalculating the new centroids after the assignments.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "handwritten_notes": [
+    "26/3/25",
+    "CS07-111"
+  ],
+  "page_count": 1,
+  "id": "40e23aa21e48",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 04/Introduction to Data science [B.Tech B.Sc Hons Computer Science 4].pdf",
+  "backend": "ollama",
+  "model": "qwen3.5:4b",
+  "processed_at": "2026-12-03T22:29:53",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 4th Semester 2025\nAcademic Year 2024-25 (Even Semester)\nSchool of Technology, Department of Computer Science\nProgramme Name B.Tech. CSE / B.Sc. (Hons. / With Research) Generic\nCSE111\nIntroduction to Data Science\n1.5 Hours\n30\nSECTION: A (Very Short Answer Type Questions) (Attempt any three question each carry two marks)\nSECTION: B (Short Answer Type Questions) (Attempt all questions each carry three marks)\nSECTION: C (Long Answer Type Questions) (Attempt all questions each carry six marks)\nSECTION: A\n(Very Short Answer Type Questions)\n(Attempt any three question each carry two marks)\n1. Write the formula of Cost Function.\n2. Write the convergence algorithm.\n3. List the five data analysis python library name.\n4. What is the core definition of Data SCIENCE?\nSECTION: B\n(Short Answer Type Questions)\n(Attempt all questions each carry three marks)\n5. Explain Linear Regression and Multiple Linear Regression with mathematical intuition.\n6. What is the difference between a population and a sample in statistical inference?\n7. How are Big Data and Data Science related to each other?\n8. Define Statistical Modelling. List and briefly describe the major types of statistical models.\nSECTION: C\n(Long Answer Type Questions)\n(Attempt all questions each carry six marks)\n9. What is machine learning, and what are its different types? Provide an example for each.\n10. A company wants to segment its customers based on their annual income and spending score. The dataset contains the following four customers with their respective values:\n\n| Customer | Annual Income | Spending Score |\n|---|---|---|\n| A | 15 | 39 |\n| B | 20 | 50 |\n| C | 35 | 80 |\n| D | 50 | 60 |\n\nThe company decides to use the K-Means clustering algorithm with K = 2 and initializes the cluster centroids as follows:\n* Centroid 1 (C1): (15, 39)\n* Centroid 2 (C2): (50, 60)\n\nPerform one iteration of the K-Means algorithm by:\n1. Assigning each customer to the nearest centroid using Euclidean distance.\n2. Recalculating the new centroids after the assignments.\n\nProvide the new centroids after one iteration. Also explain K-Means clustering algorithm.\n| Customer | Annual Income | Spending Score |\n|---|---|---|\n| A | 15 | 39 |\n| B | 20 | 50 |\n| C | 35 | 80 |\n| D | 50 | 60 |\n1. Assigning each customer to the nearest centroid using Euclidean distance.\n2. Recalculating the new centroids after the assignments.",
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 32,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  }
+}

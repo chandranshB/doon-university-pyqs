@@ -1,0 +1,317 @@
+{
+  "has_university_crest": false,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Examination , First Semester,2017-2018",
+  "academic_year": "2017-2018",
+  "school_department": "School of Design (MSc. Integrated)",
+  "program": "EES-110: Environmental Studies",
+  "course_code": "EES-110",
+  "course_title": "Environmental Studies",
+  "time_allowed": "2:00 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt Questions from all sections : A,B,C"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A (Objective Type Questions ) Attempt all ( Marks : 8x1=8)",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "Thining of ozone layer is maximum in-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Antarctica",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Europe",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Arctic",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Africa",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q2",
+          "text": "Bulk of energy that Indians consume comes from-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Nuclear sources",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "wind",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "hydroelectric projects",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "coal",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q3",
+          "text": "Which of the following is a disadvantage of most of the renewable energy sources ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Highly polluting",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "high waste disposal cost",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "unreliable supply",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "high running cost",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q4",
+          "text": "In India a major cause of large scale displacement of people is –",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "forest fire",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "development project (such dams)",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "earth quakes",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "war",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q5",
+          "text": "Which of the following is the most eco-friendly agriculture ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "use of chemical fertilizers & insecticides",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "use of insecticides & organic fertilizers",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "use of organic fertilizers",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "all of these",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q6",
+          "text": "Which of the following is not a method for water conservation ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "rainwater harvesting",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "ground water extraction",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "improving irrigation efficiency",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "avoiding water wastage",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q7",
+          "text": "Deforestation generally decreases –",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "drought",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "soil erosion",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "rainfall",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "global warming",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q8",
+          "text": "Which of the following statements about forest is not correct ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "forest reduces soil erosion",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "provides recreational opportunities",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "provides a source of economic development",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "none",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B (Short Answer Type Questions ) Attempt all ( Marks : 3x4=12)",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "What are renewable and non-renewable resources ? Give examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2",
+          "text": "Define pollution ? What are the natural and man made pollutants that cause air pollution?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3",
+          "text": "Briefly describe the Ozone layer depletion and its effects.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C (Long Answer Type Questions ) Attempt any one(Marks : 10x1=10)",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "What is noise pollution ? Discuss the sources and effects of noise pollution . How can noise pollution be controlled.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2",
+          "text": "What is global warming ? Write its causes and effects . Write the strategies which could reduce global warming.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "handwritten_notes": [
+    "9-12-17"
+  ],
+  "page_count": 1,
+  "id": "b79bdac4531e",
+  "source_path": "01_Question_Papers (PYQs)/School of Design/Semester 01/Environmental Studies [EES-110]_1619.pdf",
+  "backend": "ollama",
+  "model": "qwen3.5:4b",
+  "processed_at": "2026-12-03T22:53:33",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Examination , First Semester,2017-2018\n2017-2018\nSchool of Design (MSc. Integrated)\nEES-110: Environmental Studies\nEES-110\nEnvironmental Studies\n2:00 hours\n30\nAttempt Questions from all sections : A,B,C\nSECTION : A (Objective Type Questions ) Attempt all ( Marks : 8x1=8)\nQ1 Thining of ozone layer is maximum in-\na) Antarctica\nb) Europe\nc) Arctic\nd) Africa\nQ2 Bulk of energy that Indians consume comes from-\na) Nuclear sources\nb) wind\nc) hydroelectric projects\nd) coal\nQ3 Which of the following is a disadvantage of most of the renewable energy sources ?\na) Highly polluting\nb) high waste disposal cost\nc) unreliable supply\nd) high running cost\nQ4 In India a major cause of large scale displacement of people is –\na) forest fire\nb) development project (such dams)\nc) earth quakes\nd) war\nQ5 Which of the following is the most eco-friendly agriculture ?\na) use of chemical fertilizers & insecticides\nb) use of insecticides & organic fertilizers\nc) use of organic fertilizers\nd) all of these\nQ6 Which of the following is not a method for water conservation ?\na) rainwater harvesting\nb) ground water extraction\nc) improving irrigation efficiency\nd) avoiding water wastage\nQ7 Deforestation generally decreases –\na) drought\nb) soil erosion\nc) rainfall\nd) global warming\nQ8 Which of the following statements about forest is not correct ?\na) forest reduces soil erosion\nb) provides recreational opportunities\nc) provides a source of economic development\nd) none\nSECTION : B (Short Answer Type Questions ) Attempt all ( Marks : 3x4=12)\nQ1 What are renewable and non-renewable resources ? Give examples.\nQ2 Define pollution ? What are the natural and man made pollutants that cause air pollution?\nQ3 Briefly describe the Ozone layer depletion and its effects.\nSECTION : C (Long Answer Type Questions ) Attempt any one(Marks : 10x1=10)\nQ1 What is noise pollution ? Discuss the sources and effects of noise pollution . How can noise pollution be controlled.\nQ2 What is global warming ? Write its causes and effects . Write the strategies which could reduce global warming.",
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1440px; height: 900px; overflow: hidden; font-family: system-ui, -apple-system, sans-serif; background: #F7F4EA; color: #1A1E24; }
+  .bed { background: #E5B94C; padding: 18px 28px; border-bottom: 3px solid #1A1E24; display: flex; justify-content: space-between; align-items: center; }
+  .brand { font-size: 20px; font-weight: 800; letter-spacing: -0.02em; text-transform: uppercase; }
+  .nav { display: flex; gap: 6px; }
+  .nav span { padding: 6px 12px; font-size: 12px; font-weight: 700; text-transform: uppercase; border: 1.5px solid #1A1E24; background: #F7F4EA; }
+  .nav .on { background: #1A1E24; color: #F7F4EA; }
+  .tick-rail { background: #1A1E24; color: #E5B94C; padding: 10px 28px; display: flex; gap: 18px; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; }
+  .tick-rail .on { background: #E5B94C; color: #1A1E24; padding: 2px 8px; }
+  .work { display: grid; grid-template-columns: 1fr 520px; height: 780px; }
+  .sheet { padding: 20px 28px; border-right: 2px solid #1A1E24; display: flex; flex-direction: column; gap: 12px; }
+  .filters { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 8px; }
+  .box { background: #FFFFFF; border: 1.5px solid #1A1E24; padding: 9px 12px; font-size: 13px; }
+  .grid { border: 1.5px solid #1A1E24; background: #FFFFFF; flex: 1; }
+  .r { display: grid; grid-template-columns: 96px 1fr 84px 96px; padding: 10px 12px; border-bottom: 1px solid #D4CFC2; font-size: 13px; font-variant-numeric: tabular-nums; }
+  .r.h { background: #EDE8D8; font-weight: 800; text-transform: uppercase; font-size: 11px; }
+  .r.on { background: #1A1E24; color: #F7F4EA; }
+  .ok { color: #1F6F50; font-weight: 800; }
+  .r.on .ok { color: #7EE2B8; }
+  .detail { padding: 20px 24px; background: #FFFFFF; display: flex; flex-direction: column; gap: 12px; }
+  .detail-head { border-bottom: 2px solid #1A1E24; padding-bottom: 10px; display: flex; justify-content: space-between; font-weight: 800; font-size: 14px; text-transform: uppercase; }
+  .paper { font-family: Georgia, serif; font-size: 12.5px; line-height: 1.5; border: 1px solid #1A1E24; padding: 18px; flex: 1; background: #FAF8F2; }
+</style>
+</head>
+<body>
+  <header class="bed">
+    <div class="brand">Doon University · Examination Archive</div>
+    <div class="nav"><span class="on">PYQs 2357</span><span>Syllabus 52</span><span>Dissertations 61</span><span>EBooks 617</span></div>
+  </header>
+  <div class="tick-rail">
+    <span class="on">COMPUTER SCIENCE (71)</span><span>CHEMISTRY (78)</span><span>PHYSICS (83)</span><span>MATHS (99)</span><span>ECONOMICS (231)</span><span>MANAGEMENT (267)</span>
+  </div>
+  <div class="work">
+    <section class="sheet">
+      <div class="filters">
+        <div class="box">Filter: CSS-101, IoT, MAC address...</div>
+        <div class="box">Program: B.Sc (CS)</div>
+        <div class="box">Semester: All</div>
+      </div>
+      <div class="grid">
+        <div class="r h"><span>Code</span><span>Paper</span><span>Sem</span><span>Status</span></div>
+        <div class="r on"><span>CSS-101</span><span>Introduction to IoT (2023-12)</span><span>S01</span><span class="ok">VERIFIED</span></div>
+        <div class="r"><span>CEC-152</span><span>Discrete Mathematics (2025-03)</span><span>S02</span><span class="ok">VERIFIED</span></div>
+        <div class="r"><span>CSC-151</span><span>Computer Architecture (2025-05)</span><span>S02</span><span class="ok">VERIFIED</span></div>
+        <div class="r"><span>CSG-101</span><span>Programming in C (2016)</span><span>S01</span><span>SCAN</span></div>
+      </div>
+    </section>
+    <aside class="detail">
+      <div class="detail-head"><span>CSS-101 · Clean OCR Sheet</span><span>Max 50 · 2.00 Hrs</span></div>
+      <div class="paper">
+        <div style="text-align:center;font-weight:700;margin-bottom:12px;">[DOON UNIVERSITY CREST]<br>DOON UNIVERSITY, DEHRADUN<br>CSS101- Introduction to IoT</div>
+        <p><strong>SECTION A</strong> — Q1. What is Internet of Things? (2) · Q2. IP vs MAC address (2)</p>
+      </div>
+    </aside>
+  </div>
+</body>
+</html>

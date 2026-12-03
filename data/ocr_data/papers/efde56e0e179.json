@@ -1,0 +1,111 @@
+{
+  "has_university_crest": true,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, IIInd Semester 2025",
+  "academic_year": "Academic Year 2024-25 (Even Semester)",
+  "school_department": "School of Technology, Department of Computer Science",
+  "program": "Programme Name B.Sc. (Hons. / With Research) Computer Science",
+  "course_code": "CSC153 - Programming Using Python",
+  "course_title": null,
+  "time_allowed": "1.5 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Very Short Answer Type Questions)",
+      "instructions": "3×2= 6",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What is the bitwise OR of 42 and 21 ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Why do we use the strip() function in strings?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Discuss about different types of insert methods of list.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Short Answer Type Questions)",
+      "instructions": "3×4= 12",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Why do we use dictionary data types rather than other data types? Also discuss different types of methods used in the dictionary.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What are tuples? How tuples are different from strings? Write a program to count and display unique characters of a string.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What are the rules to follow to make functions? Describe some benefits of functions. In how many ways can we define functions?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Long Answer Type Questions)",
+      "instructions": "2×6= 12",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Distinguish between indirect and tree recursion. Explain both types of recursion with program and tree representation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What are sets? Discuss about some benefits and limitations of sets. Write a program to find the second largest and second smallest element of the set.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "handwritten_notes": [
+    "22/3/25"
+  ],
+  "page_count": 1,
+  "id": "efde56e0e179",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 02/Programming Using Python [B.Sc. Computer Science Hons 2nd Sem].pdf",
+  "model": "qwen3.5:4b",
+  "processed_at": "2026-12-03T18:06:54",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, IIInd Semester 2025\nAcademic Year 2024-25 (Even Semester)\nSchool of Technology, Department of Computer Science\nProgramme Name B.Sc. (Hons. / With Research) Computer Science\nCSC153 - Programming Using Python\n1.5 Hours\n30\nSECTION: A\n(Very Short Answer Type Questions)\n3×2= 6\n1. What is the bitwise OR of 42 and 21 ?\n2. Why do we use the strip() function in strings?\n3. Discuss about different types of insert methods of list.\nSECTION: B\n(Short Answer Type Questions)\n3×4= 12\n1. Why do we use dictionary data types rather than other data types? Also discuss different types of methods used in the dictionary.\n2. What are tuples? How tuples are different from strings? Write a program to count and display unique characters of a string.\n3. What are the rules to follow to make functions? Describe some benefits of functions. In how many ways can we define functions?\nSECTION: C\n(Long Answer Type Questions)\n2×6= 12\n1. Distinguish between indirect and tree recursion. Explain both types of recursion with program and tree representation.\n2. What are sets? Discuss about some benefits and limitations of sets. Write a program to find the second largest and second smallest element of the set.",
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  }
+}

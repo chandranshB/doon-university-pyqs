@@ -1,0 +1,158 @@
+{
+  "has_university_crest": true,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, 4th Semester, 2025",
+  "academic_year": "Academic Year 2024-25 (Even Semester)",
+  "school_department": "School of Technology, Computer Science",
+  "program": "B.Sc. Generic",
+  "course_code": "CSG111-Introduction to Data Science",
+  "course_title": null,
+  "time_allowed": "2.00 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt all questions each carry one mark.",
+    "Attempt all questions each carry three marks.",
+    "Attempt all questions each carry five marks."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Very Short Answer Type Questions)",
+      "instructions": "(Attempt all questions each carry one mark. 1X8=8)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Write the formula for Mean Squared Error.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Write the algorithm for convergence.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Write the syntax for a heatmap correlation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "Define cross-validation in two lines.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q5.",
+          "text": "Write the formula for the cost function.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q6.",
+          "text": "Name two Python libraries used for graphical representation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q7.",
+          "text": "What is a global maximum?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q8.",
+          "text": "List two types of sampling",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Short Answer Type Questions)",
+      "instructions": "(Attempt all questions each carry three marks. 3X4=12)",
+      "questions": [
+        {
+          "num": "Q9.",
+          "text": "What is Exploratory Data Analysis (EDA)? What are some basic tools used in EDA?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q10.",
+          "text": "What is dimensionality reduction? Explain its types with suitable examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q11.",
+          "text": "Explain the Naive Bayes algorithm with mathematical intuition.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q12.",
+          "text": "Define and compare Decision Tree and Random Forest algorithms.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Long Answer Type Questions)",
+      "instructions": "(Attempt all questions each carry five marks. 5X2=10)",
+      "questions": [
+        {
+          "num": "Q13.",
+          "text": "Compare and contrast three basic machine learning algorithms: Linear Regression, k-Nearest Neighbors (k-NN), and k-means. Include their working principles and use cases.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q14.",
+          "text": "Explain the Confusion Matrix in detail. Write the formulas for accuracy, precision, recall, F1-score, and specificity using concepts from the Confusion Matrix.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "handwritten_notes": [
+    "24/5/2025"
+  ],
+  "page_count": 1,
+  "id": "d13a10cfbe2e",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 04/Introduction to Data [B.Sc Generic Computer Science 4th S].pdf",
+  "backend": "ollama",
+  "model": "qwen3.5:4b",
+  "processed_at": "2026-12-03T22:15:03",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, 4th Semester, 2025\nAcademic Year 2024-25 (Even Semester)\nSchool of Technology, Computer Science\nB.Sc. Generic\nCSG111-Introduction to Data Science\n2.00 Hours\n30\nAttempt all questions each carry one mark.\nAttempt all questions each carry three marks.\nAttempt all questions each carry five marks.\nSECTION: A\n(Very Short Answer Type Questions)\n(Attempt all questions each carry one mark. 1X8=8)\nQ1. Write the formula for Mean Squared Error.\nQ2. Write the algorithm for convergence.\nQ3. Write the syntax for a heatmap correlation.\nQ4. Define cross-validation in two lines.\nQ5. Write the formula for the cost function.\nQ6. Name two Python libraries used for graphical representation.\nQ7. What is a global maximum?\nQ8. List two types of sampling\nSECTION: B\n(Short Answer Type Questions)\n(Attempt all questions each carry three marks. 3X4=12)\nQ9. What is Exploratory Data Analysis (EDA)? What are some basic tools used in EDA?\nQ10. What is dimensionality reduction? Explain its types with suitable examples.\nQ11. Explain the Naive Bayes algorithm with mathematical intuition.\nQ12. Define and compare Decision Tree and Random Forest algorithms.\nSECTION: C\n(Long Answer Type Questions)\n(Attempt all questions each carry five marks. 5X2=10)\nQ13. Compare and contrast three basic machine learning algorithms: Linear Regression, k-Nearest Neighbors (k-NN), and k-means. Include their working principles and use cases.\nQ14. Explain the Confusion Matrix in detail. Write the formulas for accuracy, precision, recall, F1-score, and specificity using concepts from the Confusion Matrix.",
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "has_university_crest": true,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, First Semester, 2023",
+  "academic_year": "Academic Year 2023-24(Odd Semester)",
+  "school_department": "School of Physical Science, Department of Computer Science",
+  "program": "B.Sc. (Computer Science)",
+  "course_code": "CSS101",
+  "course_title": "Introduction to IoT",
+  "time_allowed": "2.00 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Very Short Answer Type Questions)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "What is Internet of Things? Write its applications.",
+          "marks": "(2)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "What is the difference between IP address and MAC address.",
+          "marks": "(2)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "What do you mean by Integrated Circuits?",
+          "marks": "(2)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "Difference between SMTP and POP3.",
+          "marks": "(2)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q5.",
+          "text": "What do you mean by Microcontrollers?",
+          "marks": "(2)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Short Answer Type Questions)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "What are the technologies used in IOT? Explain any five?",
+          "marks": "(5)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "State some issues in Microcontrollers.",
+          "marks": "(5)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Write difference between IoT devices and Computers.",
+          "marks": "(5)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "Write about the hardware and software components of IoT devices.",
+          "marks": "(5)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Long Answer Type Questions)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Explain any five Internet Protocols.",
+          "marks": "(6)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Explain different types of networks (LAN, MAN etc).",
+          "marks": "(6)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "What is Mobile Ad hoc Network (MANET)? Give its application.",
+          "marks": "(8)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "handwritten_notes": [
+    "18/12/23"
+  ],
+  "page_count": 1,
+  "id": "6fda96aafbad",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 01/Introduction to IoT [CSS-101].pdf",
+  "model": "qwen3.5:4b",
+  "processed_at": "2026-12-03T18:01:22",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, First Semester, 2023\nAcademic Year 2023-24(Odd Semester)\nSchool of Physical Science, Department of Computer Science\nB.Sc. (Computer Science)\nCSS101\nIntroduction to IoT\n2.00 Hours\n50\nSECTION: A\n(Very Short Answer Type Questions)\nQ1. What is Internet of Things? Write its applications.\nQ2. What is the difference between IP address and MAC address.\nQ3. What do you mean by Integrated Circuits?\nQ4. Difference between SMTP and POP3.\nQ5. What do you mean by Microcontrollers?\nSECTION: B\n(Short Answer Type Questions)\nQ1. What are the technologies used in IOT? Explain any five?\nQ2. State some issues in Microcontrollers.\nQ3. Write difference between IoT devices and Computers.\nQ4. Write about the hardware and software components of IoT devices.\nSECTION: C\n(Long Answer Type Questions)\nQ1. Explain any five Internet Protocols.\nQ2. Explain different types of networks (LAN, MAN etc).\nQ3. What is Mobile Ad hoc Network (MANET)? Give its application.",
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  }
+}

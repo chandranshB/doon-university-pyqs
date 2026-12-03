@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1440px; height: 900px; overflow: hidden; font-family: system-ui, -apple-system, sans-serif; background: #F5F7F9; color: #13222B; }
+  .shell { display: grid; grid-template-rows: 58px 1fr; height: 900px; }
+  .topbar { background: #13222B; color: #F5F7F9; display: flex; align-items: center; justify-content: space-between; padding: 0 24px; border-bottom: 2px solid #C2592B; }
+  .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 16px; letter-spacing: -0.01em; }
+  .crest { width: 32px; height: 32px; border-radius: 50%; background: #F5F7F9; color: #13222B; display: grid; place-items: center; font-weight: 800; font-size: 11px; border: 2px solid #C2592B; }
+  .tabs { display: flex; gap: 8px; }
+  .tab { padding: 6px 14px; border-radius: 6px; font-size: 13px; color: #CBD5E1; background: rgba(255,255,255,0.06); }
+  .tab.active { background: #C2592B; color: #FFFFFF; font-weight: 600; }
+  .main { display: grid; grid-template-columns: 256px 1fr 480px; height: 842px; }
+  .rail { background: #1A2D38; color: #E2E8F0; padding: 18px 14px; display: flex; flex-direction: column; gap: 6px; border-right: 1px solid #0F1C24; }
+  .rail-title { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: #94A3B8; padding: 6px 10px; }
+  .dept { display: flex; justify-content: space-between; align-items: center; padding: 8px 10px; border-radius: 6px; font-size: 13px; }
+  .dept.active { background: #13222B; color: #FFFFFF; border-left: 3px solid #C2592B; font-weight: 600; }
+  .dept-dot { width: 8px; height: 8px; border-radius: 2px; display: inline-block; margin-right: 8px; background: #0F766E; }
+  .dept.active .dept-dot { background: #C2592B; }
+  .count { font-size: 11px; color: #94A3B8; font-variant-numeric: tabular-nums; }
+  .center { padding: 20px 24px; display: flex; flex-direction: column; gap: 14px; overflow: hidden; }
+  .search-row { display: grid; grid-template-columns: 1fr 150px 140px; gap: 10px; }
+  .input { background: #FFFFFF; border: 1px solid #CBD5E1; border-radius: 8px; padding: 10px 14px; font-size: 14px; color: #13222B; }
+  .matrix { display: flex; gap: 6px; align-items: center; }
+  .pill { padding: 5px 11px; border-radius: 6px; font-size: 12px; font-weight: 600; background: #E2E8F0; color: #334155; }
+  .pill.active { background: #13222B; color: #FFFFFF; }
+  .table { background: #FFFFFF; border: 1px solid #D8E0E8; border-radius: 10px; overflow: hidden; flex: 1; }
+  .row { display: grid; grid-template-columns: 92px 1fr 96px 108px; align-items: center; padding: 11px 14px; border-bottom: 1px solid #E8EDF2; font-size: 13px; }
+  .row.head { background: #EEF2F6; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #475569; }
+  .row.selected { background: #FFF7F3; border-left: 3px solid #C2592B; }
+  .code { font-family: ui-monospace, monospace; font-weight: 700; color: #13222B; }
+  .badge-ocr { display: inline-block; padding: 3px 8px; border-radius: 4px; font-size: 11px; font-weight: 700; background: #CCFBF1; color: #0F766E; border: 1px solid #99F6E4; }
+  .badge-scan { display: inline-block; padding: 3px 8px; border-radius: 4px; font-size: 11px; font-weight: 600; background: #F1F5F9; color: #475569; border: 1px solid #CBD5E1; }
+  .inspector { background: #FFFFFF; border-left: 1px solid #D8E0E8; padding: 18px 20px; display: flex; flex-direction: column; gap: 12px; }
+  .insp-top { display: flex; justify-content: space-between; align-items: center; padding-bottom: 10px; border-bottom: 1px solid #E2E8F0; }
+  .insp-title { font-size: 15px; font-weight: 700; }
+  .seg { display: flex; background: #F1F5F9; padding: 3px; border-radius: 6px; gap: 2px; font-size: 12px; }
+  .seg span { padding: 4px 10px; border-radius: 4px; }
+  .seg .on { background: #13222B; color: #FFFFFF; font-weight: 600; }
+  .paper { background: #FAFBFD; border: 1px solid #CBD5E1; border-radius: 8px; padding: 22px 24px; flex: 1; font-family: Georgia, serif; font-size: 12.5px; line-height: 1.5; color: #111827; }
+  .paper-head { text-align: center; border-bottom: 1.5px solid #13222B; padding-bottom: 10px; margin-bottom: 12px; }
+  .paper-crest { width: 34px; height: 34px; margin: 0 auto 6px; border-radius: 50%; border: 1.5px solid #13222B; display: grid; place-items: center; font-size: 9px; font-weight: 700; }
+  .q-line { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 6px; }
+</style>
+</head>
+<body>
+<div class="shell">
+  <header class="topbar">
+    <div class="brand"><div class="crest">DU</div><span>Doon University PYQs &amp; Archive</span></div>
+    <div class="tabs">
+      <span class="tab active">Question Papers (2,357)</span>
+      <span class="tab">Syllabus (52)</span>
+      <span class="tab">Dissertations (61)</span>
+      <span class="tab">E-Books &amp; Misc (1,259)</span>
+    </div>
+  </header>
+  <div class="main">
+    <aside class="rail">
+      <div class="rail-title">Departments (22)</div>
+      <div class="dept active"><span><i class="dept-dot"></i>Computer Science</span><span class="count">71</span></div>
+      <div class="dept"><span><i class="dept-dot"></i>Chemistry</span><span class="count">78</span></div>
+      <div class="dept"><span><i class="dept-dot"></i>Physics</span><span class="count">83</span></div>
+      <div class="dept"><span><i class="dept-dot"></i>Mathematics</span><span class="count">99</span></div>
+      <div class="dept"><span><i class="dept-dot"></i>Economics</span><span class="count">231</span></div>
+      <div class="dept"><span><i class="dept-dot"></i>Management</span><span class="count">267</span></div>
+      <div class="dept"><span><i class="dept-dot"></i>Media Studies</span><span class="count">263</span></div>
+      <div class="dept"><span><i class="dept-dot"></i>AECC &amp; VAC</span><span class="count">45</span></div>
+    </aside>
+    <section class="center">
+      <div class="search-row">
+        <div class="input">Search course code, title, or OCR question text (e.g. CSS-101, MAC address)...</div>
+        <div class="input">All Programs</div>
+        <div class="input">All Semesters</div>
+      </div>
+      <div class="matrix">
+        <span class="pill active">All (71)</span>
+        <span class="pill">Sem 01 (12)</span>
+        <span class="pill">Sem 02 (14)</span>
+        <span class="pill">Sem 03 (11)</span>
+        <span class="pill">Sem 04 (12)</span>
+        <span class="pill">Sem 05 (10)</span>
+        <span class="pill">Sem 06 (12)</span>
+      </div>
+      <div class="table">
+        <div class="row head"><span>Code</span><span>Paper Title</span><span>Semester</span><span>OCR State</span></div>
+        <div class="row selected"><span class="code">CSS-101</span><span><strong>Introduction to IoT</strong> · B.Sc (CS) · 2023-12</span><span>Sem 01</span><span><span class="badge-ocr">OCR VERIFIED</span></span></div>
+        <div class="row"><span class="code">CEC-152</span><span>Discrete Mathematics · B.Sc (CS) · 2025-03</span><span>Sem 02</span><span><span class="badge-ocr">OCR VERIFIED</span></span></div>
+        <div class="row"><span class="code">CSC-151</span><span>Computer Architecture · B.Sc (CS) · 2025-05</span><span>Sem 02</span><span><span class="badge-ocr">OCR VERIFIED</span></span></div>
+        <div class="row"><span class="code">CSG-101</span><span>Introduction to Programming in C · 2016</span><span>Sem 01</span><span><span class="badge-scan">SCAN ONLY</span></span></div>
+        <div class="row"><span class="code">CSC-201</span><span>Data Structures &amp; Algorithms · 2024-12</span><span>Sem 03</span><span><span class="badge-ocr">OCR VERIFIED</span></span></div>
+        <div class="row"><span class="code">CSC-252</span><span>Operating Systems · B.Sc (CS) · 2024-05</span><span>Sem 04</span><span><span class="badge-ocr">OCR VERIFIED</span></span></div>
+      </div>
+    </section>
+    <aside class="inspector">
+      <div class="insp-top">
+        <div class="insp-title">CSS-101 · Dual Inspector</div>
+        <div class="seg"><span class="on">Split</span><span>Clean Paper</span><span>Original PDF</span></div>
+      </div>
+      <div class="paper">
+        <div class="paper-head">
+          <div class="paper-crest">2005</div>
+          <div><strong>DOON UNIVERSITY, DEHRADUN</strong></div>
+          <div>End Semester Examination, First Semester, 2023</div>
+          <div><strong>CSS101- Introduction to IoT</strong></div>
+        </div>
+        <div class="q-line"><span><em>Time Allowed 2.00 Hours</em></span><span><strong>Maximum Marks: 50</strong></span></div>
+        <div style="text-align:center;font-weight:700;margin:10px 0 6px;">SECTION: A (Very Short Answer)</div>
+        <div class="q-line"><span>Q1. What is Internet of Things? Write its applications.</span><span>(2)</span></div>
+        <div class="q-line"><span>Q2. Difference between IP address and MAC address.</span><span>(2)</span></div>
+        <div class="q-line"><span>Q3. What do you mean by Integrated Circuits?</span><span>(2)</span></div>
+        <div style="text-align:center;font-weight:700;margin:12px 0 6px;">SECTION: B (Short Answer)</div>
+        <div class="q-line"><span>Q1. What are the technologies used in IOT? Explain five.</span><span>(5)</span></div>
+        <div class="q-line"><span>Q2. State some issues in Microcontrollers.</span><span>(5)</span></div>
+      </div>
+    </aside>
+  </div>
+</div>
+</body>
+</html>

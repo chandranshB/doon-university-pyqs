@@ -1,0 +1,132 @@
+{
+  "has_university_crest": true,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, 2025",
+  "academic_year": "Academic Year 2024-25 (Even Semester)",
+  "school_department": "School of Physical Science, Department Physics",
+  "program": "B.Tech. Computer Science 2th Sem",
+  "course_code": "PHG-153",
+  "course_title": "Electrical Circuit Analysis",
+  "time_allowed": "2.0 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: All questions are compulsory and marks are indicated in front of each section."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Very Short Answer Type Questions; 3×2=6)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Write a note on admittance parameter (Y-parameter) for two port networks.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Draw a waveform as well as phasor diagrams for purely resistive, and capacitive circuits for an AC network.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Derive the mathematical expression for Quality factor for series RLC circuit.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Short Answer Type Questions; 4×3=12)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "What is the relation between r.m.s and average value as applied to AC voltage, Prove that in pure inductive circuit, current lag behind applied voltage at an angle 90°.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Derive the expression for maximum power transfer theorem from source to a load.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Write down to step to solve mesh analysis for any electrical circuit with circuit diagram.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "Derive the expression of current and voltages for transient response of charging series RC circuit for DC excitation. And also show its graphical representation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Long Answer Type Questions; 2×6=12)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "State and prove Thevenin’s theorem for any electrical network and draw its Thevenin equivalent network.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "For any series RLC circuit",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Express the condition of resonance in series RLC circuit and plot its graphical representation between current and frequency.",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "If L= 10 mH, R = 3 Ω and C= 1 μF and is connected in series to source of 20 sin ωt volt. Then calculate the resonant frequency, inductive and capacitive reactance and impedance of the RLC-circuit",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "handwritten_notes": [
+    "23/5/2025"
+  ],
+  "page_count": 1,
+  "id": "c4b326a714f4",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Tech. Computer Science & Engineering/Semester 02/Electrical Circuit Analysis [B.Tech Computer Science 2nd Sem 202]_3406.pdf",
+  "backend": "ollama",
+  "model": "qwen3.5:4b",
+  "processed_at": "2026-12-03T22:28:23",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, 2025\nAcademic Year 2024-25 (Even Semester)\nSchool of Physical Science, Department Physics\nB.Tech. Computer Science 2th Sem\nPHG-153\nElectrical Circuit Analysis\n2.0 Hours\n30\nNote: All questions are compulsory and marks are indicated in front of each section.\nSECTION: A\n(Very Short Answer Type Questions; 3×2=6)\nQ1. Write a note on admittance parameter (Y-parameter) for two port networks.\nQ2. Draw a waveform as well as phasor diagrams for purely resistive, and capacitive circuits for an AC network.\nQ3. Derive the mathematical expression for Quality factor for series RLC circuit.\nSECTION: B\n(Short Answer Type Questions; 4×3=12)\nQ1. What is the relation between r.m.s and average value as applied to AC voltage, Prove that in pure inductive circuit, current lag behind applied voltage at an angle 90°.\nQ2. Derive the expression for maximum power transfer theorem from source to a load.\nQ3. Write down to step to solve mesh analysis for any electrical circuit with circuit diagram.\nQ4. Derive the expression of current and voltages for transient response of charging series RC circuit for DC excitation. And also show its graphical representation.\nSECTION: C\n(Long Answer Type Questions; 2×6=12)\nQ1. State and prove Thevenin’s theorem for any electrical network and draw its Thevenin equivalent network.\nQ2. For any series RLC circuit\n1. Express the condition of resonance in series RLC circuit and plot its graphical representation between current and frequency.\n2. If L= 10 mH, R = 3 Ω and C= 1 μF and is connected in series to source of 20 sin ωt volt. Then calculate the resonant frequency, inductive and capacitive reactance and impedance of the RLC-circuit",
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  }
+}

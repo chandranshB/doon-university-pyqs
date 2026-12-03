@@ -1,0 +1,254 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import archive from "../../data/archive.json";
+import { withBase, extractYear, shortSem, type ArchiveData, type DeptInfo } from "../../lib/archive";
+
+export function getStaticPaths() {
+  const data = archive as ArchiveData;
+  return data.departments.map((dept) => ({
+    params: { slug: dept.slug },
+    props: {
+      dept,
+      papers: data.papers.filter((p) => p.dSlug === dept.slug),
+    },
+  }));
+}
+
+interface Props {
+  dept: DeptInfo;
+  papers: ArchiveData["papers"];
+}
+
+const { dept, papers } = Astro.props;
+const sems = [...new Set(papers.map((p) => p.s).filter(Boolean))].sort();
+const progs = [...new Set(papers.map((p) => p.p).filter(Boolean))].sort();
+const years = [...new Set(papers.map((p) => extractYear(p.dt)).filter(Boolean))].sort().reverse();
+---
+<BaseLayout title={`${dept.shortName} — Doon University PYQs`}>
+  <section class="browse-view" aria-label={dept.shortName}>
+    <div class="browse-head">
+      <a class="pill-btn subtle" href={withBase("")}>
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
+        <span>Home</span>
+      </a>
+      <div class="browse-title-wrap">
+        <h1 class="browse-title">{dept.shortName}</h1>
+        <p class="browse-sub" id="statsText" aria-live="polite" data-total={papers.length}>
+          {papers.length} {papers.length === 1 ? "paper" : "papers"}
+        </p>
+      </div>
+      <div class="view-actions">
+        <a class="pill-btn subtle js-saved-btn" href={withBase("browse/?saved=1")} aria-label="Saved papers">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 3H7c-1.1 0-2 .9-2 2v16l7-3 7 3V5c0-1.1-.9-2-2-2z"/></svg>
+          <span class="saved-label">Saved</span>
+          <span class="saved-count js-saved-count">0</span>
+        </a>
+        <button class="icon-circle js-theme-btn" type="button" aria-label="Switch light or dark theme" aria-pressed="false">
+          <svg class="icon js-theme-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.389 5.389 0 0 1-4.4 2.26 5.403 5.403 0 0 1-3.14-9.8c-.44-.06-.9-.1-1.36-.1z"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="search-pill compact">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+      <label class="sr-only" for="qTop">Filter within {dept.shortName}</label>
+      <input id="qTop" type="search" placeholder={`Filter ${dept.shortName} papers...`} autocomplete="off" />
+      <button class="clear-btn" id="clearTopBtn" type="button" aria-label="Clear search" hidden>
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+      </button>
+    </div>
+
+    <div class="controls-row">
+      <select class="clean-select" id="semSel" aria-label="Filter by semester">
+        <option value="">All Semesters</option>
+        {sems.map((s) => <option value={s}>{s.replace(/^Semester\s+0?/i, "Semester ")}</option>)}
+      </select>
+      <button class="pill-btn toggle" id="ocrToggle" type="button" aria-pressed="false">OCR Ready</button>
+      <button class="pill-btn subtle" id="moreBtn" type="button" aria-expanded="false" aria-controls="morePanel">More filters</button>
+      <button class="text-btn" id="clearFiltersBtn" type="button" hidden>Reset</button>
+    </div>
+
+    <div class="more-panel" id="morePanel" hidden>
+      <select class="clean-select" id="progSel" aria-label="Filter by program">
+        <option value="">All Programs</option>
+        {progs.map((p) => <option value={p}>{p}</option>)}
+      </select>
+      <select class="clean-select" id="yearSel" aria-label="Filter by year">
+        <option value="">All Years</option>
+        {years.map((y) => <option value={y}>{y}</option>)}
+      </select>
+      <select class="clean-select" id="sortSel" aria-label="Sort items">
+        <option value="date_desc">Newest First</option>
+        <option value="code_asc">Course Code</option>
+        <option value="title_asc">Title A–Z</option>
+        <option value="ocr_first">OCR Ready First</option>
+      </select>
+    </div>
+
+    <div class="paper-list" id="paperList" role="list">
+      {papers.map((p, idx) => (
+        <a
+          class="paper-row"
+          role="listitem"
+          href={withBase(`paper/${p.id}/`)}
+          hidden={idx >= 50}
+          data-sem={p.s}
+          data-prog={p.p}
+          data-year={extractYear(p.dt)}
+          data-dt={p.dt}
+          data-code={p.code}
+          data-title={p.t}
+          data-ocr={p.oid ? "1" : "0"}
+          data-path={p.path}
+          data-hay={`${p.code} ${p.t} ${p.sub} ${p.p} ${p.s}`.toLowerCase()}
+        >
+          <div class="paper-main">
+            <div class="paper-title-line">
+              <span class="paper-title">{p.t}</span>
+              {p.code && <span class="code-tag">{p.code}</span>}
+            </div>
+            <div class="paper-sub">{[p.p, shortSem(p.s), p.dt].filter(Boolean).join(" · ")}</div>
+          </div>
+          <div class="paper-right">
+            {p.oid && <span class="ocr-tag">OCR</span>}
+            <button class="star-btn" type="button" data-save-path={p.path} aria-label={`Bookmark ${p.t}`} aria-pressed="false">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 3H7c-1.1 0-2 .9-2 2v16l7-3 7 3V5c0-1.1-.9-2-2-2z"/></svg>
+            </button>
+          </div>
+        </a>
+      ))}
+    </div>
+
+    <div class="empty-state" id="emptyState" hidden>
+      <h2>No matching papers</h2>
+      <p>Try a different keyword or reset your filters.</p>
+      <button class="pill-btn primary" id="emptyResetBtn" type="button">Reset filters</button>
+    </div>
+
+    <nav class="pager" id="pager" aria-label="Pages" hidden={papers.length <= 50}>
+      <button class="pill-btn subtle" id="prevBtn" type="button" disabled>Previous</button>
+      <span class="pager-info" id="pageInfo">Page 1 of {Math.max(1, Math.ceil(papers.length / 50))}</span>
+      <button class="pill-btn subtle" id="nextBtn" type="button" disabled={papers.length <= 50}>Next</button>
+    </nav>
+  </section>
+
+  <script>
+    document.addEventListener("astro:page-load", () => {
+      const list = document.getElementById("paperList");
+      if (!list) return;
+      const rows = Array.from(list.querySelectorAll<HTMLAnchorElement>(".paper-row"));
+      const qTop = document.getElementById("qTop") as HTMLInputElement;
+      const clearTopBtn = document.getElementById("clearTopBtn") as HTMLButtonElement;
+      const semSel = document.getElementById("semSel") as HTMLSelectElement;
+      const progSel = document.getElementById("progSel") as HTMLSelectElement;
+      const yearSel = document.getElementById("yearSel") as HTMLSelectElement;
+      const sortSel = document.getElementById("sortSel") as HTMLSelectElement;
+      const ocrToggle = document.getElementById("ocrToggle") as HTMLButtonElement;
+      const moreBtn = document.getElementById("moreBtn") as HTMLButtonElement;
+      const morePanel = document.getElementById("morePanel") as HTMLDivElement;
+      const clearFiltersBtn = document.getElementById("clearFiltersBtn") as HTMLButtonElement;
+      const emptyResetBtn = document.getElementById("emptyResetBtn") as HTMLButtonElement;
+      const statsText = document.getElementById("statsText") as HTMLParagraphElement;
+      const emptyState = document.getElementById("emptyState") as HTMLDivElement;
+      const pager = document.getElementById("pager") as HTMLElement;
+      const prevBtn = document.getElementById("prevBtn") as HTMLButtonElement;
+      const nextBtn = document.getElementById("nextBtn") as HTMLButtonElement;
+      const pageInfo = document.getElementById("pageInfo") as HTMLSpanElement;
+
+      const PAGE_SIZE = 50;
+      let onlyOCR = false;
+      let currentPage = 0;
+
+      const du = (window as any).__duArchive;
+      function syncStars() {
+        const saved: Set<string> = du.getSavedSet();
+        list.querySelectorAll<HTMLButtonElement>(".star-btn").forEach((b) => {
+          const p = b.dataset.savePath || "";
+          const on = saved.has(p);
+          b.classList.toggle("saved", on);
+          b.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+      }
+
+      list.querySelectorAll<HTMLButtonElement>(".star-btn").forEach((b) => {
+        b.onclick = (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          const p = b.dataset.savePath || "";
+          const on = du.toggleSaved(p);
+          b.classList.toggle("saved", on);
+          b.setAttribute("aria-pressed", on ? "true" : "false");
+          du.showToast(on ? "Saved for later" : "Removed from saved");
+        };
+      });
+
+      function applyFilters() {
+        const term = qTop.value.trim().toLowerCase();
+        const sem = semSel.value;
+        const prog = progSel.value;
+        const yr = yearSel.value;
+        const sort = sortSel.value;
+
+        clearTopBtn.hidden = !term;
+        ocrToggle.setAttribute("aria-pressed", onlyOCR ? "true" : "false");
+        clearFiltersBtn.hidden = !(term || sem || prog || yr || onlyOCR);
+
+        const matched = rows.filter((r) => {
+          if (sem && r.dataset.sem !== sem) return false;
+          if (prog && r.dataset.prog !== prog) return false;
+          if (yr && r.dataset.year !== yr) return false;
+          if (onlyOCR && r.dataset.ocr !== "1") return false;
+          if (term && !(r.dataset.hay || "").includes(term)) return false;
+          return true;
+        });
+
+        matched.sort((a, b) => {
+          if (sort === "ocr_first" && a.dataset.ocr !== b.dataset.ocr) return a.dataset.ocr === "1" ? -1 : 1;
+          if (sort === "code_asc") return (a.dataset.code || "zzz").localeCompare(b.dataset.code || "zzz");
+          if (sort === "title_asc") return (a.dataset.title || "").localeCompare(b.dataset.title || "");
+          return (b.dataset.dt || "").localeCompare(a.dataset.dt || "");
+        });
+
+        const totalPages = Math.max(1, Math.ceil(matched.length / PAGE_SIZE));
+        if (currentPage >= totalPages) currentPage = totalPages - 1;
+        const start = currentPage * PAGE_SIZE;
+        const pageSet = new Set(matched.slice(start, start + PAGE_SIZE));
+
+        const frag = document.createDocumentFragment();
+        rows.forEach((r) => { r.hidden = !pageSet.has(r); });
+        matched.forEach((r) => frag.appendChild(r));
+        rows.forEach((r) => { if (!pageSet.has(r) && !matched.includes(r)) frag.appendChild(r); });
+        list.appendChild(frag);
+
+        statsText.textContent = `${matched.length.toLocaleString()} ${matched.length === 1 ? "paper" : "papers"}`;
+        list.hidden = matched.length === 0;
+        emptyState.hidden = matched.length > 0;
+        pager.hidden = matched.length <= PAGE_SIZE;
+        pageInfo.textContent = `Page ${currentPage + 1} of ${totalPages}`;
+        prevBtn.disabled = currentPage === 0;
+        nextBtn.disabled = currentPage >= totalPages - 1;
+      }
+
+      qTop.addEventListener("input", () => { currentPage = 0; applyFilters(); });
+      clearTopBtn.onclick = () => { qTop.value = ""; currentPage = 0; applyFilters(); qTop.focus(); };
+      ocrToggle.onclick = () => { onlyOCR = !onlyOCR; currentPage = 0; applyFilters(); };
+      moreBtn.onclick = () => {
+        const open = morePanel.hidden;
+        morePanel.hidden = !open;
+        moreBtn.setAttribute("aria-expanded", open ? "true" : "false");
+      };
+      [semSel, progSel, yearSel, sortSel].forEach((s) => s.addEventListener("change", () => { currentPage = 0; applyFilters(); }));
+      function resetAll() {
+        qTop.value = ""; semSel.value = ""; progSel.value = ""; yearSel.value = ""; onlyOCR = false; currentPage = 0;
+        applyFilters();
+      }
+      clearFiltersBtn.onclick = resetAll;
+      emptyResetBtn.onclick = resetAll;
+      prevBtn.onclick = () => { if (currentPage > 0) { currentPage--; window.scrollTo(0, 0); applyFilters(); } };
+      nextBtn.onclick = () => { currentPage++; window.scrollTo(0, 0); applyFilters(); };
+
+      syncStars();
+      applyFilters();
+    });
+  </script>
+</BaseLayout>

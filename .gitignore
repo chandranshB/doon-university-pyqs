@@ -1,0 +1,23 @@
+# Build artifacts & caches
+_site/
+gh_pages/
+web/node_modules/
+web/.astro/
+web/public/
+web/src/data/archive.json
+__pycache__/
+*.py[cod]
+*.tmp
+*.part_*
+.DS_Store
+Thumbs.db
+
+# Large non-PYQ archive categories (kept locally, excluded from GitHub Pages repo due to 1 GB limit)
+data/02_Syllabus/
+data/03_Dissertations_and_Publications/
+data/04_EBooks_Journals_and_Constitution/
+data/05_University_News_Reports_and_Misc/
+
+# Local environment secrets
+.env
+.env.*

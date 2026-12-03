@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-03T18:04:00+05:30",
+  "title": "Design System: Doon University Digital Archive",
+  "extensions": {
+    "colorMeta": {
+      "primary": { "role": "primary", "displayName": "Academic Sapphire", "canonical": "#22488A", "tonalRamp": ["#081C46", "#153B7B", "#22488A", "#4A6EB0", "#8CA7DB", "#D9E2FF", "#EEF2FB", "#FFFFFF"] },
+      "tertiary": { "role": "tertiary", "displayName": "Alpine Verification Teal", "canonical": "#0F6D60", "tonalRamp": ["#00201B", "#005046", "#0F6D60", "#2C8E7E", "#6DD7C5", "#BEEFE4", "#E6F8F4", "#FFFFFF"] },
+      "surface": { "role": "neutral", "displayName": "Daylight Surface", "canonical": "#F5F7FB", "tonalRamp": ["#0B0E14", "#181C22", "#444750", "#747780", "#C4C6D0", "#DFE6F2", "#EEF2F8", "#F5F7FB"] }
+    },
+    "typographyMeta": {
+      "title": { "displayName": "UI Title", "purpose": "Brand lockup and paper inspector titles." },
+      "body": { "displayName": "UI Body", "purpose": "Table rows, navigation items, and filters." },
+      "paper": { "displayName": "Exam Paper Serif", "purpose": "Reconstructed Doon University question sheets." },
+      "code": { "displayName": "Course Code Mono", "purpose": "Course codes, marks weights, and shortcuts." }
+    },
+    "shadows": [
+      { "name": "elev-1", "value": "0 1px 3px rgba(16, 24, 40, 0.08), 0 1px 2px rgba(16, 24, 40, 0.04)", "purpose": "Resting table card, segmented active tab, and exam paper sheet." },
+      { "name": "elev-2", "value": "0 4px 12px rgba(16, 24, 40, 0.09), 0 1px 3px rgba(16, 24, 40, 0.05)", "purpose": "Mobile drawer and toast notification." }
+    ],
+    "motion": [
+      { "name": "state-layer", "value": "140ms ease", "purpose": "M3 hover and active tonal state-layer transitions." }
+    ],
+    "breakpoints": [
+      { "name": "inspector-stack", "value": "1120px" },
+      { "name": "mobile-drawer", "value": "860px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Pill Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary action pill for opening PDFs or triggering Vision OCR.",
+      "html": "<button class=\"ds-btn-primary\">Open PDF</button>",
+      "css": ".ds-btn-primary { height: 40px; padding: 0 14px; border-radius: 999px; border: none; background: #22488A; color: #FFFFFF; font-family: Figtree, sans-serif; font-size: 13px; font-weight: 500; cursor: pointer; } .ds-btn-primary:hover { filter: brightness(1.07); }"
+    },
+    {
+      "name": "OCR Verified Pill",
+      "kind": "chip",
+      "refersTo": "badge-ocr",
+      "description": "Status pill marking Vision-OCR transcribed question papers.",
+      "html": "<span class=\"ds-badge-ocr\">OCR Ready</span>",
+      "css": ".ds-badge-ocr { display: inline-flex; align-items: center; padding: 3px 9px; border-radius: 999px; font-family: Figtree, sans-serif; font-size: 11.5px; font-weight: 700; background: #BEEFE4; color: #00201B; }"
+    },
+    {
+      "name": "M3 Pill Search Field",
+      "kind": "input",
+      "description": "Top search bar searching course codes, titles, and full OCR question text.",
+      "html": "<div class=\"ds-search\"><input type=\"search\" placeholder=\"Search course code or OCR text...\" /></div>",
+      "css": ".ds-search { height: 46px; border-radius: 28px; background: #DFE6F2; padding: 0 16px; display: flex; align-items: center; } .ds-search input { border: none; background: transparent; width: 100%; font-family: Figtree, sans-serif; font-size: 14.5px; color: #181C22; outline: none; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Daylight Tonal Reading Room",
+    "overview": "The Doon University Digital Archive adapts Material Design 3 tonal surface layering to an academic examination vault.",
+    "keyCharacteristics": [
+      "Stepped Material 3 tonal surface hierarchy across light and dark reading themes",
+      "Pill-shaped search bar, navigation indicators, and segmented view controls",
+      "Distinct Alpine-Teal tertiary container strictly reserved for Vision-OCR verified state"
+    ],
+    "rules": [
+      { "name": "The Reserved Teal Rule", "body": "Alpine Teal (#0F6D60) never decorates generic buttons or navigation chrome; it signals only Vision-OCR verification and live server status.", "section": "colors" },
+      { "name": "The Tonal-First Rule", "body": "Do not add heavy borders or drop shadows around individual table rows or filter chips; rely on background container contrast and subtle state-layer hover tints.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do keep tabular numerals (font-variant-numeric: tabular-nums) on all dates, counts, sizes, and question marks.",
+      "Do preserve the Doon University crest and serif typography inside reconstructed papers regardless of dark/light UI theme."
+    ],
+    "donts": [
+      "Don't replace the alpine-teal OCR verification indicator with generic blue badges.",
+      "Don't wrap individual table rows in nested cards or heavy borders."
+    ]
+  }
+}

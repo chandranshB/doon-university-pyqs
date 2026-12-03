@@ -1,0 +1,240 @@
+{
+  "title": "Choose the visual world for Doon University PYQs Archive",
+  "question": "The roll assigned Mussoorie Ridge & Slate Campus Folio. Keep it, pick an alternate, or re-roll.",
+  "options": [
+    {
+      "id": "assigned",
+      "kind": "assigned",
+      "label": "Mussoorie Ridge & Slate Folio",
+      "kicker": "THE ROLL",
+      "lineage": "Doon Valley slate-roofed campus halls & academic examination folios",
+      "thesis": "A deep valley-slate navigation shell pairs with a daylight reading workbench and side-by-side crest-headed OCR paper.",
+      "palette": [
+        "#13222B",
+        "#F5F7F9",
+        "#C2592B",
+        "#0F766E"
+      ],
+      "materials": [
+        "valley slate",
+        "bond paper",
+        "hairline rules"
+      ],
+      "viewport": "Committed slate top bar and department rail, filter bar over dense PYQ table, and live split inspector showing Original Scan beside Reconstructed Paper.",
+      "risk": "Can feel utilitarian if the terracotta and alpine-teal state accents are used too sparingly.",
+      "raised": [
+        {
+          "from": "operate-b-exposure-record-zone-sheets",
+          "raise": "All surfaces, borders, and row states snap to a disciplined neutral ramp for high-density scanability."
+        },
+        {
+          "from": "vernacular-ephemera-jet-age-ticket-wallet",
+          "raise": "Hairline-ruled metadata cells and stamped OCR VERIFIED / SCAN ONLY pills replace generic badges."
+        },
+        {
+          "from": "pop-culture-shelf-character-goods-catalog",
+          "raise": "Each school/department carries a consistent color marker across filters and table rows."
+        }
+      ],
+      "html": ".impeccable/mocks/decision/assigned.html",
+      "comp": ".impeccable/mocks/decision/assigned.png"
+    },
+    {
+      "id": "model-pick",
+      "kind": "pick",
+      "label": "Cedar & Parchment Reading Room",
+      "kicker": "IMPECCABLE’S PICK",
+      "lineage": "Himalayan cedar library stacks & warm archival exam folios",
+      "thesis": "Deep pine-cedar navigation and warm stone paper surfaces reduce eye fatigue during long exam revision sessions.",
+      "palette": [
+        "#17322A",
+        "#F6F3EC",
+        "#C97A16",
+        "#2B5B4E"
+      ],
+      "materials": [
+        "cedar rail",
+        "warm archival paper",
+        "brass saffron accents"
+      ],
+      "viewport": "Pine-cedar sidebar with semester matrix, warm stone search table, and pinned revision drawer.",
+      "risk": "Closer to the familiar warm-paper academic aesthetic many scholarly tools ship.",
+      "html": ".impeccable/mocks/decision/model-pick.html",
+      "comp": ".impeccable/mocks/decision/model-pick.png"
+    },
+    {
+      "id": "challenger-timetable",
+      "kind": "challenger",
+      "catalogId": "rw-timetable-slide-rack",
+      "label": "Goldenrod Exam Timetable Index",
+      "verdict": "competitive",
+      "lineage": "1970s pocket timetables on a lit goldenrod bed",
+      "thesis": "Treats the 2,357 PYQs like an exact examination timetable with carbon ink, reversed active plates, and a semester tick rail.",
+      "palette": [
+        "#E5B94C",
+        "#F7F4EA",
+        "#1A1E24",
+        "#1F6F50"
+      ],
+      "materials": [
+        "goldenrod stock",
+        "ivory panes",
+        "reversed ink plates"
+      ],
+      "viewport": "Lit goldenrod header band with crisp ivory workspace, single-size tabular code strips, and bottle-green verified states.",
+      "case": "Fuses cleanly with exam-date and course-code scanning; narrowly trails on long-form paper reading.",
+      "risk": "Must keep controls unskewed and readable so the timetable rhythm stays practical.",
+      "html": ".impeccable/mocks/decision/challenger-timetable.html",
+      "comp": ".impeccable/mocks/decision/challenger-timetable.png",
+      "hero": "https://impeccable.style/worlds/cards/rw-timetable-slide-rack-hero.webp",
+      "board": "https://impeccable.style/worlds/cards/rw-timetable-slide-rack.webp"
+    },
+    {
+      "id": "challenger-transit",
+      "kind": "challenger",
+      "catalogId": "wayfinding-cartography-signage-midnight-transit-diagram",
+      "label": "Midnight Enamel Academic Wayfinder",
+      "verdict": "competitive",
+      "lineage": "Metropolitan rail maps fired in midnight-blue enamel",
+      "thesis": "Deep midnight-blue enamel shell with color-coded school corridors guiding students cleanly from Department to Semester to Paper.",
+      "palette": [
+        "#0F2238",
+        "#F8FAFC",
+        "#D93829",
+        "#0284C7"
+      ],
+      "materials": [
+        "enamel shell",
+        "porcelain ground",
+        "signal-line inks"
+      ],
+      "viewport": "Midnight-blue enamel top shell and school line pills above a porcelain-white paper index and split preview.",
+      "case": "Strong product clarity for jumping between 22 departments and shared AECC courses; slightly less exam-paper warmth.",
+      "risk": "Line-color coding loses clarity if more than five school colors compete at once.",
+      "html": ".impeccable/mocks/decision/challenger-transit.html",
+      "comp": ".impeccable/mocks/decision/challenger-transit.png",
+      "hero": "https://impeccable.style/worlds/cards/wayfinding-cartography-signage-midnight-transit-diagram-hero.webp",
+      "board": "https://impeccable.style/worlds/cards/wayfinding-cartography-signage-midnight-transit-diagram.webp"
+    },
+    {
+      "id": "challenger-exposure",
+      "kind": "challenger",
+      "catalogId": "operate-b-exposure-record-zone-sheets",
+      "label": "Darkroom Exposure Zone Sheets",
+      "verdict": "declined",
+      "lineage": "Darkroom printer exposure records and zone ramps",
+      "palette": [
+        "#18181B",
+        "#E4E4E7",
+        "#D946EF"
+      ],
+      "materials": [
+        "translucent acetate",
+        "zone ramp",
+        "hatch rules"
+      ],
+      "viewport": "Backlit neutral ramp with overlapping sheet layers and magenta filter states.",
+      "case": "Darkroom exposure notation does not resonate with university students revising exam papers.",
+      "kept": "Disciplined neutral tonal ramp for high-density metadata.",
+      "risk": "Overlapping sheets and hatches compete with reading exam questions.",
+      "hero": "https://impeccable.style/worlds/cards/operate-b-exposure-record-zone-sheets-hero.webp"
+    },
+    {
+      "id": "challenger-metro",
+      "kind": "challenger",
+      "catalogId": "digital-design-canon-metro-typographic-tiles",
+      "label": "Metro Typographic Tiles",
+      "verdict": "declined",
+      "lineage": "Flat typographic panorama tiles",
+      "palette": [
+        "#000000",
+        "#00BCF2",
+        "#FFFFFF"
+      ],
+      "materials": [
+        "flat color tiles",
+        "cropped display type"
+      ],
+      "viewport": "Panoramic horizontal tile strip with oversized cropped department names.",
+      "case": "Giant cropped tiles hide course codes, semesters, and question previews.",
+      "kept": "Zero-bevel flat selection states without noisy card borders.",
+      "risk": "Horizontal panorama slows rapid keyboard filtering across 2,357 papers.",
+      "hero": "https://impeccable.style/worlds/cards/digital-design-canon-metro-typographic-tiles-hero.webp"
+    },
+    {
+      "id": "challenger-ticket",
+      "kind": "challenger",
+      "catalogId": "vernacular-ephemera-jet-age-ticket-wallet",
+      "label": "Jet-Age Ticket Wallet",
+      "verdict": "declined",
+      "lineage": "Carbon-copy airline ticket wallets",
+      "palette": [
+        "#1E3A8A",
+        "#FFFFFF",
+        "#DC2626"
+      ],
+      "materials": [
+        "coupon stock",
+        "carbon numerals",
+        "void stamps"
+      ],
+      "viewport": "Ruled coupon headers with carbon course codes and stamped status badges.",
+      "case": "Airline tear-off coupons feel playful rather than suited to an authoritative university repository.",
+      "kept": "Hairline-ruled metadata cells and stamped OCR status badges.",
+      "risk": "Coupon framing adds visual friction around dense question papers.",
+      "hero": "https://impeccable.style/worlds/cards/vernacular-ephemera-jet-age-ticket-wallet-hero.webp"
+    },
+    {
+      "id": "challenger-catalog",
+      "kind": "challenger",
+      "catalogId": "pop-culture-shelf-character-goods-catalog",
+      "label": "Pastel Character Shelf",
+      "verdict": "declined",
+      "lineage": "Ranked character goods catalog",
+      "palette": [
+        "#FDF2F8",
+        "#F472B6",
+        "#38BDF8"
+      ],
+      "materials": [
+        "pastel cells",
+        "ribbon tags"
+      ],
+      "viewport": "Pastel grid of rounded cells with colored ribbon tags.",
+      "case": "Playful character-goods styling clashes with Doon University exam papers and archival authority.",
+      "kept": "Consistent per-department color ribbon tags for rapid scanning.",
+      "risk": "Pastel card grid reduces scan density and trivializes exam prep.",
+      "hero": "https://impeccable.style/worlds/cards/pop-culture-shelf-character-goods-catalog-hero.webp"
+    }
+  ],
+  "reroll": {
+    "registers": [
+      "safer",
+      "bolder"
+    ]
+  },
+  "buildPath": {
+    "value": "code",
+    "toggle": true
+  },
+  "canon": true,
+  "canonCard": {
+    "kind": "canon",
+    "label": "Standard Academic Portal",
+    "thesis": "Clean white university repository layout with sidebar filters, table rows, and standard modal preview.",
+    "palette": [
+      "#FFFFFF",
+      "#0F172A",
+      "#2563EB"
+    ],
+    "materials": [
+      "clean surface",
+      "standard cards"
+    ],
+    "viewport": "Standard left filter sidebar, top search bar, and blue primary buttons.",
+    "risk": "Looks identical to generic institutional portals.",
+    "html": ".impeccable/mocks/decision/canon.html",
+    "comp": ".impeccable/mocks/decision/canon.png"
+  },
+  "steer": true
+}

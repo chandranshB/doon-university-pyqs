@@ -1,0 +1,156 @@
+{
+  "has_university_crest": true,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, 2024 Semester 2nd Academic Year 2023-24 (Even Semester)",
+  "academic_year": "2023-24 (Even Semester)",
+  "school_department": "School of Technology Computer Science",
+  "program": "Bachelor of Technology (B. Tech)",
+  "course_code": "MAG-151",
+  "course_title": "Optimization Techniques",
+  "time_allowed": "2:00 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Each question carry 6 marks"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Numerical ability based) (Time allotted: 60 minutes)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Explain hyperplane? Prove that the hyperplane H = {X ∈ R^n|c^TX = b} is a convex set.",
+          "marks": "3",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Explain Binary Tournament Operator in Binary Genetic Algorithm? How it's play a significant role for smooth convergence?",
+          "marks": "3",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Check whether the set S = {(x_1, x_2) ∈ R^2|x_1 - x_2 = 1, x_1 - 3x_2 = -4} is a convex set or not ?",
+          "marks": "3",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Minimize f(x_1, x_2) = x_1 - x_2 + 2x_1^2 + 2x_1x_2 + x_2^2 starting from the point x_1 = (0\\n0)^T using Newton gradient based unconstrained optimization method.",
+          "marks": "3",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Write all computational steps or pseudocode of Binary Genetic Algorithm (BGA)?",
+          "marks": "3",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Explain different types of errors in classification or regression machine learning algorithms?",
+          "marks": "3",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Write the computational steps of K Means Clustering Algorithm?",
+          "marks": "3",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "Explain the concepts of Backpropagation Learning in Artificial Neural Network?",
+          "marks": "3",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Reasoning ability based) (Time allotted: 30 minutes)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "How gradient descent optimizer fused with Linear Regression? Explain mathematically with in depth derivation?",
+          "marks": "4.5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What are the maths behind the concept of Artificial Neural Network? Explain diagrammatically?",
+          "marks": "4.5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Explain mathematically the significances of Selection, Crossover and mutation mechanisms in Binary GA?",
+          "marks": "4.5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "A diet is to contain at least 4000 units of carbohydrates 500 units of fats and 300 units of proteins. Two foods A and B are available. Food A cost $20 per unit and food B cost $40 per unit. A unit of food A contains 10 units of carbohydrates, 20 units of fat and 15 units of",
+          "marks": "4.5",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Programming ability based)",
+      "instructions": "(Time allotted: 30 minutes)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Draw Data Flow diagram of Hand Digit recognition model? Write source code of Hand digit recognition using artificial neural network utilizing Stochastic Gradient Optimizer (SGD) in python?",
+          "marks": "6",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Write source of Binary Genetic Algorithm utilizing Rosenbrock function as an objective function?",
+          "marks": "6",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "handwritten_notes": [
+    "25/5/24",
+    "152"
+  ],
+  "page_count": 2,
+  "id": "584e4138eb67",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 02/Optimization techniques [MAG-152].pdf",
+  "model": "qwen3.5:4b",
+  "processed_at": "2026-12-03T18:06:34",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, 2024 Semester 2nd Academic Year 2023-24 (Even Semester)\n2023-24 (Even Semester)\nSchool of Technology Computer Science\nBachelor of Technology (B. Tech)\nMAG-151\nOptimization Techniques\n2:00 Hours\n30\nEach question carry 6 marks\nSECTION: A\n(Numerical ability based) (Time allotted: 60 minutes)\n1. Explain hyperplane? Prove that the hyperplane H = {X ∈ R^n|c^TX = b} is a convex set.\n2. Explain Binary Tournament Operator in Binary Genetic Algorithm? How it's play a significant role for smooth convergence?\n3. Check whether the set S = {(x_1, x_2) ∈ R^2|x_1 - x_2 = 1, x_1 - 3x_2 = -4} is a convex set or not ?\n4. Minimize f(x_1, x_2) = x_1 - x_2 + 2x_1^2 + 2x_1x_2 + x_2^2 starting from the point x_1 = (0\\n0)^T using Newton gradient based unconstrained optimization method.\n5. Write all computational steps or pseudocode of Binary Genetic Algorithm (BGA)?\n6. Explain different types of errors in classification or regression machine learning algorithms?\n7. Write the computational steps of K Means Clustering Algorithm?\n8. Explain the concepts of Backpropagation Learning in Artificial Neural Network?\nSECTION: B\n(Reasoning ability based) (Time allotted: 30 minutes)\n1. How gradient descent optimizer fused with Linear Regression? Explain mathematically with in depth derivation?\n2. What are the maths behind the concept of Artificial Neural Network? Explain diagrammatically?\n3. Explain mathematically the significances of Selection, Crossover and mutation mechanisms in Binary GA?\n4. A diet is to contain at least 4000 units of carbohydrates 500 units of fats and 300 units of proteins. Two foods A and B are available. Food A cost $20 per unit and food B cost $40 per unit. A unit of food A contains 10 units of carbohydrates, 20 units of fat and 15 units of\nSECTION: C\n(Programming ability based)\n(Time allotted: 30 minutes)\n1. Draw Data Flow diagram of Hand Digit recognition model? Write source code of Hand digit recognition using artificial neural network utilizing Stochastic Gradient Optimizer (SGD) in python?\n2. Write source of Binary Genetic Algorithm utilizing Rosenbrock function as an objective function?",
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 72,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  }
+}

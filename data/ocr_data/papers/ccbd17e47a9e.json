@@ -1,0 +1,163 @@
+{
+  "has_university_crest": true,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2025 Academic Year 2025 (2nd Semester) (Summer)",
+  "academic_year": "2025",
+  "school_department": "School of Technology, Computer Science",
+  "program": "Bachelor of Science (Computer Science)",
+  "course_code": "CSC-152",
+  "course_title": "Discrete Mathematics",
+  "time_allowed": "2:00 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note 1: All questions are compulsory. There is no choice.",
+    "Note 2: Scientific calculators and all types of digital gadgets are not permitted.",
+    "Note 3: Proper sequencing and section numbers must be included in the answer sheet."
+  ],
+  "sections": [
+    {
+      "heading": "Marks Distribution",
+      "subheading": null,
+      "instructions": null,
+      "questions": []
+    },
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Comprehensive based questions)",
+      "instructions": "Note: Attempt all Questions.",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What is the minimum number of vertices possible in a simple graph with 41 edges, where the degree of each vertex is at most 5?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Explain the Euler Cycle and Hamiltonian Cycle with a proper example?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Explain Walks, Paths, Trails, Circuits, and Cycles in a Graph.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Explain the Universal Quantifier in First Order Logic (FOL) with a proper example?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Prove that the number of odd-degree vertices in a finite graph is always even.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Reasoning based questions)",
+      "instructions": "Note: Attempt any two out of four.",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "G is an undirected graph with n vertices and 25 edges such that each vertex of G has degree at least 3. Then the maximum possible value of n is: ____________.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Let U be the Natural number N, Define P(x,y):x < y: Evaluate: ∀x∀yP(x,y), ∀x∃yP(x,y), ∃x∀yP(x,y), ∃x∃yP(x,y)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Explain the concept of the Handshaking Theorem and its variants with a proper example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Explain Nested Quantifiers with a proper example?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": "(Multiple Choice Questions) MCQ",
+      "instructions": "Note: Attempt all MCQs.",
+      "questions": [
+        {
+          "num": "1:",
+          "text": "Which one of the following is the most appropriate logical formula to represent the statement?\n\n“Gold and silver ornaments are precious.”\n\nThe following notations are used:\n\nG(x): x is gold ornament.\nS(x): x is silver ornament\nP(x): x is precious\n\nA: ∀x (P(x) → (G(x) ∧ S(x)))\nB: ∀x ((G(x) ∧ S(x)) → P(x))\nC: ∃x ((G(x) ∧ S(x)) → P(x))\nD: ∀x ((G(x) ∨ S(x)) → P(x))",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2:",
+          "text": "Consider the following well-formed formulae:\n\n1. ¬∀x(P(x))\n2. ¬∃x(P(x))\n3. ¬∃x(¬P(x))\n4. ∃x(¬P(x))\n\nwhich of the above are equivalent?\n\nA I and III\nB I and IV\nC II and III\nD II and IV",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3:",
+          "text": "Which one of the first order predicate calculus statements given below correctly expresses the following English statement?\n\nTigers and lions attack if they are hungry or threatened.\n\nA. ∀x[(tiger(x) ∧ lion(x)) → (hungry(x) ∨ threatened(x)) → attacks(x)]\nB. ∀x[(tiger(x) ∨ lion(x)) → (hungry(x) ∨ threatened(x)) ∧ attacks(x)]\nC. ∀x[(tiger(x) ∨ lion(x)) → attacks(x) → (hungry(x) ∨ threatened(x))] \nD. ∀x[(tiger(x) ∨ lion(x)) → (hungry(x) ∨ threatened(x)) → attacks(x)]",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4:",
+          "text": "Let Graph(x) be a predicate which denotes that x is a graph. Let Connected(x) be a predicate which denotes that x is connected. Which of the following first order logic sentences does not represent the sentence?\n\n“Not every graph is connected”\n\nA: ¬∀x(Graph(x) → Connected(x))\nB: ∃x(Graph(x) ∧ ¬Connected(x))\nC: ¬∀x(¬Graph(x) ∨ Connected(x))\nD: ∀x(Graph(x) → ¬Connected(x))",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5:",
+          "text": "The number of elements in the power set P(S) of the set S={{∅}, 1, {2,3}} is\n\nA: 2\nB: 4\nC: 8\nD: None of the above",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "handwritten_notes": [
+    "2013/25"
+  ],
+  "page_count": 2,
+  "id": "ccbd17e47a9e",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 02/Discrete Mathematics [B.Sc. Computer Science 2nd Sem 2025].pdf",
+  "model": "qwen3.5:4b",
+  "processed_at": "2026-12-03T18:04:29",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2025 Academic Year 2025 (2nd Semester) (Summer)\n2025\nSchool of Technology, Computer Science\nBachelor of Science (Computer Science)\nCSC-152\nDiscrete Mathematics\n2:00 Hours\n30\nNote 1: All questions are compulsory. There is no choice.\nNote 2: Scientific calculators and all types of digital gadgets are not permitted.\nNote 3: Proper sequencing and section numbers must be included in the answer sheet.\nMarks Distribution\nSECTION: A\n(Comprehensive based questions)\nNote: Attempt all Questions.\n1. What is the minimum number of vertices possible in a simple graph with 41 edges, where the degree of each vertex is at most 5?\n2. Explain the Euler Cycle and Hamiltonian Cycle with a proper example?\n3. Explain Walks, Paths, Trails, Circuits, and Cycles in a Graph.\n4. Explain the Universal Quantifier in First Order Logic (FOL) with a proper example?\n5. Prove that the number of odd-degree vertices in a finite graph is always even.\nSECTION: B\n(Reasoning based questions)\nNote: Attempt any two out of four.\n1. G is an undirected graph with n vertices and 25 edges such that each vertex of G has degree at least 3. Then the maximum possible value of n is: ____________.\n2. Let U be the Natural number N, Define P(x,y):x < y: Evaluate: ∀x∀yP(x,y), ∀x∃yP(x,y), ∃x∀yP(x,y), ∃x∃yP(x,y)\n3. Explain the concept of the Handshaking Theorem and its variants with a proper example.\n4. Explain Nested Quantifiers with a proper example?\nSECTION C\n(Multiple Choice Questions) MCQ\nNote: Attempt all MCQs.\n1: Which one of the following is the most appropriate logical formula to represent the statement?\n\n“Gold and silver ornaments are precious.”\n\nThe following notations are used:\n\nG(x): x is gold ornament.\nS(x): x is silver ornament\nP(x): x is precious\n\nA: ∀x (P(x) → (G(x) ∧ S(x)))\nB: ∀x ((G(x) ∧ S(x)) → P(x))\nC: ∃x ((G(x) ∧ S(x)) → P(x))\nD: ∀x ((G(x) ∨ S(x)) → P(x))\n2: Consider the following well-formed formulae:\n\n1. ¬∀x(P(x))\n2. ¬∃x(P(x))\n3. ¬∃x(¬P(x))\n4. ∃x(¬P(x))\n\nwhich of the above are equivalent?\n\nA I and III\nB I and IV\nC II and III\nD II and IV\n3: Which one of the first order predicate calculus statements given below correctly expresses the following English statement?\n\nTigers and lions attack if they are hungry or threatened.\n\nA. ∀x[(tiger(x) ∧ lion(x)) → (hungry(x) ∨ threatened(x)) → attacks(x)]\nB. ∀x[(tiger(x) ∨ lion(x)) → (hungry(x) ∨ threatened(x)) ∧ attacks(x)]\nC. ∀x[(tiger(x) ∨ lion(x)) → attacks(x) → (hungry(x) ∨ threatened(x))] \nD. ∀x[(tiger(x) ∨ lion(x)) → (hungry(x) ∨ threatened(x)) → attacks(x)]\n4: Let Graph(x) be a predicate which denotes that x is a graph. Let Connected(x) be a predicate which denotes that x is connected. Which of the following first order logic sentences does not represent the sentence?\n\n“Not every graph is connected”\n\nA: ¬∀x(Graph(x) → Connected(x))\nB: ∃x(Graph(x) ∧ ¬Connected(x))\nC: ¬∀x(¬Graph(x) ∨ Connected(x))\nD: ∀x(Graph(x) → ¬Connected(x))\n5: The number of elements in the power set P(S) of the set S={{∅}, 1, {2,3}} is\n\nA: 2\nB: 4\nC: 8\nD: None of the above",
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  }
+}

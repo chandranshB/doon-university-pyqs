@@ -1,0 +1,308 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": {
+    "reordered": true,
+    "scan_order": [
+      2,
+      3,
+      1
+    ]
+  },
+  "university": "Doon University",
+  "exam_title": "Final Term Examination, 2024",
+  "academic_year": "2024",
+  "school_department": "M.A Integrated (German)",
+  "program": "Semester IV / II nd Sem.",
+  "course_code": "DUA-105",
+  "course_title": "Introduction to German Language-II",
+  "time_allowed": "2 Hours",
+  "max_marks": "80",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Bereich - A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Konjugieren Sie das Verb und setzen Sie es ein. [5*2=10]",
+          "marks": "[5*2=10]",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Die Kinder ________________ (kommen) um 13:30 Uhr nach Hause.",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Das Kind ________________ (fragen) den Lehrer nicht.",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Er ________________ (wohnen) nicht mehr in der Friedrichstraße.",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Karmen ________________ (gehen) heute Abend ins Theater.",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "Anna ________________ (haben) morgen Geburtstag.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2.",
+          "text": "Bitte ergänzen Sie die Lücke mit dem richtigen Personalpronomen im Akkusativ. [5*2=10]",
+          "marks": "[5*2=10]",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Ich rufe ________________ morgen an. (du)",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Wir fragen ________________ gleich. (er)",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Könnt ihr ________________ hören? (ich)",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Herr Müller, diese Email ist für ________________. (Sie)",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "Sie können ________________ jederzeit fragen. (wir)",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3.",
+          "text": "Bitte ergänzen Sie die Lücke mit dem richtigen Personalpronomen im Dativ. [5*2=10]",
+          "marks": "[5*2=10]",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Sie spricht mit ________________ über das Projekt. (er)",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Ich gebe ________________ morgen das Buch. (du)",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Er hilft ________________ immer. (sie)",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Bitte schicken Sie ________________ alle Informationen. (wir)",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "Wir gratulieren ________________ herzlich zur Hochzeit. (ihr)",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "4.",
+          "text": "Schreiben Sie die deutschen Wörter für jeden Körperteil. [10Marks]",
+          "marks": "[10Marks]",
+          "table_markdown": null,
+          "subquestions": [],
+          "figures": [
+            {
+              "path": "data/ocr_data/figures/7f735e93064a_p3_f1.jpg",
+              "caption": "Person illustration"
+            }
+          ]
+        },
+        {
+          "num": "5.",
+          "text": "[2*5=10]",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Mein Mann und ich, wir interessieren __________ für alte Kirchen.",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Jakob verabredet __________ mit Katrin für Dienstagabend.",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Triffst du __________ immer noch jeden Freitag mit den Leuten vom Kulturverein?",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Darf ich __________ vorstellen? Mein Name ist Lohmann, ich bin heute zum ersten Mal hier.",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "Ihr müsst __________ beeilen, sonst verpasst ihr die Führung durchs Museum.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Bereich- B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "6.",
+          "text": "Ergänzen Sie die Lücke mit dem richtigen konjunktion. und, aber, oder",
+          "marks": "[1*10=10]",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Ich trinke gerne Tee, __________ meine Schwester trinkt lieber Kaffee.",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Möchtest du Pizza __________ Pasta zum Abendessen?",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Ich spiele gern Fußball, __________ ich bin nicht besonders gut darin.",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Hast du gestern den Film gesehen, __________ liest du lieber das Buch?",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "Mein Bruder __________ ich gehen oft ins Kino.",
+              "marks": null
+            },
+            {
+              "label": "6.",
+              "text": "Er möchte entweder nach Paris reisen __________ nach Rom.",
+              "marks": null
+            },
+            {
+              "label": "7.",
+              "text": "Sie ist sehr müde, __________ sie will noch die Hausaufgaben machen.",
+              "marks": null
+            },
+            {
+              "label": "8.",
+              "text": "Möchtest du mit dem Bus __________ mit dem Zug fahren?",
+              "marks": null
+            },
+            {
+              "label": "9.",
+              "text": "Ich liebe Schokolade, __________ ich esse sie nicht jeden Tag.",
+              "marks": null
+            },
+            {
+              "label": "10.",
+              "text": "Du kannst entweder den blauen __________ den roten Pullover tragen.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "7.",
+          "text": "Schreiben Sie das Präteritum und Perfekte konjugation der Verben fragen und spielen",
+          "marks": "[5*2=10]",
+          "table_markdown": "| Präteritum | Perfekt |\n|---|---|\n| ich | |\n| du | |\n| er/sie/es | |\n| wir | |\n| ihr | |",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Bereich- C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "8",
+          "text": "Sie möchten Ihren Geburtstag feiern und Ihre Freunde Tom und Carla einladen. Schreiben Sie einen Brief an Tom und Carla.",
+          "marks": "[10Marks]",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "location": "header",
+      "printed_text": "Semester IV",
+      "corrected_text": "II nd Sem.",
+      "kind": "handwritten_override",
+      "likely_intent": "genuine_correction"
+    },
+    {
+      "location": "header",
+      "printed_text": "GRA-151",
+      "corrected_text": "DUA-105",
+      "kind": "handwritten_override",
+      "likely_intent": "genuine_correction"
+    }
+  ],
+  "has_diagrams": true,
+  "diagram_notes": [
+    "Illustration of a person with various body parts highlighted"
+  ],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24/5/24",
+    "DUA-105",
+    "II nd Sem."
+  ],
+  "page_count": 3,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 70,
+    "declared_max_marks": 80,
+    "header_errata": [
+      "'Semester IV' corrected to 'II nd Sem.' in scan (header)",
+      "'GRA-151' corrected to 'DUA-105' in scan (header)",
+      "Out-of-order scan pages automatically repaired (original PDF order [2 → 3 → 1] sorted into reading order)."
+    ],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 70 of 80 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "7f735e93064a",
+  "source_path": "01_Question_Papers (PYQs)/AECC and Value Added Courses/Semester 02/Introduction to German Language- II [DUA-105].pdf",
+  "backend": "ollama",
+  "model": "qwen3.5:4b",
+  "processed_at": "2026-12-04T00:32:36",
+  "plain_text": "Doon University\nFinal Term Examination, 2024\n2024\nM.A Integrated (German)\nSemester IV / II nd Sem.\nDUA-105\nIntroduction to German Language-II\n2 Hours\n80\nBereich - A\n1. Konjugieren Sie das Verb und setzen Sie es ein. [5*2=10]\n1. Die Kinder ________________ (kommen) um 13:30 Uhr nach Hause.\n2. Das Kind ________________ (fragen) den Lehrer nicht.\n3. Er ________________ (wohnen) nicht mehr in der Friedrichstraße.\n4. Karmen ________________ (gehen) heute Abend ins Theater.\n5. Anna ________________ (haben) morgen Geburtstag.\n2. Bitte ergänzen Sie die Lücke mit dem richtigen Personalpronomen im Akkusativ. [5*2=10]\n1. Ich rufe ________________ morgen an. (du)\n2. Wir fragen ________________ gleich. (er)\n3. Könnt ihr ________________ hören? (ich)\n4. Herr Müller, diese Email ist für ________________. (Sie)\n5. Sie können ________________ jederzeit fragen. (wir)\n3. Bitte ergänzen Sie die Lücke mit dem richtigen Personalpronomen im Dativ. [5*2=10]\n1. Sie spricht mit ________________ über das Projekt. (er)\n2. Ich gebe ________________ morgen das Buch. (du)\n3. Er hilft ________________ immer. (sie)\n4. Bitte schicken Sie ________________ alle Informationen. (wir)\n5. Wir gratulieren ________________ herzlich zur Hochzeit. (ihr)\n4. Schreiben Sie die deutschen Wörter für jeden Körperteil. [10Marks]\n5. [2*5=10]\n1. Mein Mann und ich, wir interessieren __________ für alte Kirchen.\n2. Jakob verabredet __________ mit Katrin für Dienstagabend.\n3. Triffst du __________ immer noch jeden Freitag mit den Leuten vom Kulturverein?\n4. Darf ich __________ vorstellen? Mein Name ist Lohmann, ich bin heute zum ersten Mal hier.\n5. Ihr müsst __________ beeilen, sonst verpasst ihr die Führung durchs Museum.\nBereich- B\n6. Ergänzen Sie die Lücke mit dem richtigen konjunktion. und, aber, oder\n1. Ich trinke gerne Tee, __________ meine Schwester trinkt lieber Kaffee.\n2. Möchtest du Pizza __________ Pasta zum Abendessen?\n3. Ich spiele gern Fußball, __________ ich bin nicht besonders gut darin.\n4. Hast du gestern den Film gesehen, __________ liest du lieber das Buch?\n5. Mein Bruder __________ ich gehen oft ins Kino.\n6. Er möchte entweder nach Paris reisen __________ nach Rom.\n7. Sie ist sehr müde, __________ sie will noch die Hausaufgaben machen.\n8. Möchtest du mit dem Bus __________ mit dem Zug fahren?\n9. Ich liebe Schokolade, __________ ich esse sie nicht jeden Tag.\n10. Du kannst entweder den blauen __________ den roten Pullover tragen.\n7. Schreiben Sie das Präteritum und Perfekte konjugation der Verben fragen und spielen\n| Präteritum | Perfekt |\n|---|---|\n| ich | |\n| du | |\n| er/sie/es | |\n| wir | |\n| ihr | |\nBereich- C\n8 Sie möchten Ihren Geburtstag feiern und Ihre Freunde Tom und Carla einladen. Schreiben Sie einen Brief an Tom und Carla."
+}

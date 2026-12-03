@@ -1,0 +1,133 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Semester 2025",
+  "academic_year": "Academic Year 2025-26 (Even Semester)",
+  "school_department": "School of Technology | Computer Science",
+  "program": "B.Sc. (Hons./ With Research)",
+  "course_code": "Course Name: Design and Analysis of Algorithms (724113) | Code: CSC-253",
+  "course_title": null,
+  "time_allowed": "1.5 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt all Questions."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "(3×2= 6)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "(Very Short Answer Type Questions)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Define Merge Sort.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "What is Minimum Spanning Tree (MST)?",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "What is Brute Force Technique?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(3×4= 12)",
+      "questions": [
+        {
+          "num": "Q2.",
+          "text": "(Short Answer Type Questions)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "What is Asymptotic Notations? Explain Big Oh (O), Theta (Θ) and Omega (Ω) notations with graph.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Differentiate between Fractional Knapsack and 0/1 Knapsack.",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "What is Quick Sort algorithm? Explain Quick Sort partition algorithm.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "(2×6= 12)",
+      "questions": [
+        {
+          "num": "Q3.",
+          "text": "(Long Answer Type Questions)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "What is the Greedy Algorithm? What are the applications of Greedy Algorithm?",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "What is Prim's algorithm? Apply Prim's algorithm to find the minimum spanning tree for the given graph.",
+              "marks": null
+            }
+          ],
+          "figures": [
+            {
+              "path": "data/ocr_data/figures/130df8d5da11_p1_f1.jpg",
+              "caption": "Weighted Graph for Prim's Algorithm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": true,
+  "diagram_notes": [
+    "Graph with nodes labeled 1-7 and weighted edges."
+  ],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24 | 3 | 25"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "130df8d5da11",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 04/Design and Analysis of Algorithms [B.Sc. Computer ScienceHons 4th Sem].pdf",
+  "backend": "ollama",
+  "model": "qwen3.5:4b",
+  "processed_at": "2026-12-03T23:51:11",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Semester 2025\nAcademic Year 2025-26 (Even Semester)\nSchool of Technology | Computer Science\nB.Sc. (Hons./ With Research)\nCourse Name: Design and Analysis of Algorithms (724113) | Code: CSC-253\n1.5 Hours\n30\nNote: Attempt all Questions.\nSECTION: A\n(3×2= 6)\nQ1. (Very Short Answer Type Questions)\na) Define Merge Sort.\nb) What is Minimum Spanning Tree (MST)?\nc) What is Brute Force Technique?\nSECTION: B\n(3×4= 12)\nQ2. (Short Answer Type Questions)\na) What is Asymptotic Notations? Explain Big Oh (O), Theta (Θ) and Omega (Ω) notations with graph.\nb) Differentiate between Fractional Knapsack and 0/1 Knapsack.\nc) What is Quick Sort algorithm? Explain Quick Sort partition algorithm.\nSECTION: C\n(2×6= 12)\nQ3. (Long Answer Type Questions)\na) What is the Greedy Algorithm? What are the applications of Greedy Algorithm?\nb) What is Prim's algorithm? Apply Prim's algorithm to find the minimum spanning tree for the given graph."
+}

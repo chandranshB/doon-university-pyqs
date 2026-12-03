@@ -1,0 +1,146 @@
+{
+  "has_university_crest": true,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, Second Semester, 2025",
+  "academic_year": "Academic Year 2024-25 (Even Semester)",
+  "school_department": "School of Technology, Department of Computer Science",
+  "program": "B. Sc. (Hons with Research)",
+  "course_code": "CSC-152: Discrete Mathematics",
+  "course_title": null,
+  "time_allowed": "2.00 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt all questions.",
+    "Each question carries 2 marks."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Attempt all questions. Each question carries 2 marks.",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What is POSET? Explain with suitable example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "The degree sequence of vertices of a graph G of order 25 and size 62 is 3,4,5 or 6. There are two vertices of degree 4 and 11 vertices of degree 6. How many vertices of G have degree 5?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Let G be a disconnected simple graph with 17 vertices and 4 components. Find the maximum number of edges in G. And also discuss the case when G can have maximum edges.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Find whether K_{3,4} is a planar graph or not. Justify your answer.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Find the minimum and maximum height of a full binary tree with 15 vertices.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Attempt all questions. Each question carries 5 marks.",
+      "questions": [
+        {
+          "num": "6.",
+          "text": "What do you understand by Clique. Differentiate between maximal clique and maximum clique with the help of suitable example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Construct any two 3-regular graphs on 10 vertices.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "Explain Complete Binary Tree and Full Binary Tree with suitable example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9.",
+          "text": "Construct the minimum spanning tree for the given graph in question no. 12, using Prim's algorithm.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "Attempt any two questions. Each question carries 10 marks.",
+      "questions": [
+        {
+          "num": "10.",
+          "text": "Show that the following sequence is graphical. Also find a graph corresponding to the sequence 6, 5, 5, 4, 3, 3, 2, 2, 2, 2.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "11.",
+          "text": "An arithmetic expression is given as a * b / c + e / f * g + k - x * y. Construct the expression tree and find the post-order traversal.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "12.",
+          "text": "Using Dijkstra algorithm, find the shortest distance of all vertices from the vertex 0 for the given graph:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "has_diagrams": true,
+  "diagram_notes": [
+    "Graph with nodes labeled 0 through 8 and weighted edges."
+  ],
+  "handwritten_notes": [
+    "28/5/25"
+  ],
+  "page_count": 2,
+  "id": "eacd0f26737a",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 02/Discrete Mathematics [B.Sc Computer Science Hons 2nd Sem].pdf",
+  "model": "qwen3.5:4b",
+  "processed_at": "2026-12-03T18:03:42",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, Second Semester, 2025\nAcademic Year 2024-25 (Even Semester)\nSchool of Technology, Department of Computer Science\nB. Sc. (Hons with Research)\nCSC-152: Discrete Mathematics\n2.00 Hours\n50\nAttempt all questions.\nEach question carries 2 marks.\nSECTION: A\nAttempt all questions. Each question carries 2 marks.\n1. What is POSET? Explain with suitable example.\n2. The degree sequence of vertices of a graph G of order 25 and size 62 is 3,4,5 or 6. There are two vertices of degree 4 and 11 vertices of degree 6. How many vertices of G have degree 5?\n3. Let G be a disconnected simple graph with 17 vertices and 4 components. Find the maximum number of edges in G. And also discuss the case when G can have maximum edges.\n4. Find whether K_{3,4} is a planar graph or not. Justify your answer.\n5. Find the minimum and maximum height of a full binary tree with 15 vertices.\nSECTION: B\nAttempt all questions. Each question carries 5 marks.\n6. What do you understand by Clique. Differentiate between maximal clique and maximum clique with the help of suitable example.\n7. Construct any two 3-regular graphs on 10 vertices.\n8. Explain Complete Binary Tree and Full Binary Tree with suitable example.\n9. Construct the minimum spanning tree for the given graph in question no. 12, using Prim's algorithm.\nSECTION: C\nAttempt any two questions. Each question carries 10 marks.\n10. Show that the following sequence is graphical. Also find a graph corresponding to the sequence 6, 5, 5, 4, 3, 3, 2, 2, 2, 2.\n11. An arithmetic expression is given as a * b / c + e / f * g + k - x * y. Construct the expression tree and find the post-order traversal.\n12. Using Dijkstra algorithm, find the shortest distance of all vertices from the vertex 0 for the given graph:",
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 17,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 17 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  }
+}

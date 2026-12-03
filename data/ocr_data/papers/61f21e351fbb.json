@@ -1,0 +1,478 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": {
+    "reordered": true,
+    "scan_order": [
+      1,
+      3,
+      2,
+      4
+    ]
+  },
+  "university": "Doon University",
+  "exam_title": "Garhwali Bhasha Vyav Prashna (Chayanit Vyav)",
+  "academic_year": null,
+  "school_department": null,
+  "program": null,
+  "course_code": "DUA211 Garhwali Language 1",
+  "course_title": "Garhwali Bhasha Vyav Prashna (Chayanit Vyav)",
+  "time_allowed": "2 ghanta",
+  "max_marks": "80",
+  "general_instructions": [
+    "Prashna prash chhar khand mein vibhajit hai, pratyek khad ke samakh purnak diye gaye hain ! Prashno ke uttar Garhwali athva Hindi mein diye ja sakte hain !"
+  ],
+  "sections": [
+    {
+      "heading": "Khanda \"A\" (Sbhi Prashna Anivarsh Pratyek Prashna Ek Namber)",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Garhwali Bhasha-Boli ka manak khetra hai -",
+          "marks": null,
+          "table_markdown": "| A- Chomoli Gadwal | B- Tihari Gadwal |\n| S- Rudrayag w Poidi | S- Utarkashi |",
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Fukyan Shabd ki Vytapti hui hai",
+          "marks": null,
+          "table_markdown": "| A- Girne se | B- Doidane se |\n| S- Aaag Lagne se | D- Bahne se |",
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Bangan Bhasha boli jaati hai -",
+          "marks": null,
+          "table_markdown": "| A- Rudrayag mein | B- Haridar mein |\n| S- Tihari mein | S- Utarkashi mein |",
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Gadwal mein Bhootiya Janjati ka niwas hai -",
+          "marks": null,
+          "table_markdown": "| A- Utarkashi- Chomoli B- Rudrayag-Poidi |\n| S-Poidi-Chomoli | S-Tihari- Poidi |",
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Gadwal ke kul gadon ki sankhya-",
+          "marks": null,
+          "table_markdown": "| A- 37 | B- 52 |\n| S- 40 | D- 105 |",
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Dunga Shabd ka arth hai",
+          "marks": null,
+          "table_markdown": "| A- Pani | B- Hawa |\n| S- Aag | D- Patthar |",
+          "subquestions": []
+        },
+        {
+          "num": "18-",
+          "text": "स-स्वाली- भात\nअ- शरम- मुल्क\nस- मौ- लाज\nब- बार- सलाह\nस- बाटा- बाज़ार",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "द-",
+              "text": "रोट- रोड़ी",
+              "marks": null
+            },
+            {
+              "label": "ब-",
+              "text": "बात- मवार",
+              "marks": null
+            },
+            {
+              "label": "द-",
+              "text": "गौं- बिचार",
+              "marks": null
+            },
+            {
+              "label": "ब-",
+              "text": "सौ- लता",
+              "marks": null
+            },
+            {
+              "label": "द-",
+              "text": "घ्यूं- त्यौहार",
+              "marks": null
+            },
+            {
+              "label": "ब-",
+              "text": "त्रुण- व्यवहार",
+              "marks": null
+            },
+            {
+              "label": "द-",
+              "text": "हवा- घाटा",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "19",
+          "text": "अ- कपड़ा- दूध\nब- बार- सलाह",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "द-",
+              "text": "घ्यूं- त्यौहार",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "20-",
+          "text": "अ- शौर- गुण\nस- बाटा- बाज़ार",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "ब-",
+              "text": "त्रुण- व्यवहार",
+              "marks": null
+            },
+            {
+              "label": "द-",
+              "text": "हवा- घाटा",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "खंड \"स\" (कोई आठ प्रश्न प्रत्येक प्रश्न पांच नम्बर)",
+      "subheading": "(पंक्तियों का अर्थ व उसका सार संक्षेप लिखें)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "21",
+          "text": "हौंदी ब्वे त किले औँदी वें",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "22-",
+          "text": "नि होणया बरखा का बड़ा बड़ा बूंद",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "23-",
+          "text": "आलसी रंड कु पानी कु साग",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "24-",
+          "text": "मेरी गंगा होली त मेमु आली",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "25-",
+          "text": "अपफु चौड़ा बाजार संगडा",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "26-",
+          "text": "किसने फरमाया बल अपने आप",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "27-",
+          "text": "कख जाणी बल नैलिंकुंड, मैं भी औँदू नंगा मुंड",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "28-",
+          "text": "सोंण मारी सासू भादोऊ एनी आंसू",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "29-",
+          "text": "भीतर का बाघ भीतर का स्थाठ",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "खंड द (कोई एक प्रश्न, एक प्रश्न दस नम्बर)",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "20-",
+          "text": "गढ़वाली भाषा के संरक्षण में विश्वविद्यालय स्तर पर क्या ठोस कार्य किया सकता है उद्धरण के साथ विचार करें!",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "21-",
+          "text": "अपने क्षेत्र की मोलिक जानकारी देते हुए इस तर्क को प्रमाणित करें कि संस्कृति, रीति रिवाज, खान- पान तथा त्यौहारों की दृष्टि से वह क्षेत्र सर्वोत्तम है",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "७- बणाणा क्हाँ लगती है-",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "७",
+          "text": "बणाणा क्हाँ लगती है-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "अ-",
+              "text": "मोहल्ले में",
+              "marks": null
+            },
+            {
+              "label": "ब-",
+              "text": "नदी में",
+              "marks": null
+            },
+            {
+              "label": "स-",
+              "text": "जंगल में",
+              "marks": null
+            },
+            {
+              "label": "द-",
+              "text": "घर में",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "८- खास पड़ी नामक क्षेत्र क्हाँ स्थित है -",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "८",
+          "text": "खास पड़ी नामक क्षेत्र क्हाँ स्थित है -",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "अ-",
+              "text": "पौडी में",
+              "marks": null
+            },
+            {
+              "label": "ब-",
+              "text": "टिहरी में",
+              "marks": null
+            },
+            {
+              "label": "स-",
+              "text": "पिथौरागढ़ में",
+              "marks": null
+            },
+            {
+              "label": "द-",
+              "text": "हल्द्वानी में",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "९- नागपुर पड़ी स्थित है",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "९",
+          "text": "नागपुर पड़ी स्थित है",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "अ-",
+              "text": "श्रीनगर में",
+              "marks": null
+            },
+            {
+              "label": "ब-",
+              "text": "चमोली में",
+              "marks": null
+            },
+            {
+              "label": "स-",
+              "text": "चमोली-रुद्रप्रयाग में",
+              "marks": null
+            },
+            {
+              "label": "द-",
+              "text": "नैनीताल में",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "१०",
+          "text": "फूल संग्रांड त्यौहार क्ब मनाया जाता है -",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "अ-",
+              "text": "मागशीष महिने में",
+              "marks": null
+            },
+            {
+              "label": "ब-",
+              "text": "भादी महिने में",
+              "marks": null
+            },
+            {
+              "label": "स-",
+              "text": "चैत्र महिने में",
+              "marks": null
+            },
+            {
+              "label": "द-",
+              "text": "मोऊ के महिने में",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "खंड (ब ) प्रत्येक प्रशन दो नम्बर सभी अनिवार्य भाव के अनुसार शब्दों को क्रम से मिलाएं",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "११",
+          "text": "अ- जनु देश - जो स- पाणी कु - तनी भेष द- गंगा जी का- गणु ब- सर्ग कु- धार",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "१२",
+          "text": "अ- नागपुरी- पौडी स- जौनसारी- कोटद्वार ब- सलाणी -चमोली रुद्रप्रयाग द- भाभरी - जौनसार",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "१३",
+          "text": "अ- अलकंदा- रुद्रप्रयाग स- थिलंगना- पौडी ब- भागीरथी- टिहरी द- मंडाकिनी - उत्तरकाशी",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "१४",
+          "text": "अ- रप्पा- मंगल स- खाणी- मंगल ब- चाय- पैसा द- कुशल- पेणी",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "१५",
+          "text": "अ- ढोल -बजाणु स- गाजा- दमों ब- डमरू -बाजा स- गाना- त्रशूल",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "१६",
+          "text": "अ- बांज- खुमानी स- काखड़ी- बुरास ब- हीसर- मुगरी द- चूला- किनगोड",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "१७- चौसा -अरसा ब- भुजजी- पकौडा",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "१७",
+          "text": "चौसा -अरसा ब- भुजजी- पकौडा",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "location": "header",
+      "printed_text": "24/5/24",
+      "corrected_text": null,
+      "kind": "handwritten_override",
+      "likely_intent": "genuine_correction"
+    },
+    {
+      "location": "margin",
+      "printed_text": "[unclear]",
+      "corrected_text": null,
+      "kind": "obscured",
+      "likely_intent": "damaged_scan"
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24/5/24"
+  ],
+  "page_count": 4,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 0,
+    "declared_max_marks": 80,
+    "header_errata": [
+      "'24/5/24' struck out in scan (header)",
+      "Out-of-order scan pages automatically repaired (original PDF order [1 → 3 → 2 → 4] sorted into reading order)."
+    ],
+    "warnings": [
+      "Damaged or cropped scan area in margin: '[unclear]'."
+    ]
+  },
+  "id": "61f21e351fbb",
+  "source_path": "01_Question_Papers (PYQs)/AECC and Value Added Courses/Semester 04/Garhwali Language-1 [DUA-211].pdf",
+  "backend": "ollama",
+  "model": "qwen3.5:4b",
+  "processed_at": "2026-12-04T00:28:36",
+  "plain_text": "Doon University\nGarhwali Bhasha Vyav Prashna (Chayanit Vyav)\nDUA211 Garhwali Language 1\nGarhwali Bhasha Vyav Prashna (Chayanit Vyav)\n2 ghanta\n80\nPrashna prash chhar khand mein vibhajit hai, pratyek khad ke samakh purnak diye gaye hain ! Prashno ke uttar Garhwali athva Hindi mein diye ja sakte hain !\nKhanda \"A\" (Sbhi Prashna Anivarsh Pratyek Prashna Ek Namber)\n1 Garhwali Bhasha-Boli ka manak khetra hai -\n| A- Chomoli Gadwal | B- Tihari Gadwal |\n| S- Rudrayag w Poidi | S- Utarkashi |\n2 Fukyan Shabd ki Vytapti hui hai\n| A- Girne se | B- Doidane se |\n| S- Aaag Lagne se | D- Bahne se |\n3 Bangan Bhasha boli jaati hai -\n| A- Rudrayag mein | B- Haridar mein |\n| S- Tihari mein | S- Utarkashi mein |\n4 Gadwal mein Bhootiya Janjati ka niwas hai -\n| A- Utarkashi- Chomoli B- Rudrayag-Poidi |\n| S-Poidi-Chomoli | S-Tihari- Poidi |\n5 Gadwal ke kul gadon ki sankhya-\n| A- 37 | B- 52 |\n| S- 40 | D- 105 |\n6 Dunga Shabd ka arth hai\n| A- Pani | B- Hawa |\n| S- Aag | D- Patthar |\n18- स-स्वाली- भात\nअ- शरम- मुल्क\nस- मौ- लाज\nब- बार- सलाह\nस- बाटा- बाज़ार\nद- रोट- रोड़ी\nब- बात- मवार\nद- गौं- बिचार\nब- सौ- लता\nद- घ्यूं- त्यौहार\nब- त्रुण- व्यवहार\nद- हवा- घाटा\n19 अ- कपड़ा- दूध\nब- बार- सलाह\nद- घ्यूं- त्यौहार\n20- अ- शौर- गुण\nस- बाटा- बाज़ार\nब- त्रुण- व्यवहार\nद- हवा- घाटा\nखंड \"स\" (कोई आठ प्रश्न प्रत्येक प्रश्न पांच नम्बर)\n(पंक्तियों का अर्थ व उसका सार संक्षेप लिखें)\n21 हौंदी ब्वे त किले औँदी वें\n22- नि होणया बरखा का बड़ा बड़ा बूंद\n23- आलसी रंड कु पानी कु साग\n24- मेरी गंगा होली त मेमु आली\n25- अपफु चौड़ा बाजार संगडा\n26- किसने फरमाया बल अपने आप\n27- कख जाणी बल नैलिंकुंड, मैं भी औँदू नंगा मुंड\n28- सोंण मारी सासू भादोऊ एनी आंसू\n29- भीतर का बाघ भीतर का स्थाठ\nखंड द (कोई एक प्रश्न, एक प्रश्न दस नम्बर)\n20- गढ़वाली भाषा के संरक्षण में विश्वविद्यालय स्तर पर क्या ठोस कार्य किया सकता है उद्धरण के साथ विचार करें!\n21- अपने क्षेत्र की मोलिक जानकारी देते हुए इस तर्क को प्रमाणित करें कि संस्कृति, रीति रिवाज, खान- पान तथा त्यौहारों की दृष्टि से वह क्षेत्र सर्वोत्तम है\n७- बणाणा क्हाँ लगती है-\n७ बणाणा क्हाँ लगती है-\nअ- मोहल्ले में\nब- नदी में\nस- जंगल में\nद- घर में\n८- खास पड़ी नामक क्षेत्र क्हाँ स्थित है -\n८ खास पड़ी नामक क्षेत्र क्हाँ स्थित है -\nअ- पौडी में\nब- टिहरी में\nस- पिथौरागढ़ में\nद- हल्द्वानी में\n९- नागपुर पड़ी स्थित है\n९ नागपुर पड़ी स्थित है\nअ- श्रीनगर में\nब- चमोली में\nस- चमोली-रुद्रप्रयाग में\nद- नैनीताल में\n१० फूल संग्रांड त्यौहार क्ब मनाया जाता है -\nअ- मागशीष महिने में\nब- भादी महिने में\nस- चैत्र महिने में\nद- मोऊ के महिने में\nखंड (ब ) प्रत्येक प्रशन दो नम्बर सभी अनिवार्य भाव के अनुसार शब्दों को क्रम से मिलाएं\n११ अ- जनु देश - जो स- पाणी कु - तनी भेष द- गंगा जी का- गणु ब- सर्ग कु- धार\n१२ अ- नागपुरी- पौडी स- जौनसारी- कोटद्वार ब- सलाणी -चमोली रुद्रप्रयाग द- भाभरी - जौनसार\n१३ अ- अलकंदा- रुद्रप्रयाग स- थिलंगना- पौडी ब- भागीरथी- टिहरी द- मंडाकिनी - उत्तरकाशी\n१४ अ- रप्पा- मंगल स- खाणी- मंगल ब- चाय- पैसा द- कुशल- पेणी\n१५ अ- ढोल -बजाणु स- गाजा- दमों ब- डमरू -बाजा स- गाना- त्रशूल\n१६ अ- बांज- खुमानी स- काखड़ी- बुरास ब- हीसर- मुगरी द- चूला- किनगोड\n१७- चौसा -अरसा ब- भुजजी- पकौडा\n१७ चौसा -अरसा ब- भुजजी- पकौडा"
+}

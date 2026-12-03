@@ -1,0 +1,138 @@
+{
+  "has_university_crest": true,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "End Semester Examination, 4th Semester, 2025",
+  "academic_year": "Academic Year 2024-25 (Even Semester)",
+  "school_department": "School of Technology, Computer Science",
+  "program": "B.Tech. CSE",
+  "course_code": "CSE111",
+  "course_title": "Introduction to Data Science",
+  "time_allowed": "2.00 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "SECTION: A (Very Short Answer Type Questions)"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Very Short Answer Type Questions)",
+      "instructions": "(Attempt all questions each carry one mark. 1X8=8)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "What will be output for the following code?\nimport numpy as np\ndt = np.dtype([('age',np.int8)])\na = np.array([(10,),(20,),(30,)], dtype=dt)\nprint(a['age'])",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "What will be output for the following code?\nimport numpy as np\na = np.array([1, 2, 3,4,5], ndmin = 2)\nprint(a)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "What is the output of the following code snippet?\nimport numpy as np\narr = np.array([1, 2, 3, 4, 5, 6])\nnew_arr = np.reshape(arr, (2, 3))\nprint(new_arr)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "What will be the output of the following Python code?\nx = \"abcdef\"\ni = \"a\"\nwhile i in x[:-1]:\n    print(i, end = \" \")",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q5.",
+          "text": "What will be the output of the following Python code?\nx = ['ab', 'cd']\nfor i in x:\n    i.upper()\nprint(x)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Short Answer Type Questions)",
+      "instructions": "Attempt all questions each carry three marks. 3X4=12",
+      "questions": [
+        {
+          "num": "Q9.",
+          "text": "What is Exploratory Data Analysis (EDA)? What are some basic tools used in EDA?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q10.",
+          "text": "What is dimensionality reduction? Explain its types with suitable examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q11.",
+          "text": "Explain the Naive Bayes algorithm with mathematical intuition.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q12.",
+          "text": "Define and compare Decision Tree and Random Forest algorithms.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Long Answer Type Questions)",
+      "instructions": "Attempt all questions each carry five marks. 5X2=10",
+      "questions": [
+        {
+          "num": "Q13.",
+          "text": "Compare and contrast three basic machine learning algorithms: Linear Regression, k-Nearest Neighbors (k-NN), and k-means. Include their working principles and use cases.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q14.",
+          "text": "Explain the Confusion Matrix in detail. Write the formulas for accuracy, precision, recall, F1-score, and specificity using concepts from the Confusion Matrix.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "handwritten_notes": [
+    "<4/5/2025>"
+  ],
+  "page_count": 2,
+  "id": "c46a3dc03fa8",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Tech. Computer Science & Engineering/Semester 04/Introduction to Data science [B.Tech Computer Science 4th Sem 202].pdf",
+  "backend": "ollama",
+  "model": "qwen3.5:4b",
+  "processed_at": "2026-12-03T22:18:21",
+  "plain_text": "DOON UNIVERSITY\nEnd Semester Examination, 4th Semester, 2025\nAcademic Year 2024-25 (Even Semester)\nSchool of Technology, Computer Science\nB.Tech. CSE\nCSE111\nIntroduction to Data Science\n2.00 Hours\n50\nSECTION: A (Very Short Answer Type Questions)\nSECTION: A\n(Very Short Answer Type Questions)\n(Attempt all questions each carry one mark. 1X8=8)\nQ1. What will be output for the following code?\nimport numpy as np\ndt = np.dtype([('age',np.int8)])\na = np.array([(10,),(20,),(30,)], dtype=dt)\nprint(a['age'])\nQ2. What will be output for the following code?\nimport numpy as np\na = np.array([1, 2, 3,4,5], ndmin = 2)\nprint(a)\nQ3. What is the output of the following code snippet?\nimport numpy as np\narr = np.array([1, 2, 3, 4, 5, 6])\nnew_arr = np.reshape(arr, (2, 3))\nprint(new_arr)\nQ4. What will be the output of the following Python code?\nx = \"abcdef\"\ni = \"a\"\nwhile i in x[:-1]:\n    print(i, end = \" \")\nQ5. What will be the output of the following Python code?\nx = ['ab', 'cd']\nfor i in x:\n    i.upper()\nprint(x)\nSECTION: B\n(Short Answer Type Questions)\nAttempt all questions each carry three marks. 3X4=12\nQ9. What is Exploratory Data Analysis (EDA)? What are some basic tools used in EDA?\nQ10. What is dimensionality reduction? Explain its types with suitable examples.\nQ11. Explain the Naive Bayes algorithm with mathematical intuition.\nQ12. Define and compare Decision Tree and Random Forest algorithms.\nSECTION: C\n(Long Answer Type Questions)\nAttempt all questions each carry five marks. 5X2=10\nQ13. Compare and contrast three basic machine learning algorithms: Linear Regression, k-Nearest Neighbors (k-NN), and k-means. Include their working principles and use cases.\nQ14. Explain the Confusion Matrix in detail. Write the formulas for accuracy, precision, recall, F1-score, and specificity using concepts from the Confusion Matrix.",
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 55,
+    "accounted_marks": 30,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 30 of 50 marks (a section or page may be missing or cropped).",
+      "Non-contiguous question sequence: skipped Q6, Q7, Q8."
+    ]
+  }
+}

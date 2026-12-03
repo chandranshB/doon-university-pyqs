@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1440px; height: 900px; overflow: hidden; font-family: system-ui, -apple-system, sans-serif; background: #F6F3EC; color: #1C2621; }
+  .shell { display: grid; grid-template-columns: 270px 1fr; height: 900px; }
+  .rail { background: #17322A; color: #E7EFEA; padding: 24px 16px; display: flex; flex-direction: column; gap: 14px; }
+  .brand { font-size: 18px; font-weight: 700; border-bottom: 1px solid #2B5B4E; padding-bottom: 14px; }
+  .brand small { display: block; font-size: 12px; color: #A7C4B8; font-weight: 400; margin-top: 4px; }
+  .nav-item { padding: 9px 12px; border-radius: 7px; font-size: 13.5px; display: flex; justify-content: space-between; }
+  .nav-item.active { background: #C97A16; color: #FFFFFF; font-weight: 600; }
+  .content { padding: 24px 28px; display: flex; flex-direction: column; gap: 16px; }
+  .head { display: flex; justify-content: space-between; align-items: center; }
+  .h1 { font-size: 24px; font-weight: 700; color: #17322A; }
+  .chips { display: flex; gap: 8px; }
+  .chip { padding: 6px 12px; border-radius: 999px; background: #EAE4D7; font-size: 12px; font-weight: 600; }
+  .chip.on { background: #17322A; color: #F6F3EC; }
+  .search { background: #FFFFFF; border: 1.5px solid #D5CEC0; border-radius: 10px; padding: 12px 16px; font-size: 15px; }
+  .split { display: grid; grid-template-columns: 1.2fr 1fr; gap: 18px; flex: 1; overflow: hidden; }
+  .list { background: #FFFFFF; border: 1px solid #DDD6C8; border-radius: 10px; overflow: hidden; }
+  .item { padding: 13px 16px; border-bottom: 1px solid #EDE8DE; display: flex; justify-content: space-between; align-items: center; }
+  .item.on { background: #FDF6EA; border-left: 4px solid #C97A16; }
+  .item h3 { font-size: 14px; font-weight: 600; }
+  .item p { font-size: 12px; color: #5B665F; margin-top: 3px; }
+  .tag { font-size: 11px; padding: 3px 9px; border-radius: 5px; background: #E3EFEA; color: #17322A; font-weight: 700; }
+  .viewer { background: #FFFFFF; border: 1px solid #DDD6C8; border-radius: 10px; padding: 22px; font-family: Georgia, serif; }
+  .viewer-bar { font-family: system-ui, sans-serif; display: flex; justify-content: space-between; padding-bottom: 12px; margin-bottom: 14px; border-bottom: 1px solid #E5DFD3; font-size: 13px; font-weight: 600; }
+  .paper-title { text-align: center; margin-bottom: 14px; line-height: 1.4; }
+  .q { display: flex; justify-content: space-between; padding: 5px 0; font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="shell">
+  <aside class="rail">
+    <div class="brand">Doon University<small>Digital PYQ Reading Room</small></div>
+    <div class="nav-item active"><span>Question Papers</span><span>2,357</span></div>
+    <div class="nav-item"><span>Syllabus</span><span>52</span></div>
+    <div class="nav-item"><span>Dissertations</span><span>61</span></div>
+    <div class="nav-item"><span>E-Books &amp; Journals</span><span>617</span></div>
+    <div class="nav-item"><span>News &amp; Misc</span><span>642</span></div>
+  </aside>
+  <main class="content">
+    <div class="head">
+      <div class="h1">Department of Computer Science</div>
+      <div class="chips"><span class="chip on">All Semesters</span><span class="chip">Sem 01</span><span class="chip">Sem 02</span><span class="chip">Sem 03</span><span class="chip">Sem 04</span></div>
+    </div>
+    <div class="search">Search 2,357 question papers or full OCR text...</div>
+    <div class="split">
+      <div class="list">
+        <div class="item on"><div><h3>Introduction to IoT [CSS-101]</h3><p>B.Sc (Computer Science) · Sem 01 · 2023-12</p></div><span class="tag">OCR READY</span></div>
+        <div class="item"><div><h3>Discrete Mathematics [CEC-152]</h3><p>B.Sc (Computer Science) · Sem 02 · 2025-03</p></div><span class="tag">OCR READY</span></div>
+        <div class="item"><div><h3>Computer Architecture [CSC-151]</h3><p>B.Sc (Computer Science) · Sem 02 · 2025-05</p></div><span class="tag">OCR READY</span></div>
+        <div class="item"><div><h3>Operating Systems [CSC-252]</h3><p>B.Sc (Computer Science) · Sem 04 · 2024-05</p></div><span class="tag">OCR READY</span></div>
+      </div>
+      <div class="viewer">
+        <div class="viewer-bar"><span>Reconstructed Paper + Crest</span><span>Side-by-Side PDF</span></div>
+        <div class="paper-title"><strong>DOON UNIVERSITY, DEHRADUN</strong><br>End Semester Examination, 2023<br>CSS101 - Introduction to IoT</div>
+        <div class="q"><span>Q1. What is Internet of Things? Write its applications.</span><span>(2)</span></div>
+        <div class="q"><span>Q2. Difference between IP address and MAC address.</span><span>(2)</span></div>
+        <div class="q"><span>Q3. What do you mean by Integrated Circuits?</span><span>(2)</span></div>
+      </div>
+    </div>
+  </main>
+</div>
+</body>
+</html>

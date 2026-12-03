@@ -1,0 +1,185 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End- Semester Examination, B.A 2nd Year Semester-IV Academic Year 2023-2024,",
+  "academic_year": "2023-2024",
+  "school_department": "School of Languages, Department of English/Spanish/Chinese /German/French and Japanese School of Mass-com/Economics/Psychology/Biological science/B.B.A/B.Com/ Physics/ Chemistry/Maths/Computer Science/Design",
+  "program": null,
+  "course_code": "DUA121",
+  "course_title": "Communicative English",
+  "time_allowed": "2:00 hours",
+  "max_marks": "80",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Part- A",
+      "subheading": "(Very Short Answer Type Questions)",
+      "instructions": "Answer in about within 50 words: (4x5=20)",
+      "questions": [
+        {
+          "num": "Qno1.",
+          "text": "Explain the advantages of Horizontal communication.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Qno2.",
+          "text": "Explain the two forms of vertical communication.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Qno3.",
+          "text": "What are the different types of writing skills.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Qno4.",
+          "text": "Define the term inter-cultural communication.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Part- B",
+      "subheading": "(Short Answer Type Questions)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Qno5.",
+          "text": "Explain Grapevine communication. What are its types?",
+          "marks": "(10)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Qno6.",
+          "text": "Write the meaning of the following idioms and make appropriate sentences (10)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A)",
+              "text": "Once in a blue moon",
+              "marks": null
+            },
+            {
+              "label": "B)",
+              "text": "Let the cat out of the bag",
+              "marks": null
+            },
+            {
+              "label": "C)",
+              "text": "Apple of my eye",
+              "marks": null
+            },
+            {
+              "label": "D)",
+              "text": "Beat around the bush",
+              "marks": null
+            },
+            {
+              "label": "E)",
+              "text": "Bolt from the blue",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Qno7.",
+          "text": "Change the following sentences from active to passive voice (10)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "She bought a new phone.",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "The teacher had taught me in 2015.",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Shopkeeper was selling the books.",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "Ram writes letters.",
+              "marks": null
+            },
+            {
+              "label": "(e)",
+              "text": "Was he driving a car?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Part- C",
+      "subheading": "(Long Answer Type Questions)",
+      "instructions": "Answer the below following questions within 300Words. (2x15=30)",
+      "questions": [
+        {
+          "num": "Qno8:",
+          "text": "Explain LSRW. What are four reading Techniques and skills? Give suitable examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Qno9:",
+          "text": "Explain the Barriers to Communication in detail? How can one overcome them?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "location": "header",
+      "printed_text": "[unclear]",
+      "corrected_text": null,
+      "kind": "obscured",
+      "likely_intent": "possible_tampering"
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24/5/24"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "suspicious_tampering",
+    "score": 45,
+    "accounted_marks": 60,
+    "declared_max_marks": 80,
+    "header_errata": [],
+    "warnings": [
+      "Possible tampering or obscured header: '[unclear]' (obscured).",
+      "Incomplete marks coverage: visible sections total 60 of 80 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "625e56bc38f5",
+  "source_path": "01_Question_Papers (PYQs)/AECC and Value Added Courses/Semester 04/Communicative English [DUV-121].pdf",
+  "backend": "ollama",
+  "model": "qwen3.5:4b",
+  "processed_at": "2026-12-04T00:26:19",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd- Semester Examination, B.A 2nd Year Semester-IV Academic Year 2023-2024,\n2023-2024\nSchool of Languages, Department of English/Spanish/Chinese /German/French and Japanese School of Mass-com/Economics/Psychology/Biological science/B.B.A/B.Com/ Physics/ Chemistry/Maths/Computer Science/Design\nDUA121\nCommunicative English\n2:00 hours\n80\nPart- A\n(Very Short Answer Type Questions)\nAnswer in about within 50 words: (4x5=20)\nQno1. Explain the advantages of Horizontal communication.\nQno2. Explain the two forms of vertical communication.\nQno3. What are the different types of writing skills.\nQno4. Define the term inter-cultural communication.\nPart- B\n(Short Answer Type Questions)\nQno5. Explain Grapevine communication. What are its types?\nQno6. Write the meaning of the following idioms and make appropriate sentences (10)\nA) Once in a blue moon\nB) Let the cat out of the bag\nC) Apple of my eye\nD) Beat around the bush\nE) Bolt from the blue\nQno7. Change the following sentences from active to passive voice (10)\n(a) She bought a new phone.\n(b) The teacher had taught me in 2015.\n(c) Shopkeeper was selling the books.\n(d) Ram writes letters.\n(e) Was he driving a car?\nPart- C\n(Long Answer Type Questions)\nAnswer the below following questions within 300Words. (2x15=30)\nQno8: Explain LSRW. What are four reading Techniques and skills? Give suitable examples.\nQno9: Explain the Barriers to Communication in detail? How can one overcome them?"
+}

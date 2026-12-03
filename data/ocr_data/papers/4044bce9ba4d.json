@@ -1,0 +1,160 @@
+{
+  "has_university_crest": true,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "End Semester Examination, 4th Semester 2025",
+  "academic_year": "Academic Year 2024-2025 (Even Semester)",
+  "school_department": "School of Technology\nComputer Science",
+  "program": "B. Tech (CSE)",
+  "course_code": "CSE 109",
+  "course_title": "Introduction to Cloud Computing",
+  "time_allowed": "2.00 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Q1. Fill in the blanks/True-False. Each question is of one mark.\n(1X 6 = 6 Marks)",
+      "questions": [
+        {
+          "num": "a)",
+          "text": "Hardware-assisted virtualization is also known as accelerated virtualization; Xen calls it hardware virtual machine (HVM) [True / False]",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "b)",
+          "text": "A distributed system is a collection of independent computers that appears to its users as a single coherent system. [True / False]",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "c)",
+          "text": "Binary translation at run-time is time consuming and can incur a large performance overhead.\n[True / False]",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "d)",
+          "text": "CRM is an acronym for ................................. and identifies concerns related to interactions with customers and prospect sales.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "e)",
+          "text": "LAMP refers to.........................",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "f)",
+          "text": "The .................cloud is characterized by a multi-administrative domain involving different deployment models, and it is specifically designed to address the needs of a specific industry.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Q2. Attempt any three questions out of four. Each question is of four marks.\n(3 X 4 = 12 Marks)",
+      "questions": [
+        {
+          "num": "a)",
+          "text": "Explain the characteristic of virtualization.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "b)",
+          "text": "Compare hypervisor and container technology with suitable example of software.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "c)",
+          "text": "Explain Xen architecture with suitable diagram.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "d)",
+          "text": "Draw and explain Iaas architecture along with modules.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "Each question contains two parts a & b. Attempt any one part of your choice from each question.\nQ3.\n(1X 6 = 6 Marks)",
+      "questions": [
+        {
+          "num": "a.",
+          "text": "Explain the difference between PaaS I, PaaS II and PaaS II along with suitable vendor names providing the respective type of services. Draw and explain PaaS architecture in detail.\nOR",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "b.",
+          "text": "Draw the taxonomy of virtualization techniques. Explain various process-level virtualization techniques.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "(1X 6 = 6 Marks)",
+          "marks": "6",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Explain cloud computing reference architecture with suitable diagram. Also, explain the terms pure SaaS, SaaS, pure PaaS, PaaS, IaaS (M) and IaaS layer of cloud computing architecture.",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "Define system-level and process-level virtualization techniques. Describe paravirtualization architecture with suitable diagram and example.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "handwritten_notes": [
+    "24/5/2025"
+  ],
+  "page_count": 2,
+  "id": "4044bce9ba4d",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Tech. Computer Science & Engineering/Semester 04/Introduction to Cloud Computing [B.Tech Computer Science 4th Sem 202].pdf",
+  "backend": "ollama",
+  "model": "qwen3.5:4b",
+  "processed_at": "2026-12-03T22:16:08",
+  "plain_text": "DOON UNIVERSITY\nEnd Semester Examination, 4th Semester 2025\nAcademic Year 2024-2025 (Even Semester)\nSchool of Technology\nComputer Science\nB. Tech (CSE)\nCSE 109\nIntroduction to Cloud Computing\n2.00 Hours\n30\nSECTION: A\nQ1. Fill in the blanks/True-False. Each question is of one mark.\n(1X 6 = 6 Marks)\na) Hardware-assisted virtualization is also known as accelerated virtualization; Xen calls it hardware virtual machine (HVM) [True / False]\nb) A distributed system is a collection of independent computers that appears to its users as a single coherent system. [True / False]\nc) Binary translation at run-time is time consuming and can incur a large performance overhead.\n[True / False]\nd) CRM is an acronym for ................................. and identifies concerns related to interactions with customers and prospect sales.\ne) LAMP refers to.........................\nf) The .................cloud is characterized by a multi-administrative domain involving different deployment models, and it is specifically designed to address the needs of a specific industry.\nSECTION: B\nQ2. Attempt any three questions out of four. Each question is of four marks.\n(3 X 4 = 12 Marks)\na) Explain the characteristic of virtualization.\nb) Compare hypervisor and container technology with suitable example of software.\nc) Explain Xen architecture with suitable diagram.\nd) Draw and explain Iaas architecture along with modules.\nSECTION: C\nEach question contains two parts a & b. Attempt any one part of your choice from each question.\nQ3.\n(1X 6 = 6 Marks)\na. Explain the difference between PaaS I, PaaS II and PaaS II along with suitable vendor names providing the respective type of services. Draw and explain PaaS architecture in detail.\nOR\nb. Draw the taxonomy of virtualization techniques. Explain various process-level virtualization techniques.\nQ4. (1X 6 = 6 Marks)\na. Explain cloud computing reference architecture with suitable diagram. Also, explain the terms pure SaaS, SaaS, pure PaaS, PaaS, IaaS (M) and IaaS layer of cloud computing architecture.\nb. Define system-level and process-level virtualization techniques. Describe paravirtualization architecture with suitable diagram and example.",
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 24,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 24 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  }
+}

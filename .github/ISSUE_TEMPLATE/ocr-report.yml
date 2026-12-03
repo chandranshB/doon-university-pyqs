@@ -1,0 +1,29 @@
+name: Report Vision-OCR Bug or Mismatch
+description: Report a difference between the Clean OCR version and the original PDF scan
+title: "[OCR Bug] "
+labels: ["ocr-bug", "needs-review"]
+body:
+  - type: input
+    id: paper_path
+    attributes:
+      label: Archive Paper Path
+      description: Pre-filled automatically from the website
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Issue Category
+      options:
+        - Text typo / missing question
+        - Missing diagram or wrong figure crop
+        - Wrong page order / split sections
+        - Table or math formatting mismatch
+        - Incomplete / cropped scan or errata
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What looks wrong compared to the Original PDF?
+      placeholder: "e.g., Q3 diagram is cut off or Q2(b) equation is wrong..."
