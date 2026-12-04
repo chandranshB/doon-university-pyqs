@@ -205,15 +205,9 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
   .controls-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
   .clean-select {
-    appearance: none; -webkit-appearance: none;
     height: 40px; line-height: 38px; border-radius: 999px; border: 1px solid var(--md-outline-variant);
     background-color: var(--md-surface-container-lowest); color: var(--md-on-surface);
-    font-family: inherit; font-size: 13.5px; font-weight: 500; padding: 0 34px 0 14px; cursor: pointer; max-width: 240px;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%234A5160'%3E%3Cpath d='M7 10l5 5 5-5z'/%3E%3C/svg%3E");
-    background-repeat: no-repeat; background-position: right 10px center; background-size: 18px 18px;
-  }
-  [data-theme="dark"] .clean-select {
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23B8C0D0'%3E%3Cpath d='M7 10l5 5 5-5z'/%3E%3C/svg%3E");
+    font-family: inherit; font-size: 13.5px; font-weight: 500; padding: 0 14px; cursor: pointer; max-width: 240px;
   }
   .more-panel { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding: 12px 14px; background: var(--md-surface-container-low); border-radius: 16px; }
 
