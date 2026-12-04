@@ -1,3 +1,13 @@
 {
-  "reports": []
+  "reports": [
+    {
+      "id": "504e312fad",
+      "path": "01_Question_Papers (PYQs)/AECC and Value Added Courses/Semester 01 & 03/Sanskrit Bhasha -2 Prasanptra.pdf",
+      "title": "[OCR Bug] Sanskrit Bhasha -2 Prasanptra (Text typo / missing question)",
+      "category": "OCR bug report",
+      "notes": "### Paper Details\n- **Archive Path:** `01_Question_Papers (PYQs)/AECC and Value Added Courses/Semester 01 & 03/Sanskrit Bhasha -2 Prasanptra.pdf`\n- **Web Reader URL:** `/paper/419933487d/`\n- **Issue Type:** Text typo / missing question\n### Description vs Original PDF\nAutomated verification test - closing immediately",
+      "status": "open",
+      "reported_at": "2026-12-04T07:35:37"
+    }
+  ]
 }
