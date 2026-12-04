@@ -448,10 +448,11 @@ mark { background: #FDE047; color: #111827; border-radius: 2px; padding: 0 2px; 
 .form-grid-3 { display: grid; grid-template-columns: 1.5fr 1fr 0.7fr; gap: 12px; }
 .field { display: flex; flex-direction: column; gap: 6px; position: relative; }
 .md-field {
-  position: relative; display: flex; flex-direction: column;
+  position: relative; display: flex; flex-direction: column; justify-content: flex-end;
+  height: 56px;
   background: var(--md-surface-container-low);
   border-radius: 14px;
-  padding: 8px 14px 6px;
+  padding: 22px 14px 6px;
   border-bottom: 1px solid var(--md-outline-variant);
   transition: background-color 160ms ease;
 }
@@ -469,9 +470,17 @@ mark { background: #FDE047; color: #111827; border-radius: 2px; padding: 0 2px; 
 .field.full, .md-field.full { grid-column: 1 / -1; }
 .field label { font-size: 13px; font-weight: 600; color: var(--md-on-surface); }
 .md-field label {
-  font-size: 11.5px; font-weight: 600; line-height: 1.25;
+  position: absolute; left: 14px; top: 18px; right: 14px;
+  font-size: 14.5px; font-weight: 500; line-height: 20px;
   color: var(--md-on-surface-variant); cursor: text;
-  transition: color 160ms ease;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  transform-origin: left top;
+  transition: transform 180ms cubic-bezier(0.2, 0, 0, 1), color 160ms ease;
+}
+.md-field:focus-within label,
+.md-field:has(input:not(:placeholder-shown)) label {
+  transform: translateY(-10px) scale(0.79);
+  font-weight: 600;
 }
 .md-field:focus-within label { color: var(--md-primary); }
 .clean-input {
@@ -481,11 +490,12 @@ mark { background: #FDE047; color: #111827; border-radius: 2px; padding: 0 2px; 
   transition: border-color 140ms ease, box-shadow 140ms ease;
 }
 .md-field .clean-input {
-  height: 30px; border: none; border-radius: 0; background-color: transparent;
-  padding: 2px 0 0; font-size: 14.5px; box-shadow: none;
+  height: 26px; line-height: 26px; border: none; border-radius: 0; background-color: transparent;
+  padding: 0; font-size: 14.5px; box-shadow: none;
 }
 .md-field .clean-input:focus { outline: none; border: none; box-shadow: none; }
-.md-field .clean-input::placeholder { color: var(--md-on-surface-variant); opacity: 0.65; }
+.md-field .clean-input::placeholder { color: var(--md-on-surface-variant); opacity: 0; transition: opacity 140ms ease; }
+.md-field:focus-within .clean-input::placeholder { opacity: 0.6; }
 select.clean-input,
 .md-field select.clean-input {
   line-height: 28px;
@@ -496,7 +506,7 @@ select.clean-input,
   cursor: pointer;
 }
 .md-select-trigger {
-  width: 100%; border: none; background: transparent; color: var(--md-on-surface);
+  width: 100%; height: 100%; border: none; background: transparent; color: var(--md-on-surface);
   font-family: inherit; text-align: left; cursor: pointer;
   padding: 8px 14px 6px; display: flex; align-items: center; justify-content: space-between; gap: 10px;
   border-radius: 14px;
