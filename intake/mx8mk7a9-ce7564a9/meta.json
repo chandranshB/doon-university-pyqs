@@ -1,0 +1,28 @@
+{
+  "upload_id": "mx8mk7a9-ce7564a9",
+  "department": "AECC and Value Added Courses",
+  "program": "Computer Science",
+  "semester": "Semester 01",
+  "title": "IOT",
+  "course_code": "",
+  "year": "2022-23",
+  "pdf_sha256": "ce7564a99383fec5b6328ad3d0c3a17d5fc059a213aca411a0212af5f2943610",
+  "contributor": {
+    "alias": "chandranshB",
+    "anonymous": false,
+    "email": "chandranshbinjola@gmail.com",
+    "githubUsername": "chandranshB",
+    "pubJwk": {
+      "crv": "P-256",
+      "ext": true,
+      "key_ops": [
+        "verify"
+      ],
+      "kty": "EC",
+      "x": "z3fpiXfcuBgyDMrWIJphhcAvRiOQAc5UF4q0-xo_45c",
+      "y": "TQ2v5El9YPBmnq96IxRg3ps90h_i2cORJldQpEaoKsE"
+    },
+    "signatureB64": "FXFE4Xp5TfE4Rif/wDiHsIe/jcYIO4SlAfC38118+AEmaBTE834HKQLUYlGfD8Iw++GO0cbr2jyDpSENujR9Rg==",
+    "signedAt": "2026-12-04T06:50:48.914Z"
+  }
+}
