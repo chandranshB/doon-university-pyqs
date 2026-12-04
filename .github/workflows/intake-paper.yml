@@ -85,25 +85,49 @@ jobs:
 
       - name: Commit verified PYQ with contributor attribution
         run: |
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/
-          if git diff --cached --quiet; then
-            echo "Nothing new to commit."
-            exit 0
+
+          PDF_ARG=""
+          if [ -s /tmp/intake/paper.pdf ]; then
+            PDF_ARG="--pdf /tmp/intake/paper.pdf"
           fi
           ACTION=$(python -c "import json; print(json.load(open('/tmp/intake/meta.json')).get('action', 'upload'))")
-          if [ "$ACTION" = "rename" ]; then
-            NEW_ALIAS=$(python -c "import json; print(json.load(open('/tmp/intake/meta.json')).get('new_alias', '')[:48])")
-            git commit -m "chore(contributors): rename contributor to ${NEW_ALIAS}"
-          else
-            TITLE=$(python -c "import json; m=json.load(open('/tmp/intake/meta.json')); print((m.get('title') or 'Question Paper')[:60])")
-            ALIAS=$(python -c "import json; print(json.load(open('/tmp/intake/meta.json'))['contributor']['alias'])")
-            TRAILER=""
-            if [ -s /tmp/trailer.txt ]; then
-              TRAILER=$(cat /tmp/trailer.txt)
+
+          for attempt in 1 2 3; do
+            if [ "$attempt" -gt 1 ]; then
+              echo "Push raced (attempt ${attempt}/3); rebasing cleanly on origin/main..."
+              git fetch origin main
+              git reset --hard origin/main
+              python scripts/intake_paper.py \
+                $PDF_ARG \
+                --meta /tmp/intake/meta.json \
+                --skip-ocr \
+                --out-trailer-file /tmp/trailer.txt
             fi
-            git commit -m "feat(pyq): add ${TITLE} (via ${ALIAS})" ${TRAILER:+-m "$TRAILER"}
-          fi
-          git pull --rebase origin main || true
-          git push origin HEAD:main
+
+            git add data/
+            if git diff --cached --quiet; then
+              echo "Nothing new to commit."
+              exit 0
+            fi
+            if [ "$ACTION" = "rename" ]; then
+              NEW_ALIAS=$(python -c "import json; print(json.load(open('/tmp/intake/meta.json')).get('new_alias', '')[:48])")
+              git commit -m "chore(contributors): rename contributor to ${NEW_ALIAS}"
+            else
+              TITLE=$(python -c "import json; m=json.load(open('/tmp/intake/meta.json')); print((m.get('title') or 'Question Paper')[:60])")
+              ALIAS=$(python -c "import json; print(json.load(open('/tmp/intake/meta.json'))['contributor']['alias'])")
+              TRAILER=""
+              if [ -s /tmp/trailer.txt ]; then
+                TRAILER=$(cat /tmp/trailer.txt)
+              fi
+              git commit -m "feat(pyq): add ${TITLE} (via ${ALIAS})" ${TRAILER:+-m "$TRAILER"}
+            fi
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            sleep 2
+          done
+          echo "Failed to push intake commit after 3 attempts" >&2
+          exit 1

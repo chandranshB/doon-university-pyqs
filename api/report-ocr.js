@@ -53,15 +53,26 @@ export default async function handler(req, res) {
       "Content-Type": "application/json",
     };
 
-    const issueRes = await fetch(`https://api.github.com/repos/${repo}/issues`, {
-      method: "POST",
-      headers,
-      body: JSON.stringify({
-        title: summaryTitle,
-        body: issueBody,
-        labels: ["ocr-bug", "needs-review"],
-      }),
-    });
+    const issueRes = await (async () => {
+      for (let i = 0; i < 2; i++) {
+        try {
+          const r = await fetch(`https://api.github.com/repos/${repo}/issues`, {
+            method: "POST",
+            headers,
+            signal: AbortSignal.timeout(12000),
+            body: JSON.stringify({
+              title: summaryTitle,
+              body: issueBody,
+              labels: ["ocr-bug", "needs-review"],
+            }),
+          });
+          if (r.ok || r.status < 500 || i === 1) return r;
+        } catch (err) {
+          if (i === 1) throw err;
+        }
+        await new Promise((r) => setTimeout(r, 300));
+      }
+    })();
 
     if (!issueRes.ok) {
       const errTxt = await issueRes.text();

@@ -37,14 +37,25 @@ export default async function handler(req, res) {
       "Content-Type": "application/json",
     };
 
-    const dispRes = await fetch(`https://api.github.com/repos/${repo}/dispatches`, {
-      method: "POST",
-      headers,
-      body: JSON.stringify({
-        event_type: "ocr-request",
-        client_payload: { path, title, code },
-      }),
-    });
+    const dispRes = await (async () => {
+      for (let i = 0; i < 2; i++) {
+        try {
+          const r = await fetch(`https://api.github.com/repos/${repo}/dispatches`, {
+            method: "POST",
+            headers,
+            signal: AbortSignal.timeout(12000),
+            body: JSON.stringify({
+              event_type: "ocr-request",
+              client_payload: { path, title, code },
+            }),
+          });
+          if (r.ok || r.status < 500 || i === 1) return r;
+        } catch (err) {
+          if (i === 1) throw err;
+        }
+        await new Promise((r) => setTimeout(r, 300));
+      }
+    })();
 
     if (!dispRes.ok) {
       const errTxt = await dispRes.text();
