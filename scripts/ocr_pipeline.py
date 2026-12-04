@@ -468,18 +468,29 @@ def call_vision_with_retry(
     }[backend]
 
     last_err: Exception | None = None
+    cur_model = model
     for attempt in range(3):
         num_predict = 4096 if attempt == 0 else 6144
         try:
             if backend == "ollama" and on_token is not None:
-                return _call_ollama(b64_img, model, prompt, num_predict, on_token=on_token)
-            return call_fn(b64_img, model, prompt, num_predict)
+                return _call_ollama(b64_img, cur_model, prompt, num_predict, on_token=on_token)
+            return call_fn(b64_img, cur_model, prompt, num_predict)
         except Exception as exc:
             last_err = exc
             if attempt < 2:
+                wait_sec = 2.0 * (attempt + 1)
+                if isinstance(exc, urllib.error.HTTPError):
+                    if backend == "gemini" and cur_model == "gemini-2.5-pro" and exc.code in (403, 404, 429):
+                        cur_model = "gemini-2.5-flash"
+                    if exc.code in (429, 503):
+                        ra = exc.headers.get("Retry-After") if exc.headers else None
+                        try:
+                            wait_sec = min(60.0, float(ra)) if ra else 15.0 * (attempt + 1)
+                        except ValueError:
+                            wait_sec = 15.0 * (attempt + 1)
                 if on_retry is not None:
                     on_retry(attempt + 2, str(exc))
-                time.sleep(2.0 * (attempt + 1))
+                time.sleep(wait_sec)
     raise RuntimeError(f"Vision call failed after 3 attempts: {last_err}")
 
 
@@ -1840,6 +1851,8 @@ def run_batch(args: argparse.Namespace) -> None:
             print(f"[{idx}/{len(queue)}] OK {pdf_path.name} ({merged['page_count']}p, {q_cnt}q, {dt:.1f}s)", flush=True)
             if processed_ok % 5 == 0:
                 rebuild_index()
+            if backend == "gemini" and idx < len(queue):
+                time.sleep(4.0)
         except Exception as exc:
             dt = time.time() - t0
             new_attempts = prev_attempts + 1
