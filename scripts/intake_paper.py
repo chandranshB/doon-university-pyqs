@@ -454,10 +454,10 @@ def main() -> None:
     if not args.skip_ocr:
         try:
             auth = verify_authenticity_with_ocr(raw_pdf)
-            if not auth["verified"]:
-                raise SystemExit(f"REJECT authenticity: does not match a valid Doon University exam paper ({auth})")
         except Exception as exc:
-            print(f"WARN authenticity check unavailable ({exc}); marking for review", file=sys.stderr)
+            raise SystemExit(f"REJECT authenticity: AI verification unavailable ({exc})") from exc
+        if not auth["verified"]:
+            raise SystemExit(f"REJECT authenticity: does not match a valid Doon University exam paper ({auth})")
 
     title = sanitize_segment(raw_title or str(auth.get("course_title") or ""), Path(args.pdf).stem)
     code = sanitize_segment(raw_code or str(auth.get("course_code") or ""), "")

@@ -1795,10 +1795,31 @@ def run_batch(args: argparse.Namespace) -> None:
             break
 
         t0 = time.time()
+        elapsed_min = (t0 - t_start) / 60.0
+        size_kb = max(1, pdf_path.stat().st_size // 1024)
+        is_prio = rel in prio_votes
+        print(
+            f"[{idx}/{len(queue)} | {elapsed_min:.1f}m/{args.max_minutes}m] "
+            f"START {pdf_path.name} ({size_kb} KB{' | PRIORITY' if is_prio else ''})",
+            flush=True,
+        )
+        last_tok_logged = [0]
+
+        def log_progress(ev: dict[str, Any]) -> None:
+            st = ev.get("stage", "")
+            if st == "transcribing":
+                tok = int(ev.get("tokens") or 0)
+                if tok == 0 or tok - last_tok_logged[0] >= 80:
+                    last_tok_logged[0] = tok
+                    print(f"    [{ev.get('percent', 0):3d}%] {ev.get('message', '')}", flush=True)
+            elif st in ("pages_ready", "page_done", "retrying", "rendering"):
+                last_tok_logged[0] = 0
+                print(f"    [{ev.get('percent', 0):3d}%] {ev.get('message', '')}", flush=True)
+
         prev_rec = state["papers"].get(rel) or {}
         prev_attempts = int(prev_rec.get("attempts") or 0) if prev_rec.get("sha256") == sha else 0
         try:
-            merged = process_single_pdf(pdf_path, backend, model)
+            merged = process_single_pdf(pdf_path, backend, model, progress_cb=log_progress)
             dt = time.time() - t0
             q_cnt = sum(len(s.get("questions") or []) for s in merged.get("sections") or [])
             state["papers"][rel] = {

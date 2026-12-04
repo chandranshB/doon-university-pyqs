@@ -35,6 +35,20 @@ async function ensureStagingBranch(repo, token, baseBranch) {
   }
 }
 
+async function putFileWithRetry(repo, token, path, bodyObj, maxAttempts = 4) {
+  let last = null;
+  for (let i = 0; i < maxAttempts; i++) {
+    last = await ghFetch(repo, token, path, {
+      method: "PUT",
+      body: JSON.stringify(bodyObj),
+    });
+    if (last.ok) return last;
+    if (last.status !== 409 && last.status !== 422 && last.status < 500) break;
+    await new Promise((r) => setTimeout(r, 150 * (i + 1) + Math.floor(Math.random() * 120)));
+  }
+  return last;
+}
+
 function verifySignature(pubJwk, message, signatureB64) {
   if (!pubJwk || pubJwk.kty !== "EC" || pubJwk.crv !== "P-256") return false;
   try {
@@ -90,13 +104,10 @@ export default async function handler(req, res) {
           signedAt: String(contributor.signedAt || ""),
         },
       };
-      const putMeta = await ghFetch(repo, token, `/contents/intake/${uploadId}/meta.json`, {
-        method: "PUT",
-        body: JSON.stringify({
-          message: `intake: stage rename ${uploadId}`,
-          branch: STAGING_BRANCH,
-          content: Buffer.from(JSON.stringify(renameMeta, null, 2), "utf8").toString("base64"),
-        }),
+      const putMeta = await putFileWithRetry(repo, token, `/contents/intake/${uploadId}/meta.json`, {
+        message: `intake: stage rename ${uploadId}`,
+        branch: STAGING_BRANCH,
+        content: Buffer.from(JSON.stringify(renameMeta, null, 2), "utf8").toString("base64"),
       });
       if (!putMeta.ok) throw new Error(putMeta.data?.message || "Failed to stage rename request");
       const disp = await ghFetch(repo, token, `/dispatches`, {
@@ -134,13 +145,10 @@ export default async function handler(req, res) {
     const uploadId = `${Date.now().toString(36)}-${pdfSha.slice(0, 8)}`;
     await ensureStagingBranch(repo, token, baseBranch);
 
-    const putPdf = await ghFetch(repo, token, `/contents/intake/${uploadId}/paper.pdf`, {
-      method: "PUT",
-      body: JSON.stringify({
-        message: `intake: stage PDF ${uploadId}`,
-        branch: STAGING_BRANCH,
-        content: pdfBuf.toString("base64"),
-      }),
+    const putPdf = await putFileWithRetry(repo, token, `/contents/intake/${uploadId}/paper.pdf`, {
+      message: `intake: stage PDF ${uploadId}`,
+      branch: STAGING_BRANCH,
+      content: pdfBuf.toString("base64"),
     });
     if (!putPdf.ok) {
       throw new Error(putPdf.data?.message || "Failed to stage PDF on GitHub");

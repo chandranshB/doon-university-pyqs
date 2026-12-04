@@ -42,14 +42,9 @@ const contributors = data.contributors || [];
               <div class="paper-main">
                 <div class="paper-title-line">
                   <span class="paper-title">{c.alias}</span>
-                  {c.githubUsername && !c.anonymous && (
-                    <a class="code-tag" href={`https://github.com/${c.githubUsername}`} target="_blank" rel="noopener">
-                      @{c.githubUsername}
-                    </a>
-                  )}
                 </div>
                 <div class="paper-sub">
-                  {c.githubCredited ? "GitHub Contributor" : "Protected Anonymous Alias"} · Key {c.id.slice(0, 8)}
+                  {c.anonymous ? "Protected Anonymous Alias" : "Verified Contributor"} · Key {c.id.slice(0, 8)}
                 </div>
               </div>
             </div>
