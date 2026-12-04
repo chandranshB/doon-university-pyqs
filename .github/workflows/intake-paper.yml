@@ -97,7 +97,7 @@ jobs:
             NEW_ALIAS=$(python -c "import json; print(json.load(open('/tmp/intake/meta.json')).get('new_alias', '')[:48])")
             git commit -m "chore(contributors): rename contributor to ${NEW_ALIAS}"
           else
-            TITLE=$(python -c "import json; print(json.load(open('/tmp/intake/meta.json'))['title'][:60])")
+            TITLE=$(python -c "import json; m=json.load(open('/tmp/intake/meta.json')); print((m.get('title') or 'Question Paper')[:60])")
             ALIAS=$(python -c "import json; print(json.load(open('/tmp/intake/meta.json'))['contributor']['alias'])")
             TRAILER=""
             if [ -s /tmp/trailer.txt ]; then

@@ -395,6 +395,37 @@ class TestCommunityIntakeAndQueue(unittest.TestCase):
                     "Ananya_CSE", pub2_steal, sig2_steal, ren_ts, contributors_file=cfile
                 )
 
+    def test_verify_authenticity_with_ocr_extracts_title(self) -> None:
+        raw = self._make_sample_pdf("white")
+        sample_page = {
+            "has_university_crest": True,
+            "is_cover_header_page": True,
+            "printed_page_number": 1,
+            "university": "Doon University, Dehradun",
+            "exam_title": "End Semester Examination, 2026",
+            "academic_year": "2025-26",
+            "school_department": "Department of Computer Science",
+            "program": "B.Sc.",
+            "course_code": "CSC-201",
+            "course_title": "Operating Systems",
+            "time_allowed": "3 Hours",
+            "max_marks": "5",
+            "general_instructions": [],
+            "sections": [{"heading": "SECTION A", "subheading": None, "instructions": None, "questions": [{"num": "1.", "text": "Define process.", "marks": "5", "table_markdown": None, "subquestions": []}]}],
+            "corrections": [],
+            "handwritten_notes": [],
+            "has_diagrams": False,
+            "diagram_notes": [],
+            "figures": [],
+        }
+        with mock.patch("ocr_pipeline.resolve_backend", return_value="ollama"), \
+             mock.patch("ocr_pipeline.resolve_model", return_value="qwen3.5:9b"), \
+             mock.patch("ocr_pipeline.call_vision_with_retry", return_value=sample_page):
+            res = intake_paper.verify_authenticity_with_ocr(raw)
+        self.assertTrue(res["verified"])
+        self.assertEqual(res["course_title"], "Operating Systems")
+        self.assertEqual(res["course_code"], "CSC-201")
+
     def test_round_robin_skips_failed_until_all_tracked_once(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             data_dir = Path(tmp) / "data"

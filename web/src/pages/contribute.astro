@@ -6,6 +6,7 @@ import { withBase, type ArchiveData } from "../lib/archive";
 const data = archive as ArchiveData;
 const repoSlug = "chandranshB/doon-university-pyqs";
 const sems = [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `Semester 0${n}`);
+const currentYear = String(new Date().getFullYear());
 ---
 <BaseLayout title="Contribute a Paper — Doon University PYQs">
   <section class="browse-view" id="contributeRoot" data-api={withBase("api/upload")} data-repo={repoSlug} aria-label="Upload question paper">
@@ -59,12 +60,12 @@ const sems = [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `Semester 0${n}`);
         </div>
 
         <div class="md-field">
-          <label for="fTitle">Paper Title</label>
-          <input class="clean-input" id="fTitle" type="text" required placeholder="Operating Systems" />
+          <label for="fTitle">Paper Title (optional)</label>
+          <input class="clean-input" id="fTitle" type="text" placeholder="Auto-extracted via OCR" />
         </div>
         <div class="md-field">
           <label for="fCode">Course Code</label>
-          <input class="clean-input" id="fCode" type="text" placeholder="CSC-201" />
+          <input class="clean-input" id="fCode" type="text" placeholder="Optional" />
         </div>
       </div>
 
@@ -99,37 +100,25 @@ const sems = [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `Semester 0${n}`);
         </div>
         <div class="md-field">
           <label for="fYear">Year</label>
-          <input class="clean-input" id="fYear" type="text" value="2025" pattern="20\d{2}" />
+          <input class="clean-input" id="fYear" type="text" value={currentYear} pattern="20\d{2}" />
         </div>
       </div>
 
       <div class="id-box">
         <div class="id-row">
-          <div class="id-head-left">
-            <span class="id-badge-icon" aria-hidden="true">
-              <svg class="icon" viewBox="0 0 24 24"><path d="M12.65 10C11.83 7.67 9.61 6 7 6c-3.31 0-6 2.69-6 6s2.69 6 6 6c2.61 0 4.83-1.67 5.65-4H17v4h4v-4h2v-4H12.65zM7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/></svg>
-            </span>
-            <div>
-              <strong>Your Key</strong>
-              <div class="browse-sub" id="keyBadge">Preparing key...</div>
-            </div>
-          </div>
-          <button class="pill-btn tonal" id="toggleRecoveryBtn" type="button" aria-expanded="false">Key &amp; Recovery</button>
-        </div>
-
-        <div class="name-action-row">
-          <div class="md-field">
+          <div class="md-field" style="flex:1;min-width:180px;">
             <label for="fAlias">Display Name</label>
             <input class="clean-input" id="fAlias" type="text" required maxlength="48" placeholder="Your name or @handle" />
           </div>
-          <button class="pill-btn tonal" id="renameBtn" type="button" title="Update display name with your key">Rename</button>
+          <button class="pill-btn tonal" id="openKeySheetBtn" type="button">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.65 10C11.83 7.67 9.61 6 7 6c-3.31 0-6 2.69-6 6s2.69 6 6 6c2.61 0 4.83-1.67 5.65-4H17v4h4v-4h2v-4H12.65zM7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/></svg>
+            <span>Key</span>
+          </button>
         </div>
 
-        <div class="form-grid">
-          <div class="md-field full">
-            <label for="fEmail" id="fEmailLabel">Email</label>
-            <input class="clean-input" id="fEmail" type="email" required placeholder="you@example.com" />
-          </div>
+        <div class="md-field">
+          <label for="fEmail" id="fEmailLabel">Email</label>
+          <input class="clean-input" id="fEmail" type="email" required placeholder="you@example.com" />
         </div>
 
         <label class="md-switch-row" for="anonSwitch">
@@ -139,32 +128,6 @@ const sems = [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `Semester 0${n}`);
             <span class="md-switch-track" aria-hidden="true"><span class="md-switch-thumb"></span></span>
           </span>
         </label>
-
-        <div class="recovery-panel" id="recoveryPanel" hidden>
-          <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            <button class="pill-btn tonal" id="copyCodeBtn" type="button">Copy Code</button>
-            <button class="pill-btn tonal" id="backupKeyBtn" type="button">Download</button>
-            <button class="pill-btn tonal" id="importKeyBtn" type="button">Import</button>
-          </div>
-
-          <div class="name-action-row">
-            <div class="md-field">
-              <label for="recoverCodeInput">Recovery Code</label>
-              <input class="clean-input" id="recoverCodeInput" type="text" placeholder="dukey1...." />
-            </div>
-            <button class="pill-btn tonal" id="restoreCodeBtn" type="button">Restore</button>
-          </div>
-
-          <div class="form-grid">
-            <div class="md-field">
-              <label for="phraseSecret">Recovery Phrase</label>
-              <input class="clean-input" id="phraseSecret" type="password" autocomplete="off" placeholder="Min 6 characters" />
-            </div>
-            <div style="display:flex;align-items:center;">
-              <button class="pill-btn tonal" id="derivePhraseBtn" type="button" style="width:100%;justify-content:center;">Use Phrase Key</button>
-            </div>
-          </div>
-        </div>
       </div>
 
       <div id="uploadStatus" hidden class="id-box">
@@ -179,6 +142,51 @@ const sems = [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `Semester 0${n}`);
         </button>
       </div>
     </form>
+
+    <dialog class="md-sheet-dialog" id="keySheet" aria-labelledby="keySheetTitle">
+      <div class="md-sheet-handle" aria-hidden="true"></div>
+      <div class="md-sheet-head">
+        <div>
+          <h2 id="keySheetTitle" style="margin:0;font-size:18px;">Your Key</h2>
+          <div class="browse-sub" id="keyBadge">Preparing key...</div>
+        </div>
+        <button class="icon-circle" id="closeKeySheetBtn" type="button" aria-label="Close">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </div>
+
+      <div class="md-sheet-body">
+        <div class="name-action-row">
+          <div class="md-field">
+            <label for="sheetAlias">Rename Leaderboard Name</label>
+            <input class="clean-input" id="sheetAlias" type="text" maxlength="48" placeholder="New display name" />
+          </div>
+          <button class="pill-btn tonal" id="renameBtn" type="button">Rename</button>
+        </div>
+
+        <div class="md-sheet-actions">
+          <button class="pill-btn tonal" id="copyCodeBtn" type="button">Copy Code</button>
+          <button class="pill-btn tonal" id="backupKeyBtn" type="button">Save File</button>
+          <button class="pill-btn tonal" id="importKeyBtn" type="button">Import File</button>
+        </div>
+
+        <div class="name-action-row">
+          <div class="md-field">
+            <label for="recoverCodeInput">Recovery Code</label>
+            <input class="clean-input" id="recoverCodeInput" type="text" placeholder="dukey1...." />
+          </div>
+          <button class="pill-btn tonal" id="restoreCodeBtn" type="button">Restore</button>
+        </div>
+
+        <div class="name-action-row">
+          <div class="md-field">
+            <label for="phraseSecret">Recovery Phrase</label>
+            <input class="clean-input" id="phraseSecret" type="password" autocomplete="off" placeholder="Min 6 characters" />
+          </div>
+          <button class="pill-btn tonal" id="derivePhraseBtn" type="button">Use Phrase</button>
+        </div>
+      </div>
+    </dialog>
   </section>
 
   <script>
@@ -423,17 +431,21 @@ const sems = [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `Semester 0${n}`);
       const fileSub = document.getElementById("fileSub") as HTMLElement;
       const keyBadge = document.getElementById("keyBadge") as HTMLElement;
       const fAlias = document.getElementById("fAlias") as HTMLInputElement;
+      const fYear = document.getElementById("fYear") as HTMLInputElement;
       const fEmail = document.getElementById("fEmail") as HTMLInputElement;
       const fEmailLabel = document.getElementById("fEmailLabel") as HTMLLabelElement;
       const anonSwitch = document.getElementById("anonSwitch") as HTMLInputElement;
-      const toggleRecoveryBtn = document.getElementById("toggleRecoveryBtn") as HTMLButtonElement;
-      const recoveryPanel = document.getElementById("recoveryPanel") as HTMLDivElement;
+      const keySheet = document.getElementById("keySheet") as HTMLDialogElement;
+      const openKeySheetBtn = document.getElementById("openKeySheetBtn") as HTMLButtonElement;
+      const closeKeySheetBtn = document.getElementById("closeKeySheetBtn") as HTMLButtonElement;
+      const sheetAlias = document.getElementById("sheetAlias") as HTMLInputElement;
       const renameBtn = document.getElementById("renameBtn") as HTMLButtonElement;
       const statusBox = document.getElementById("uploadStatus") as HTMLElement;
       const statusTitle = document.getElementById("statusTitle") as HTMLElement;
       const statusMsg = document.getElementById("statusMsg") as HTMLElement;
       const submitBtn = document.getElementById("submitBtn") as HTMLButtonElement;
 
+      fYear.value = String(new Date().getFullYear());
       let identity = await ensureIdentityKey();
       if (identity.alias && !fAlias.value) fAlias.value = identity.alias;
       if (identity.email && !fEmail.value) fEmail.value = identity.email;
@@ -447,11 +459,12 @@ const sems = [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `Semester 0${n}`);
       anonSwitch.onchange = syncAnonState;
       syncAnonState();
 
-      toggleRecoveryBtn.onclick = () => {
-        const open = recoveryPanel.hidden;
-        recoveryPanel.hidden = !open;
-        toggleRecoveryBtn.setAttribute("aria-expanded", open ? "true" : "false");
+      openKeySheetBtn.onclick = () => {
+        sheetAlias.value = fAlias.value.trim() || identity.alias || "";
+        keySheet.showModal();
       };
+      closeKeySheetBtn.onclick = () => keySheet.close();
+      keySheet.onclick = (e) => { if (e.target === keySheet) keySheet.close(); };
 
       function inspectFile(file: File | undefined) {
         dropzone.classList.toggle("has-file", Boolean(file));
@@ -545,8 +558,8 @@ const sems = [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `Semester 0${n}`);
       };
 
       renameBtn.onclick = async () => {
-        const newAlias = fAlias.value.trim();
-        if (!newAlias) { du.showToast("Enter your display name"); fAlias.focus(); return; }
+        const newAlias = (sheetAlias.value || fAlias.value).trim();
+        if (!newAlias) { du.showToast("Enter your display name"); sheetAlias.focus(); return; }
         renameBtn.disabled = true;
         renameBtn.textContent = "Saving...";
         statusBox.hidden = false;
@@ -577,7 +590,9 @@ const sems = [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `Semester 0${n}`);
           const data = await resp.json().catch(() => ({}));
           if (!resp.ok || !data.ok) throw new Error(data.error || `Rename failed (${resp.status})`);
           identity.alias = newAlias;
+          fAlias.value = newAlias;
           await saveIdentityPersisted(identity);
+          keySheet.close();
           statusTitle.textContent = "Display name updated!";
           statusMsg.textContent = `Queued rename to "${newAlias}".`;
           du.showToast(`Renamed to ${newAlias}`);
@@ -660,6 +675,7 @@ const sems = [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `Semester 0${n}`);
           du.showToast("Uploaded!");
           (document.getElementById("uploadForm") as HTMLFormElement).reset();
           syncAllSelects();
+          fYear.value = String(new Date().getFullYear());
           fAlias.value = alias;
           fEmail.value = email;
           anonSwitch.checked = anon;

@@ -367,6 +367,7 @@ def verify_authenticity_with_ocr(pdf_bytes: bytes, backend: str = "auto", model:
         "method": f"vlm:{resolved}",
         "university": uni,
         "course_code": merged.get("course_code"),
+        "course_title": merged.get("course_title"),
         "questions": q_cnt,
         "integrity": integrity,
     }
@@ -441,8 +442,8 @@ def main() -> None:
     dept = sanitize_segment(meta.get("department"), "General")
     prog = sanitize_segment(meta.get("program"), "")
     sem = sanitize_segment(meta.get("semester"), "General")
-    title = sanitize_segment(meta.get("title"), Path(args.pdf).stem)
-    code = sanitize_segment(meta.get("course_code"), "")
+    raw_title = str(meta.get("title") or "").strip()
+    raw_code = str(meta.get("course_code") or "").strip()
     year = sanitize_segment(meta.get("year"), time.strftime("%Y"))
 
     dup = find_duplicate_pdf(raw_pdf, dept)
@@ -457,6 +458,9 @@ def main() -> None:
                 raise SystemExit(f"REJECT authenticity: does not match a valid Doon University exam paper ({auth})")
         except Exception as exc:
             print(f"WARN authenticity check unavailable ({exc}); marking for review", file=sys.stderr)
+
+    title = sanitize_segment(raw_title or str(auth.get("course_title") or ""), Path(args.pdf).stem)
+    code = sanitize_segment(raw_code or str(auth.get("course_code") or ""), "")
 
     contrib = meta.get("contributor") or {}
     if not args.dry_run:

@@ -113,7 +113,7 @@ export default async function handler(req, res) {
       });
     }
 
-    if (!department || !title || !pdfBase64 || !contributor?.alias || !contributor?.pubJwk || !contributor?.signatureB64) {
+    if (!department || !pdfBase64 || !contributor?.alias || !contributor?.pubJwk || !contributor?.signatureB64) {
       return res.status(400).json({ ok: false, error: "Missing required paper metadata, PDF file, or contributor signature." });
     }
 
