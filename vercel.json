@@ -3,7 +3,6 @@
   "installCommand": "npm --prefix web ci",
   "buildCommand": "python3 scripts/build_site.py --out _site --base /",
   "outputDirectory": "_site",
-  "trailingSlash": true,
   "functions": {
     "api/*.js": {
       "maxDuration": 30

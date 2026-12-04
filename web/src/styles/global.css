@@ -250,10 +250,13 @@ body {
   color: var(--md-on-surface-variant); display: inline-grid; place-items: center; cursor: pointer;
   transition: background-color 140ms ease, color 140ms ease, transform 140ms cubic-bezier(0.2, 0.8, 0.2, 1);
 }
+.star-btn .icon, #readerStarBtn .icon {
+  fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round;
+}
 .star-btn:hover { background: var(--md-state-hover); color: var(--md-primary); }
 .star-btn:active { transform: scale(0.9); }
-.star-btn.saved { color: #D97706; }
-.star-btn.saved .icon { animation: popIn 240ms cubic-bezier(0.2, 0.8, 0.2, 1); }
+.star-btn.saved, #readerStarBtn.saved { color: #D97706; }
+.star-btn.saved .icon, #readerStarBtn.saved .icon { fill: currentColor; animation: popIn 240ms cubic-bezier(0.2, 0.8, 0.2, 1); }
 .paper-title { transition: transform 160ms cubic-bezier(0.2, 0.8, 0.2, 1); display: inline-block; }
 .paper-row:hover .paper-title { transform: translateX(2px); }
 .spot-card:active, .dept-card:active { transform: scale(0.985); }

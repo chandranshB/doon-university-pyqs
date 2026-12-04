@@ -100,7 +100,15 @@ const currentYear = String(new Date().getFullYear());
         </div>
         <div class="md-field">
           <label for="fYear">Year</label>
-          <input class="clean-input" id="fYear" type="text" value={currentYear} placeholder={currentYear} pattern="20\d{2}" />
+          <input
+            class="clean-input"
+            id="fYear"
+            type="text"
+            value={currentYear}
+            placeholder="2026 or 2025-26"
+            pattern="\s*20\d{2}(\s*[-–/]\s*(20)?\d{2})?\s*"
+            title="Enter a year like 2026 or academic session like 2025-26"
+          />
         </div>
       </div>
 

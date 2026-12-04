@@ -2,8 +2,8 @@ name: Vision-OCR Cron Pipeline
 
 on:
   schedule:
-    # Wakes up every 3 hours and resumes from data/ocr_data/ocr_state.json
-    - cron: "0 */3 * * *"
+    # Runs every 30 minutes (free & unlimited on public repos) and resumes from data/ocr_data/ocr_state.json
+    - cron: "*/30 * * * *"
   workflow_dispatch:
     inputs:
       dept:
