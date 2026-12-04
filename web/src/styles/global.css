@@ -450,16 +450,17 @@ mark { background: #FDE047; color: #111827; border-radius: 2px; padding: 0 2px; 
 .md-field {
   position: relative; display: flex; flex-direction: column;
   background: var(--md-surface-container-low);
-  border-radius: 12px 12px 4px 4px;
-  padding: 8px 14px 5px;
+  border-radius: 14px;
+  padding: 8px 14px 6px;
   border-bottom: 1px solid var(--md-outline-variant);
   transition: background-color 160ms ease;
 }
+.md-field:not(.md-field-select) { overflow: hidden; }
 .id-box .md-field { background: var(--md-surface-container); }
 .md-field:hover { background: var(--md-surface-container); }
 .id-box .md-field:hover { background: var(--md-surface-container-high); }
 .md-field::after {
-  content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 2px;
+  content: ""; position: absolute; left: 10px; right: 10px; bottom: -1px; height: 2px;
   background: var(--md-primary); border-radius: 2px;
   transform: scaleX(0); transform-origin: center;
   transition: transform 220ms cubic-bezier(0.2, 0, 0, 1);
@@ -498,7 +499,7 @@ select.clean-input,
   width: 100%; border: none; background: transparent; color: var(--md-on-surface);
   font-family: inherit; text-align: left; cursor: pointer;
   padding: 8px 14px 6px; display: flex; align-items: center; justify-content: space-between; gap: 10px;
-  border-radius: 12px 12px 4px 4px;
+  border-radius: 14px;
 }
 .md-select-trigger:focus { outline: none; }
 .md-select-text { display: flex; flex-direction: column; min-width: 0; flex: 1; }
@@ -645,6 +646,7 @@ select.clean-input,
   .form-grid, .form-grid-3 { grid-template-columns: 1fr; }
   .contrib-card { background: transparent; border: none; box-shadow: none; padding: 0; border-radius: 0; gap: 14px; }
   .id-box { padding: 14px; border-radius: 16px; gap: 12px; }
+  .contrib-footer .pill-btn.primary { width: 100%; justify-content: center; min-height: 46px; }
 }
 a.spot-card, a.dept-card, a.paper-row { text-decoration: none; color: inherit; }
 @media print {
