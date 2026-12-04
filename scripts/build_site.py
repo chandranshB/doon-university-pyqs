@@ -29,6 +29,7 @@ OCR_PAPERS_DIR = DATA_DIR / "ocr_data" / "papers"
 OCR_HTML_DIR = DATA_DIR / "ocr_data" / "html"
 OCR_FIGURES_DIR = DATA_DIR / "ocr_data" / "figures"
 CREST_SRC = ROOT / "assets" / "doon_university_crest.png"
+FAVICON_SRC = ROOT / "assets" / "favicon.png"
 
 CODE_RE = re.compile(r"\b([A-Z]{2,5}[\s\-]?\d{2,4}[A-Z]?)\b")
 
@@ -1379,6 +1380,8 @@ def prepare_astro_assets(manifest: dict, rows: list[dict], ocr_search: dict[str,
     (pub_dir / ".nojekyll").write_text("", encoding="utf-8")
     if CREST_SRC.exists():
         hardlink_or_copy(CREST_SRC, pub_dir / "crest.png")
+    if FAVICON_SRC.exists():
+        hardlink_or_copy(FAVICON_SRC, pub_dir / "favicon.png")
 
     if OCR_PAPERS_DIR.exists():
         sync_tree(OCR_PAPERS_DIR, pub_dir / "ocr_data" / "papers")
