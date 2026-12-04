@@ -204,7 +204,17 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .browse-sub { margin: 2px 0 0; font-size: 13.5px; color: var(--md-on-surface-variant); font-variant-numeric: tabular-nums; }
 
   .controls-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-  .clean-select { height: 40px; border-radius: 999px; border: 1px solid var(--md-outline-variant); background: var(--md-surface-container-lowest); color: var(--md-on-surface); font-family: inherit; font-size: 13.5px; font-weight: 500; padding: 0 14px; cursor: pointer; max-width: 240px; }
+  .clean-select {
+    appearance: none; -webkit-appearance: none;
+    height: 40px; line-height: 38px; border-radius: 999px; border: 1px solid var(--md-outline-variant);
+    background-color: var(--md-surface-container-lowest); color: var(--md-on-surface);
+    font-family: inherit; font-size: 13.5px; font-weight: 500; padding: 0 34px 0 14px; cursor: pointer; max-width: 240px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%234A5160'%3E%3Cpath d='M7 10l5 5 5-5z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat; background-position: right 10px center; background-size: 18px 18px;
+  }
+  [data-theme="dark"] .clean-select {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23B8C0D0'%3E%3Cpath d='M7 10l5 5 5-5z'/%3E%3C/svg%3E");
+  }
   .more-panel { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding: 12px 14px; background: var(--md-surface-container-low); border-radius: 16px; }
 
   .paper-list { background: var(--md-surface-container-lowest); border: 1px solid var(--md-outline-variant); border-radius: 18px; overflow: hidden; box-shadow: var(--md-elev-1); }
@@ -212,15 +222,17 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .paper-row:last-child { border-bottom: none; }
   .paper-row:hover { background: var(--md-state-hover); }
   .paper-main { min-width: 0; flex: 1; display: flex; flex-direction: column; gap: 4px; }
-  .paper-title-line { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
-  .paper-title { font-size: 15px; font-weight: 600; color: var(--md-on-surface); line-height: 1.35; }
-  .paper-sub { font-size: 13px; color: var(--md-on-surface-variant); }
+  .paper-title-line { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .paper-title { font-size: 15.5px; font-weight: 600; color: var(--md-on-surface); line-height: 1.38; letter-spacing: -0.01em; }
+  .paper-sub { font-size: 12.5px; color: var(--md-on-surface-variant); letter-spacing: 0.01em; opacity: 0.9; }
   .paper-snippet { margin-top: 4px; font-size: 12.5px; color: var(--md-on-tertiary-container); background: var(--md-tertiary-container); padding: 4px 9px; border-radius: 8px; display: inline-block; max-width: 100%; }
   .paper-right { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
-  .code-tag { font-family: var(--font-mono); font-size: 11.5px; font-weight: 700; color: var(--md-on-surface-variant); background: var(--md-surface-container-low); padding: 2px 7px; border-radius: 6px; }
+  .code-tag { font-family: var(--font-mono); font-size: 11px; font-weight: 700; letter-spacing: 0.02em; color: var(--md-on-surface-variant); background: var(--md-surface-container-low); padding: 2px 6px; border-radius: 6px; }
   .ocr-tag { font-size: 11.5px; font-weight: 700; padding: 3px 9px; border-radius: 999px; background: var(--md-tertiary-container); color: var(--md-on-tertiary-container); white-space: nowrap; }
-  .ocr-tick { display: none; width: 16px; height: 16px; color: #16A34A; flex-shrink: 0; vertical-align: -2px; }
-  [data-theme="dark"] .ocr-tick { color: #4ADE80; }
+  .ocr-tick {
+    display: none; width: 17px; height: 17px; flex-shrink: 0; vertical-align: middle;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%230095F6' d='M22.5 12.5c0-1.58-.875-2.95-2.148-3.6.154-.435.238-.905.238-1.4 0-2.21-1.71-3.998-3.818-3.998-.47 0-.92.084-1.336.25C14.818 2.415 13.51 1.5 12 1.5s-2.816.917-3.437 2.25c-.415-.165-.866-.25-1.336-.25-2.11 0-3.818 1.79-3.818 4 0 .494.083.964.237 1.4-1.272.65-2.147 2.018-2.147 3.6 0 1.495.782 2.798 1.942 3.486-.02.17-.032.34-.032.514 0 2.21 1.708 4 3.818 4 .47 0 .92-.086 1.335-.25.62 1.334 1.926 2.25 3.437 2.25 1.512 0 2.818-.916 3.437-2.25.415.163.865.248 1.336.248 2.11 0 3.818-1.79 3.818-4 0-.174-.012-.344-.033-.513 1.158-.687 1.943-1.99 1.943-3.484z'/%3E%3Cpath fill='%23FFFFFF' d='M10.95 15.8c-.14 0-.29-.04-.42-.13l-.11-.09-2.42-2.42a.75.75 0 0 1 1.06-1.06l1.77 1.77 3.83-5.74a.75.75 0 1 1 1.25.83l-4.33 6.5a.75.75 0 0 1-.63.34z'/%3E%3C/svg%3E") center/contain no-repeat;
+  }
   .star-btn { width: 38px; height: 38px; border-radius: 50%; border: none; background: transparent; color: var(--md-on-surface-variant); display: inline-grid; place-items: center; cursor: pointer; }
   .star-btn:hover { background: var(--md-state-hover); color: var(--md-primary); }
   .star-btn.saved { color: #D97706; }
@@ -340,7 +352,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     .home-view { padding-top: 2px; gap: 24px; }
     .kbd-hint { display: none; }
     .dept-grid { grid-template-columns: 1fr; }
-    .paper-row { padding: 12px 14px; gap: 10px; }
+    .paper-list { background: transparent; border: none; border-radius: 0; box-shadow: none; }
+    .paper-row { padding: 13px 2px; gap: 10px; border-bottom-color: color-mix(in srgb, var(--md-outline-variant) 55%, transparent); }
     .exam-sheet { padding: 20px 16px; }
     .exam-sq { margin-left: 10px; }
     .mobile-pdf-banner { display: flex; }
@@ -948,7 +961,7 @@ function renderList() {
       <div class="paper-main">
         <div class="paper-title-line">
           <span class="paper-title">${highlight(r.t, term)}</span>
-          ${ocr ? '<svg class="ocr-tick" viewBox="0 0 24 24" aria-label="OCR available"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>' : ""}
+          ${ocr ? '<span class="ocr-tick" aria-label="OCR ready"></span>' : ""}
           ${r.code ? `<span class="code-tag">${highlight(r.code, term)}</span>` : ""}
         </div>
         <div class="paper-sub">${esc(metaParts.join(" · "))}</div>

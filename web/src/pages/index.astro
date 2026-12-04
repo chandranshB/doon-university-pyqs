@@ -7,7 +7,7 @@ const data = archive as ArchiveData;
 const spotlight = data.papers.filter((p) => Boolean(p.oid)).slice(0, 3);
 const totalDepts = data.departments.length;
 ---
-<BaseLayout title="Doon University — Question Paper Archive">
+<BaseLayout title="Doon University — Exam Archive">
   <section class="home-view" aria-label="Archive Home">
     <div class="home-corner-bar">
       <a class="pill-btn subtle js-saved-btn" href={withBase("browse/?saved=1")} aria-label="Saved papers">
@@ -22,7 +22,7 @@ const totalDepts = data.departments.length;
 
     <div class="hero">
       <img class="hero-crest" src={withBase("crest.png")} alt="Doon University Crest" width="76" height="76" />
-      <h1 class="hero-title">Question Paper Archive</h1>
+      <h1 class="hero-title">Exam Archive</h1>
       <p class="hero-sub">
         Search {data.total.toLocaleString()} papers across {totalDepts} departments.
       </p>
@@ -45,7 +45,7 @@ const totalDepts = data.departments.length;
             <a class="spot-card" href={withBase(`paper/${p.id}/`)}>
               <div class="spot-title">
                 {p.t}
-                <svg class="ocr-tick" viewBox="0 0 24 24" aria-label="OCR available" style="margin-left:5px;"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                <span class="ocr-tick" aria-label="OCR ready" style="margin-left:5px;"></span>
               </div>
               <div class="spot-meta">
                 <span>{p.code || "PYQ"}{p.s ? ` · ${shortSem(p.s)}` : ""}</span>
