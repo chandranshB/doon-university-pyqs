@@ -29,8 +29,42 @@ const isQueued = ((archive as ArchiveData).priorityQueue || []).includes(paper.p
 const cleanHtml = hasOcr ? renderCleanPaperHtml(ocrDoc, withBase("crest.png")) : "";
 const plainText = hasOcr ? String(ocrDoc.plain_text || "") : "";
 const initialMode = hasOcr ? "clean" : "scan";
+const siteOrigin = Astro.site ? new URL(withBase(""), Astro.site).toString() : "https://doon-archive.vercel.app/";
+const seoTitle = `${title}${paper.dt ? ` (${paper.dt})` : ""} — Doon University PYQ`;
+const seoDesc = `Doon University previous year question paper for ${paper.t}${paper.code ? ` (${paper.code})` : ""}, ${paper.d}${paper.s ? `, ${paper.s}` : ""}${paper.dt ? `, ${paper.dt}` : ""}. View original PDF${hasOcr ? " and clean Vision-OCR text" : ""}.`;
+const paperJsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "LearningResource",
+    name: title,
+    description: seoDesc,
+    learningResourceType: "Exam Question Paper",
+    educationalLevel: paper.p || "University",
+    inLanguage: "en",
+    ...(paper.dt ? { datePublished: paper.dt } : {}),
+    provider: {
+      "@type": "EducationalOrganization",
+      name: "Doon University",
+    },
+    url: `${siteOrigin}paper/${paper.id}/`,
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: siteOrigin },
+      { "@type": "ListItem", position: 2, name: paper.d, item: `${siteOrigin}dept/${paper.dSlug}/` },
+      { "@type": "ListItem", position: 3, name: title, item: `${siteOrigin}paper/${paper.id}/` },
+    ],
+  },
+];
 ---
-<BaseLayout title={`${title} — Doon University PYQs`}>
+<BaseLayout
+  title={seoTitle}
+  description={seoDesc}
+  keywords={[paper.code, paper.t, paper.d, paper.p, "Doon University PYQ", "question paper"].filter(Boolean).join(", ")}
+  jsonLd={paperJsonLd}
+>
   <section class="reader-view" id="readerRoot" data-path={paper.path} data-has-ocr={hasOcr ? "1" : "0"} aria-label={title}>
     <div class="reader-bar">
       <button class="pill-btn subtle" id="backBtn" type="button" data-fallback={withBase(`dept/${paper.dSlug}/`)}>

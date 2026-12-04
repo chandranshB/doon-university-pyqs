@@ -23,8 +23,31 @@ const { dept, papers } = Astro.props;
 const sems = [...new Set(papers.map((p) => p.s).filter(Boolean))].sort();
 const progs = [...new Set(papers.map((p) => p.p).filter(Boolean))].sort();
 const years = [...new Set(papers.map((p) => extractYear(p.dt)).filter(Boolean))].sort().reverse();
+const siteOrigin = Astro.site ? new URL(withBase(""), Astro.site).toString() : "https://doon-archive.vercel.app/";
+const deptJsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: `${dept.name} PYQs — Doon University`,
+    description: `${dept.count} Doon University ${dept.name} previous year question papers.`,
+    url: `${siteOrigin}dept/${dept.slug}/`,
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: siteOrigin },
+      { "@type": "ListItem", position: 2, name: dept.name, item: `${siteOrigin}dept/${dept.slug}/` },
+    ],
+  },
+];
 ---
-<BaseLayout title={`${dept.shortName} — Doon University PYQs`}>
+<BaseLayout
+  title={`${dept.name} PYQs — Doon University Question Papers`}
+  description={`Browse ${dept.count.toLocaleString()} Doon University ${dept.name} previous year question papers (PYQs). Filter by semester, program, course code, and year.`}
+  keywords={`Doon University ${dept.name} PYQ, ${dept.shortName} question papers, Doon University previous year papers`}
+  jsonLd={deptJsonLd}
+>
   <section class="browse-view" aria-label={dept.shortName}>
     <div class="browse-head">
       <a class="pill-btn subtle" href={withBase("")}>

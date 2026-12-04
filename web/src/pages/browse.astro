@@ -2,7 +2,11 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { withBase } from "../lib/archive";
 ---
-<BaseLayout title="Browse Papers — Doon University PYQs">
+<BaseLayout
+  title="Search & Browse Doon University PYQs — Exam Archive"
+  description="Search all Doon University previous year question papers (PYQs) by course code, subject, semester, department, year, or transcribed question text."
+  keywords="Doon University PYQ search, browse Doon University question papers, Doon University syllabus papers"
+>
   <section class="browse-view" id="browseRoot" data-base={withBase("")} aria-label="Search and filter papers">
     <div class="browse-head">
       <a class="pill-btn subtle" href={withBase("")}>

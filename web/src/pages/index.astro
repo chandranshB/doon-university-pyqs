@@ -6,8 +6,39 @@ import { withBase, shortSem, type ArchiveData } from "../lib/archive";
 const data = archive as ArchiveData;
 const spotlight = data.papers.filter((p) => Boolean(p.oid)).slice(0, 3);
 const totalDepts = data.departments.length;
+const siteOrigin = Astro.site ? new URL(withBase(""), Astro.site).toString() : "https://doon-archive.vercel.app/";
+const homeJsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "Doon University PYQ — Exam Archive",
+    alternateName: ["Doon University Exam Archive", "Doon University Previous Year Question Papers"],
+    url: siteOrigin,
+    potentialAction: {
+      "@type": "SearchAction",
+      target: `${siteOrigin}browse/?q={search_term_string}`,
+      "query-input": "required name=search_term_string",
+    },
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    name: "Doon University",
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: "Dehradun",
+      addressRegion: "Uttarakhand",
+      addressCountry: "IN",
+    },
+  },
+];
 ---
-<BaseLayout title="Doon University — Exam Archive">
+<BaseLayout
+  title="Doon University PYQ — Previous Year Question Papers & Exam Archive"
+  description={`Search and download ${data.total.toLocaleString()} Doon University previous year question papers (PYQs) across ${totalDepts} departments. Free PDF & Vision-OCR exam archive.`}
+  keywords="Doon University, Doon University PYQ, Doon University previous year question papers, Doon University question papers, Doon University exam archive, Dehradun PYQ"
+  jsonLd={homeJsonLd}
+>
   <section class="home-view" aria-label="Archive Home">
     <div class="home-corner-bar">
       <a class="pill-btn subtle js-saved-btn" href={withBase("browse/?saved=1")} aria-label="Saved papers">

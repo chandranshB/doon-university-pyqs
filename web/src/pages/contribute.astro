@@ -8,7 +8,11 @@ const repoSlug = "chandranshB/doon-university-pyqs";
 const sems = [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `Semester 0${n}`);
 const currentYear = String(new Date().getFullYear());
 ---
-<BaseLayout title="Contribute a Paper — Doon University PYQs">
+<BaseLayout
+  title="Contribute a Question Paper — Doon University PYQ Archive"
+  description="Upload a scanned Doon University previous year question paper PDF to help students and earn a verified spot on the contributors leaderboard."
+  keywords="upload Doon University PYQ, contribute Doon University question paper, Doon University exam archive"
+>
   <section class="browse-view" id="contributeRoot" data-api={withBase("api/upload")} data-repo={repoSlug} aria-label="Upload question paper">
     <div class="browse-head">
       <a class="pill-btn subtle" href={withBase("")}>

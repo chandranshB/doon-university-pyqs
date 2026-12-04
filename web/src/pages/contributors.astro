@@ -6,7 +6,11 @@ import { withBase, type ArchiveData } from "../lib/archive";
 const data = archive as ArchiveData;
 const contributors = data.contributors || [];
 ---
-<BaseLayout title="Contributors — Doon University PYQs">
+<BaseLayout
+  title="Contributors Leaderboard — Doon University PYQ Archive"
+  description="Verified student contributors who uploaded Doon University previous year question papers to the open exam archive."
+  keywords="Doon University PYQ contributors, Doon University exam archive leaderboard"
+>
   <section class="browse-view" aria-label="Contributors leaderboard">
     <div class="browse-head">
       <a class="pill-btn subtle" href={withBase("")}>
