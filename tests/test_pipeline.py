@@ -368,6 +368,33 @@ class TestCommunityIntakeAndQueue(unittest.TestCase):
                     "Scholar_CS", pub2, sig2, sha, ts, contributors_file=cfile
                 )
 
+            # Proper key (priv1) can rename Scholar_CS -> Ananya_CSE while keeping papers_count
+            ren_ts = "2026-12-04T08:00:00Z"
+            pub1_r, sig1_r = self._p1363_sign(priv1, f"rename|Ananya_CSE|{ren_ts}")
+            renamed = intake_paper.rename_contributor(
+                "Ananya_CSE", pub1_r, sig1_r, ren_ts, contributors_file=cfile
+            )
+            self.assertEqual(renamed["alias"], "Ananya_CSE")
+            self.assertEqual(renamed["papers_count"], 2)
+
+            # Wrong key (priv2) cannot rename priv1's record
+            pub2_r, sig2_r = self._p1363_sign(priv2, f"rename|Hijack|{ren_ts}")
+            with self.assertRaises(ValueError):
+                intake_paper.rename_contributor(
+                    "Hijack", pub2_r, sig2_r, ren_ts, contributors_file=cfile
+                )
+
+            # priv2 registers as AnotherUser, then cannot rename itself to Ananya_CSE
+            pub2_u, sig2_u = self._p1363_sign(priv2, f"{sha}|AnotherUser|{ts}")
+            intake_paper.verify_or_register_contributor(
+                "AnotherUser", pub2_u, sig2_u, sha, ts, contributors_file=cfile
+            )
+            pub2_steal, sig2_steal = self._p1363_sign(priv2, f"rename|Ananya_CSE|{ren_ts}")
+            with self.assertRaises(PermissionError):
+                intake_paper.rename_contributor(
+                    "Ananya_CSE", pub2_steal, sig2_steal, ren_ts, contributors_file=cfile
+                )
+
     def test_round_robin_skips_failed_until_all_tracked_once(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             data_dir = Path(tmp) / "data"

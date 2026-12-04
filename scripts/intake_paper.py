@@ -219,32 +219,42 @@ def verify_or_register_contributor(
         except Exception:
             pass
 
-    existing = next(
+    key_id = _jwk_thumbprint(pub_jwk)
+    by_key = next((c for c in data["contributors"] if c.get("id") == key_id), None)
+    by_alias = next(
         (c for c in data["contributors"] if str(c.get("alias", "")).lower() == clean_alias.lower()),
         None,
     )
+    if by_alias and by_alias.get("id") != key_id:
+        raise PermissionError(
+            f"Display name '{clean_alias}' is bound to another key. Recover/import your key or pick a different display name."
+        )
+
+    existing = by_key
     verify_jwk = existing["pub_jwk"] if existing else pub_jwk
     msg = f"{pdf_sha256}|{clean_alias}|{signed_at}"
     if not verify_ecdsa_signature(verify_jwk, msg, signature_b64):
-        if existing:
-            raise PermissionError(
-                f"Alias '{clean_alias}' is bound to another key. Import your recovery key or pick a different alias."
-            )
         raise PermissionError("Invalid contributor signature")
 
     thumb = _jwk_thumbprint(verify_jwk)
     now = time.strftime("%Y-%m-%dT%H:%M:%S")
-    clean_gh = re.sub(r"^@", "", str(github_username or "")).strip()
+    clean_gh = re.sub(r"^@", "", str(github_username or clean_alias)).strip()
     if not re.match(r"^[A-Za-z0-9-]{1,39}$", clean_gh):
         clean_gh = ""
+    email_norm = str(email or "").strip().lower()
+    email_hash = hashlib.sha256(email_norm.encode("utf-8")).hexdigest()[:16] if email_norm else ""
 
     if existing:
+        existing["alias"] = clean_alias
         existing["papers_count"] = int(existing.get("papers_count") or 0) + 1
         existing["last_at"] = now
+        existing["anonymous"] = bool(anonymous)
         if not anonymous and clean_gh:
             existing["github_username"] = clean_gh
-        if email and not anonymous:
+        if email_norm and not anonymous:
             existing["github_credited"] = True
+        if email_hash:
+            existing["email_hash"] = email_hash
     else:
         entry: dict[str, Any] = {
             "id": thumb,
@@ -252,10 +262,12 @@ def verify_or_register_contributor(
             "pub_jwk": verify_jwk,
             "papers_count": 1,
             "anonymous": bool(anonymous),
-            "github_credited": bool(email and not anonymous),
+            "github_credited": bool(email_norm and not anonymous),
             "first_at": now,
             "last_at": now,
         }
+        if email_hash:
+            entry["email_hash"] = email_hash
         if not anonymous and clean_gh:
             entry["github_username"] = clean_gh
         data["contributors"].append(entry)
@@ -269,6 +281,57 @@ def verify_or_register_contributor(
         safe_name = clean_alias.replace("<", "").replace(">", "")
         trailer = f"Co-authored-by: {safe_name} <{clean_email}>"
     return data, trailer
+
+
+def rename_contributor(
+    new_alias: str,
+    pub_jwk: dict[str, Any],
+    signature_b64: str,
+    signed_at: str,
+    *,
+    contributors_file: Path | None = None,
+) -> dict[str, Any]:
+    clean_alias = re.sub(r"\s+", " ", str(new_alias or "")).strip()[:48]
+    if not clean_alias:
+        raise ValueError("New display name is required")
+
+    cfile = contributors_file or CONTRIBUTORS_FILE
+    data: dict[str, Any] = {"version": 1, "contributors": []}
+    if cfile.exists():
+        try:
+            loaded = json.loads(cfile.read_text(encoding="utf-8"))
+            if isinstance(loaded, dict) and isinstance(loaded.get("contributors"), list):
+                data = loaded
+        except Exception:
+            pass
+
+    key_id = _jwk_thumbprint(pub_jwk)
+    by_key = next((c for c in data["contributors"] if c.get("id") == key_id), None)
+    if not by_key:
+        raise ValueError("No contributor record found for this browser key yet. Submit a paper first or recover your key.")
+
+    by_alias = next(
+        (c for c in data["contributors"] if str(c.get("alias", "")).lower() == clean_alias.lower()),
+        None,
+    )
+    if by_alias and by_alias.get("id") != key_id:
+        raise PermissionError(f"Display name '{clean_alias}' is already claimed by another contributor.")
+
+    msg = f"rename|{clean_alias}|{signed_at}"
+    if not verify_ecdsa_signature(by_key["pub_jwk"], msg, signature_b64):
+        raise PermissionError("Invalid contributor key signature for rename")
+
+    by_key["alias"] = clean_alias
+    by_key["last_at"] = time.strftime("%Y-%m-%dT%H:%M:%S")
+    clean_gh = re.sub(r"^@", "", clean_alias).strip()
+    if not by_key.get("anonymous") and re.match(r"^[A-Za-z0-9-]{1,39}$", clean_gh):
+        by_key["github_username"] = clean_gh
+    elif "github_username" in by_key and clean_gh != by_key["github_username"]:
+        by_key.pop("github_username", None)
+
+    data["contributors"].sort(key=lambda c: (-int(c.get("papers_count") or 0), str(c.get("alias", "")).lower()))
+    ocr_pipeline.atomic_write_json(cfile, data)
+    return by_key
 
 
 def verify_authenticity_with_ocr(pdf_bytes: bytes, backend: str = "auto", model: str = "") -> dict[str, Any]:
@@ -346,15 +409,31 @@ def append_to_index_csv(
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Verify & ingest community PYQ upload")
-    parser.add_argument("--pdf", required=True, help="Path to uploaded PDF")
+    parser.add_argument("--pdf", default="", help="Path to uploaded PDF")
     parser.add_argument("--meta", required=True, help="Path to metadata JSON")
     parser.add_argument("--skip-ocr", action="store_true", help="Skip Vision-OCR authenticity check")
     parser.add_argument("--dry-run", action="store_true", help="Validate without modifying archive files")
     parser.add_argument("--out-trailer-file", default="", help="Optional path to write git Co-authored-by trailer")
     args = parser.parse_args()
 
-    raw_pdf = Path(args.pdf).read_bytes()
     meta = json.loads(Path(args.meta).read_text(encoding="utf-8"))
+    contrib = meta.get("contributor") or {}
+    if meta.get("action") == "rename":
+        if not args.dry_run:
+            entry = rename_contributor(
+                new_alias=meta.get("new_alias") or contrib.get("alias", ""),
+                pub_jwk=contrib.get("pubJwk") or {},
+                signature_b64=contrib.get("signatureB64", ""),
+                signed_at=str(contrib.get("signedAt") or ""),
+            )
+            print(json.dumps({"ok": True, "action": "rename", "id": entry["id"], "alias": entry["alias"]}))
+        else:
+            print(json.dumps({"ok": True, "action": "rename", "dry_run": True}))
+        return
+
+    if not args.pdf:
+        raise SystemExit("--pdf is required for upload intake")
+    raw_pdf = Path(args.pdf).read_bytes()
 
     pages = validate_pdf_bytes(raw_pdf)
     pdf_sha = sha256_bytes(raw_pdf)

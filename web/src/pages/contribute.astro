@@ -69,7 +69,7 @@ const repoSlug = "chandranshB/doon-university-pyqs";
         </div>
       </div>
 
-      <div class="md-section-label">2. Contributor Attribution</div>
+      <div class="md-section-label">2. Contributor Identity</div>
 
       <div class="id-box">
         <div class="id-row">
@@ -78,39 +78,65 @@ const repoSlug = "chandranshB/doon-university-pyqs";
               <svg class="icon" viewBox="0 0 24 24"><path d="M12.65 10C11.83 7.67 9.61 6 7 6c-3.31 0-6 2.69-6 6s2.69 6 6 6c2.61 0 4.83-1.67 5.65-4H17v4h4v-4h2v-4H12.65zM7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/></svg>
             </span>
             <div>
-              <strong>Contributor Identity</strong>
+              <strong>Browser Identity Key</strong>
               <div class="browse-sub" id="keyBadge">Preparing passwordless browser key...</div>
             </div>
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            <button class="pill-btn subtle" id="backupKeyBtn" type="button">Backup Key</button>
-            <button class="pill-btn subtle" id="importKeyBtn" type="button">Import Key</button>
+            <button class="pill-btn subtle" id="toggleRecoveryBtn" type="button" aria-expanded="false">Backup &amp; Recover Key</button>
           </div>
+        </div>
+
+        <div class="name-action-row">
+          <div class="md-field">
+            <label for="fAlias">Display Name / Handle</label>
+            <input class="clean-input" id="fAlias" type="text" required maxlength="48" placeholder="e.g. Ananya_CSE or @ananya" />
+          </div>
+          <button class="pill-btn subtle" id="renameBtn" type="button" title="Update your display name using your saved browser key">Rename</button>
         </div>
 
         <div class="form-grid">
           <div class="md-field full">
-            <label for="fAlias">Display Name or Anonymous Alias</label>
-            <input class="clean-input" id="fAlias" type="text" required maxlength="48" placeholder="e.g. Ananya_CSE or Anonymous_Doon" />
+            <label for="fEmail" id="fEmailLabel">Email (for attribution &amp; key recovery)</label>
+            <input class="clean-input" id="fEmail" type="email" required placeholder="you@example.com" />
           </div>
         </div>
 
-        <label class="md-switch-row" for="creditGithubChk">
-          <span>Add my email to the Git commit (appears in GitHub Contributors)</span>
+        <label class="md-switch-row" for="anonSwitch">
+          <span>Stay anonymous (hide my email from public attribution)</span>
           <span class="md-switch">
-            <input class="md-switch-input" id="creditGithubChk" type="checkbox" />
+            <input class="md-switch-input" id="anonSwitch" type="checkbox" />
             <span class="md-switch-track" aria-hidden="true"><span class="md-switch-thumb"></span></span>
           </span>
         </label>
 
-        <div class="form-grid" id="emailFields" hidden>
-          <div class="md-field">
-            <label for="fEmail">Email for Git Attribution</label>
-            <input class="clean-input" id="fEmail" type="email" placeholder="you@example.com" />
+        <div class="recovery-panel" id="recoveryPanel" hidden>
+          <div class="browse-sub">
+            Your key is automatically saved in this browser. Copy your recovery code, download a backup file, or derive a repeatable key from your email + recovery phrase so you never lose access on a new device.
           </div>
-          <div class="md-field">
-            <label for="fGhUser">GitHub Username (optional)</label>
-            <input class="clean-input" id="fGhUser" type="text" placeholder="@username" />
+
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button class="pill-btn subtle" id="copyCodeBtn" type="button">Copy Recovery Code</button>
+            <button class="pill-btn subtle" id="backupKeyBtn" type="button">Download Key File</button>
+            <button class="pill-btn subtle" id="importKeyBtn" type="button">Import Key File</button>
+          </div>
+
+          <div class="name-action-row">
+            <div class="md-field">
+              <label for="recoverCodeInput">Paste Recovery Code (dukey1...)</label>
+              <input class="clean-input" id="recoverCodeInput" type="text" placeholder="dukey1...." />
+            </div>
+            <button class="pill-btn subtle" id="restoreCodeBtn" type="button">Restore</button>
+          </div>
+
+          <div class="form-grid">
+            <div class="md-field">
+              <label for="phraseSecret">Personal Recovery Phrase (min 6 chars)</label>
+              <input class="clean-input" id="phraseSecret" type="password" autocomplete="off" placeholder="Secret phrase to lock/recover via email" />
+            </div>
+            <div style="display:flex;align-items:center;">
+              <button class="pill-btn subtle" id="derivePhraseBtn" type="button" style="width:100%;justify-content:center;">Use / Recover Phrase Key</button>
+            </div>
           </div>
         </div>
       </div>
@@ -121,7 +147,7 @@ const repoSlug = "chandranshB/doon-university-pyqs";
       </div>
 
       <div class="contrib-footer">
-        <span class="browse-sub">Passwordless ECDSA key locks your alias so others cannot upload under it.</span>
+        <span class="browse-sub">Passwordless ECDSA key locks your display name so nobody else can upload under it.</span>
         <button class="pill-btn primary" id="submitBtn" type="submit">
           <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20h14v-2H5v2zm0-10h4v6h6v-6h4l-7-7-7 7z"/></svg>
           <span>Submit Paper</span>
@@ -132,8 +158,32 @@ const repoSlug = "chandranshB/doon-university-pyqs";
 
   <script>
     const ID_STORAGE_KEY = "du_pyq_identity_v1";
+    const IDB_NAME = "du_pyq_store";
+    const IDB_STORE = "identities";
 
-    async function ensureIdentityKey() {
+    function openIdb(): Promise<IDBDatabase | null> {
+      return new Promise((resolve) => {
+        if (!("indexedDB" in window)) return resolve(null);
+        const req = indexedDB.open(IDB_NAME, 1);
+        req.onupgradeneeded = () => { req.result.createObjectStore(IDB_STORE); };
+        req.onsuccess = () => resolve(req.result);
+        req.onerror = () => resolve(null);
+      });
+    }
+
+    async function saveIdentityPersisted(rec: any) {
+      localStorage.setItem(ID_STORAGE_KEY, JSON.stringify(rec));
+      const db = await openIdb();
+      if (!db) return;
+      await new Promise<void>((resolve) => {
+        const tx = db.transaction(IDB_STORE, "readwrite");
+        tx.objectStore(IDB_STORE).put(rec, "primary");
+        tx.oncomplete = () => resolve();
+        tx.onerror = () => resolve();
+      });
+    }
+
+    async function loadIdentityPersisted(): Promise<any | null> {
       const raw = localStorage.getItem(ID_STORAGE_KEY);
       if (raw) {
         try {
@@ -141,14 +191,20 @@ const repoSlug = "chandranshB/doon-university-pyqs";
           if (parsed?.pubJwk && parsed?.privJwk && parsed?.keyId) return parsed;
         } catch {}
       }
-      const kp = await crypto.subtle.generateKey({ name: "ECDSA", namedCurve: "P-256" }, true, ["sign", "verify"]);
-      const pubJwk = await crypto.subtle.exportKey("jwk", kp.publicKey);
-      const privJwk = await crypto.subtle.exportKey("jwk", kp.privateKey);
-      const thumbBuf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(JSON.stringify({ crv: pubJwk.crv, kty: pubJwk.kty, x: pubJwk.x, y: pubJwk.y })));
-      const keyId = [...new Uint8Array(thumbBuf)].map((b) => b.toString(16).padStart(2, "0")).join("").slice(0, 12);
-      const record = { pubJwk, privJwk, keyId, alias: "" };
-      localStorage.setItem(ID_STORAGE_KEY, JSON.stringify(record));
-      return record;
+      const db = await openIdb();
+      if (!db) return null;
+      return await new Promise((resolve) => {
+        const tx = db.transaction(IDB_STORE, "readonly");
+        const getReq = tx.objectStore(IDB_STORE).get("primary");
+        getReq.onsuccess = () => {
+          const v = getReq.result;
+          if (v?.pubJwk && v?.privJwk && v?.keyId) {
+            localStorage.setItem(ID_STORAGE_KEY, JSON.stringify(v));
+            resolve(v);
+          } else resolve(null);
+        };
+        getReq.onerror = () => resolve(null);
+      });
     }
 
     function arrayBufToB64(buf: ArrayBuffer) {
@@ -156,6 +212,115 @@ const repoSlug = "chandranshB/doon-university-pyqs";
       let bin = "";
       for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
       return btoa(bin);
+    }
+
+    function bytesToB64Url(bytes: Uint8Array) {
+      let bin = "";
+      for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+      return btoa(bin).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+    }
+
+    function bigIntTo32B64Url(v: bigint) {
+      const hex = v.toString(16).padStart(64, "0");
+      const out = new Uint8Array(32);
+      for (let i = 0; i < 32; i++) out[i] = parseInt(hex.slice(i * 2, i * 2 + 2), 16);
+      return bytesToB64Url(out);
+    }
+
+    // NIST P-256 scalar multiplication so Email + Phrase deterministically recovers the exact same ECDSA key
+    const P256_P = 0xffffffff00000001000000000000000000000000ffffffffffffffffffffffffn;
+    const P256_A = P256_P - 3n;
+    const P256_N = 0xffffffff00000000ffffffffffffffffbce6faada7179e84f3b9cac2fc632551n;
+    const P256_GX = 0x6b17d1f2e12c4247f8bce6e563a440f277037d812deb33a0f4a13945d898c296n;
+    const P256_GY = 0x4fe342e2fe1a7f9b8ee7eb4a7c0f9e162bce33576b315ececbb6406837bf51f5n;
+    const mod = (a: bigint, m = P256_P) => ((a % m) + m) % m;
+    function modPow(base: bigint, exp: bigint, m: bigint) {
+      let r = 1n, b = mod(base, m), e = exp;
+      while (e > 0n) { if (e & 1n) r = (r * b) % m; b = (b * b) % m; e >>= 1n; }
+      return r;
+    }
+    type JPt = [bigint, bigint, bigint];
+    function jDouble(pt: JPt): JPt {
+      const [X, Y, Z] = pt;
+      if (Z === 0n || Y === 0n) return [0n, 1n, 0n];
+      const S = mod(4n * X * Y * Y);
+      const M = mod(3n * X * X + P256_A * modPow(Z, 4n, P256_P));
+      const X3 = mod(M * M - 2n * S);
+      const Y3 = mod(M * (S - X3) - 8n * modPow(Y, 4n, P256_P));
+      const Z3 = mod(2n * Y * Z);
+      return [X3, Y3, Z3];
+    }
+    function jAdd(p1: JPt, p2: JPt): JPt {
+      if (p1[2] === 0n) return p2;
+      if (p2[2] === 0n) return p1;
+      const Z1Z1 = mod(p1[2] * p1[2]), Z2Z2 = mod(p2[2] * p2[2]);
+      const U1 = mod(p1[0] * Z2Z2), U2 = mod(p2[0] * Z1Z1);
+      const S1 = mod(p1[1] * p2[2] * Z2Z2), S2 = mod(p2[1] * p1[2] * Z1Z1);
+      if (U1 === U2) return S1 === S2 ? jDouble(p1) : [0n, 1n, 0n];
+      const H = mod(U2 - U1), R = mod(S2 - S1);
+      const HH = mod(H * H), HHH = mod(H * HH), V = mod(U1 * HH);
+      const X3 = mod(R * R - HHH - 2n * V);
+      const Y3 = mod(R * (V - X3) - S1 * HHH);
+      const Z3 = mod(H * p1[2] * p2[2]);
+      return [X3, Y3, Z3];
+    }
+    function scalarMultG(k: bigint): [bigint, bigint] {
+      let r: JPt = [0n, 1n, 0n];
+      let q: JPt = [P256_GX, P256_GY, 1n];
+      let s = k;
+      while (s > 0n) { if (s & 1n) r = jAdd(r, q); q = jDouble(q); s >>= 1n; }
+      const zInv = modPow(r[2], P256_P - 2n, P256_P);
+      const zInv2 = mod(zInv * zInv);
+      return [mod(r[0] * zInv2), mod(r[1] * zInv2 * zInv)];
+    }
+
+    async function deriveIdentityFromPhrase(email: string, phrase: string) {
+      const salt = new TextEncoder().encode(`doon-pyqs-p256-v1|${email.trim().toLowerCase()}`);
+      const baseKey = await crypto.subtle.importKey("raw", new TextEncoder().encode(phrase), "PBKDF2", false, ["deriveBits"]);
+      const bits = await crypto.subtle.deriveBits({ name: "PBKDF2", hash: "SHA-256", salt, iterations: 150000 }, baseKey, 256);
+      const bytes = new Uint8Array(bits);
+      let rawInt = 0n;
+      for (const b of bytes) rawInt = (rawInt << 8n) | BigInt(b);
+      const d = (rawInt % (P256_N - 1n)) + 1n;
+      const [px, py] = scalarMultG(d);
+      const pubJwk: any = { kty: "EC", crv: "P-256", x: bigIntTo32B64Url(px), y: bigIntTo32B64Url(py), ext: true };
+      const privJwk: any = { ...pubJwk, d: bigIntTo32B64Url(d), key_ops: ["sign"] };
+      // Verify WebCrypto accepts the derived key
+      await crypto.subtle.importKey("jwk", privJwk, { name: "ECDSA", namedCurve: "P-256" }, false, ["sign"]);
+      const thumbBuf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(JSON.stringify({ crv: pubJwk.crv, kty: pubJwk.kty, x: pubJwk.x, y: pubJwk.y })));
+      const keyId = [...new Uint8Array(thumbBuf)].map((b) => b.toString(16).padStart(2, "0")).join("").slice(0, 12);
+      return { pubJwk, privJwk, keyId, alias: "", email: email.trim(), recoverable: true };
+    }
+
+    async function ensureIdentityKey() {
+      const saved = await loadIdentityPersisted();
+      if (saved) return saved;
+      const kp = await crypto.subtle.generateKey({ name: "ECDSA", namedCurve: "P-256" }, true, ["sign", "verify"]);
+      const pubJwk = await crypto.subtle.exportKey("jwk", kp.publicKey);
+      const privJwk = await crypto.subtle.exportKey("jwk", kp.privateKey);
+      const thumbBuf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(JSON.stringify({ crv: pubJwk.crv, kty: pubJwk.kty, x: pubJwk.x, y: pubJwk.y })));
+      const keyId = [...new Uint8Array(thumbBuf)].map((b) => b.toString(16).padStart(2, "0")).join("").slice(0, 12);
+      const record = { pubJwk, privJwk, keyId, alias: "", email: "" };
+      await saveIdentityPersisted(record);
+      return record;
+    }
+
+    function encodeRecoveryCode(rec: any): string {
+      const compact = { pubJwk: rec.pubJwk, privJwk: rec.privJwk, keyId: rec.keyId, alias: rec.alias || "", email: rec.email || "" };
+      const bytes = new TextEncoder().encode(JSON.stringify(compact));
+      return "dukey1." + bytesToB64Url(bytes);
+    }
+
+    function decodeRecoveryCode(code: string): any {
+      const trimmed = code.trim();
+      const raw = trimmed.startsWith("dukey1.") ? trimmed.slice(7) : trimmed;
+      const b64 = raw.replace(/-/g, "+").replace(/_/g, "/") + "=".repeat((4 - (raw.length % 4)) % 4);
+      const bin = atob(b64);
+      const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      const parsed = JSON.parse(new TextDecoder().decode(bytes));
+      if (!parsed?.pubJwk || !parsed?.privJwk || !parsed?.keyId) throw new Error("Invalid recovery code");
+      return parsed;
     }
 
     document.addEventListener("astro:page-load", async () => {
@@ -170,8 +335,12 @@ const repoSlug = "chandranshB/doon-university-pyqs";
       const fileSub = document.getElementById("fileSub") as HTMLElement;
       const keyBadge = document.getElementById("keyBadge") as HTMLElement;
       const fAlias = document.getElementById("fAlias") as HTMLInputElement;
-      const creditChk = document.getElementById("creditGithubChk") as HTMLInputElement;
-      const emailFields = document.getElementById("emailFields") as HTMLElement;
+      const fEmail = document.getElementById("fEmail") as HTMLInputElement;
+      const fEmailLabel = document.getElementById("fEmailLabel") as HTMLLabelElement;
+      const anonSwitch = document.getElementById("anonSwitch") as HTMLInputElement;
+      const toggleRecoveryBtn = document.getElementById("toggleRecoveryBtn") as HTMLButtonElement;
+      const recoveryPanel = document.getElementById("recoveryPanel") as HTMLDivElement;
+      const renameBtn = document.getElementById("renameBtn") as HTMLButtonElement;
       const statusBox = document.getElementById("uploadStatus") as HTMLElement;
       const statusTitle = document.getElementById("statusTitle") as HTMLElement;
       const statusMsg = document.getElementById("statusMsg") as HTMLElement;
@@ -179,11 +348,21 @@ const repoSlug = "chandranshB/doon-university-pyqs";
 
       let identity = await ensureIdentityKey();
       if (identity.alias && !fAlias.value) fAlias.value = identity.alias;
-      keyBadge.textContent = `Key ID: ${identity.keyId} · Passwordless alias lock active`;
+      if (identity.email && !fEmail.value) fEmail.value = identity.email;
+      keyBadge.textContent = `Key ID: ${identity.keyId} · Saved in this browser`;
 
-      creditChk.onchange = () => {
-        emailFields.hidden = !creditChk.checked;
-        (document.getElementById("fEmail") as HTMLInputElement).required = creditChk.checked;
+      function syncAnonState() {
+        const anon = anonSwitch.checked;
+        fEmail.required = !anon;
+        fEmailLabel.textContent = anon ? "Recovery Email (optional, never published)" : "Email (for attribution & key recovery)";
+      }
+      anonSwitch.onchange = syncAnonState;
+      syncAnonState();
+
+      toggleRecoveryBtn.onclick = () => {
+        const open = recoveryPanel.hidden;
+        recoveryPanel.hidden = !open;
+        toggleRecoveryBtn.setAttribute("aria-expanded", open ? "true" : "false");
       };
 
       function inspectFile(file: File | undefined) {
@@ -206,9 +385,18 @@ const repoSlug = "chandranshB/doon-university-pyqs";
         }
       };
 
-      (document.getElementById("backupKeyBtn") as HTMLButtonElement).onclick = () => {
+      (document.getElementById("copyCodeBtn") as HTMLButtonElement).onclick = async () => {
         identity.alias = fAlias.value.trim();
-        localStorage.setItem(ID_STORAGE_KEY, JSON.stringify(identity));
+        identity.email = fEmail.value.trim();
+        await saveIdentityPersisted(identity);
+        await navigator.clipboard.writeText(encodeRecoveryCode(identity));
+        du.showToast("Recovery code copied");
+      };
+
+      (document.getElementById("backupKeyBtn") as HTMLButtonElement).onclick = async () => {
+        identity.alias = fAlias.value.trim();
+        identity.email = fEmail.value.trim();
+        await saveIdentityPersisted(identity);
         const blob = new Blob([JSON.stringify(identity, null, 2)], { type: "application/json" });
         const a = document.createElement("a");
         a.href = URL.createObjectURL(blob);
@@ -216,6 +404,15 @@ const repoSlug = "chandranshB/doon-university-pyqs";
         a.click();
         du.showToast("Saved recovery key file");
       };
+
+      async function applyRecoveredIdentity(parsed: any, sourceLabel: string) {
+        identity = parsed;
+        await saveIdentityPersisted(parsed);
+        if (parsed.alias) fAlias.value = parsed.alias;
+        if (parsed.email) fEmail.value = parsed.email;
+        keyBadge.textContent = `Key ID: ${identity.keyId} · ${sourceLabel}`;
+        du.showToast(sourceLabel);
+      }
 
       (document.getElementById("importKeyBtn") as HTMLButtonElement).onclick = () => {
         const picker = document.createElement("input");
@@ -227,16 +424,83 @@ const repoSlug = "chandranshB/doon-university-pyqs";
           try {
             const parsed = JSON.parse(await f.text());
             if (!parsed?.pubJwk || !parsed?.privJwk || !parsed?.keyId) throw new Error("Invalid key file");
-            identity = parsed;
-            localStorage.setItem(ID_STORAGE_KEY, JSON.stringify(parsed));
-            if (parsed.alias) fAlias.value = parsed.alias;
-            keyBadge.textContent = `Key ID: ${identity.keyId} · Recovery key imported`;
-            du.showToast("Recovery key imported");
+            await applyRecoveredIdentity(parsed, "Recovery key imported");
           } catch (err: any) {
             du.showToast(err.message || "Invalid key file");
           }
         };
         picker.click();
+      };
+
+      (document.getElementById("restoreCodeBtn") as HTMLButtonElement).onclick = async () => {
+        const raw = (document.getElementById("recoverCodeInput") as HTMLInputElement).value;
+        try {
+          const parsed = decodeRecoveryCode(raw);
+          await applyRecoveredIdentity(parsed, "Key restored from code");
+        } catch (err: any) {
+          du.showToast(err?.message || "Invalid recovery code");
+        }
+      };
+
+      (document.getElementById("derivePhraseBtn") as HTMLButtonElement).onclick = async () => {
+        const em = fEmail.value.trim();
+        const ph = (document.getElementById("phraseSecret") as HTMLInputElement).value;
+        if (!em) { du.showToast("Enter your email first"); fEmail.focus(); return; }
+        if (ph.length < 6) { du.showToast("Recovery phrase must be at least 6 characters"); return; }
+        try {
+          const derived = await deriveIdentityFromPhrase(em, ph);
+          derived.alias = fAlias.value.trim();
+          await applyRecoveredIdentity(derived, "Phrase key active (recoverable on any device)");
+        } catch (err: any) {
+          du.showToast(err?.message || "Could not derive key");
+        }
+      };
+
+      renameBtn.onclick = async () => {
+        const newAlias = fAlias.value.trim();
+        if (!newAlias) { du.showToast("Enter your new display name"); fAlias.focus(); return; }
+        renameBtn.disabled = true;
+        renameBtn.textContent = "Renaming...";
+        statusBox.hidden = false;
+        statusTitle.textContent = "Signing display name update...";
+        statusMsg.textContent = "";
+        try {
+          const signedAt = new Date().toISOString();
+          const privKey = await crypto.subtle.importKey("jwk", identity.privJwk, { name: "ECDSA", namedCurve: "P-256" }, false, ["sign"]);
+          const sigBuf = await crypto.subtle.sign(
+            { name: "ECDSA", hash: "SHA-256" },
+            privKey,
+            new TextEncoder().encode(`rename|${newAlias}|${signedAt}`)
+          );
+          const resp = await fetch(apiUrl, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              action: "rename",
+              newAlias,
+              contributor: {
+                alias: newAlias,
+                pubJwk: identity.pubJwk,
+                signatureB64: arrayBufToB64(sigBuf),
+                signedAt,
+              },
+            }),
+          });
+          const data = await resp.json().catch(() => ({}));
+          if (!resp.ok || !data.ok) throw new Error(data.error || `Rename failed (${resp.status})`);
+          identity.alias = newAlias;
+          await saveIdentityPersisted(identity);
+          statusTitle.textContent = "Display name update queued!";
+          statusMsg.textContent = `Your leaderboard name will update to "${newAlias}" shortly.`;
+          du.showToast(`Renamed to ${newAlias}`);
+        } catch (err: any) {
+          statusTitle.textContent = "Rename could not complete";
+          statusMsg.textContent = err?.message || "Server unavailable";
+          du.showToast(err?.message || "Rename error");
+        } finally {
+          renameBtn.disabled = false;
+          renameBtn.textContent = "Rename";
+        }
       };
 
       (document.getElementById("uploadForm") as HTMLFormElement).onsubmit = async (e) => {
@@ -246,8 +510,13 @@ const repoSlug = "chandranshB/doon-university-pyqs";
         if (file.size > 3_400_000) { du.showToast("PDF must be under 3.2 MB for direct upload"); return; }
 
         const alias = fAlias.value.trim();
+        const email = fEmail.value.trim();
+        const anon = anonSwitch.checked;
+        if (!anon && !email) { du.showToast("Please enter your email or enable anonymous mode"); fEmail.focus(); return; }
+
         identity.alias = alias;
-        localStorage.setItem(ID_STORAGE_KEY, JSON.stringify(identity));
+        identity.email = email;
+        await saveIdentityPersisted(identity);
 
         submitBtn.disabled = true;
         submitBtn.textContent = "Verifying & Uploading...";
@@ -281,9 +550,9 @@ const repoSlug = "chandranshB/doon-university-pyqs";
             pdfBase64: arrayBufToB64(buf),
             contributor: {
               alias,
-              anonymous: !creditChk.checked,
-              email: creditChk.checked ? (document.getElementById("fEmail") as HTMLInputElement).value.trim() : "",
-              githubUsername: creditChk.checked ? (document.getElementById("fGhUser") as HTMLInputElement).value.trim() : "",
+              anonymous: anon,
+              email: anon ? "" : email,
+              githubUsername: anon ? "" : alias,
               pubJwk: identity.pubJwk,
               signatureB64: arrayBufToB64(sigBuf),
               signedAt,
@@ -304,6 +573,10 @@ const repoSlug = "chandranshB/doon-university-pyqs";
           du.showToast("Uploaded cleanly!");
           (document.getElementById("uploadForm") as HTMLFormElement).reset();
           fAlias.value = alias;
+          fEmail.value = email;
+          anonSwitch.checked = anon;
+          syncAnonState();
+          dropzone.classList.remove("has-file");
           fileTitle.textContent = "Drop a scanned PDF here or click to browse";
           fileSub.textContent = "PDF up to 3.2 MB · Checked locally before upload";
         } catch (err: any) {

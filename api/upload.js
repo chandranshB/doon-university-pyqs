@@ -66,7 +66,52 @@ export default async function handler(req, res) {
 
   try {
     const body = typeof req.body === "string" ? JSON.parse(req.body) : (req.body || {});
-    const { department, program, semester, title, course_code, year, pdfBase64, contributor } = body;
+    const { action, newAlias, department, program, semester, title, course_code, year, pdfBase64, contributor } = body;
+
+    if (action === "rename") {
+      const cleanNew = String(newAlias || contributor?.alias || "").trim().slice(0, 48);
+      if (!cleanNew || !contributor?.pubJwk || !contributor?.signatureB64) {
+        return res.status(400).json({ ok: false, error: "Missing new display name or contributor key signature." });
+      }
+      const signedMsg = `rename|${cleanNew}|${String(contributor.signedAt || "")}`;
+      if (!verifySignature(contributor.pubJwk, signedMsg, contributor.signatureB64)) {
+        return res.status(403).json({ ok: false, error: "Invalid contributor cryptographic signature for rename." });
+      }
+      const uploadId = `ren-${Date.now().toString(36)}-${crypto.randomBytes(4).toString("hex")}`;
+      await ensureStagingBranch(repo, token, baseBranch);
+      const renameMeta = {
+        action: "rename",
+        upload_id: uploadId,
+        new_alias: cleanNew,
+        contributor: {
+          alias: cleanNew,
+          pubJwk: contributor.pubJwk,
+          signatureB64: contributor.signatureB64,
+          signedAt: String(contributor.signedAt || ""),
+        },
+      };
+      const putMeta = await ghFetch(repo, token, `/contents/intake/${uploadId}/meta.json`, {
+        method: "PUT",
+        body: JSON.stringify({
+          message: `intake: stage rename ${uploadId}`,
+          branch: STAGING_BRANCH,
+          content: Buffer.from(JSON.stringify(renameMeta, null, 2), "utf8").toString("base64"),
+        }),
+      });
+      if (!putMeta.ok) throw new Error(putMeta.data?.message || "Failed to stage rename request");
+      const disp = await ghFetch(repo, token, `/dispatches`, {
+        method: "POST",
+        body: JSON.stringify({ event_type: "intake-paper", client_payload: { upload_id: uploadId } }),
+      });
+      if (!disp.ok) throw new Error(disp.data?.message || "Failed to trigger verification workflow");
+      return res.status(202).json({
+        ok: true,
+        action: "rename",
+        uploadId,
+        newAlias: cleanNew,
+        message: "Rename request verified and queued!",
+      });
+    }
 
     if (!department || !title || !pdfBase64 || !contributor?.alias || !contributor?.pubJwk || !contributor?.signatureB64) {
       return res.status(400).json({ ok: false, error: "Missing required paper metadata, PDF file, or contributor signature." });
