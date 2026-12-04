@@ -613,12 +613,14 @@ select.clean-input,
   background: var(--md-surface-container-lowest); color: var(--md-on-surface);
   font-family: inherit; font-size: 14px; padding: 10px 14px; resize: vertical;
 }
+body:has(dialog[open]) { overflow: hidden; }
 .report-modal {
-  border: 1px solid var(--md-outline-variant); border-radius: 18px; padding: 22px;
-  background: var(--md-surface-container-lowest); color: var(--md-on-surface);
-  box-shadow: var(--md-elev-2); width: min(480px, calc(100vw - 28px)); max-width: 100%;
+  width: min(480px, calc(100vw - 28px));
 }
-.report-modal::backdrop, .md-sheet-dialog::backdrop { background: rgba(0, 0, 0, 0.5); }
+.report-modal::backdrop, .md-sheet-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(2px);
+}
 .md-sheet-dialog {
   border: none; border-radius: 28px; padding: 24px;
   background: var(--md-surface-container-high); color: var(--md-on-surface);
@@ -626,8 +628,9 @@ select.clean-input,
   animation: mdFadeSlide 180ms cubic-bezier(0.2, 0, 0, 1);
 }
 .md-sheet-handle {
-  display: none; width: 32px; height: 4px; border-radius: 999px;
+  display: none; width: 36px; height: 4px; border-radius: 999px;
   background: var(--md-outline-variant); margin: 0 auto 14px;
+  touch-action: none;
 }
 .md-sheet-head {
   display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px;
@@ -635,16 +638,21 @@ select.clean-input,
 .md-sheet-body { display: flex; flex-direction: column; gap: 14px; }
 .md-sheet-actions { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 @keyframes mdSheetUp {
-  from { opacity: 0; transform: translateY(24px); }
+  from { opacity: 0.6; transform: translateY(100%); }
   to { opacity: 1; transform: translateY(0); }
 }
 @media (max-width: 640px) {
   .md-sheet-dialog {
-    margin: auto 0 0 0; width: 100%; max-width: 100%;
-    border-radius: 28px 28px 0 0; padding: 12px 20px 28px;
-    animation: mdSheetUp 220ms cubic-bezier(0.2, 0, 0, 1);
+    position: fixed; inset: auto 0 0 0; margin: 0; width: 100%; max-width: 100%;
+    max-height: 88dvh; overflow-y: auto; overscroll-behavior: contain;
+    border-radius: 28px 28px 0 0;
+    padding: 10px 20px calc(22px + env(safe-area-inset-bottom, 0px));
+    will-change: transform;
+    animation: mdSheetUp 240ms cubic-bezier(0.32, 0.72, 0, 1);
   }
   .md-sheet-handle { display: block; }
+  .modal-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .modal-actions .pill-btn { width: 100%; justify-content: center; min-height: 44px; }
 }
 .report-modal h2 { margin: 0 0 4px; font-size: 18px; }
 .report-form { display: flex; flex-direction: column; gap: 12px; margin-top: 12px; }

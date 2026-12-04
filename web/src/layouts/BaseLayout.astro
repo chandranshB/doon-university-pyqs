@@ -124,6 +124,58 @@ const ogImageUrl = Astro.site ? new URL(withBase("crest.png"), Astro.site).toStr
           syncThemeButtons();
         };
       });
+
+      document.querySelectorAll<HTMLDialogElement>(".md-sheet-dialog").forEach((dlg) => {
+        if ((dlg as any).__sheetBound) return;
+        (dlg as any).__sheetBound = true;
+        let startY = 0;
+        let startT = 0;
+        let dy = 0;
+        let dragging = false;
+
+        const resetSheet = () => {
+          dlg.style.transform = "";
+          dlg.style.transition = "";
+          dragging = false;
+          dy = 0;
+        };
+
+        dlg.addEventListener("close", resetSheet);
+        dlg.addEventListener("click", (e) => {
+          if (e.target === dlg) dlg.close();
+        });
+        dlg.addEventListener("touchstart", (e) => {
+          if (window.innerWidth > 640 || e.touches.length !== 1) return;
+          const target = e.target as HTMLElement | null;
+          if (dlg.scrollTop > 0 && !target?.closest(".md-sheet-handle, .md-sheet-head")) return;
+          startY = e.touches[0].clientY;
+          startT = performance.now();
+          dy = 0;
+          dragging = true;
+          dlg.style.transition = "none";
+        }, { passive: true });
+        dlg.addEventListener("touchmove", (e) => {
+          if (!dragging) return;
+          const delta = e.touches[0].clientY - startY;
+          if (delta <= 0) { dy = 0; dlg.style.transform = ""; return; }
+          dy = delta;
+          dlg.style.transform = `translateY(${dy}px)`;
+        }, { passive: true });
+        dlg.addEventListener("touchend", () => {
+          if (!dragging) return;
+          const dt = Math.max(1, performance.now() - startT);
+          const velocity = dy / dt;
+          dlg.style.transition = "transform 200ms cubic-bezier(0.32, 0.72, 0, 1)";
+          if (dy > 85 || (dy > 28 && velocity > 0.45)) {
+            dlg.style.transform = "translateY(100%)";
+            setTimeout(() => { if (dlg.open) dlg.close(); }, 180);
+          } else {
+            dlg.style.transform = "translateY(0)";
+            setTimeout(() => { if (dlg.open) dlg.style.transition = ""; }, 200);
+          }
+          dragging = false;
+        }, { passive: true });
+      });
     });
 
     document.addEventListener("pointerdown", (e) => {

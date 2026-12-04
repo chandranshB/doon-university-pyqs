@@ -147,7 +147,8 @@ const paperJsonLd = [
 
     {hasOcr && <script type="application/json" id="ocrPlainData" set:html={JSON.stringify(plainText)} />}
 
-    <dialog class="report-modal" id="reportModal" aria-labelledby="reportModalTitle">
+    <dialog class="md-sheet-dialog report-modal" id="reportModal" aria-labelledby="reportModalTitle">
+      <div class="md-sheet-handle" aria-hidden="true"></div>
       <h2 id="reportModalTitle">{hasOcr ? "Report Paper or OCR Issue" : "Report Paper Issue"}</h2>
       <p class="browse-sub">Reported issues are logged for review automatically.</p>
       <form class="report-form" id="reportForm">
