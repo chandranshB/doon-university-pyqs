@@ -1,4 +1,26 @@
 {
   "version": 1,
-  "contributors": []
+  "contributors": [
+    {
+      "id": "dc42a183120bcdb1",
+      "alias": "chandranshB",
+      "pub_jwk": {
+        "crv": "P-256",
+        "ext": true,
+        "key_ops": [
+          "verify"
+        ],
+        "kty": "EC",
+        "x": "z3fpiXfcuBgyDMrWIJphhcAvRiOQAc5UF4q0-xo_45c",
+        "y": "TQ2v5El9YPBmnq96IxRg3ps90h_i2cORJldQpEaoKsE"
+      },
+      "papers_count": 1,
+      "anonymous": false,
+      "github_credited": true,
+      "first_at": "2026-12-04T06:59:36",
+      "last_at": "2026-12-04T06:59:36",
+      "email_hash": "c1d3b5035bf2bff1",
+      "github_username": "chandranshB"
+    }
+  ]
 }
