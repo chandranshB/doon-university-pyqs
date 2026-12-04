@@ -28,72 +28,87 @@ const repoSlug = "chandranshB/doon-university-pyqs";
     <form class="contrib-card" id="uploadForm">
       <label class="dropzone" id="dropzone" for="pdfFile">
         <input id="pdfFile" type="file" accept="application/pdf,.pdf" required />
+        <span class="dropzone-icon" aria-hidden="true">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM14 13v4h-4v-4H7l5-5 5 5h-3z"/></svg>
+        </span>
         <strong id="fileTitle">Drop a scanned PDF here or click to browse</strong>
-        <p class="browse-sub" id="fileSub" style="margin-top:6px">PDF up to 3.2 MB · Checked locally before upload</p>
+        <p class="browse-sub" id="fileSub" style="margin-top:2px">PDF up to 3.2 MB · Checked locally before upload</p>
       </label>
 
+      <div class="md-section-label">1. Document Details</div>
+
       <div class="form-grid">
-        <div class="field full">
+        <div class="md-field full">
           <label for="fDept">Department / School</label>
           <select class="clean-input" id="fDept" required>
             {data.departments.map((d) => <option value={d.name}>{d.name}</option>)}
           </select>
         </div>
-        <div class="field">
+        <div class="md-field">
           <label for="fTitle">Subject / Paper Title</label>
           <input class="clean-input" id="fTitle" type="text" required placeholder="e.g. Operating Systems" />
         </div>
-        <div class="field">
+        <div class="md-field">
           <label for="fCode">Course Code</label>
           <input class="clean-input" id="fCode" type="text" placeholder="e.g. CSC-201" />
         </div>
-        <div class="field">
+        <div class="md-field">
           <label for="fProg">Program (optional)</label>
           <input class="clean-input" id="fProg" type="text" placeholder="e.g. B.Sc. Computer Science" />
         </div>
-        <div class="field">
+        <div class="md-field">
           <label for="fSem">Semester</label>
           <select class="clean-input" id="fSem">
             <option value="">Unspecified</option>
             {[1, 2, 3, 4, 5, 6, 7, 8].map((n) => <option value={`Semester 0${n}`}>Semester 0{n}</option>)}
           </select>
         </div>
-        <div class="field">
+        <div class="md-field">
           <label for="fYear">Exam Year</label>
           <input class="clean-input" id="fYear" type="text" value="2025" pattern="20\d{2}" />
         </div>
       </div>
 
+      <div class="md-section-label">2. Contributor Attribution</div>
+
       <div class="id-box">
         <div class="id-row">
-          <div>
-            <strong>Contributor Identity</strong>
-            <div class="browse-sub" id="keyBadge">Preparing passwordless browser key...</div>
+          <div class="id-head-left">
+            <span class="id-badge-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M12.65 10C11.83 7.67 9.61 6 7 6c-3.31 0-6 2.69-6 6s2.69 6 6 6c2.61 0 4.83-1.67 5.65-4H17v4h4v-4h2v-4H12.65zM7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/></svg>
+            </span>
+            <div>
+              <strong>Contributor Identity</strong>
+              <div class="browse-sub" id="keyBadge">Preparing passwordless browser key...</div>
+            </div>
           </div>
-          <div style="display:flex;gap:6px;">
-            <button class="text-btn" id="backupKeyBtn" type="button">Backup Key</button>
-            <button class="text-btn" id="importKeyBtn" type="button">Import Key</button>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button class="pill-btn subtle" id="backupKeyBtn" type="button">Backup Key</button>
+            <button class="pill-btn subtle" id="importKeyBtn" type="button">Import Key</button>
           </div>
         </div>
 
         <div class="form-grid">
-          <div class="field full">
+          <div class="md-field full">
             <label for="fAlias">Display Name or Anonymous Alias</label>
             <input class="clean-input" id="fAlias" type="text" required maxlength="48" placeholder="e.g. Ananya_CSE or Anonymous_Doon" />
           </div>
         </div>
 
-        <label style="display:flex;align-items:center;gap:8px;font-size:13.5px;cursor:pointer;">
-          <input id="creditGithubChk" type="checkbox" />
+        <label class="md-switch-row" for="creditGithubChk">
           <span>Add my email to the Git commit (appears in GitHub Contributors)</span>
+          <span class="md-switch">
+            <input class="md-switch-input" id="creditGithubChk" type="checkbox" />
+            <span class="md-switch-track" aria-hidden="true"><span class="md-switch-thumb"></span></span>
+          </span>
         </label>
 
         <div class="form-grid" id="emailFields" hidden>
-          <div class="field">
+          <div class="md-field">
             <label for="fEmail">Email for Git Attribution</label>
             <input class="clean-input" id="fEmail" type="email" placeholder="you@example.com" />
           </div>
-          <div class="field">
+          <div class="md-field">
             <label for="fGhUser">GitHub Username (optional)</label>
             <input class="clean-input" id="fGhUser" type="text" placeholder="@username" />
           </div>
@@ -105,9 +120,12 @@ const repoSlug = "chandranshB/doon-university-pyqs";
         <p class="browse-sub" id="statusMsg"></p>
       </div>
 
-      <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
-        <span class="browse-sub">Passwordless key locks your alias so others cannot upload under it.</span>
-        <button class="pill-btn primary" id="submitBtn" type="submit">Submit Paper</button>
+      <div class="contrib-footer">
+        <span class="browse-sub">Passwordless ECDSA key locks your alias so others cannot upload under it.</span>
+        <button class="pill-btn primary" id="submitBtn" type="submit">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20h14v-2H5v2zm0-10h4v6h6v-6h4l-7-7-7 7z"/></svg>
+          <span>Submit Paper</span>
+        </button>
       </div>
     </form>
   </section>
@@ -169,6 +187,7 @@ const repoSlug = "chandranshB/doon-university-pyqs";
       };
 
       function inspectFile(file: File | undefined) {
+        dropzone.classList.toggle("has-file", Boolean(file));
         if (!file) return;
         const mb = (file.size / (1024 * 1024)).toFixed(2);
         fileTitle.textContent = file.name;
