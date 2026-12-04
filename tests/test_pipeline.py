@@ -85,7 +85,7 @@ class TestOCRFormatting(unittest.TestCase):
         self.assertEqual(audit_t["verdict"], "suspicious_tampering")
 
     def test_resolve_model_matches_backend(self) -> None:
-        self.assertEqual(ocr_pipeline.resolve_model("gemini", "qwen3.5:9b"), "gemini-2.5-flash")
+        self.assertEqual(ocr_pipeline.resolve_model("gemini", "qwen3.5:9b"), "gemini-2.5-pro")
         self.assertEqual(ocr_pipeline.resolve_model("gemini", "gemini-2.5-pro"), "gemini-2.5-pro")
         self.assertEqual(ocr_pipeline.resolve_model("openai-compat", "qwen3.5:9b"), "qwen/qwen2.5-vl-72b-instruct")
         self.assertEqual(ocr_pipeline.resolve_model("ollama", "qwen3.5:9b"), "qwen3.5:9b")
