@@ -97,6 +97,22 @@ const { title, description = "Doon University Previous Year Question Papers Arch
       });
     });
 
+    document.addEventListener("pointerdown", (e) => {
+      const target = (e.target as HTMLElement | null)?.closest(".pill-btn, .dropzone") as HTMLElement | null;
+      if (!target || (target as HTMLButtonElement).disabled) return;
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      const rect = target.getBoundingClientRect();
+      const size = Math.max(rect.width, rect.height);
+      const wave = document.createElement("span");
+      wave.className = "md-ripple-wave";
+      wave.style.width = `${size}px`;
+      wave.style.height = `${size}px`;
+      wave.style.left = `${e.clientX - rect.left - size / 2}px`;
+      wave.style.top = `${e.clientY - rect.top - size / 2}px`;
+      target.appendChild(wave);
+      wave.addEventListener("animationend", () => wave.remove(), { once: true });
+    });
+
     document.addEventListener("keydown", (e) => {
       if (e.key === "/" && !["INPUT", "TEXTAREA", "SELECT"].includes((document.activeElement?.tagName || ""))) {
         const inp = (document.getElementById("qInput") || document.getElementById("qTop")) as HTMLInputElement | null;

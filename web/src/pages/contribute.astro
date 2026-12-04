@@ -52,9 +52,12 @@ const repoSlug = "chandranshB/doon-university-pyqs";
           <label for="fCode">Course Code</label>
           <input class="clean-input" id="fCode" type="text" placeholder="e.g. CSC-201" />
         </div>
+      </div>
+
+      <div class="form-grid-3">
         <div class="md-field">
           <label for="fProg">Program (optional)</label>
-          <input class="clean-input" id="fProg" type="text" placeholder="e.g. B.Sc. Computer Science" />
+          <input class="clean-input" id="fProg" type="text" placeholder="e.g. B.Sc. CS" />
         </div>
         <div class="md-field">
           <label for="fSem">Semester</label>
@@ -83,7 +86,7 @@ const repoSlug = "chandranshB/doon-university-pyqs";
             </div>
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            <button class="pill-btn subtle" id="toggleRecoveryBtn" type="button" aria-expanded="false">Backup &amp; Recover Key</button>
+            <button class="pill-btn tonal" id="toggleRecoveryBtn" type="button" aria-expanded="false">Backup &amp; Recover Key</button>
           </div>
         </div>
 
@@ -92,7 +95,7 @@ const repoSlug = "chandranshB/doon-university-pyqs";
             <label for="fAlias">Display Name / Handle</label>
             <input class="clean-input" id="fAlias" type="text" required maxlength="48" placeholder="e.g. Ananya_CSE or @ananya" />
           </div>
-          <button class="pill-btn subtle" id="renameBtn" type="button" title="Update your display name using your saved browser key">Rename</button>
+          <button class="pill-btn tonal" id="renameBtn" type="button" title="Update your display name using your saved browser key">Rename</button>
         </div>
 
         <div class="form-grid">
@@ -116,9 +119,9 @@ const repoSlug = "chandranshB/doon-university-pyqs";
           </div>
 
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            <button class="pill-btn subtle" id="copyCodeBtn" type="button">Copy Recovery Code</button>
-            <button class="pill-btn subtle" id="backupKeyBtn" type="button">Download Key File</button>
-            <button class="pill-btn subtle" id="importKeyBtn" type="button">Import Key File</button>
+            <button class="pill-btn tonal" id="copyCodeBtn" type="button">Copy Recovery Code</button>
+            <button class="pill-btn tonal" id="backupKeyBtn" type="button">Download Key File</button>
+            <button class="pill-btn tonal" id="importKeyBtn" type="button">Import Key File</button>
           </div>
 
           <div class="name-action-row">
@@ -126,7 +129,7 @@ const repoSlug = "chandranshB/doon-university-pyqs";
               <label for="recoverCodeInput">Paste Recovery Code (dukey1...)</label>
               <input class="clean-input" id="recoverCodeInput" type="text" placeholder="dukey1...." />
             </div>
-            <button class="pill-btn subtle" id="restoreCodeBtn" type="button">Restore</button>
+            <button class="pill-btn tonal" id="restoreCodeBtn" type="button">Restore</button>
           </div>
 
           <div class="form-grid">
@@ -135,7 +138,7 @@ const repoSlug = "chandranshB/doon-university-pyqs";
               <input class="clean-input" id="phraseSecret" type="password" autocomplete="off" placeholder="Secret phrase to lock/recover via email" />
             </div>
             <div style="display:flex;align-items:center;">
-              <button class="pill-btn subtle" id="derivePhraseBtn" type="button" style="width:100%;justify-content:center;">Use / Recover Phrase Key</button>
+              <button class="pill-btn tonal" id="derivePhraseBtn" type="button" style="width:100%;justify-content:center;">Use / Recover Phrase Key</button>
             </div>
           </div>
         </div>
