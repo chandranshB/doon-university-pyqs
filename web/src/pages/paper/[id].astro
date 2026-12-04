@@ -90,20 +90,18 @@ const paperJsonLd = [
         </button>
         {hasOcr && <button class="pill-btn subtle" id="copyBtn" type="button">Copy</button>}
         {hasOcr && <button class="pill-btn subtle" id="printBtn" type="button">Print</button>}
-        {hasOcr && (
-          <button
-            class="pill-btn subtle"
-            id="reportOcrBtn"
-            type="button"
-            data-api={withBase("api/report-ocr")}
-            data-id={paper.id}
-            data-path={paper.path}
-            data-code={paper.code}
-            data-title={paper.t}
-          >
-            Report
-          </button>
-        )}
+        <button
+          class="pill-btn subtle"
+          id="reportOcrBtn"
+          type="button"
+          data-api={withBase("api/report-ocr")}
+          data-id={paper.id}
+          data-path={paper.path}
+          data-code={paper.code}
+          data-title={paper.t}
+        >
+          Report
+        </button>
         {!hasOcr && paper.ext === "pdf" && (
           <button
             class="pill-btn toggle"
@@ -149,32 +147,33 @@ const paperJsonLd = [
 
     {hasOcr && <script type="application/json" id="ocrPlainData" set:html={JSON.stringify(plainText)} />}
 
-    {hasOcr && (
-      <dialog class="report-modal" id="reportModal" aria-labelledby="reportModalTitle">
-        <h2 id="reportModalTitle">Report OCR Mismatch</h2>
-        <p class="browse-sub">Compare against Original PDF — reported issues queue a review automatically.</p>
-        <form class="report-form" id="reportForm">
-          <div class="field">
-            <label for="repCategory">What needs fixing?</label>
-            <select class="clean-input" id="repCategory" required>
-              <option value="Text typo / missing question">Text typo / missing question</option>
-              <option value="Missing diagram or wrong figure crop">Missing diagram or wrong figure crop</option>
-              <option value="Wrong page order / split sections">Wrong page order / split sections</option>
-              <option value="Table or math formatting mismatch">Table or math formatting mismatch</option>
-              <option value="Incomplete / cropped scan or errata">Incomplete / cropped scan or errata</option>
-            </select>
-          </div>
-          <div class="field">
-            <label for="repNotes">Details (optional)</label>
-            <textarea class="clean-textarea" id="repNotes" placeholder="e.g., Q3 diagram is cut off or Q2(b) has a typo..."></textarea>
-          </div>
-          <div class="modal-actions">
-            <button class="pill-btn subtle" id="repCancelBtn" type="button">Cancel</button>
-            <button class="pill-btn primary" id="repSubmitBtn" type="submit">Submit Report</button>
-          </div>
-        </form>
-      </dialog>
-    )}
+    <dialog class="report-modal" id="reportModal" aria-labelledby="reportModalTitle">
+      <h2 id="reportModalTitle">{hasOcr ? "Report Paper or OCR Issue" : "Report Paper Issue"}</h2>
+      <p class="browse-sub">Reported issues are logged for review automatically.</p>
+      <form class="report-form" id="reportForm">
+        <div class="field">
+          <label for="repCategory">What needs fixing?</label>
+          <select class="clean-input" id="repCategory" required>
+            {hasOcr && <option value="Text typo / missing question">Text typo / missing question</option>}
+            {hasOcr && <option value="Missing diagram or wrong figure crop">Missing diagram or wrong figure crop</option>}
+            {hasOcr && <option value="Wrong page order / split sections">Wrong page order / split sections</option>}
+            {hasOcr && <option value="Table or math formatting mismatch">Table or math formatting mismatch</option>}
+            {hasOcr && <option value="Incomplete / cropped scan or errata">Incomplete / cropped scan or errata</option>}
+            <option value="Wrong title / course code / semester">Wrong title / course code / semester</option>
+            <option value="Broken, blank, or corrupt PDF">Broken, blank, or corrupt PDF</option>
+            <option value="Duplicate or wrong department">Duplicate or wrong department</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="repNotes">Details (optional)</label>
+          <textarea class="clean-textarea" id="repNotes" placeholder="e.g., Wrong course code, blank page, or Q2(b) typo..."></textarea>
+        </div>
+        <div class="modal-actions">
+          <button class="pill-btn subtle" id="repCancelBtn" type="button">Cancel</button>
+          <button class="pill-btn primary" id="repSubmitBtn" type="submit">Submit Report</button>
+        </div>
+      </form>
+    </dialog>
   </section>
 
   <script>

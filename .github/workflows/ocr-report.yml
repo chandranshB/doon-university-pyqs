@@ -4,7 +4,7 @@ on:
   repository_dispatch:
     types: [ocr-report]
   issues:
-    types: [opened, labeled]
+    types: [opened]
 
 permissions:
   contents: write
