@@ -1,0 +1,315 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, First Semester, 2015",
+  "academic_year": "2015",
+  "school_department": "School of Physical Sciences",
+  "program": "Integrated M.Sc. Program ( Computer Science)",
+  "course_code": "CS-102",
+  "course_title": "Computer System Architecture",
+  "time_allowed": "3Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "(Short Answer Type Questions/ to be answered in about 25/50/75/150 words. Attempt All Questions. (Marks:- 6 X 1=6)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "How many flip flops are required to build a binary counter circuit to count from 0 to 1023?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "6",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "10",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "24",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "12",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "text": "Counter is a",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "combinational circuit.",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "sequential circuit.",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "both.",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "none.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3",
+          "text": "What will be Excess - 3 code for decimal ( 584 )?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "(0111 0100 1000).",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "(1000 1011 0111).",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "(1011 0111 1000).",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "(1000 0111 1110).",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "4",
+          "text": "In the toggle mode a JK flip-flop has",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "J = 0, K = 0.",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "J = 1, K = 1",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "J = 0, K = 1",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "J = 1, K = 0",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "5",
+          "text": "The 2's complement of the number of 1010101",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "0101011.",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "0101010.",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "1101010.",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "1110011.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "6",
+          "text": "Which of these sets of logic gates are designated as universal gates?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "NOR, NAND.",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "XOR, NOR, NAND.",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "OR, NOT, AND.",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "NOR, NAND, XNOR.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Short Answer Type Questions to be answered in about 75/100/250 words. Attempt All Questions. (Marks: 6X2=12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain different types of Flipflops.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Construct AND, OR, NOT using NAND gate.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is difference between Decoder & Multiplexer?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "How many flipflops will be complemented in a 10 bits binay counter to reach the next count after",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "i)",
+              "text": "1001100111",
+              "marks": null
+            },
+            {
+              "label": "ii)",
+              "text": "0011111111",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "5",
+          "text": "Differentiate using example between Combinational Circuits & Sequential Circuits",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Simplify the following Boolean Function using four variable maps F(A,B,C,D)=Σ(0,1,2,5,8,9,10)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "Long Answer Type Questions to be answered in about 750 words. (Marks: 4X3=12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write notes on any three of the following",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Half adder",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "Encoder",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "Multiplexer",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "Shift register",
+              "marks": null
+            },
+            {
+              "label": "e.",
+              "text": "Binary counter",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "21-12-2015"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "eee0a0adc17e",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 01/Computer System Architecture [cs-102].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-04T14:51:28",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, First Semester, 2015\n2015\nSchool of Physical Sciences\nIntegrated M.Sc. Program ( Computer Science)\nCS-102\nComputer System Architecture\n3Hours\n30\nNote: Attempt All Questions from Sections A,B,C.\nSECTION: A\n(Short Answer Type Questions/ to be answered in about 25/50/75/150 words. Attempt All Questions. (Marks:- 6 X 1=6)\n1 How many flip flops are required to build a binary counter circuit to count from 0 to 1023?\n1. 6\n2. 10\n3. 24\n4. 12\n2 Counter is a\n1. combinational circuit.\n2. sequential circuit.\n3. both.\n4. none.\n3 What will be Excess - 3 code for decimal ( 584 )?\n1. (0111 0100 1000).\n2. (1000 1011 0111).\n3. (1011 0111 1000).\n4. (1000 0111 1110).\n4 In the toggle mode a JK flip-flop has\n1. J = 0, K = 0.\n2. J = 1, K = 1\n3. J = 0, K = 1\n4. J = 1, K = 0\n5 The 2's complement of the number of 1010101\n1. 0101011.\n2. 0101010.\n3. 1101010.\n4. 1110011.\n6 Which of these sets of logic gates are designated as universal gates?\n1. NOR, NAND.\n2. XOR, NOR, NAND.\n3. OR, NOT, AND.\n4. NOR, NAND, XNOR.\nSECTION: B\nShort Answer Type Questions to be answered in about 75/100/250 words. Attempt All Questions. (Marks: 6X2=12)\n1 Explain different types of Flipflops.\n2 Construct AND, OR, NOT using NAND gate.\n3 What is difference between Decoder & Multiplexer?\n4 How many flipflops will be complemented in a 10 bits binay counter to reach the next count after\ni) 1001100111\nii) 0011111111\n5 Differentiate using example between Combinational Circuits & Sequential Circuits\n6 Simplify the following Boolean Function using four variable maps F(A,B,C,D)=Σ(0,1,2,5,8,9,10)\nSECTION: C\nLong Answer Type Questions to be answered in about 750 words. (Marks: 4X3=12)\n1 Write notes on any three of the following\na. Half adder\nb. Encoder\nc. Multiplexer\nd. Shift register\ne. Binary counter"
+}

@@ -1,0 +1,291 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Integrated M. Sc. (Computer Science), First Semester, End Semester Examination, 2016",
+  "academic_year": "2016",
+  "school_department": "Department of Computer Science, School of Physical Sciences",
+  "program": "Integrated M. Sc. (Computer Science)",
+  "course_code": "CSC-101",
+  "course_title": "Programming in C",
+  "time_allowed": "3 Hours",
+  "max_marks": "60",
+  "general_instructions": [
+    "Complement your answers with suitable examples (code segments)."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A (Short Answer Type Questions)",
+      "subheading": null,
+      "instructions": "(Total Marks: 12)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Define:",
+          "marks": "(2)",
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Array",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Structure",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2.",
+          "text": "Name two operators that cannot be applied to bit fields.",
+          "marks": "(1)"
+        },
+        {
+          "num": "3.",
+          "text": "What is the output of the following code segments?",
+          "marks": "(5)",
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "int k = 45, *a, *b;\na = &k; b = a; (*a)++; k++;\nprintf(\"k = %d\", k);",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "int k = 45;\nprintf(\"%d %d %d %d\", k == 45, k && 0, k > 0, sizeof(k));",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "short k = 0XABCD;\nk |= (1 << 4); printf(\"%hX\\n\", k);\nk &= ~(1 << 4); printf(\"%hX\\n\", k);",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "4.",
+          "text": "a) Define a macro ISLOWER(c) to check whether c is a lowercase alphabet.\nb) Define a nested macro TOUPPER(c) to convert c to uppercase alphabet if it is in lowercase.",
+          "marks": "(2)",
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Define a macro ISLOWER(c) to check whether c is a lowercase alphabet.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Define a nested macro TOUPPER(c) to convert c to uppercase alphabet if it is in lowercase.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "5.",
+          "text": "Write C statements, using fseek(), to seek the position pointer (corresponding to a FILE *fp)",
+          "marks": "(2)",
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "At the beginning of the file.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "At the end of the file.",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "1000 bytes forward from the current position.",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "1000 bytes backward from the end of the file.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B (Long Answer Type Questions)",
+      "subheading": null,
+      "instructions": "(Total Marks: 6 × 4 = 24)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Define a C function to test whether a string (the input argument) is a palindrome or not.",
+          "marks": null
+        },
+        {
+          "num": "2.",
+          "text": "Differentiate between the following functions:\na) gets() and fgets()\nb) puts() and fputs()",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "gets() and fgets()",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "puts() and fputs()",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3.",
+          "text": "Store the months of a year using either 2D-array of char or array of pointers to char. Define a C function that accepts a date from the user in d/m/y format and return the corresponding month name. (1 - January, 2 - February ...; for other values output Illegal month)",
+          "marks": null
+        },
+        {
+          "num": "4.",
+          "text": "Write short notes on any two of the following:\na) fgetc() and fputc()\nb) fprintf() anf fscanf()\nc) fread() and fwrite()",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "fgetc() and fputc()",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "fprintf() anf fscanf()",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "fread() and fwrite()",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "5.",
+          "text": "How do you open a file in C? Explain various modes in which the file can be opened.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "What is the objective of the following code?\nmain() {\nint n, i;\nprintf(\"Enter a number: \");\nscanf(\"%d\", &n);\nfor(i = 0; i < 8*sizeof(int); ++i)\nif(n & (1 << i)) break;\nfor(i = i+1; i < 8*sizeof(int); ++i)\nn = n ^ (1 << i);\nprintf(\"%d\", n);\n}",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C (Very Long Answer Type Questions)",
+      "subheading": null,
+      "instructions": "(Total Marks: 24)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Suppose there are two types of users viz., owner and others; and four types of permission that can be granted viz., read, write, append and execute.",
+          "marks": "(7)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Define a variable permission that contains eight 1-bit fields – first four representing owner’s permission and next four representing others’ permission. Initialize the variable so as to grant all but append permission to the owner and only execute permission to others.",
+              "marks": null
+            },
+            {
+              "label": "i)",
+              "text": "Write C expression to grant append permission to both types of users.",
+              "marks": null
+            },
+            {
+              "label": "ii)",
+              "text": "Write C expression to take away read permission from both types of users.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Define a variable permission of type unsigned char and implement the task specified in a) using bitwise operators.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2.",
+          "text": "Differentiate between",
+          "marks": "(7)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "internal and external variables in the context of scope, lifetime and initial value.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "pointer to an array and array of pointers.",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "structure and union",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3.",
+          "text": "Consider the following DATE and EVENT structures; and global variables diff of type DATE. and e of type EVENT.\ntypedef struct date {\nunsigned short d, m, y;\n} DATE;\nDATE diff;\n\ntypedef struct event {\nchar name[10]; //name of the event\nDATE date; //date of the event\n} EVENT;\nEVENT e;",
+          "marks": "(10)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Define a C function to compute the difference between two DATES in days, months and years. Store the difference in variable diff.\nWrite C functions to implement the following actions so as to maintain event records.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Add one or more event records.",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Update the records of one or more events.",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Display the names of recent events (not older than 20 days).",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "14/12/16"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 60,
+    "declared_max_marks": 60,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "6a6c41daf01a",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 01/Programming in C [csc101].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-04T15:07:38",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nIntegrated M. Sc. (Computer Science), First Semester, End Semester Examination, 2016\n2016\nDepartment of Computer Science, School of Physical Sciences\nIntegrated M. Sc. (Computer Science)\nCSC-101\nProgramming in C\n3 Hours\n60\nComplement your answers with suitable examples (code segments).\nSECTION: A (Short Answer Type Questions)\n(Total Marks: 12)\n1. Define:\na) Array\nb) Structure\n2. Name two operators that cannot be applied to bit fields.\n3. What is the output of the following code segments?\na) int k = 45, *a, *b;\na = &k; b = a; (*a)++; k++;\nprintf(\"k = %d\", k);\nb) int k = 45;\nprintf(\"%d %d %d %d\", k == 45, k && 0, k > 0, sizeof(k));\nc) short k = 0XABCD;\nk |= (1 << 4); printf(\"%hX\\n\", k);\nk &= ~(1 << 4); printf(\"%hX\\n\", k);\n4. a) Define a macro ISLOWER(c) to check whether c is a lowercase alphabet.\nb) Define a nested macro TOUPPER(c) to convert c to uppercase alphabet if it is in lowercase.\na) Define a macro ISLOWER(c) to check whether c is a lowercase alphabet.\nb) Define a nested macro TOUPPER(c) to convert c to uppercase alphabet if it is in lowercase.\n5. Write C statements, using fseek(), to seek the position pointer (corresponding to a FILE *fp)\na) At the beginning of the file.\nb) At the end of the file.\nc) 1000 bytes forward from the current position.\nd) 1000 bytes backward from the end of the file.\nSECTION: B (Long Answer Type Questions)\n(Total Marks: 6 × 4 = 24)\n1. Define a C function to test whether a string (the input argument) is a palindrome or not.\n2. Differentiate between the following functions:\na) gets() and fgets()\nb) puts() and fputs()\na) gets() and fgets()\nb) puts() and fputs()\n3. Store the months of a year using either 2D-array of char or array of pointers to char. Define a C function that accepts a date from the user in d/m/y format and return the corresponding month name. (1 - January, 2 - February ...; for other values output Illegal month)\n4. Write short notes on any two of the following:\na) fgetc() and fputc()\nb) fprintf() anf fscanf()\nc) fread() and fwrite()\na) fgetc() and fputc()\nb) fprintf() anf fscanf()\nc) fread() and fwrite()\n5. How do you open a file in C? Explain various modes in which the file can be opened.\n6. What is the objective of the following code?\nmain() {\nint n, i;\nprintf(\"Enter a number: \");\nscanf(\"%d\", &n);\nfor(i = 0; i < 8*sizeof(int); ++i)\nif(n & (1 << i)) break;\nfor(i = i+1; i < 8*sizeof(int); ++i)\nn = n ^ (1 << i);\nprintf(\"%d\", n);\n}\nSECTION: C (Very Long Answer Type Questions)\n(Total Marks: 24)\n1. Suppose there are two types of users viz., owner and others; and four types of permission that can be granted viz., read, write, append and execute.\na) Define a variable permission that contains eight 1-bit fields – first four representing owner’s permission and next four representing others’ permission. Initialize the variable so as to grant all but append permission to the owner and only execute permission to others.\ni) Write C expression to grant append permission to both types of users.\nii) Write C expression to take away read permission from both types of users.\nb) Define a variable permission of type unsigned char and implement the task specified in a) using bitwise operators.\n2. Differentiate between\na) internal and external variables in the context of scope, lifetime and initial value.\nb) pointer to an array and array of pointers.\nc) structure and union\n3. Consider the following DATE and EVENT structures; and global variables diff of type DATE. and e of type EVENT.\ntypedef struct date {\nunsigned short d, m, y;\n} DATE;\nDATE diff;\n\ntypedef struct event {\nchar name[10]; //name of the event\nDATE date; //date of the event\n} EVENT;\nEVENT e;\na) Define a C function to compute the difference between two DATES in days, months and years. Store the difference in variable diff.\nWrite C functions to implement the following actions so as to maintain event records.\nb) Add one or more event records.\nc) Update the records of one or more events.\nd) Display the names of recent events (not older than 20 days)."
+}

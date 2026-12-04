@@ -1,0 +1,172 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2016-17",
+  "academic_year": "2016-17",
+  "school_department": "School of Physical Sciences",
+  "program": "Integrated M.Sc. (Semester II)",
+  "course_code": "CSG – 151",
+  "course_title": "Data Structures using C",
+  "time_allowed": "2Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "Attempt any 6 of the following (6×1=6 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is a circular linked list?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Define a complete binary tree.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is the basic principle of a stack?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Define the node of a linked list with integer data using C language.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Write 2 computer based applications of queues.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "What is the problem with BST?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Write the syntax of dynamic memory allocation for integers in C language.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": "Attempt any 4 questions (4×3=12-Marks)",
+      "questions": [
+        {
+          "num": "8",
+          "text": "Define the node of a binary tree with integer data. How is this node different from a node of a doubly linked list?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "Write the function to traverse a linked list. The traversal operation will simply count the number of nodes.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "Write the function to insert an element to a queue. How is the overflow condition handled?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "11",
+          "text": "Write down the steps to create a binary tree and a binary search tree for following data: 12 7 16 3 8 11 19 2",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "12",
+          "text": "What is the inorder and preorder sequence of following expression tree?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [],
+          "figures": [
+            {
+              "path": "data/ocr_data/figures/2e26856de94c_p2_f1.jpg",
+              "caption": "Expression tree with operators *, +, *, / and operands a, b, c, d, e"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": "Attempt any 2 questions (2×6=12 Marks)",
+      "questions": [
+        {
+          "num": "13",
+          "text": "Write down a recursive function. Explain how stack data structure is used to execute this function.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "14",
+          "text": "Explain how queue may be implemented by using stack data structure. Write down the procedure/algorithm to explain the steps.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "15",
+          "text": "Write down push() and pop() functions to implement a stack of fixed size. The stack can be implemented with the help of a static array.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": true,
+  "diagram_notes": [
+    "Expression tree diagram under question 12"
+  ],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "23/3/17"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "2e26856de94c",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 02/Data Structures Using C [CSG 151].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-04T14:35:31",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2016-17\n2016-17\nSchool of Physical Sciences\nIntegrated M.Sc. (Semester II)\nCSG – 151\nData Structures using C\n2Hours\n30\nSECTION A\nAttempt any 6 of the following (6×1=6 Marks)\n1 What is a circular linked list?\n2 Define a complete binary tree.\n3 What is the basic principle of a stack?\n4 Define the node of a linked list with integer data using C language.\n5 Write 2 computer based applications of queues.\n6 What is the problem with BST?\n7 Write the syntax of dynamic memory allocation for integers in C language.\nSECTION B\nAttempt any 4 questions (4×3=12-Marks)\n8 Define the node of a binary tree with integer data. How is this node different from a node of a doubly linked list?\n9 Write the function to traverse a linked list. The traversal operation will simply count the number of nodes.\n10 Write the function to insert an element to a queue. How is the overflow condition handled?\n11 Write down the steps to create a binary tree and a binary search tree for following data: 12 7 16 3 8 11 19 2\n12 What is the inorder and preorder sequence of following expression tree?\nSECTION C\nAttempt any 2 questions (2×6=12 Marks)\n13 Write down a recursive function. Explain how stack data structure is used to execute this function.\n14 Explain how queue may be implemented by using stack data structure. Write down the procedure/algorithm to explain the steps.\n15 Write down push() and pop() functions to implement a stack of fixed size. The stack can be implemented with the help of a static array."
+}

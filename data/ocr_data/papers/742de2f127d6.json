@@ -1,0 +1,158 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY,DEHRADUN",
+  "exam_title": "End Semester Examination",
+  "academic_year": null,
+  "school_department": "SCHOOL OF PHYSICAL SCIENCE",
+  "program": "Integrated Msc Computer Science III semester",
+  "course_code": "CSC-202",
+  "course_title": "Microprocessor-And-Assembly-Programming",
+  "time_allowed": null,
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "1 x 6",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Define Machine Cycle .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is an Instruction Queue?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Which are the different categories of interrupts in 8086?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is an Assembler Directive?Give two examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Define I/O Interfacing.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Intel 8259 A is a/an _______ for 8086 microprocessor",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "3 x 4\nAttempt any four questions",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Differentiate between Shift and Rotate instructions with illustration using an example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Discuss about DMA mechanism.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain the gneric memory interfacing with block diagram .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Write about the register set of 8086 .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Describe the Instruction format in detail.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "6 x 2\nAttempt any two questions",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain about 8237 DMA controller with the help of its pin diagram.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Discuss about the architecture of 8086 with block diagram.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Discuss about various addressing modes in detail with examples for each.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "9/12/16",
+    "10/12/16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "742de2f127d6",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 03/Microprocessor and Assembly Programming [csc202].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-04T14:31:33",
+  "plain_text": "DOON UNIVERSITY,DEHRADUN\nEnd Semester Examination\nSCHOOL OF PHYSICAL SCIENCE\nIntegrated Msc Computer Science III semester\nCSC-202\nMicroprocessor-And-Assembly-Programming\n30\nSection A\n1 x 6\n1 Define Machine Cycle .\n2 What is an Instruction Queue?\n3 Which are the different categories of interrupts in 8086?\n4 What is an Assembler Directive?Give two examples.\n5 Define I/O Interfacing.\n6 Intel 8259 A is a/an _______ for 8086 microprocessor\nSection B\n3 x 4\nAttempt any four questions\n1 Differentiate between Shift and Rotate instructions with illustration using an example.\n2 Discuss about DMA mechanism.\n3 Explain the gneric memory interfacing with block diagram .\n4 Write about the register set of 8086 .\n5 Describe the Instruction format in detail.\nSection C\n6 x 2\nAttempt any two questions\n1 Explain about 8237 DMA controller with the help of its pin diagram.\n2 Discuss about the architecture of 8086 with block diagram.\n3 Discuss about various addressing modes in detail with examples for each."
+}

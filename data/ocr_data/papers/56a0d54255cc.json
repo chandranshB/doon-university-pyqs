@@ -1,0 +1,115 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "MID-TERM EXAMS",
+  "academic_year": "MARCH 2016",
+  "school_department": "SCHOOL OF TECHNOLOGY",
+  "program": "MSc. INTEGRATED, 2nd SEMESTER",
+  "course_code": "STM-510",
+  "course_title": "TECHNICAL WRITING",
+  "time_allowed": "2hrs",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section-A",
+      "subheading": null,
+      "instructions": "Do not use more than 25 words in any answer related to this section.\n\nDefine the following terms with suitable examples: (2x4=8)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Communication.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Levels of Communication.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Non-Verbal Communication.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Technology enabled Communication.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section-B",
+      "subheading": null,
+      "instructions": "Do not use more than 100 words in any answer of this section. (5x2=10)",
+      "questions": [
+        {
+          "num": "5.",
+          "text": "Write a letter to an MNC giving details about your inability to deliver their order for certain computer software programmes.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "You work for a certain MNC with branches in various countries. What kinds of communication barriers do you need to overcome in your professional life?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section- C",
+      "subheading": null,
+      "instructions": "(6x2=12)",
+      "questions": [
+        {
+          "num": "7.",
+          "text": "You are an expert in your field of work and have been invited to be a part of the interview panel selecting new candidates for your department. What kind of oral communication skills would you keep in mind while assessing the candidate’s potential?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "You are the Head of your Department which has been blamed for incompetency in managing an important project and misusing funds. How would you conduct a meeting to find out and rectify the problem? Explain in the form of dialogues spoken by you and your subordinates. (You may name them A, B, C, D etc.)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "30-3-2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "56a0d54255cc",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 02/Technical Writing [STM-510].pdf",
+  "backend": "gemini",
+  "model": "gemini-4-neon",
+  "processed_at": "2026-12-04T14:34:06",
+  "plain_text": "DOON UNIVERSITY\nMID-TERM EXAMS\nMARCH 2016\nSCHOOL OF TECHNOLOGY\nMSc. INTEGRATED, 2nd SEMESTER\nSTM-510\nTECHNICAL WRITING\n2hrs\n30\nSection-A\nDo not use more than 25 words in any answer related to this section.\n\nDefine the following terms with suitable examples: (2x4=8)\n1. Communication.\n2. Levels of Communication.\n3. Non-Verbal Communication.\n4. Technology enabled Communication.\nSection-B\nDo not use more than 100 words in any answer of this section. (5x2=10)\n5. Write a letter to an MNC giving details about your inability to deliver their order for certain computer software programmes.\n6. You work for a certain MNC with branches in various countries. What kinds of communication barriers do you need to overcome in your professional life?\nSection- C\n(6x2=12)\n7. You are an expert in your field of work and have been invited to be a part of the interview panel selecting new candidates for your department. What kind of oral communication skills would you keep in mind while assessing the candidate’s potential?\n8. You are the Head of your Department which has been blamed for incompetency in managing an important project and misusing funds. How would you conduct a meeting to find out and rectify the problem? Explain in the form of dialogues spoken by you and your subordinates. (You may name them A, B, C, D etc.)"
+}

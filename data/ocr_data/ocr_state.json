@@ -384,6 +384,138 @@
       "questions": 8,
       "duration_sec": 69.6,
       "updated_at": "2026-12-04T00:32:36"
+    },
+    "01_Question_Papers (PYQs)/AECC and Value Added Courses/Computer Science/Semester 01/IOT [CSS-101].pdf": {
+      "id": "ed8eeb907936",
+      "sha256": "ce7564a99383fec5",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-4-neon",
+      "pages": 1,
+      "questions": 6,
+      "duration_sec": 145.9,
+      "updated_at": "2026-12-04T14:29:04"
+    },
+    "01_Question_Papers (PYQs)/Department of English/BA Hons/Semester 04/English Fiction- II [BA English (Hons) 4th Sem 2025 Engl].pdf": {
+      "id": "9465b4fe48c1",
+      "sha256": "44e7ec4f0d7cf469",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-4-neon",
+      "pages": 1,
+      "questions": 5,
+      "duration_sec": 71.4,
+      "updated_at": "2026-12-04T14:30:20"
+    },
+    "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 04/Computer Networks [CSC 253].pdf": {
+      "id": "697d0b7e267d",
+      "sha256": "bfeb0051910fa3bf",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-4-neon",
+      "pages": 1,
+      "questions": 14,
+      "duration_sec": 33.2,
+      "updated_at": "2026-12-04T14:30:57"
+    },
+    "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 03/Microprocessor and Assembly Programming [csc202].pdf": {
+      "id": "742de2f127d6",
+      "sha256": "9c13216416085cd8",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-4-neon",
+      "pages": 1,
+      "questions": 14,
+      "duration_sec": 32.5,
+      "updated_at": "2026-12-04T14:31:33"
+    },
+    "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 02/Technical Writing [STM-510].pdf": {
+      "id": "56a0d54255cc",
+      "sha256": "57ecdadc98de1878",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-4-neon",
+      "pages": 1,
+      "questions": 8,
+      "duration_sec": 148.6,
+      "updated_at": "2026-12-04T14:34:06"
+    },
+    "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 02/Data Structures Using C [CSG 151].pdf": {
+      "id": "2e26856de94c",
+      "sha256": "2c0cb5419da0a6fe",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-4-neon",
+      "pages": 2,
+      "questions": 15,
+      "duration_sec": 80.6,
+      "updated_at": "2026-12-04T14:35:31"
+    },
+    "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 01/Basic Mathematics [csc103].pdf": {
+      "id": "4b0b8fc612a6",
+      "sha256": "fd17e9536006a99d",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-4-neon",
+      "pages": 2,
+      "questions": 14,
+      "duration_sec": 758.4,
+      "updated_at": "2026-12-04T14:48:13"
+    },
+    "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 01/Computer System Architecture [cs-102].pdf": {
+      "id": "eee0a0adc17e",
+      "sha256": "2567354d56d76a82",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-4-neon",
+      "pages": 2,
+      "questions": 13,
+      "duration_sec": 191.3,
+      "updated_at": "2026-12-04T14:51:28"
+    },
+    "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 01/Programming in C [csg101].pdf": {
+      "id": "67b743a87558",
+      "sha256": "c7e52687da135524",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-4-neon",
+      "pages": 2,
+      "questions": 16,
+      "duration_sec": 76.2,
+      "updated_at": "2026-12-04T14:52:49"
+    },
+    "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 01/Programming in C [csc101].pdf": {
+      "id": "6a6c41daf01a",
+      "sha256": "15d218409b05bb7f",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-4-neon",
+      "pages": 2,
+      "questions": 14,
+      "duration_sec": 885.8,
+      "updated_at": "2026-12-04T15:07:38"
+    },
+    "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 03/HTML and XML Programming [cyc201].pdf": {
+      "id": "5453bd039e54",
+      "sha256": "37a89d995a128bfa",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-4-neon",
+      "pages": 2,
+      "questions": 17,
+      "duration_sec": 289.0,
+      "updated_at": "2026-12-04T15:12:32"
     }
   }
 }

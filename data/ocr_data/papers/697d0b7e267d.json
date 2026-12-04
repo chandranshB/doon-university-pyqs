@@ -1,0 +1,159 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Mid Semester Examination",
+  "academic_year": null,
+  "school_department": "SCHOOL OF PHYSICAL SCIENCES",
+  "program": "Integrated MSc Computer Science Semester IV",
+  "course_code": "CSC 253",
+  "course_title": "Computer Networks",
+  "time_allowed": null,
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "1 x 6",
+      "questions": [
+        {
+          "num": "1",
+          "text": "A sine wave is a_______.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Expand a)SCTP b)ARP.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is baud rate/signalrate?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Name the techniques used for Digital to Analog conversion.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What are the steps in PCM?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Encode 110100011110 in Manchester Scheme.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt any four questions",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain about characteristics/parameters of sine waves with diagram.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Discuss about Twisted pair and Coaxial cable with its applications.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Briefly explain about circuit switched networks.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Explain Frequency Division Multiplexing.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Write about unguided transmission media.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Attempt any two questions",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Briefly Explain ISO/OSI model .Explain in detail about transport layer and data link layer.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain about time division multiplexing in detail.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Discuss about virtual-circuit networks.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "23/3/17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 6,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 6 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "697d0b7e267d",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 04/Computer Networks [CSC 253].pdf",
+  "backend": "gemini",
+  "model": "gemini-4-neon",
+  "processed_at": "2026-12-04T14:30:57",
+  "plain_text": "Doon University\nMid Semester Examination\nSCHOOL OF PHYSICAL SCIENCES\nIntegrated MSc Computer Science Semester IV\nCSC 253\nComputer Networks\n30\nSection A\n1 x 6\n1 A sine wave is a_______.\n2 Expand a)SCTP b)ARP.\n3 What is baud rate/signalrate?\n4 Name the techniques used for Digital to Analog conversion.\n5 What are the steps in PCM?\n6 Encode 110100011110 in Manchester Scheme.\nSection B\nAttempt any four questions\n1 Explain about characteristics/parameters of sine waves with diagram.\n2 Discuss about Twisted pair and Coaxial cable with its applications.\n3 Briefly explain about circuit switched networks.\n4 Explain Frequency Division Multiplexing.\n5 Write about unguided transmission media.\nSection C\nAttempt any two questions\n1 Briefly Explain ISO/OSI model .Explain in detail about transport layer and data link layer.\n2 Explain about time division multiplexing in detail.\n3 Discuss about virtual-circuit networks."
+}

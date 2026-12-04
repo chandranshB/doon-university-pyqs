@@ -1,0 +1,126 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, IV Semester, 2025",
+  "academic_year": "Academic Year 2024-2025",
+  "school_department": "School of Languages English",
+  "program": "BA English(Hons)",
+  "course_code": "ENC 252",
+  "course_title": "English Fiction II",
+  "time_allowed": "1.5 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": "(Very Short Answer Type Questions)",
+      "instructions": "3X2= 6 Marks",
+      "questions": [
+        {
+          "num": "Q1)",
+          "text": "Answer in not more than 25-30 words",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "i.",
+              "text": "Name any two novels by D H Lawrence.",
+              "marks": null
+            },
+            {
+              "label": "ii.",
+              "text": "What was the name of the battle fought between the men and the animals in Animal Farm?",
+              "marks": null
+            },
+            {
+              "label": "iii.",
+              "text": "What is an allegory?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": "(Short Answer Type Questions)",
+      "instructions": "3x4=12 Marks",
+      "questions": [
+        {
+          "num": "Q2)",
+          "text": "Answer in not more than 350 words:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "i)",
+              "text": "Briefly explain Sons and Lovers as a novel stating the ill effects of industrialization.",
+              "marks": null
+            },
+            {
+              "label": "ii)",
+              "text": "Do you think life was better or worse for animals on the Animal Farm since the revolution? Use examples from the text to support your answer.",
+              "marks": null
+            },
+            {
+              "label": "iii)",
+              "text": "Comment on the characterization of the pigs, in the novel Animal Farm and how do they overpower the animals through thought policing.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Long Answer Type Questions)",
+      "instructions": "2x6=12 Marks Answer any two in not more than 750 words:",
+      "questions": [
+        {
+          "num": "Q3)",
+          "text": "Can we assess Sons and Lovers as a working class novel? Discuss.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4)",
+          "text": "Boxer was a devoted worker of the farm. However, he was too naive to understand the trickeries of the pigs and met a sorry end. Elaborate.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q5)",
+          "text": "What is animalism, and how is it detailed in the novel Animal Farm?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "21/3/25"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "9465b4fe48c1",
+  "source_path": "01_Question_Papers (PYQs)/Department of English/BA Hons/Semester 04/English Fiction- II [BA English (Hons) 4th Sem 2025 Engl].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-04T14:30:20",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, IV Semester, 2025\nAcademic Year 2024-2025\nSchool of Languages English\nBA English(Hons)\nENC 252\nEnglish Fiction II\n1.5 Hours\n30\nSECTION : A\n(Very Short Answer Type Questions)\n3X2= 6 Marks\nQ1) Answer in not more than 25-30 words\ni. Name any two novels by D H Lawrence.\nii. What was the name of the battle fought between the men and the animals in Animal Farm?\niii. What is an allegory?\nSECTION : B\n(Short Answer Type Questions)\n3x4=12 Marks\nQ2) Answer in not more than 350 words:\ni) Briefly explain Sons and Lovers as a novel stating the ill effects of industrialization.\nii) Do you think life was better or worse for animals on the Animal Farm since the revolution? Use examples from the text to support your answer.\niii) Comment on the characterization of the pigs, in the novel Animal Farm and how do they overpower the animals through thought policing.\nSECTION: C\n(Long Answer Type Questions)\n2x6=12 Marks Answer any two in not more than 750 words:\nQ3) Can we assess Sons and Lovers as a working class novel? Discuss.\nQ4) Boxer was a devoted worker of the farm. However, he was too naive to understand the trickeries of the pigs and met a sorry end. Elaborate.\nQ5) What is animalism, and how is it detailed in the novel Animal Farm?"
+}

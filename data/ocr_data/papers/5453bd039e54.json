@@ -1,0 +1,419 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination",
+  "academic_year": "2016",
+  "school_department": "School of Physical Sciences",
+  "program": null,
+  "course_code": "CYC-201",
+  "course_title": "Inorganic Chemistry-II",
+  "time_allowed": "3 Hours.",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions"
+  ],
+  "sections": [
+    {
+      "heading": "Section: A",
+      "subheading": null,
+      "instructions": "(Marks: 10 Q x 1 = 10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Naturally occurring compounds are known as",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "metalloids",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "minerals",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "hard solids",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "soft solids",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "text": "Process of converting minerals in to oxides is called",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "smelting",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "reigning",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "roasting",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "bessemerization",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3",
+          "text": "Smelting is a process for",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "reduction of metal oxides",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "oxidation of minerals",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "oxidation of metals",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "melting of metals",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "4",
+          "text": "Solids whose atoms arrange themselves in different forms are",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "isotopes",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "crystals",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "allotropes",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "amorphous",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "5",
+          "text": "In graphite carbon atoms are arranged in layers of",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "pentagonal arrays",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "heptagonal arrays",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "octagonal arrays",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "hexagonal arrays",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "6",
+          "text": "Which one is most non-metallic ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "B",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Al",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Ga",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "In",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "7",
+          "text": "The pseudohalide ion among the following is",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Cl⁻",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "CN⁻",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "O₂²⁻",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "ClO₃⁻",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "8",
+          "text": "An oxoacid of sulphur is",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "SO₃",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "H₂S",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "H₂SO₄",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "SOCI₂",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "9",
+          "text": "Ortho-phosphoric acid is",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "dibasic",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "tribasic",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "tetrabasic",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "none of the above",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "10",
+          "text": "Which of the following statements is correct ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "H⁺ and Fe³⁺ are soft acids",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Cu⁺ and Ag⁺ are soft acids",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "NH₃ is a hard acid",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "F⁻ is a soft base",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section: B",
+      "subheading": null,
+      "instructions": "(Marks: 4Q x 2= 8)",
+      "questions": [
+        {
+          "num": "11",
+          "text": "Discuss the structure of the following molecules using VSEPR theory",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "i)",
+              "text": "ClF₃",
+              "marks": null
+            },
+            {
+              "label": "ii)",
+              "text": "XeF₆",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "12",
+          "text": "Write a short note on hydrometallurgy.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "13",
+          "text": "Comment on the basicity order of hydrides of group 15 elements.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "14",
+          "text": "What are pyrosilicates ? Explain in brief.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section: C",
+      "subheading": null,
+      "instructions": "(Marks: 3Q x 4= 12)",
+      "questions": [
+        {
+          "num": "15",
+          "text": "What are phosphazines ? Discuss the structures of two important chlorophosphazines ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "16",
+          "text": "Discuss the structures of borazine (B₃N₃H₆) and diborane (B₂H₆).",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "17",
+          "text": "Explain the following terms in brief:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "i)",
+              "text": "Clathrates",
+              "marks": null
+            },
+            {
+              "label": "ii)",
+              "text": "Inter pair effect",
+              "marks": null
+            },
+            {
+              "label": "iii)",
+              "text": "Catenation.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "5/12/16"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 17,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 17 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "5453bd039e54",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 03/HTML and XML Programming [cyc201].pdf",
+  "backend": "gemini",
+  "model": "gemini-4-neon",
+  "processed_at": "2026-12-04T15:12:32",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination\n2016\nSchool of Physical Sciences\nCYC-201\nInorganic Chemistry-II\n3 Hours.\n30\nNote: Attempt All Questions\nSection: A\n(Marks: 10 Q x 1 = 10)\n1 Naturally occurring compounds are known as\na) metalloids\nb) minerals\nc) hard solids\nd) soft solids\n2 Process of converting minerals in to oxides is called\na) smelting\nb) reigning\nc) roasting\nd) bessemerization\n3 Smelting is a process for\na) reduction of metal oxides\nb) oxidation of minerals\nc) oxidation of metals\nd) melting of metals\n4 Solids whose atoms arrange themselves in different forms are\na) isotopes\nb) crystals\nc) allotropes\nd) amorphous\n5 In graphite carbon atoms are arranged in layers of\na) pentagonal arrays\nb) heptagonal arrays\nc) octagonal arrays\nd) hexagonal arrays\n6 Which one is most non-metallic ?\na) B\nb) Al\nc) Ga\nd) In\n7 The pseudohalide ion among the following is\na) Cl⁻\nb) CN⁻\nc) O₂²⁻\nd) ClO₃⁻\n8 An oxoacid of sulphur is\na) SO₃\nb) H₂S\nc) H₂SO₄\nd) SOCI₂\n9 Ortho-phosphoric acid is\na) dibasic\nb) tribasic\nc) tetrabasic\nd) none of the above\n10 Which of the following statements is correct ?\na) H⁺ and Fe³⁺ are soft acids\nb) Cu⁺ and Ag⁺ are soft acids\nc) NH₃ is a hard acid\nd) F⁻ is a soft base\nSection: B\n(Marks: 4Q x 2= 8)\n11 Discuss the structure of the following molecules using VSEPR theory\ni) ClF₃\nii) XeF₆\n12 Write a short note on hydrometallurgy.\n13 Comment on the basicity order of hydrides of group 15 elements.\n14 What are pyrosilicates ? Explain in brief.\nSection: C\n(Marks: 3Q x 4= 12)\n15 What are phosphazines ? Discuss the structures of two important chlorophosphazines ?\n16 Discuss the structures of borazine (B₃N₃H₆) and diborane (B₂H₆).\n17 Explain the following terms in brief:\ni) Clathrates\nii) Inter pair effect\niii) Catenation."
+}

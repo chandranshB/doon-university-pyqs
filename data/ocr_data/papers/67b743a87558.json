@@ -1,0 +1,181 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, 2016-17",
+  "academic_year": null,
+  "school_department": "School of Physical Sciences",
+  "program": "Integrated M.Sc. (Semester I)",
+  "course_code": "CSG – 101",
+  "course_title": "Programming in C",
+  "time_allowed": "3 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "Attempt any 6 of the following (6×1=6 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is a pointer? Explain with the declaration of a pointer.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is the base address of an array?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Define the term string.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "How can a user-defined data type be created in C?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What is a recursive function? Give an example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "What will be the output of following code snippet?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "What is the problem with following declaration and assignment?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Explain following code snippet:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": "Attempt any 4 questions (3×4=12 Marks)",
+      "questions": [
+        {
+          "num": "9",
+          "text": "Input an integer. If the number is even, input a character variable otherwise input a real number. Print the values accordingly.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "Consider following details of a product ‘X’: product number (a 5-digit number), product type: A, B, C, D and year of manufacturing (4-digit year). Input the details for two such product items by creating appropriate user-defined data type. Print the input values.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "11",
+          "text": "Write the algorithm/program of sequential search. Consider the input elements as character variables.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "12",
+          "text": "Write the program to find the sum of following infinite-series:\n$1 + \\frac{2}{3} + \\frac{3}{4} + \\frac{4}{5} + \\frac{5}{6} + \\frac{6}{7} + ...$\nMention how many terms are used in your program to find the sum.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "13",
+          "text": "Write a function to add the elements of a 1D integer array. How this function can be called/used in any other function?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": "Attempt any 2 questions (2×6=12 Marks)",
+      "questions": [
+        {
+          "num": "14",
+          "text": "Write the program to sort an integer array of N elements. The number N is to be determined by the user.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "15",
+          "text": "Input a matrix of size 4×4. Find its transpose and store it into another matrix. Print both the matrices as output. What additional thing is required if the matrix is not a square matrix?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "16",
+          "text": "What problem do you think the following code may have? Rewrite it in an efficient way. Can a switch statement be used in place of if statement? Explain with proper reasons to support your answer.\nint x=47;\nif(x>=75)\n    printf(\"A Good Number\");\nif(x>=50)\n    printf(\"A Moderate Value\");\nif(x>=25)\n    printf(\"A Small Entity\");\nif(x<25)\n    printf(\"A Poor Data\");",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "location": "question",
+      "printed_text": "How.can.a.user-defined data.type.be.created.in.C?",
+      "corrected_text": "How can a user-defined data type be created in C?",
+      "kind": "struck_through",
+      "likely_intent": "genuine_correction"
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "9-12-16"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "minor_errata",
+    "score": 94,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [
+      "'How.can.a.user-defined data.type.be.created.in.C?' corrected to 'How can a user-defined data type be created in C?' in scan (question)"
+    ],
+    "warnings": []
+  },
+  "id": "67b743a87558",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 01/Programming in C [csg101].pdf",
+  "backend": "gemini",
+  "model": "gemini-4-neon",
+  "processed_at": "2026-12-04T14:52:49",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, 2016-17\nSchool of Physical Sciences\nIntegrated M.Sc. (Semester I)\nCSG – 101\nProgramming in C\n3 Hours\n30\nSECTION A\nAttempt any 6 of the following (6×1=6 Marks)\n1 What is a pointer? Explain with the declaration of a pointer.\n2 What is the base address of an array?\n3 Define the term string.\n4 How can a user-defined data type be created in C?\n5 What is a recursive function? Give an example.\n6 What will be the output of following code snippet?\n7 What is the problem with following declaration and assignment?\n8 Explain following code snippet:\nSECTION B\nAttempt any 4 questions (3×4=12 Marks)\n9 Input an integer. If the number is even, input a character variable otherwise input a real number. Print the values accordingly.\n10 Consider following details of a product ‘X’: product number (a 5-digit number), product type: A, B, C, D and year of manufacturing (4-digit year). Input the details for two such product items by creating appropriate user-defined data type. Print the input values.\n11 Write the algorithm/program of sequential search. Consider the input elements as character variables.\n12 Write the program to find the sum of following infinite-series:\n$1 + \\frac{2}{3} + \\frac{3}{4} + \\frac{4}{5} + \\frac{5}{6} + \\frac{6}{7} + ...$\nMention how many terms are used in your program to find the sum.\n13 Write a function to add the elements of a 1D integer array. How this function can be called/used in any other function?\nSECTION C\nAttempt any 2 questions (2×6=12 Marks)\n14 Write the program to sort an integer array of N elements. The number N is to be determined by the user.\n15 Input a matrix of size 4×4. Find its transpose and store it into another matrix. Print both the matrices as output. What additional thing is required if the matrix is not a square matrix?\n16 What problem do you think the following code may have? Rewrite it in an efficient way. Can a switch statement be used in place of if statement? Explain with proper reasons to support your answer.\nint x=47;\nif(x>=75)\n    printf(\"A Good Number\");\nif(x>=50)\n    printf(\"A Moderate Value\");\nif(x>=25)\n    printf(\"A Small Entity\");\nif(x<25)\n    printf(\"A Poor Data\");"
+}

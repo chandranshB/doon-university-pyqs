@@ -1,0 +1,99 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination",
+  "academic_year": "2022-2023 (Odd Semester)",
+  "school_department": "Department of Computer Science, School of Physical Sciences",
+  "program": "Integrated M.Sc. (Computer Science), First Semester",
+  "course_code": "CSS-101",
+  "course_title": "Introduction to IoT",
+  "time_allowed": "2:00 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Differentiate between IoT devices and Computers.",
+          "marks": "3 marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Differentiate between Actuator and Sensors with suitable examples.",
+          "marks": "3 marks",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.3",
+          "text": "Explain Societal impact of IoT with current significances.",
+          "marks": "5 marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.4",
+          "text": "Explain IoT architecture with its advantages and disadvantages.",
+          "marks": "7 marks",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.5",
+          "text": "Write a short note on technologies of IoT and how Industries can benefit from IoT?",
+          "marks": "5 marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.6",
+          "text": "Explain Case Study of “Alexa” IoT device in terms of technology, limitation, uses and disadvantages.",
+          "marks": "7 marks",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "ed8eeb907936",
+  "source_path": "01_Question_Papers (PYQs)/AECC and Value Added Courses/Computer Science/Semester 01/IOT [CSS-101].pdf",
+  "backend": "gemini",
+  "model": "gemini-4-neon",
+  "processed_at": "2026-12-04T14:29:04",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination\n2022-2023 (Odd Semester)\nDepartment of Computer Science, School of Physical Sciences\nIntegrated M.Sc. (Computer Science), First Semester\nCSS-101\nIntroduction to IoT\n2:00 Hours\n30\nSECTION: A\nQ.1 Differentiate between IoT devices and Computers.\nQ.2 Differentiate between Actuator and Sensors with suitable examples.\nSECTION: B\nQ.3 Explain Societal impact of IoT with current significances.\nQ.4 Explain IoT architecture with its advantages and disadvantages.\nSECTION: C\nQ.5 Write a short note on technologies of IoT and how Industries can benefit from IoT?\nQ.6 Explain Case Study of “Alexa” IoT device in terms of technology, limitation, uses and disadvantages."
+}

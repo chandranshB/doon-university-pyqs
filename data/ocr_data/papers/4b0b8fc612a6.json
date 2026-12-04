@@ -1,0 +1,320 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Integrated M. Sc. (Computer Science), First Semester, End Semester Examination, 2016",
+  "academic_year": "2016",
+  "school_department": "Department of Computer Science, School of Physical Sciences",
+  "program": "Integrated M. Sc. (Computer Science)",
+  "course_code": "CSC-103",
+  "course_title": "Basic Mathematics",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "(Total Marks: 5 x 2 = 10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Fill up the blanks:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Every equivalence relation on a set induces a unique ____ of the set.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "A linear system of equations, represented in the matrix form Ax = b, is inconsistent if ____.",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "$f(x)$ is said to have a horizontal asymptote at $y=b$ if ____.",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "The iterative formula to compute reciprocal of a number $k$ using Newton's method is ____.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2.",
+          "text": "Differentiate the following functions w.r.t. x:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "$\\sqrt{2x+(3x-4x^2)^3}$",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "$(1-2x)^{\\cosh x}$",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3.",
+          "text": "Evaluate the following limits.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "$\\lim_{x \\to 0} x^2 e^{\\sin(100/x)}$",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "$\\lim_{x \\to -\\infty} \\frac{\\sqrt{4x^2+16}}{3-2x}$",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "4.",
+          "text": "Determine linear approximation to",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "$\\sin x$ at $x=0$",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "$3\\sqrt[3]{x}-1$ at $x=8$",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "5.",
+          "text": "Approximate the area between $f(x)=-x^2+1$ and x-axis from $x=-2$ to $x=2$ with 4 equal sub-divisions using:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Left Riemann Sum",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Right Riemann Sum",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Mid-point Riemann Sum",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Trapezoidal Rule",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(Total Marks: 5 x 4 = 20)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Show that all positive integral powers of a symmetric matrix are symmetric.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "If 'A' and 'B' are symmetric matrices, show that ABA is also symmetric. Is AB always symmetric?",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2.",
+          "text": "",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Given that $f(x)$ is continuous and differentiable in $[-10,-2]$, $f(-2)=-4$ and $f'(x)>-4$, find the range of values $f(-10)$ can take.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Show that $f(x)=7x^3+5x-1$ has exactly one real root.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3",
+          "text": "A light is on the top of a 12 ft tall pole and a 5 ft 6 in tall person is walking away from the pole at a rate of 2 ft/sec.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "At what rate is the tip of the shadow moving away from the pole when the person is 25 ft away from the pole?",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "At what rate is the tip of the shadow moving away from the person when the person is 25 ft away from the pole?",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "4",
+          "text": "Differentiate the following integrals at the given point.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "\\(\\int_{x}^{45} \\sqrt{|\\cos t|} \\, dt\\) at \\(x = 4\\pi/3\\)",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "\\(\\int_{x^2}^{2x^3} (-4t^2 + 2t) \\, dt\\) at \\(x = 1/2\\)",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "5",
+          "text": "Define an improper integral. Evaluate the following improper integrals and classify each as convergent or divergent.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "\\(\\int_{-\\infty}^{\\infty} \\frac{250}{25 + t^2} dt\\)",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "\\(\\int_{0}^{1/2} \\frac{1}{(2t - 1)^2} dt\\)",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "(Total Marks: 4 x 5 = 20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": null,
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Solve the following non-homogeneous linear system using Gauss Elimination and Back Substitution: 3.0x₁ + 2.0x₂ + 2.0x₃ - 5.0x₄ = 8.0   0.6x₁ + 1.5x₂ + 1.5x₃ - 5.4x₄ = 2.7   1.2x₁ - 0.3x₂ - 0.3x₃ + 2.4x₄ = 2.1",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Find the eigenvalues and eigenvectors of the following matrix: \\(\\mathbf{A} = \\begin{bmatrix} 1 & -3 & 3 \\\\ 3 & -5 & 3 \\\\ 6 & -6 & -4 \\end{bmatrix}\\)",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "text": "Find and classify all the critical points of the following function. Also determine the intervals in which the function is increasing and decreasing. \\(f(x) = x \\sqrt[3]{x^2 - 4}\\)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain Newton's method to approximate solution to \\(f(x) = 0\\). Use the method to find approximations to the following correct to 6 decimal places.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "\\(\\sqrt[3]{3}\\)",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Point of intersection of \\(y = 2x\\) and \\(y = \\cos x\\)",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "4",
+          "text": "Evaluate the following definite integrals using Riemann sum.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "\\(\\int_{-5}^{-1} (x^3 + 2x^2 - 5) dx\\)",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "\\(\\int_{0}^{10} 10 e^{2x} dx\\)",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "6/12/16"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "4b0b8fc612a6",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 01/Basic Mathematics [csc103].pdf",
+  "backend": "gemini",
+  "model": "gemini-4-neon",
+  "processed_at": "2026-12-04T14:48:13",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nIntegrated M. Sc. (Computer Science), First Semester, End Semester Examination, 2016\n2016\nDepartment of Computer Science, School of Physical Sciences\nIntegrated M. Sc. (Computer Science)\nCSC-103\nBasic Mathematics\n3 Hours\n50\nSECTION: A\n(Total Marks: 5 x 2 = 10)\n1. Fill up the blanks:\na) Every equivalence relation on a set induces a unique ____ of the set.\nb) A linear system of equations, represented in the matrix form Ax = b, is inconsistent if ____.\nc) $f(x)$ is said to have a horizontal asymptote at $y=b$ if ____.\nd) The iterative formula to compute reciprocal of a number $k$ using Newton's method is ____.\n2. Differentiate the following functions w.r.t. x:\na) $\\sqrt{2x+(3x-4x^2)^3}$\nb) $(1-2x)^{\\cosh x}$\n3. Evaluate the following limits.\na) $\\lim_{x \\to 0} x^2 e^{\\sin(100/x)}$\nb) $\\lim_{x \\to -\\infty} \\frac{\\sqrt{4x^2+16}}{3-2x}$\n4. Determine linear approximation to\na) $\\sin x$ at $x=0$\nb) $3\\sqrt[3]{x}-1$ at $x=8$\n5. Approximate the area between $f(x)=-x^2+1$ and x-axis from $x=-2$ to $x=2$ with 4 equal sub-divisions using:\na) Left Riemann Sum\nb) Right Riemann Sum\nc) Mid-point Riemann Sum\nd) Trapezoidal Rule\nSECTION: B\n(Total Marks: 5 x 4 = 20)\n1.\na) Show that all positive integral powers of a symmetric matrix are symmetric.\nb) If 'A' and 'B' are symmetric matrices, show that ABA is also symmetric. Is AB always symmetric?\n2.\na) Given that $f(x)$ is continuous and differentiable in $[-10,-2]$, $f(-2)=-4$ and $f'(x)>-4$, find the range of values $f(-10)$ can take.\nb) Show that $f(x)=7x^3+5x-1$ has exactly one real root.\n3 A light is on the top of a 12 ft tall pole and a 5 ft 6 in tall person is walking away from the pole at a rate of 2 ft/sec.\na) At what rate is the tip of the shadow moving away from the pole when the person is 25 ft away from the pole?\nb) At what rate is the tip of the shadow moving away from the person when the person is 25 ft away from the pole?\n4 Differentiate the following integrals at the given point.\na) \\(\\int_{x}^{45} \\sqrt{|\\cos t|} \\, dt\\) at \\(x = 4\\pi/3\\)\nb) \\(\\int_{x^2}^{2x^3} (-4t^2 + 2t) \\, dt\\) at \\(x = 1/2\\)\n5 Define an improper integral. Evaluate the following improper integrals and classify each as convergent or divergent.\na) \\(\\int_{-\\infty}^{\\infty} \\frac{250}{25 + t^2} dt\\)\nb) \\(\\int_{0}^{1/2} \\frac{1}{(2t - 1)^2} dt\\)\nSECTION: C\n(Total Marks: 4 x 5 = 20)\n1 None\na) Solve the following non-homogeneous linear system using Gauss Elimination and Back Substitution: 3.0x₁ + 2.0x₂ + 2.0x₃ - 5.0x₄ = 8.0   0.6x₁ + 1.5x₂ + 1.5x₃ - 5.4x₄ = 2.7   1.2x₁ - 0.3x₂ - 0.3x₃ + 2.4x₄ = 2.1\nb) Find the eigenvalues and eigenvectors of the following matrix: \\(\\mathbf{A} = \\begin{bmatrix} 1 & -3 & 3 \\\\ 3 & -5 & 3 \\\\ 6 & -6 & -4 \\end{bmatrix}\\)\n2 Find and classify all the critical points of the following function. Also determine the intervals in which the function is increasing and decreasing. \\(f(x) = x \\sqrt[3]{x^2 - 4}\\)\n3 Explain Newton's method to approximate solution to \\(f(x) = 0\\). Use the method to find approximations to the following correct to 6 decimal places.\na) \\(\\sqrt[3]{3}\\)\nb) Point of intersection of \\(y = 2x\\) and \\(y = \\cos x\\)\n4 Evaluate the following definite integrals using Riemann sum.\na) \\(\\int_{-5}^{-1} (x^3 + 2x^2 - 5) dx\\)\nb) \\(\\int_{0}^{10} 10 e^{2x} dx\\)"
+}
