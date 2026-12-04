@@ -44,7 +44,8 @@ const ogImageUrl = Astro.site ? new URL(withBase("crest.png"), Astro.site).toStr
   <meta name="twitter:description" content={description} />
   <meta name="twitter:image" content={ogImageUrl} />
   <title>{title}</title>
-  <link rel="icon" type="image/png" href={withBase("crest.png")} />
+  <link rel="icon" type="image/png" href={withBase("favicon.png")} />
+  <link rel="apple-touch-icon" href={withBase("favicon.png")} />
   {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
