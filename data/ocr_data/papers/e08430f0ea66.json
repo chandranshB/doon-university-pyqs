@@ -1,0 +1,115 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, IInd Semester 2025",
+  "academic_year": "Academic Year 2024-25 (Even Semester)",
+  "school_department": "School of Technology, Department of Computer Science",
+  "program": "B.Tech. Computer Science and Engineering",
+  "course_code": "CEC153",
+  "course_title": "Fundamentals of Electronics",
+  "time_allowed": "1.5 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Very Short Answer Type Questions)",
+      "instructions": "3×2= 6",
+      "questions": [
+        {
+          "num": "1",
+          "text": "List some key characteristics of a Bipolar Junction Transistor.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What are different types of filters used to improve power supply?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Draw input and output transfer characteristics of CB configurations.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Short Answer Type Questions)",
+      "instructions": "3×4= 12",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain the working of common emitter and common collector configuration. Also identify the relation between β and γ.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Discuss about different types of Bipolar Junction Transistor regions.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What are different types of semiconductors? How many types of BJT formations are possible? Briefly explain the working of each type of BJT.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Long Answer Type Questions)",
+      "instructions": "2×6= 12",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What are clippers? How are clippers different from clampers? Discuss about different types of clippers and clampers with circuit diagrams and waveform.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Describe the working of a full wave rectifier. What are the performance parameters used to measure rectifier performance?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "22/3/25"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "e08430f0ea66",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Tech. Computer Science & Engineering/Semester 02/Fundamentals of Electronics [B.Tech. Computer Science and Engine].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-04T17:20:43",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, IInd Semester 2025\nAcademic Year 2024-25 (Even Semester)\nSchool of Technology, Department of Computer Science\nB.Tech. Computer Science and Engineering\nCEC153\nFundamentals of Electronics\n1.5 Hours\n30\nSECTION: A\n(Very Short Answer Type Questions)\n3×2= 6\n1 List some key characteristics of a Bipolar Junction Transistor.\n2 What are different types of filters used to improve power supply?\n3 Draw input and output transfer characteristics of CB configurations.\nSECTION: B\n(Short Answer Type Questions)\n3×4= 12\n1 Explain the working of common emitter and common collector configuration. Also identify the relation between β and γ.\n2 Discuss about different types of Bipolar Junction Transistor regions.\n3 What are different types of semiconductors? How many types of BJT formations are possible? Briefly explain the working of each type of BJT.\nSECTION: C\n(Long Answer Type Questions)\n2×6= 12\n1 What are clippers? How are clippers different from clampers? Discuss about different types of clippers and clampers with circuit diagrams and waveform.\n2 Describe the working of a full wave rectifier. What are the performance parameters used to measure rectifier performance?"
+}

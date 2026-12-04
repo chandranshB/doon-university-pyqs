@@ -1,0 +1,187 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, Third Semester, 2023",
+  "academic_year": "Academic Year 2023-24 (Odd Semester)",
+  "school_department": "School of Technology, Department of Computer Science",
+  "program": "B.Sc. Hons with Research (Computer Science)",
+  "course_code": "CSC-203",
+  "course_title": "Software Engineering",
+  "time_allowed": "3.00 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Attempt all the questions",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is the difference between black-box testing and white -box testing.",
+          "marks": "(1 marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "In software design the outcome of low-level design is called__________.",
+          "marks": "(1 marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is debugging? Differentiate between Brute-force method and Backtracking.",
+          "marks": "(2 marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "If two modules share some global data items, then the modules are __________coupled.",
+          "marks": "(1 marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "If a module contains functions that are related by the fact that all the functions must be executed in the same time span, the module is said to exhibit __________ cohesion.",
+          "marks": "(1 marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "List the characteristics of a good SRS document.",
+          "marks": "(2 marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Explain Software maintenance and its types.",
+          "marks": "(2 marks)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Attempt all the questions (5 marks each)",
+      "questions": [
+        {
+          "num": "8",
+          "text": "What is the difference between equivalence class partitioning and boundary value analysis? Explain with the help of suitable examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "Write a short note on system testing and its types. What do you understand by error seeding? Explain in detail.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "What is the difference between functional and non-functional requirements? Explain the functional requirements of ‘Withdraw cash from ATM’ function.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "11",
+          "text": "What are the different ways of analysing and representing complex logic? Explain with suitable example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "Attempt all the questions",
+      "questions": [
+        {
+          "num": "12",
+          "text": "What do you understand by CASE tool? Explain the CASE environment in detail.",
+          "marks": "(6 marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "13",
+          "text": "Differentiate between Coupling and Cohesion. Discuss the classification of both with suitable example.",
+          "marks": "(8 marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "14",
+          "text": "The following table indicates the various tasks involved in completing a software, the corresponding activities and the duration for each task is given.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "",
+          "text": "",
+          "marks": null,
+          "table_markdown": "| Activity no. | Activity name | Duration (in weeks) | Immediate predecessor |\n|---|---|---|---|\n| 1. | Obtain Requirements | 4 | - |\n| 2. | Analyse operations | 4 | - |\n| 3. | Define subsystems | 2 | 1 |\n| 4. | Develop database | 4 | 1 |\n| 5. | Make decision analysis | 3 | 2 |\n| 6. | Identify constraints | 2 | 5 |\n| 7. | Build model 1 | 8 | 3,4,6 |\n| 8. | Build model 2 | 12 | 3,4,6 |\n| 9. | Build model 3 | 18 | 3,4,6 |\n| 10. | Write report | 10 | 6 |\n| 11. | Integration and test | 8 | 7,8,9 |\n| 12. | Implementation | 2 | 10,11 |",
+          "subquestions": []
+        },
+        {
+          "num": "",
+          "text": "",
+          "marks": "6 marks",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a",
+              "text": "Draw the Activity network representation of the tasks.",
+              "marks": null
+            },
+            {
+              "label": "b",
+              "text": "Determine ES, EF and LS, LF for every task using CPM.",
+              "marks": null
+            },
+            {
+              "label": "c",
+              "text": "Show the critical path using CPM.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 35,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 35 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "95407f664e2b",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 03/Software Engineering [CSC-203].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-04T17:34:23",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, Third Semester, 2023\nAcademic Year 2023-24 (Odd Semester)\nSchool of Technology, Department of Computer Science\nB.Sc. Hons with Research (Computer Science)\nCSC-203\nSoftware Engineering\n3.00 Hours\n50\nSECTION: A\nAttempt all the questions\n1 What is the difference between black-box testing and white -box testing.\n2 In software design the outcome of low-level design is called__________.\n3 What is debugging? Differentiate between Brute-force method and Backtracking.\n4 If two modules share some global data items, then the modules are __________coupled.\n5 If a module contains functions that are related by the fact that all the functions must be executed in the same time span, the module is said to exhibit __________ cohesion.\n6 List the characteristics of a good SRS document.\n7 Explain Software maintenance and its types.\nSECTION: B\nAttempt all the questions (5 marks each)\n8 What is the difference between equivalence class partitioning and boundary value analysis? Explain with the help of suitable examples.\n9 Write a short note on system testing and its types. What do you understand by error seeding? Explain in detail.\n10 What is the difference between functional and non-functional requirements? Explain the functional requirements of ‘Withdraw cash from ATM’ function.\n11 What are the different ways of analysing and representing complex logic? Explain with suitable example.\nSECTION: C\nAttempt all the questions\n12 What do you understand by CASE tool? Explain the CASE environment in detail.\n13 Differentiate between Coupling and Cohesion. Discuss the classification of both with suitable example.\n14 The following table indicates the various tasks involved in completing a software, the corresponding activities and the duration for each task is given.\n| Activity no. | Activity name | Duration (in weeks) | Immediate predecessor |\n|---|---|---|---|\n| 1. | Obtain Requirements | 4 | - |\n| 2. | Analyse operations | 4 | - |\n| 3. | Define subsystems | 2 | 1 |\n| 4. | Develop database | 4 | 1 |\n| 5. | Make decision analysis | 3 | 2 |\n| 6. | Identify constraints | 2 | 5 |\n| 7. | Build model 1 | 8 | 3,4,6 |\n| 8. | Build model 2 | 12 | 3,4,6 |\n| 9. | Build model 3 | 18 | 3,4,6 |\n| 10. | Write report | 10 | 6 |\n| 11. | Integration and test | 8 | 7,8,9 |\n| 12. | Implementation | 2 | 10,11 |\na Draw the Activity network representation of the tasks.\nb Determine ES, EF and LS, LF for every task using CPM.\nc Show the critical path using CPM."
+}

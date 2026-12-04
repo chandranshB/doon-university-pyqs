@@ -1,0 +1,266 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Even Semester, 2018",
+  "academic_year": "Academic Year 2017-18 ( Even Semester)",
+  "school_department": "School of Physical Sciences (Computer Science)",
+  "program": "Integrated M.Sc. (Physics, Chemistry & Mathematics), IV semester",
+  "course_code": "CSG-251",
+  "course_title": "Programming in Java",
+  "time_allowed": "2.00 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": null,
+      "instructions": "(Total Marks: 6 × 1 = 12)",
+      "questions": [
+        {
+          "num": "Q.1)",
+          "text": "Which one of the following is the valid declaration of an array with five numbers?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Array a = new Array(5);",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "int a [] = new int[5];",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "int [5] array;",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "int a[5]= new int[];",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.2)",
+          "text": "A Java variable cannot start with",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "An alphabet",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "A number",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "A special symbol other than underscore and dollar",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "Both (2) & (3) above",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.3)",
+          "text": "State whether the following statement is TRUE or FALSE: “Java is case-sensitive”.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.4)",
+          "text": "The break statement is used to exit from:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "an if statement",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "for loop",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "a program",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "the main( ) function",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.5)",
+          "text": "In what sequence the initialization, testing and execution of body is done in a do-while loop",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(a)",
+          "text": "Initialization, execution of body, testing",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(b)",
+          "text": "Execution of body, initialization, testing",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(c)",
+          "text": "Initialization, testing, execution of body",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(d)",
+          "text": "None of the above",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.6",
+          "text": "Define keywords in Java ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B (Answer any four)",
+      "subheading": null,
+      "instructions": "(Total Marks: 4 × 3 = 12)",
+      "questions": [
+        {
+          "num": "Q.7",
+          "text": "Compare in terms of their function, the following pair of statements:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "While and do-while",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Break and continue",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.8",
+          "text": "Demonstrate use of looping by taking suitable example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.9",
+          "text": "Explain how java is platform independent language.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.10",
+          "text": "Write short notes on: Data types in Java",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.11",
+          "text": "Write a program to find whether a given no. is prime or not.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C (Answer any three)",
+      "subheading": null,
+      "instructions": "(Total Marks: 3 × 4 = 12)",
+      "questions": [
+        {
+          "num": "Q.12",
+          "text": "Write a program to determine whether a given no. is Armstrong no. or not.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.13",
+          "text": "Write a program to find the largest element in each row in a two dimensional array.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.14",
+          "text": "Write a program to calculate the sum of right and left diagonal of a matrix.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.15",
+          "text": "Write a program to print the following pattern:\n* \n*   * \n*   *   * \n*   *   *   * \n*   *   *   *   *",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "28-3-2018"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 36,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "ef2a3f55b940",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 04/Programming in Java [CSG-251].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-04T17:31:40",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Even Semester, 2018\nAcademic Year 2017-18 ( Even Semester)\nSchool of Physical Sciences (Computer Science)\nIntegrated M.Sc. (Physics, Chemistry & Mathematics), IV semester\nCSG-251\nProgramming in Java\n2.00 Hours\n30\nSECTION : A\n(Total Marks: 6 × 1 = 12)\nQ.1) Which one of the following is the valid declaration of an array with five numbers?\n(a) Array a = new Array(5);\n(b) int a [] = new int[5];\n(c) int [5] array;\n(d) int a[5]= new int[];\nQ.2) A Java variable cannot start with\n(a) An alphabet\n(b) A number\n(c) A special symbol other than underscore and dollar\n(d) Both (2) & (3) above\nQ.3) State whether the following statement is TRUE or FALSE: “Java is case-sensitive”.\nQ.4) The break statement is used to exit from:\n(a) an if statement\n(b) for loop\n(c) a program\n(d) the main( ) function\nQ.5) In what sequence the initialization, testing and execution of body is done in a do-while loop\n(a) Initialization, execution of body, testing\n(b) Execution of body, initialization, testing\n(c) Initialization, testing, execution of body\n(d) None of the above\nQ.6 Define keywords in Java ?\nSECTION : B (Answer any four)\n(Total Marks: 4 × 3 = 12)\nQ.7 Compare in terms of their function, the following pair of statements:\na) While and do-while\nb) Break and continue\nQ.8 Demonstrate use of looping by taking suitable example.\nQ.9 Explain how java is platform independent language.\nQ.10 Write short notes on: Data types in Java\nQ.11 Write a program to find whether a given no. is prime or not.\nSECTION : C (Answer any three)\n(Total Marks: 3 × 4 = 12)\nQ.12 Write a program to determine whether a given no. is Armstrong no. or not.\nQ.13 Write a program to find the largest element in each row in a two dimensional array.\nQ.14 Write a program to calculate the sum of right and left diagonal of a matrix.\nQ.15 Write a program to print the following pattern:\n* \n*   * \n*   *   * \n*   *   *   * \n*   *   *   *   *"
+}

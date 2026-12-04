@@ -1,0 +1,131 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Sem Examination",
+  "academic_year": "2024-2025 (Even Semester)",
+  "school_department": "Department of Computer Science, School of Technology",
+  "program": "B.Tech.(CSE) (Computer Science), 4th semester",
+  "course_code": "CEC251",
+  "course_title": "Database Management System",
+  "time_allowed": "1.30 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "(Very Short Answer Type Questions each carry 2 marks)",
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "What are the advantages of DBMS with compare to file system?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2",
+          "text": "Differentiate between super key, candidate key, and primary key.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3",
+          "text": "What is weak entities? Explain it with example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4",
+          "text": "Explain functional dependency with an example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(Short Answer Type Questions each carry 3 marks)",
+      "questions": [
+        {
+          "num": "Q5",
+          "text": "Explain the Physical Data independence and logical data independence .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q6",
+          "text": "Construct a E-R Diagram of University Management System in detail.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q7",
+          "text": "Explain Three Schema Architecture in DBMS.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q8",
+          "text": "explain different data models in database",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "(Long Answer Type Questions each carry 5 marks)",
+      "questions": [
+        {
+          "num": "Q9",
+          "text": "What is Normalisation? Explain First, Second and Third Normal form with an example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q10",
+          "text": "Explain the languages used in DBMS.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "18/3/25"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 10,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 10 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "d38b731928f7",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Tech. Computer Science & Engineering/Semester 04/Database Management System [B.Tech. Computer Science 4th Sem 20].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-04T17:16:54",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Sem Examination\n2024-2025 (Even Semester)\nDepartment of Computer Science, School of Technology\nB.Tech.(CSE) (Computer Science), 4th semester\nCEC251\nDatabase Management System\n1.30 Hours\n30\nSECTION: A\n(Very Short Answer Type Questions each carry 2 marks)\nQ1 What are the advantages of DBMS with compare to file system?\nQ2 Differentiate between super key, candidate key, and primary key.\nQ3 What is weak entities? Explain it with example.\nQ4 Explain functional dependency with an example.\nSECTION: B\n(Short Answer Type Questions each carry 3 marks)\nQ5 Explain the Physical Data independence and logical data independence .\nQ6 Construct a E-R Diagram of University Management System in detail.\nQ7 Explain Three Schema Architecture in DBMS.\nQ8 explain different data models in database\nSECTION: C\n(Long Answer Type Questions each carry 5 marks)\nQ9 What is Normalisation? Explain First, Second and Third Normal form with an example.\nQ10 Explain the languages used in DBMS."
+}

@@ -1,0 +1,115 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, IV Semester, 2018",
+  "academic_year": "Academic Year 2017-18 ( Even Semester)",
+  "school_department": "School of Physical Sciences, Computer Science",
+  "program": "Integrated MSC",
+  "course_code": "CSS-250",
+  "course_title": "Server-Side Web Technologies",
+  "time_allowed": "2Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "(Total Marks: 3 × 2 = 6)",
+      "questions": [
+        {
+          "num": "Question 1",
+          "text": "How functions are created in php ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Question 2",
+          "text": "What is the difference between GET and POST?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Question 3",
+          "text": "What is use of isset ( ) function?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(Total Marks: 3× 4 = 12)",
+      "questions": [
+        {
+          "num": "Question 1",
+          "text": "The value of the variable input is a string 1,2,3,4,5,6,7. How would you get the sum of the integers contained inside input?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Question 2",
+          "text": "Discuss different operators available in PHP?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Question 3",
+          "text": "Discuss the super global variable in PHP with example?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "(Total Marks: 2 × 6 = 12)",
+      "questions": [
+        {
+          "num": "Question 1",
+          "text": "Write a program in php to insert user inputted value into the database. Take field firstname, age?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Question 2",
+          "text": "How array are created in PHP? Discuss any three functions of array in php?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "27/3/2018"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "54973e3ee440",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 04/Server-Side Web Technologies [CSS-250].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-04T17:23:22",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, IV Semester, 2018\nAcademic Year 2017-18 ( Even Semester)\nSchool of Physical Sciences, Computer Science\nIntegrated MSC\nCSS-250\nServer-Side Web Technologies\n2Hours\n30\nSECTION: A\n(Total Marks: 3 × 2 = 6)\nQuestion 1 How functions are created in php ?\nQuestion 2 What is the difference between GET and POST?\nQuestion 3 What is use of isset ( ) function?\nSECTION: B\n(Total Marks: 3× 4 = 12)\nQuestion 1 The value of the variable input is a string 1,2,3,4,5,6,7. How would you get the sum of the integers contained inside input?\nQuestion 2 Discuss different operators available in PHP?\nQuestion 3 Discuss the super global variable in PHP with example?\nSECTION: C\n(Total Marks: 2 × 6 = 12)\nQuestion 1 Write a program in php to insert user inputted value into the database. Take field firstname, age?\nQuestion 2 How array are created in PHP? Discuss any three functions of array in php?"
+}

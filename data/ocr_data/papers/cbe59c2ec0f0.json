@@ -1,0 +1,150 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2018",
+  "academic_year": null,
+  "school_department": "Department of Computer Science, SOPS",
+  "program": "Integrated M.Sc. (Computer Science), Fourth Semester",
+  "course_code": "CSC-251",
+  "course_title": "Programming in Java",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A (Short Answer Type Questions)",
+      "subheading": null,
+      "instructions": "Attempt all questions (Answer all questions in this section in brief) - (Total Marks: 1*6=6)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write Java Program structure?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain JVM?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What are the rules to declare a variable in java?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is the size of Integer types in java? Derive their range in terms of n?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Differentiate between = and == operators?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Write different syntaxes to declare and initialize a single dimensional array in java?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B (Long Answer Type Questions)",
+      "subheading": null,
+      "instructions": "Attempt any 3 questions (Total Marks: 3*4=12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain the data types in java?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Write a statement to calculate the highest numbers amongst three variables a,b and c using Ternary/Conditional operator only?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain different types of operators in java?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Write a Program in java to design a Calculator using switch cases. The user inputs either + , - , / or * for respective calculation between two variables which are the inputs given by user.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C (Very Long Answer Type Questions)",
+      "subheading": null,
+      "instructions": "Attempt any 2 questions. (Total Marks: 6*2= 12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write a Program in java to find the maximum and minimum elements in a 1D Array?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Write a Program in java to check whether a user input (in integer) is a hawking number or not (in the range 1 to 50000.) A hawking number is that number whose sum of digits is a Palindrome number A palindrome number is a number whose reverse is the same number(example 12321)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Write a Program in java to print only those integers in a 1D array which are repeated.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "26-3-18"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "cbe59c2ec0f0",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 04/Programming in Java [CSC-251].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-04T17:22:54",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2018\nDepartment of Computer Science, SOPS\nIntegrated M.Sc. (Computer Science), Fourth Semester\nCSC-251\nProgramming in Java\n2 Hours\n30\nSECTION: A (Short Answer Type Questions)\nAttempt all questions (Answer all questions in this section in brief) - (Total Marks: 1*6=6)\n1 Write Java Program structure?\n2 Explain JVM?\n3 What are the rules to declare a variable in java?\n4 What is the size of Integer types in java? Derive their range in terms of n?\n5 Differentiate between = and == operators?\n6 Write different syntaxes to declare and initialize a single dimensional array in java?\nSECTION: B (Long Answer Type Questions)\nAttempt any 3 questions (Total Marks: 3*4=12)\n1 Explain the data types in java?\n2 Write a statement to calculate the highest numbers amongst three variables a,b and c using Ternary/Conditional operator only?\n3 Explain different types of operators in java?\n4 Write a Program in java to design a Calculator using switch cases. The user inputs either + , - , / or * for respective calculation between two variables which are the inputs given by user.\nSECTION: C (Very Long Answer Type Questions)\nAttempt any 2 questions. (Total Marks: 6*2= 12)\n1 Write a Program in java to find the maximum and minimum elements in a 1D Array?\n2 Write a Program in java to check whether a user input (in integer) is a hawking number or not (in the range 1 to 50000.) A hawking number is that number whose sum of digits is a Palindrome number A palindrome number is a number whose reverse is the same number(example 12321)\n3 Write a Program in java to print only those integers in a 1D array which are repeated."
+}

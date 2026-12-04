@@ -1,0 +1,170 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2018",
+  "academic_year": "Academic Year 2017-18 (Even Semester)",
+  "school_department": "DEPARTMENT OF COMPUTER SCIENCE, SCHOOL OF PHYSICAL SCIENCES",
+  "program": "Integrated M.Sc. (Computer Science), Sixth Semester",
+  "course_code": "CSC-353",
+  "course_title": "Optimization Techniques",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "(Total Marks: 3 × 2 = 6)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What are the various types of optimization problems? Give examples of each type.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Fill up the blanks:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "A point that satisfies all the constraints is said to be ____.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "The eigenvalues of a negative definite matrix are ____.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3",
+          "text": "Write the Taylor series for a real-valued function of single variable. Also write the formula in remainder form.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": "(Total Marks: 3 × 4 = 12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": null,
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "What is a pure quadratic function? How do you represent it using a symmetric matrix?",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Verify positive definiteness of the following matrix.\n[4 1 0]\n[1 5 2]\n[0 2 6]",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "text": null,
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Define global and local optimizers for the maximization problem max f(x̄) x̄ ∈ S.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Consider the problem\nmax f(x̄) = x₁\nsubject to x₁² + x₂² ≤ 25\nx₁² ≥ 9\nx₁x₂ ≥ 0\nGraph the feasible set. Find all local maximizers for the problem and determine which of those are also global maximizers.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3",
+          "text": "Let A be a positive semidefinite matrix of order n. Show that for any α > 0, (αI + A) is always positive definite.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": "(Total Marks: 2 × 6 = 12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": null,
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Find the first three terms of the Taylor series for f(x₁, x₂) = √(x₁² + x₂²) about the point x̄₀ = (3, 4)ᵀ.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Evaluate the series at (4, 4)ᵀ and compare with the true value of f(4, 4).",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "text": "Discuss the optimizers of the following functions:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "f(x) = 3x⁴ - 4x³ + 1",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "f(x₁, x₂) = e^(x₁-x₂) + e^(x₂-x₁)",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24/3/2019"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "3afc515a2389",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 06/Optimization Techniques [CSC-353].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-04T17:19:30",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2018\nAcademic Year 2017-18 (Even Semester)\nDEPARTMENT OF COMPUTER SCIENCE, SCHOOL OF PHYSICAL SCIENCES\nIntegrated M.Sc. (Computer Science), Sixth Semester\nCSC-353\nOptimization Techniques\n2 hours\n30\nSECTION A\n(Total Marks: 3 × 2 = 6)\n1 What are the various types of optimization problems? Give examples of each type.\n2 Fill up the blanks:\na) A point that satisfies all the constraints is said to be ____.\nb) The eigenvalues of a negative definite matrix are ____.\n3 Write the Taylor series for a real-valued function of single variable. Also write the formula in remainder form.\nSECTION B\n(Total Marks: 3 × 4 = 12)\n1 None\na) What is a pure quadratic function? How do you represent it using a symmetric matrix?\nb) Verify positive definiteness of the following matrix.\n[4 1 0]\n[1 5 2]\n[0 2 6]\n2 None\na) Define global and local optimizers for the maximization problem max f(x̄) x̄ ∈ S.\nb) Consider the problem\nmax f(x̄) = x₁\nsubject to x₁² + x₂² ≤ 25\nx₁² ≥ 9\nx₁x₂ ≥ 0\nGraph the feasible set. Find all local maximizers for the problem and determine which of those are also global maximizers.\n3 Let A be a positive semidefinite matrix of order n. Show that for any α > 0, (αI + A) is always positive definite.\nSECTION C\n(Total Marks: 2 × 6 = 12)\n1 None\na) Find the first three terms of the Taylor series for f(x₁, x₂) = √(x₁² + x₂²) about the point x̄₀ = (3, 4)ᵀ.\nb) Evaluate the series at (4, 4)ᵀ and compare with the true value of f(4, 4).\n2 Discuss the optimizers of the following functions:\na) f(x) = 3x⁴ - 4x³ + 1\nb) f(x₁, x₂) = e^(x₁-x₂) + e^(x₂-x₁)"
+}

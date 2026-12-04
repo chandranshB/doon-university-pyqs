@@ -1,0 +1,122 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Semester-6th",
+  "academic_year": "2024-25 (Even Semester)",
+  "school_department": "School of Technology, Department of Computer Science",
+  "program": "B.Sc. (Hons. / With Research) Computer Science",
+  "course_code": "CSC-351",
+  "course_title": "Computer Networks",
+  "time_allowed": "1.5 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Very Short Answer Type Questions)",
+      "instructions": "3×2= 6",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Compare Connection oriented and connectionless service.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Differentiate between switch and hub.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "Explain framing and its types.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Short Answer Type Questions)",
+      "instructions": "4×3= 12",
+      "questions": [
+        {
+          "num": "Q.4",
+          "text": "Explain about the Guided transmission Media in computer networks?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.5",
+          "text": "What are the objectives of computer communication networks? What are the network components? Explain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.6",
+          "text": "Comparison between Frequency division multiplexing ands Time division multiplexing.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.7",
+          "text": "Explain with the help of example: (i) Unicasting (ii) Multicasting (iii) Broadcasting",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Long Answer Type Questions)",
+      "instructions": "2 ×6= 12",
+      "questions": [
+        {
+          "num": "Q.8",
+          "text": "Explain the ISO-OSI model of computer network with a neat diagram",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.9",
+          "text": "Compare and contrast a circuit-switched network and a packet-switched network.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "17/3/25"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "62c399bfba13",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 06/Computer Networks [B.SC. Computer Science 6th Sem 2025].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-04T17:17:27",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Semester-6th\n2024-25 (Even Semester)\nSchool of Technology, Department of Computer Science\nB.Sc. (Hons. / With Research) Computer Science\nCSC-351\nComputer Networks\n1.5 Hours\n30\nSECTION: A\n(Very Short Answer Type Questions)\n3×2= 6\nQ.1 Compare Connection oriented and connectionless service.\nQ.2 Differentiate between switch and hub.\nQ.3 Explain framing and its types.\nSECTION: B\n(Short Answer Type Questions)\n4×3= 12\nQ.4 Explain about the Guided transmission Media in computer networks?\nQ.5 What are the objectives of computer communication networks? What are the network components? Explain.\nQ.6 Comparison between Frequency division multiplexing ands Time division multiplexing.\nQ.7 Explain with the help of example: (i) Unicasting (ii) Multicasting (iii) Broadcasting\nSECTION: C\n(Long Answer Type Questions)\n2 ×6= 12\nQ.8 Explain the ISO-OSI model of computer network with a neat diagram\nQ.9 Compare and contrast a circuit-switched network and a packet-switched network."
+}

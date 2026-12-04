@@ -1,0 +1,169 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2nd Semester, 2018",
+  "academic_year": "Academic Year 2017-18 ( Even Semester)",
+  "school_department": "Computer Science Department, School of Physical Sciences",
+  "program": "Integrated MSc Mathematics/Physics/Chemistry",
+  "course_code": "CSG-151",
+  "course_title": "Programming in C",
+  "time_allowed": "2.00 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": null,
+      "instructions": "Attempt all the questions.All questions carry equal marks.(2+2+2)",
+      "questions": [
+        {
+          "num": "Q.1)",
+          "text": "What are Pointers ? How to use Pointers in c?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2)",
+          "text": "Explain the use of Printf and scanf function with example..",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3)",
+          "text": "What is the difference between Call by Value and Call by Reference?.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": null,
+      "instructions": "Attempt all the questions.All questions carry equal marks.(4+4+4)",
+      "questions": [
+        {
+          "num": "Q.1)",
+          "text": "Compute the value of X and Y",
+          "marks": "(2+2)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "x=5,y=3;\nif(x<y++)\nx +=2;\nif(x>y)\ny +=2;",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "x=1,y=4;\nfor(i=1;i<4;i +=2)\n{ x +=i; y =(i++);\n}",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.2)",
+          "text": "Write a program that implements the following sum:\n1 + 3+ 5+ 7 + 9 + ++++++ 101 and prints out the result.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3)",
+          "text": "Write a programs to find whether the year is leap or not:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "1)",
+          "text": "Use the logical operator",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "Use if-else.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C",
+      "subheading": null,
+      "instructions": "Attempt all the questions.All questions carry equal marks.(6+6)",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Swap two numbers using:(3+3)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1)",
+              "text": "Call by value.",
+              "marks": null
+            },
+            {
+              "label": "2)",
+              "text": "Call by reference.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.2",
+          "text": "Write a program using:(2+2+2)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Break Statement.",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Continue Statement.",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "do while loop.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "28-3-2018"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 12,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 12 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "ffdd6d0ef7d7",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 02/Programming in C [CSG-151].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-04T17:28:57",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2nd Semester, 2018\nAcademic Year 2017-18 ( Even Semester)\nComputer Science Department, School of Physical Sciences\nIntegrated MSc Mathematics/Physics/Chemistry\nCSG-151\nProgramming in C\n2.00 Hours\n30\nSECTION : A\nAttempt all the questions.All questions carry equal marks.(2+2+2)\nQ.1) What are Pointers ? How to use Pointers in c?\nQ.2) Explain the use of Printf and scanf function with example..\nQ.3) What is the difference between Call by Value and Call by Reference?.\nSECTION : B\nAttempt all the questions.All questions carry equal marks.(4+4+4)\nQ.1) Compute the value of X and Y\n1. x=5,y=3;\nif(x<y++)\nx +=2;\nif(x>y)\ny +=2;\n2. x=1,y=4;\nfor(i=1;i<4;i +=2)\n{ x +=i; y =(i++);\n}\nQ.2) Write a program that implements the following sum:\n1 + 3+ 5+ 7 + 9 + ++++++ 101 and prints out the result.\nQ.3) Write a programs to find whether the year is leap or not:\n1) Use the logical operator\n2) Use if-else.\nSECTION : C\nAttempt all the questions.All questions carry equal marks.(6+6)\nQ.1 Swap two numbers using:(3+3)\n1) Call by value.\n2) Call by reference.\nQ.2 Write a program using:(2+2+2)\n(a) Break Statement.\n(b) Continue Statement.\n(c) do while loop."
+}

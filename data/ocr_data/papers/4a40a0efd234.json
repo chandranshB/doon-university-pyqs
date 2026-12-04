@@ -1,0 +1,402 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": {
+    "reordered": true,
+    "scan_order": [
+      1,
+      4,
+      3,
+      2
+    ]
+  },
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, First Semester, 2015",
+  "academic_year": null,
+  "school_department": "School of Physical Sciences",
+  "program": "Integrated M. Sc. Program (Computer Science)",
+  "course_code": "CSC-101",
+  "course_title": "Programming Fundamentals Using C/C++",
+  "time_allowed": "3 Hours",
+  "max_marks": "60",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A, B and C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A (Short Answer Type Questions)",
+      "subheading": null,
+      "instructions": "(Total Marks: 12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "True/False",
+          "marks": "(2)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "In C, sizeof is a function.",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "Every loop in C must have a break and/or continue statement.",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "Every function in C must have a return statement.",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "Multiplication of two pointers is a valid pointer arithmetic operation.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "text": "What will be the output of the following programs?",
+          "marks": "(4)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "void main(){\nint a[5] = {5, 1, 15, 20, 25}, i, j, k = 1;\ni = ++a[1]; j = a[1]++; k = a[i++];\nprintf(\"%d%d%d%d\", i, j, k);\n}",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "void main(){\nint a[5] = {0, 1, 2, 3, 4}; char c[] = \"Z\";\nprintf(\"%d%d%d%s\\n\", (a+2)[2], c[0], c);\n}",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "void main(){\nint a = 2, b = 3;\nprintf(\"%d\\n\", a = b);\nprintf(\"%d\\n\", a == b);\nprintf(\"%d%d\", a, b);\n}",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "#define PRO(x,y) (x)*(y)\nvoid main(){\nprintf(\"%d%d%d\\n\", PRO(2+1, 2+3), PRO(5, 6)/PRO(5, 6));\n}",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C (Very Long Answer Type Questions)",
+      "subheading": null,
+      "instructions": "(Total Marks: 24)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Explain the various loop statements in C with syntax and examples.",
+          "marks": "(6 + 3)",
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "What is the difference between break and continue statements? Where does the control get transferred to when a continue statement is encountered in while, do-while and for loops?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "(Or)",
+          "text": null,
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "1)",
+              "text": "Explain the difference between pointer to an array and array of pointers. Derive the expressions to access a 2D-array using:",
+              "marks": "(6 + 3)"
+            },
+            {
+              "label": "a.",
+              "text": "Pointer to an array",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "Array of pointers",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2)",
+          "text": "Store the months of a year using either 2D-array of char or array of pointers to char. Accept a date from the user in d/m/y format and output the corresponding month name. (1 - January, 2 - February ...)",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What is dynamic memory allocation? Explain the method of creating a 2D dynamic array with",
+          "marks": "(7)",
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "fixed number of columns.",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "fixed number of rows.",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "variable rows and columns.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3.",
+          "text": "Consider the following BOOK structure and a global variable 'b' of type BOOK.\ntypedef struct book{\n    char name[10];      //name of the book\n    int num_copy;       //number of copies\n}BOOK;\nBOOK b;\nWrite C functions to perform the following actions to maintain a database of books.",
+          "marks": "(8)",
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Add one or more books.",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "Sort the books in decreasing order of number of copies; if 2 or more books have same number of copies, sort the records on the basis of their names.",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "Delete one or more books.",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "Update the records of one or more books.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B (Long Answer Type Questions)",
+      "subheading": null,
+      "instructions": [
+        "Attempt any 6 questions from Section B",
+        "(Marks: 6 x 4 = 24)"
+      ],
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Explain the arithmetic, relational, logical and assignment operators in C. Mention their precedence level and associative property.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": null,
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Define a C function that takes an integer argument ‘n’ and returns the sum of first ‘n’ positive integers without using any loop.",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "Define a C function which accepts an array of ‘n’ integers and prints every third value of the array.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3.",
+          "text": "Define a C function which takes time in seconds as input and returns number of hours, minutes and seconds. Take time in seconds to be of type long int.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Define a C function to reverse a string. Use the following header to define the function:\nvoid reverse_str(char ps[]){\n...\n}\nCall this function from main() to check whether the string entered by the user is a palindrome or not.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Write short note on any two of the following:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "getchar() and putchar()",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "fgetc() and fputc()",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "fscanf() and fprintf()",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "6.",
+          "text": "How do you pass arguments to the main() function? Write a C program that copies a file to another file in which the file names are being sent as command line arguments.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Write a C program to delete all vowels from a sentence. Assume that the sentence is not more than 80 characters long.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": null,
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Define a structure RECTANGLE with four integer fields viz., length, breadth, area and perimeter.",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "Declare a variable ‘r’ of type RECTANGLE inside main function and read in the length and breadth from the user in the respective fields of ‘r’.",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "Define a C function that receives the address of a structure variable and computes the area and perimeter of the structure variable. Call this function from the main() and print the length, breadth, area and perimeter of ‘r’.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3.",
+          "text": "Choose the correct option(s).",
+          "marks": "(2)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Which of the following is an invalid variable name?\nA. id_no1\nB. _idno1\nC. idno1\nD. idno.1",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "Which piece of code will print i 10 times?\nA. for(i = 0; i <= 10; i++) printf(\"i\");\nB. for(i = 1; i <= 10; i++) printf(\"i\");\nC. for(i = 10; i >= 1; i++) printf(\"i\");\nD. for(i = 10; i >= 0; i--) printf(\"i\");",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "When you pass an array as an argument to a function, what actually gets passed?\nA. address of the array\nB. values of elements of the array\nC. address of the first element of the array\nD. number of elements of the array",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "Which header file includes file manipulation functions?\nA. stream.h\nB. files.h\nC. stdio.h\nD. stdlib.h",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "4.",
+          "text": "Combine the following pair of statements into a single C statement:",
+          "marks": "(2)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "x = *p; p = p + 1;",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "x = *p; *p = *p + 1;",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "p = p + 1; x = *p;",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "*p = *p + 1; x = *p;",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "5.",
+          "text": "Write C statements, using fseek() function, to place the position pointer (corresponding to a FILE *fp):",
+          "marks": "(2)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "At the beginning of the file.",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "At the end of the file.",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "10 bytes backward from the current position.",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "10 bytes forward from the beginning of the file.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "15-12-2015"
+  ],
+  "page_count": 4,
+  "integrity": {
+    "verdict": "minor_errata",
+    "score": 94,
+    "accounted_marks": 60,
+    "declared_max_marks": 60,
+    "header_errata": [
+      "Out-of-order scan pages automatically repaired (original PDF order [1 → 4 → 3 → 2] sorted into reading order)."
+    ],
+    "warnings": []
+  },
+  "id": "4a40a0efd234",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 01/Programming Fundamentals Using C_C++ [csc-101].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-04T17:16:02",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, First Semester, 2015\nSchool of Physical Sciences\nIntegrated M. Sc. Program (Computer Science)\nCSC-101\nProgramming Fundamentals Using C/C++\n3 Hours\n60\nNote: Attempt All Questions from Sections A, B and C.\nSECTION: A (Short Answer Type Questions)\n(Total Marks: 12)\n1 True/False\na. In C, sizeof is a function.\nb. Every loop in C must have a break and/or continue statement.\nc. Every function in C must have a return statement.\nd. Multiplication of two pointers is a valid pointer arithmetic operation.\n2 What will be the output of the following programs?\na. void main(){\nint a[5] = {5, 1, 15, 20, 25}, i, j, k = 1;\ni = ++a[1]; j = a[1]++; k = a[i++];\nprintf(\"%d%d%d%d\", i, j, k);\n}\nb. void main(){\nint a[5] = {0, 1, 2, 3, 4}; char c[] = \"Z\";\nprintf(\"%d%d%d%s\\n\", (a+2)[2], c[0], c);\n}\nc. void main(){\nint a = 2, b = 3;\nprintf(\"%d\\n\", a = b);\nprintf(\"%d\\n\", a == b);\nprintf(\"%d%d\", a, b);\n}\nd. #define PRO(x,y) (x)*(y)\nvoid main(){\nprintf(\"%d%d%d\\n\", PRO(2+1, 2+3), PRO(5, 6)/PRO(5, 6));\n}\nSECTION: C (Very Long Answer Type Questions)\n(Total Marks: 24)\n1. Explain the various loop statements in C with syntax and examples.\n2) What is the difference between break and continue statements? Where does the control get transferred to when a continue statement is encountered in while, do-while and for loops?\n(Or) None\n1) Explain the difference between pointer to an array and array of pointers. Derive the expressions to access a 2D-array using:\na. Pointer to an array\nb. Array of pointers\n2) Store the months of a year using either 2D-array of char or array of pointers to char. Accept a date from the user in d/m/y format and output the corresponding month name. (1 - January, 2 - February ...)\n2. What is dynamic memory allocation? Explain the method of creating a 2D dynamic array with\na. fixed number of columns.\nb. fixed number of rows.\nc. variable rows and columns.\n3. Consider the following BOOK structure and a global variable 'b' of type BOOK.\ntypedef struct book{\n    char name[10];      //name of the book\n    int num_copy;       //number of copies\n}BOOK;\nBOOK b;\nWrite C functions to perform the following actions to maintain a database of books.\na. Add one or more books.\nb. Sort the books in decreasing order of number of copies; if 2 or more books have same number of copies, sort the records on the basis of their names.\nc. Delete one or more books.\nd. Update the records of one or more books.\nSECTION: B (Long Answer Type Questions)\n['Attempt any 6 questions from Section B', '(Marks: 6 x 4 = 24)']\n1. Explain the arithmetic, relational, logical and assignment operators in C. Mention their precedence level and associative property.\n2. None\na. Define a C function that takes an integer argument ‘n’ and returns the sum of first ‘n’ positive integers without using any loop.\nb. Define a C function which accepts an array of ‘n’ integers and prints every third value of the array.\n3. Define a C function which takes time in seconds as input and returns number of hours, minutes and seconds. Take time in seconds to be of type long int.\n4. Define a C function to reverse a string. Use the following header to define the function:\nvoid reverse_str(char ps[]){\n...\n}\nCall this function from main() to check whether the string entered by the user is a palindrome or not.\n5. Write short note on any two of the following:\na. getchar() and putchar()\nb. fgetc() and fputc()\nc. fscanf() and fprintf()\n6. How do you pass arguments to the main() function? Write a C program that copies a file to another file in which the file names are being sent as command line arguments.\n7. Write a C program to delete all vowels from a sentence. Assume that the sentence is not more than 80 characters long.\n8. None\na. Define a structure RECTANGLE with four integer fields viz., length, breadth, area and perimeter.\nb. Declare a variable ‘r’ of type RECTANGLE inside main function and read in the length and breadth from the user in the respective fields of ‘r’.\nc. Define a C function that receives the address of a structure variable and computes the area and perimeter of the structure variable. Call this function from the main() and print the length, breadth, area and perimeter of ‘r’.\n3. Choose the correct option(s).\na. Which of the following is an invalid variable name?\nA. id_no1\nB. _idno1\nC. idno1\nD. idno.1\nb. Which piece of code will print i 10 times?\nA. for(i = 0; i <= 10; i++) printf(\"i\");\nB. for(i = 1; i <= 10; i++) printf(\"i\");\nC. for(i = 10; i >= 1; i++) printf(\"i\");\nD. for(i = 10; i >= 0; i--) printf(\"i\");\nc. When you pass an array as an argument to a function, what actually gets passed?\nA. address of the array\nB. values of elements of the array\nC. address of the first element of the array\nD. number of elements of the array\nd. Which header file includes file manipulation functions?\nA. stream.h\nB. files.h\nC. stdio.h\nD. stdlib.h\n4. Combine the following pair of statements into a single C statement:\na. x = *p; p = p + 1;\nb. x = *p; *p = *p + 1;\nc. p = p + 1; x = *p;\nd. *p = *p + 1; x = *p;\n5. Write C statements, using fseek() function, to place the position pointer (corresponding to a FILE *fp):\na. At the beginning of the file.\nb. At the end of the file.\nc. 10 bytes backward from the current position.\nd. 10 bytes forward from the beginning of the file."
+}

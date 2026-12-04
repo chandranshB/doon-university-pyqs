@@ -1,0 +1,117 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Term Examination",
+  "academic_year": "2024-2025 (Sixth Semester)",
+  "school_department": "School of Technology Computer science",
+  "program": "B.Sc. (Computer Science)",
+  "course_code": "CSE-131",
+  "course_title": "Research Methodology",
+  "time_allowed": "1.3 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "(Very Short Answer Type Questions each carry 2 marks)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "What is the Philosophy of Science?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "What is the Creative Thinking?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "What are the different Types of Research?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "What is Research Design?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(Short Answer Type Questions each carry 4 marks)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "How to perform a literature review explain it?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Explain the different Sampling Methods.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "What is Hypothesis- testing Explain it in detail.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "(Long Answer Type Questions each carry 10 marks)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "What are the Definition and Objectives of Research? Explain the Various Steps in Scientific Research.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24/3/25"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 16,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 16 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "10b48c7d8c2e",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 06/Research Methodology [B.Sc. Computer Science 6th Sem 2025].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-04T17:16:32",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Term Examination\n2024-2025 (Sixth Semester)\nSchool of Technology Computer science\nB.Sc. (Computer Science)\nCSE-131\nResearch Methodology\n1.3 Hours\n30\nSECTION: A\n(Very Short Answer Type Questions each carry 2 marks)\nQ1. What is the Philosophy of Science?\nQ2. What is the Creative Thinking?\nQ3. What are the different Types of Research?\nQ4. What is Research Design?\nSECTION: B\n(Short Answer Type Questions each carry 4 marks)\nQ1. How to perform a literature review explain it?\nQ2. Explain the different Sampling Methods.\nQ3. What is Hypothesis- testing Explain it in detail.\nSECTION: C\n(Long Answer Type Questions each carry 10 marks)\nQ1. What are the Definition and Objectives of Research? Explain the Various Steps in Scientific Research."
+}

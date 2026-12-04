@@ -1,0 +1,122 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, Fourth Semester, 2024",
+  "academic_year": "2023-24 (Even Semester)",
+  "school_department": "School of Technology, Department of Computer Science",
+  "program": "B.Sc. (Generic)",
+  "course_code": "CSG111",
+  "course_title": "Introduction to Data Science",
+  "time_allowed": "2 hours.",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Very Short Answer Type Questions)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "What is the role of ethics in data science?",
+          "marks": "(2)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "What is Customer retention? Give example.",
+          "marks": "(2)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "What are the tools used in Data visualization?",
+          "marks": "(2)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "Why is Data visualization important in Data science?",
+          "marks": "(2)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Short Answer Type Questions)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "What do you mean by Feature generation and Feature selection? What is the role of Filters and Wrappers in this case?",
+          "marks": "(4)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "What is a Decision Tree? Explain with the help of example.",
+          "marks": "(4)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Write all the steps of Data visualization.",
+          "marks": "(4)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Long Answer Type Questions)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "What is Dimensionality Reduction? Explain Principal component analysis.",
+          "marks": "(5)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Explain Random Forests with the help of example.",
+          "marks": "(5)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "27/5/24"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "9689db9f12cc",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 04/Introduction to Data Science [CSG-111].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-04T17:21:38",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, Fourth Semester, 2024\n2023-24 (Even Semester)\nSchool of Technology, Department of Computer Science\nB.Sc. (Generic)\nCSG111\nIntroduction to Data Science\n2 hours.\n30\nSECTION: A\n(Very Short Answer Type Questions)\nQ1. What is the role of ethics in data science?\nQ2. What is Customer retention? Give example.\nQ3. What are the tools used in Data visualization?\nQ4. Why is Data visualization important in Data science?\nSECTION: B\n(Short Answer Type Questions)\nQ1. What do you mean by Feature generation and Feature selection? What is the role of Filters and Wrappers in this case?\nQ2. What is a Decision Tree? Explain with the help of example.\nQ3. Write all the steps of Data visualization.\nSECTION: C\n(Long Answer Type Questions)\nQ1. What is Dimensionality Reduction? Explain Principal component analysis.\nQ2. Explain Random Forests with the help of example."
+}

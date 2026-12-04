@@ -1,0 +1,133 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2018",
+  "academic_year": null,
+  "school_department": "Department of Computer Science, School of Physical Sciences",
+  "program": "Integrated M.Sc. (Computer Science), Second Semester",
+  "course_code": "CSC-152",
+  "course_title": "Computer Architecture",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A (Short Answer Type Questions)",
+      "subheading": null,
+      "instructions": "(Total Marks: 3X2=6)",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Attempt any three questions.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "What is register transfer language?",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "What is an immediate addressing?",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "What is the role of Program counter?",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "What are overflow and underflow conditions for adding two integers in 2’s complement representation?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B (Long Answer Type Questions)",
+      "subheading": null,
+      "instructions": "(Total Marks: 3X4=12)",
+      "questions": [
+        {
+          "num": "Q.2",
+          "text": "Attempt any three questions.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "What do you mean by floating point arithmetic?",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Explain Von Neumann computer architecture.",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Discuss common bus system with its hardware implementation.",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "What is instruction format?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C (Very Long Answer Type Questions)",
+      "subheading": null,
+      "instructions": "(Total Marks: 2X6=12)",
+      "questions": [
+        {
+          "num": "Q.3",
+          "text": "Attempt all questions.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Explain Booth’s multiplication algorithm with a suitable example.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Explain Arithmetic, logic and shift micro-operations.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24/31/2018"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "5c4f767f46bc",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 02/Computer Architecture [CSC-152].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-04T17:17:56",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2018\nDepartment of Computer Science, School of Physical Sciences\nIntegrated M.Sc. (Computer Science), Second Semester\nCSC-152\nComputer Architecture\n2 Hours\n30\nSECTION: A (Short Answer Type Questions)\n(Total Marks: 3X2=6)\nQ.1 Attempt any three questions.\na) What is register transfer language?\nb) What is an immediate addressing?\nc) What is the role of Program counter?\nd) What are overflow and underflow conditions for adding two integers in 2’s complement representation?\nSECTION: B (Long Answer Type Questions)\n(Total Marks: 3X4=12)\nQ.2 Attempt any three questions.\na) What do you mean by floating point arithmetic?\nb) Explain Von Neumann computer architecture.\nc) Discuss common bus system with its hardware implementation.\nd) What is instruction format?\nSECTION: C (Very Long Answer Type Questions)\n(Total Marks: 2X6=12)\nQ.3 Attempt all questions.\na) Explain Booth’s multiplication algorithm with a suitable example.\nb) Explain Arithmetic, logic and shift micro-operations."
+}

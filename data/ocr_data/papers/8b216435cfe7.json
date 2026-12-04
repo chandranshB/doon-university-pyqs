@@ -1,0 +1,203 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, First Semester, 2015",
+  "academic_year": "2015",
+  "school_department": "School of Physical Sciences",
+  "program": "Integrated M.Sc. Physics/ Integrated M.Sc. Maths / Integrated M.Sc. Computer Sciences",
+  "course_code": "CYG-101",
+  "course_title": "Generic Chemistry-I",
+  "time_allowed": "3 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Attempt All Questions. (Marks: 6Q×1=6)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Define Nucleophiles and electrophiles with example of each.",
+          "marks": "[1]",
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Write the equation to calculate the lattice energy of ionic crystal.",
+          "marks": "[1]",
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Give the formula for bond order and calculate bond order for carbon monoxide molecule.",
+          "marks": "[1]",
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Calculate percentage ionic character CaCl2, if experimental value of dipole moment is 0.47 × 10⁻²⁹ Cm and calculated value of dipole moment is 2.03 × 10⁻²⁹ Cm.",
+          "marks": "[1]",
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What do you mean by chirality? Is the molecule shown below chiral or achiral?",
+          "marks": "[1]",
+          "subquestions": [],
+          "figures": [
+            {
+              "path": "data/ocr_data/figures/8b216435cfe7_p1_f1.jpg",
+              "caption": "Chemical structure for chirality question"
+            }
+          ]
+        },
+        {
+          "num": "6",
+          "text": "Explain Hückel's rule of aromaticity with two suitable examples.",
+          "marks": "[1]",
+          "subquestions": [],
+          "figures": [
+            {
+              "path": "data/ocr_data/figures/8b216435cfe7_p2_f1.jpg",
+              "caption": "Stereochemical structures of molecules (a) and (b)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Attempt All Questions. (Marks:4Q x 3=12)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "(i) Assign R or S to the following molecules.",
+          "marks": "[1]",
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "(ii)",
+          "text": "Draw the structure of (2R,3S)-2,3-dichloropentane.",
+          "marks": "[1]"
+        },
+        {
+          "num": "(iii)",
+          "text": "Why are the repulsions of non-bonding pairs of electrons are greater than that of bonding pairs of electrons?",
+          "marks": "[1]"
+        },
+        {
+          "num": "2.",
+          "text": "Explain why O₂ is paramagnetic and O₂²⁻ is diamagnetic. Draw the MO diagram for O₂²⁺ molecular ion.",
+          "marks": "[3]"
+        },
+        {
+          "num": "3.",
+          "text": "Give the hybridization, shape and bond angles for carbonate ion, ammonia and carbon dioxide molecule as per VESPR theory.",
+          "marks": "[3]"
+        },
+        {
+          "num": "4.",
+          "text": "(i) Why is AgX more covalent than NaX? Also describe the reason why solubility of sodium halide in water is higher than that of silver halide?",
+          "marks": "[1]",
+          "subquestions": [
+            {
+              "label": "(ii)",
+              "text": "Why do Group I carbonates have higher solubility in water than other carbonates?",
+              "marks": "[1]"
+            },
+            {
+              "label": "(iii)",
+              "text": "Explain anti-Markownikoff's addition of HBr on 2-pentene.",
+              "marks": "[1]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "Attempt All Questions. (Marks:2Q x 6=12)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "(a) Draw the Born Haber cycle to show the formation of NaCl(s). When a mole of crystalline NaCl is prepared from 1 g atom of sodium and 0.5 mole of chlorine gas, 410 KJ of heat is produced. The heat of sublimation of Na metal is 108.8 KJ. The heat of dissociation of chlorine gas into atoms is 242.7 KJ, the ionization energy of Na is 493.7 KJ and the electron affinity of chlorine is 368.2 KJ. Calculate the lattice energy of NaCl.",
+          "marks": "[2]",
+          "subquestions": [
+            {
+              "label": "(b)",
+              "text": "Explain the difference in the structures of H₂O and H₂O⁺ molecules on the basis of VESPR theory.",
+              "marks": "[1]"
+            },
+            {
+              "label": "(c)",
+              "text": "Define the term Bond Order. Calculate the bond order in Li₂⁺, O₂²⁻, and He₂.",
+              "marks": "[3]"
+            }
+          ]
+        },
+        {
+          "num": "2.",
+          "text": "(a) Write the following reactions: (i) Birch reduction (ii) Wurtz reaction",
+          "marks": "[1+1]",
+          "subquestions": [
+            {
+              "label": "(b)",
+              "text": "Explain dehydrohalogenation of propyl bromide with the help of Sytzeff's rule.",
+              "marks": "[2]"
+            },
+            {
+              "label": "(c)",
+              "text": "Write reaction for preparation of (i) acetylene by CaC₂ (ii) Ethane by Grignard reagent",
+              "marks": "[2]"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": true,
+  "diagram_notes": [
+    "Chemical structure diagram for question 5 showing a central carbon atom bonded to CH2OH, H, HO2C, and CO2H with stereochemical bonds.",
+    "Molecular structures for (a) and (b) in Question 1(i)",
+    "MO diagram request for O₂²⁺ in Question 2"
+  ],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "16/12/2015"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 12,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 12 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "8b216435cfe7",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 01/Generic Chemistry -I [cyg-101].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-04T17:03:05",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, First Semester, 2015\n2015\nSchool of Physical Sciences\nIntegrated M.Sc. Physics/ Integrated M.Sc. Maths / Integrated M.Sc. Computer Sciences\nCYG-101\nGeneric Chemistry-I\n3 Hours\n30\nNote: Attempt All Questions from Sections A,B,C.\nSECTION: A\nAttempt All Questions. (Marks: 6Q×1=6)\n1 Define Nucleophiles and electrophiles with example of each.\n2 Write the equation to calculate the lattice energy of ionic crystal.\n3 Give the formula for bond order and calculate bond order for carbon monoxide molecule.\n4 Calculate percentage ionic character CaCl2, if experimental value of dipole moment is 0.47 × 10⁻²⁹ Cm and calculated value of dipole moment is 2.03 × 10⁻²⁹ Cm.\n5 What do you mean by chirality? Is the molecule shown below chiral or achiral?\n6 Explain Hückel's rule of aromaticity with two suitable examples.\nSECTION: B\nAttempt All Questions. (Marks:4Q x 3=12)\n1. (i) Assign R or S to the following molecules.\n(a)\n(b)\n(ii) Draw the structure of (2R,3S)-2,3-dichloropentane.\n(iii) Why are the repulsions of non-bonding pairs of electrons are greater than that of bonding pairs of electrons?\n2. Explain why O₂ is paramagnetic and O₂²⁻ is diamagnetic. Draw the MO diagram for O₂²⁺ molecular ion.\n3. Give the hybridization, shape and bond angles for carbonate ion, ammonia and carbon dioxide molecule as per VESPR theory.\n4. (i) Why is AgX more covalent than NaX? Also describe the reason why solubility of sodium halide in water is higher than that of silver halide?\n(ii) Why do Group I carbonates have higher solubility in water than other carbonates?\n(iii) Explain anti-Markownikoff's addition of HBr on 2-pentene.\nSECTION: C\nAttempt All Questions. (Marks:2Q x 6=12)\n1. (a) Draw the Born Haber cycle to show the formation of NaCl(s). When a mole of crystalline NaCl is prepared from 1 g atom of sodium and 0.5 mole of chlorine gas, 410 KJ of heat is produced. The heat of sublimation of Na metal is 108.8 KJ. The heat of dissociation of chlorine gas into atoms is 242.7 KJ, the ionization energy of Na is 493.7 KJ and the electron affinity of chlorine is 368.2 KJ. Calculate the lattice energy of NaCl.\n(b) Explain the difference in the structures of H₂O and H₂O⁺ molecules on the basis of VESPR theory.\n(c) Define the term Bond Order. Calculate the bond order in Li₂⁺, O₂²⁻, and He₂.\n2. (a) Write the following reactions: (i) Birch reduction (ii) Wurtz reaction\n(b) Explain dehydrohalogenation of propyl bromide with the help of Sytzeff's rule.\n(c) Write reaction for preparation of (i) acetylene by CaC₂ (ii) Ethane by Grignard reagent"
+}
