@@ -425,6 +425,13 @@ const currentYear = String(new Date().getFullYear());
       const apiUrl = root.dataset.api || "/api/upload";
       const syncAllSelects = initMdSelects(root);
 
+      root.querySelectorAll<HTMLElement>(".md-field:not(.md-field-select)").forEach((box) => {
+        box.addEventListener("click", (e) => {
+          if ((e.target as HTMLElement).tagName === "INPUT") return;
+          box.querySelector<HTMLInputElement>("input")?.focus();
+        });
+      });
+
       const dropzone = document.getElementById("dropzone") as HTMLLabelElement;
       const fileInp = document.getElementById("pdfFile") as HTMLInputElement;
       const fileTitle = document.getElementById("fileTitle") as HTMLElement;
