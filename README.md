@@ -1,103 +1,100 @@
-# Doon University PYQs Archive & Vision-OCR Pipeline
+# Doon University PYQ — Previous Year Question Papers & Exam Archive
 
-A complete, self-contained digital archive, resumable **Qwen 3.5 Vision-OCR** pipeline, and ultra-lightweight **Material Design 3** web portal for Doon University Previous Year Question Papers (PYQs).
+**Doon University Exam Archive** (**[doon-archive.vercel.app](https://doon-archive.vercel.app/)**) is the free, open-access archive of **2,357 Doon University Previous Year Question Papers (PYQs)** across **22 departments and schools** in Dehradun, Uttarakhand.
 
-## Project Structure
+Students can search by course code, subject, semester, or year, read **Vision-OCR clean transcripts** side-by-side with original PDFs, bookmark papers, and contribute missing exams directly from the browser.
+
+- **Live Exam Archive:** [https://doon-archive.vercel.app/](https://doon-archive.vercel.app/)
+- **Search All Papers:** [https://doon-archive.vercel.app/browse/](https://doon-archive.vercel.app/browse/)
+- **Contribute a Missing Paper:** [https://doon-archive.vercel.app/contribute/](https://doon-archive.vercel.app/contribute/)
+- **Contributors Leaderboard:** [https://doon-archive.vercel.app/contributors/](https://doon-archive.vercel.app/contributors/)
+
+---
+
+## Quick Answers (FAQ)
+
+### Where can I download Doon University previous year question papers (PYQs)?
+Visit **[doon-archive.vercel.app](https://doon-archive.vercel.app/)**. You can browse by department or use **[Search All Papers](https://doon-archive.vercel.app/browse/)** to filter 2,357 Doon University PYQs by course code (e.g., `DUA-107`, `CSC-151`), subject name, semester, program, or academic year (e.g., `2025-26`), and download or view the original PDFs for free with no login required.
+
+### Which Doon University departments and courses are available?
+All **22 departments and schools** at Doon University are indexed, including Computer Science, Technology, Management, Economics, Chemistry, Physics, Mathematics, Biological Sciences, Environment & Natural Resources, Media & Communication Studies, English, Foreign Languages (Chinese, French, German, Japanese, Spanish), Geography, Geology, Psychology, Social Science, Design, and AECC / Value Added Courses.
+
+### Do scanned PDFs have clean readable text?
+Yes. Papers processed by the archive's **Vision-OCR pipeline** (`Qwen 3.5` / `Gemini`) display a **Clean Paper** view alongside the **Original PDF** so students can read, copy, print, and search inside question text. Any student can also click **Request Vision-OCR** on a paper page to add it to the priority transcription queue.
+
+### How can students contribute missing Doon University question papers?
+Open **[doon-archive.vercel.app/contribute/](https://doon-archive.vercel.app/contribute/)**, drop a scanned PDF, and submit. Uploads are cryptographically signed in the browser (passwordless WebCrypto ECDSA), deduplicated, and automatically verified by GitHub Actions before appearing in the archive and on the **[Contributors Leaderboard](https://doon-archive.vercel.app/contributors/)**.
+
+---
+
+## Browse Doon University PYQs by Department
+
+| Department / School | Papers |
+| --- | ---: |
+| [AECC and Value Added Courses](https://doon-archive.vercel.app/dept/aecc-and-value-added-courses/) | 45 |
+| [Department of Chemistry](https://doon-archive.vercel.app/dept/department-of-chemistry/) | 78 |
+| [Department of Chinese Studies](https://doon-archive.vercel.app/dept/department-of-chinese-studies/) | 198 |
+| [Department of Computer Science](https://doon-archive.vercel.app/dept/department-of-computer-science/) | 71 |
+| [Department of Economics](https://doon-archive.vercel.app/dept/department-of-economics/) | 231 |
+| [Department of English](https://doon-archive.vercel.app/dept/department-of-english/) | 62 |
+| [Department of French and Francophone Studies](https://doon-archive.vercel.app/dept/department-of-french-and-francophone-studies/) | 55 |
+| [Department of Geography](https://doon-archive.vercel.app/dept/department-of-geography/) | 17 |
+| [Department of Geology](https://doon-archive.vercel.app/dept/department-of-geology/) | 17 |
+| [Department of German Studies](https://doon-archive.vercel.app/dept/department-of-german-studies/) | 212 |
+| [Department of Japanese Studies](https://doon-archive.vercel.app/dept/department-of-japanese-studies/) | 119 |
+| [Department of Mathematics](https://doon-archive.vercel.app/dept/department-of-mathematics/) | 99 |
+| [Department of Physics](https://doon-archive.vercel.app/dept/department-of-physics/) | 83 |
+| [Department of Psychology](https://doon-archive.vercel.app/dept/department-of-psychology/) | 20 |
+| [Department of Spanish Studies](https://doon-archive.vercel.app/dept/department-of-spanish-studies/) | 244 |
+| [School of Biological Sciences](https://doon-archive.vercel.app/dept/school-of-biological-sciences/) | 39 |
+| [School of Design](https://doon-archive.vercel.app/dept/school-of-design/) | 4 |
+| [School of Environment and Natural Resources](https://doon-archive.vercel.app/dept/school-of-environment-and-natural-resources/) | 125 |
+| [School of Management](https://doon-archive.vercel.app/dept/school-of-management/) | 267 |
+| [School of Media and Communication Studies](https://doon-archive.vercel.app/dept/school-of-media-and-communication-studies/) | 263 |
+| [School of Social Science](https://doon-archive.vercel.app/dept/school-of-social-science/) | 34 |
+| [School of Technology](https://doon-archive.vercel.app/dept/school-of-technology/) | 74 |
+
+---
+
+## Project Structure & Automation
 
 ```text
+├── api/                         # Vercel serverless relays (/api/upload, /api/request-ocr, /api/report-ocr)
 ├── .github/workflows/
-│   ├── ocr-cron.yml          # Resumable scheduled OCR cronjob (every 3h)
-│   ├── pages-deploy.yml      # Builds _site/ and deploys to GitHub Pages
-│   └── ci.yml                # Automated unit & archive integrity tests
-├── assets/
-│   └── doon_university_crest.png
-├── config/
-│   └── project.json          # Centralized project configuration
+│   ├── ocr-cron.yml             # Resumable Vision-OCR cronjob (every 30 minutes)
+│   ├── ocr-request.yml          # Priority queue handler for user OCR requests
+│   ├── intake-paper.yml         # Validates, deduplicates, and ingests community PDF uploads
+│   ├── pages-deploy.yml         # Builds _site/ and deploys mirror to GitHub Pages
+│   └── ci.yml                   # Automated unit & archive integrity tests
+├── web/                         # Astro + Material Design 3 frontend (SEO, sitemaps, llms.txt, JSON-LD)
 ├── data/
-│   ├── 01_Question_Papers (PYQs)/   # 2,289 archived PYQ files (~530 MB)
-│   ├── 02_Syllabus/                 # Local-only (gitignored for Pages 1 GB limit)
-│   ├── 03_Dissertations_and_Publications/   # Local-only (gitignored)
-│   ├── 04_EBooks_Journals_and_Constitution/ # Local-only (gitignored)
-│   ├── 05_University_News_Reports_and_Misc/ # Local-only (gitignored)
-│   ├── ocr_data/
-│   │   ├── ocr_state.json    # Atomic checkpoint ledger for resumable OCR
-│   │   ├── ocr_index.json    # Combined search & metadata index
-│   │   ├── ocr_index.js      # Offline file:// index bundle
-│   │   ├── papers/           # Structured JSON per transcribed paper
-│   │   └── html/             # Printable A4 crest-headed HTML sheets
-│   ├── INDEX.csv             # Canonical catalog of all 3,729 archived files
-│   └── .scraper_state.json   # DSpace scraper checkpoint state
+│   ├── 01_Question_Papers (PYQs)/
+│   ├── ocr_data/                # Resumable checkpoint ledger, JSON transcripts, priority queue
+│   ├── contributors.json        # Verified community contributor ledger
+│   └── INDEX.csv                # Canonical catalog of archived files
 ├── scripts/
-│   ├── scrape_pyqs.py        # Multi-threaded DSpace repository archiver
-│   ├── organize_archive.py   # Category normalizer & duplicate cleaner
-│   ├── verify_completeness.py# Checks archive against live repository handles
-│   ├── ocr_pipeline.py       # Resumable Vision-OCR engine (Ollama / Gemini / OpenAI-compat)
-│   ├── build_site.py         # Builds lightweight sharded static site into _site/
-│   ├── build_archive.py      # Compiles offline Browse_Archive.html fallback
-│   └── serve_archive.py      # Local dev server with live on-demand OCR
-├── tests/
-│   └── test_pipeline.py      # Unit & archive integrity test suite
-├── Browse_Archive.html       # Offline single-file browser (double-click ready)
-├── Start_Archive.bat         # Windows launcher for local server + live OCR
-├── DESIGN.md                 # Material Design 3 design system specification
-└── PRODUCT.md                # Product specification
+│   ├── build_site.py            # Generates archive.json + builds Astro static site into _site/
+│   ├── intake_paper.py          # PDF validation, SHA-256 + dHash dedup, ECDSA verification
+│   ├── ocr_pipeline.py          # Resumable Vision-OCR engine (Ollama / Gemini / OpenAI-compat)
+│   └── serve_archive.py         # Local dev server with on-demand Vision-OCR
+└── tests/                       # Pipeline & integrity test suite
 ```
 
-## Quick Start (Local)
+## Local Development
 
 ```powershell
-# 1. Install dependencies
+# 1. Install Python dependencies
 pip install -r requirements.txt
 
-# 2. Launch the local archive server + on-demand Vision OCR UI
+# 2. Build the Astro static site into _site/
+python scripts/build_site.py --out _site --base /
+
+# 3. Or launch the local server with live on-demand Vision-OCR
 python scripts/serve_archive.py
-# Or double-click Start_Archive.bat on Windows
 ```
 
-## Resumable Vision-OCR Pipeline
-
-Every processed paper is atomically recorded in `data/ocr_data/ocr_state.json` (with PDF SHA-256 hash, retry count, and model metadata). Interrupted runs resume cleanly from the next pending paper.
+Run tests:
 
 ```powershell
-# Check completion progress across all 22 departments
-python scripts/ocr_pipeline.py --status
-
-# Process priority department (Computer Science) locally using Ollama qwen3.5:4b
-python scripts/ocr_pipeline.py --dept "Department of Computer Science"
-
-# Process any remaining papers within a 45-minute time budget
-python scripts/ocr_pipeline.py --max-minutes 45
-
-# Re-render printable HTML sheets from cached JSON without re-running OCR
-python scripts/ocr_pipeline.py --rerender-html
-
-# Run automated test suite
 python -m unittest discover -s tests -v
 ```
-
-### Supported Vision Backends
-- **`ollama` (default):** Local GPU (e.g. RTX 4050) or Linux CPU in CI (`PYQ_OCR_MODEL=qwen3.5:4b`).
-- **`gemini`:** Set `GEMINI_API_KEY` for high-speed batch OCR in GitHub Actions.
-- **`openai-compat`:** Set `OCR_API_BASE` + `OCR_API_KEY` (DashScope Qwen-VL, OpenRouter, Together, vLLM).
-
-## GitHub Actions Cronjob & Pages Deployment
-
-1. **Automated OCR Cron (`.github/workflows/ocr-cron.yml`)**:
-   - Wakes up every 3 hours (`0 */3 * * *`) or on manual dispatch.
-   - **Runner Note:** Defaults to `ubuntu-latest` (4 vCPU, 16 GB RAM, Ollama `qwen3.5:4b` cached) rather than `macos-latest` because GitHub-hosted macOS VMs lack Metal GPU passthrough and offer less RAM. For maximum speed, either:
-     - Set repository variable `OCR_RUNNER = self-hosted` and register your Windows/RTX 4050 PC as a GitHub Actions runner, **or**
-     - Set repository secret `GEMINI_API_KEY` / `OCR_API_KEY` for cloud Vision inference on `ubuntu-latest`.
-   - Safely stops before timeout (`--max-minutes 35`), commits `data/ocr_data/`, and triggers GitHub Pages redeployment.
-
-2. **GitHub Pages Deployment (`.github/workflows/pages-deploy.yml`)**:
-   - Builds the sharded static site (`python scripts/build_site.py --out _site` — ~31 KB gzipped core shell + lazy per-department JSON shards) and publishes via `actions/deploy-pages@v4`.
-   - Hosts `01_Question_Papers (PYQs)` + `ocr_data` (~532 MB total, 0 files > 50 MB), staying well under GitHub Pages' 1 GB site limit.
-
-### Publishing to GitHub
-```powershell
-git init -b main
-git add .
-git commit -m "Organize Doon University PYQs archive, OCR pipeline, and CI/CD"
-gh repo create chandranshB/doon-university-pyqs --public --source=. --remote=origin --push
-```
-Then enable **Settings → Pages → Source: GitHub Actions** in your repository settings.
