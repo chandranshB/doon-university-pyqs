@@ -373,10 +373,6 @@ mark { background: #FDE047; color: #111827; border-radius: 2px; padding: 0 2px; 
   .stage { padding: 12px 12px 36px; }
   .browse-head { gap: 10px; }
   .browse-title-wrap { order: 3; flex-basis: 100%; }
-  .contrib-card {
-    background: transparent; border: none; box-shadow: none; padding: 0; border-radius: 0; gap: 14px;
-  }
-  .id-box { padding: 14px; border-radius: 16px; gap: 12px; }
   .paper-right .ocr-tag, .spot-meta .ocr-tag { display: none; }
   .ocr-tick { display: inline-block; }
   .home-view { padding-top: 12px; gap: 28px; }
@@ -641,7 +637,11 @@ select.clean-input,
   width: 34px; height: 34px; border-radius: 50%; background: var(--md-primary-container);
   color: var(--md-on-primary-container); display: inline-grid; place-items: center; font-size: 13px; font-weight: 700; flex-shrink: 0;
 }
-@media (max-width: 640px) { .form-grid, .form-grid-3 { grid-template-columns: 1fr; } }
+@media (max-width: 640px) {
+  .form-grid, .form-grid-3 { grid-template-columns: 1fr; }
+  .contrib-card { background: transparent; border: none; box-shadow: none; padding: 0; border-radius: 0; gap: 14px; }
+  .id-box { padding: 14px; border-radius: 16px; gap: 12px; }
+}
 a.spot-card, a.dept-card, a.paper-row { text-decoration: none; color: inherit; }
 @media print {
   .reader-bar, .scan-pane, .toast { display: none !important; }
