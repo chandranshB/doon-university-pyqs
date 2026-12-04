@@ -427,18 +427,9 @@ mark { background: #FDE047; color: #111827; border-radius: 2px; padding: 0 2px; 
 .md-field .clean-input { height: 50px; background-color: transparent; font-size: 14.5px; }
 select.clean-input,
 .md-field select.clean-input {
-  -webkit-appearance: none !important;
-  -moz-appearance: none !important;
-  appearance: none !important;
-  padding: 0 40px 0 14px;
+  padding: 0 14px;
   line-height: 48px;
   cursor: pointer;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%234A5160'%3E%3Cpath d='M7 10l5 5 5-5z'/%3E%3C/svg%3E");
-  background-repeat: no-repeat; background-position: right 12px center; background-size: 20px 20px;
-}
-[data-theme="dark"] select.clean-input,
-[data-theme="dark"] .md-field select.clean-input {
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23B8C0D0'%3E%3Cpath d='M7 10l5 5 5-5z'/%3E%3C/svg%3E");
 }
 .clean-input option { background: var(--md-surface-container-lowest); color: var(--md-on-surface); }
 .clean-input:hover { border-color: var(--md-on-surface); }
