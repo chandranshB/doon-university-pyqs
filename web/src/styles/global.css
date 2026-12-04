@@ -241,6 +241,8 @@ body {
   font-size: 11.5px; font-weight: 700; padding: 3px 9px; border-radius: 999px;
   background: var(--md-tertiary-container); color: var(--md-on-tertiary-container); white-space: nowrap;
 }
+.ocr-tick { display: none; width: 16px; height: 16px; color: #16A34A; flex-shrink: 0; vertical-align: -2px; }
+[data-theme="dark"] .ocr-tick { color: #4ADE80; }
 .star-btn {
   width: 38px; height: 38px; border-radius: 50%; border: none; background: transparent;
   color: var(--md-on-surface-variant); display: inline-grid; place-items: center; cursor: pointer;
@@ -368,7 +370,15 @@ mark { background: #FDE047; color: #111827; border-radius: 2px; padding: 0 2px; 
   .topbar-inner { padding: 8px 12px; gap: 8px; }
   .brand-name { display: none; }
   .saved-label { display: none; }
-  .stage { padding: 16px 14px 48px; }
+  .stage { padding: 12px 12px 36px; }
+  .browse-head { gap: 10px; }
+  .browse-title-wrap { order: 3; flex-basis: 100%; }
+  .contrib-card {
+    background: transparent; border: none; box-shadow: none; padding: 0; border-radius: 0; gap: 14px;
+  }
+  .id-box { padding: 14px; border-radius: 16px; gap: 12px; }
+  .paper-right .ocr-tag, .spot-meta .ocr-tag { display: none; }
+  .ocr-tick { display: inline-block; }
   .home-view { padding-top: 12px; gap: 28px; }
   .kbd-hint { display: none; }
   .dept-grid { grid-template-columns: 1fr; }

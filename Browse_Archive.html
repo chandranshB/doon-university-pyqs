@@ -149,6 +149,8 @@
   .paper-right { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
   .code-tag { font-family: var(--font-mono); font-size: 11.5px; font-weight: 700; color: var(--md-on-surface-variant); background: var(--md-surface-container-low); padding: 2px 7px; border-radius: 6px; }
   .ocr-tag { font-size: 11.5px; font-weight: 700; padding: 3px 9px; border-radius: 999px; background: var(--md-tertiary-container); color: var(--md-on-tertiary-container); white-space: nowrap; }
+  .ocr-tick { display: none; width: 16px; height: 16px; color: #16A34A; flex-shrink: 0; vertical-align: -2px; }
+  [data-theme="dark"] .ocr-tick { color: #4ADE80; }
   .star-btn { width: 38px; height: 38px; border-radius: 50%; border: none; background: transparent; color: var(--md-on-surface-variant); display: inline-grid; place-items: center; cursor: pointer; }
   .star-btn:hover { background: var(--md-state-hover); color: var(--md-primary); }
   .star-btn.saved { color: #D97706; }
@@ -256,7 +258,10 @@
   @media (max-width: 960px) { .reader-body.mode-split { grid-template-columns: 1fr; } .spot-grid { grid-template-columns: 1fr; } }
   @media (max-width: 640px) {
     .saved-label { display: none; }
-    .stage { padding: 14px 14px 48px; }
+    .stage { padding: 12px 12px 40px; }
+    .browse-head { gap: 10px; }
+    .paper-right .ocr-tag, .spot-meta .ocr-tag { display: none; }
+    .ocr-tick { display: inline-block; }
     .home-view { padding-top: 2px; gap: 24px; }
     .kbd-hint { display: none; }
     .dept-grid { grid-template-columns: 1fr; }
@@ -868,6 +873,7 @@ function renderList() {
       <div class="paper-main">
         <div class="paper-title-line">
           <span class="paper-title">${highlight(r.t, term)}</span>
+          ${ocr ? '<svg class="ocr-tick" viewBox="0 0 24 24" aria-label="OCR available"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>' : ""}
           ${r.code ? `<span class="code-tag">${highlight(r.code, term)}</span>` : ""}
         </div>
         <div class="paper-sub">${esc(metaParts.join(" · "))}</div>
