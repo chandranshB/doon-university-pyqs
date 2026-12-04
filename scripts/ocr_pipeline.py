@@ -463,7 +463,7 @@ def resolve_model(backend: str, requested: str | None = None) -> str:
     if backend == "gemini":
         if req.startswith("gemini-"):
             return req
-        return os.environ.get("PYQ_GEMINI_MODEL") or ocr_cfg.get("gemini_model") or "gemini-4-neon"
+        return os.environ.get("PYQ_GEMINI_MODEL") or ocr_cfg.get("gemini_model") or "gemini-2.5-pro"
     if backend == "nvidia":
         if "/" in req:
             return req
@@ -499,14 +499,19 @@ def call_vision_with_retry(
 
     # Build ordered (backend, model) chain: primary -> other cloud providers -> local Ollama fallback
     chain: list[tuple[str, str]] = [(backend, model)]
-    if backend == "gemini" and model in ("gemini-4-carbon", "gemini-4-neon", "gemini-2.5-pro"):
-        chain.append(("gemini", "gemini-3.8-flash"))
+    if backend == "gemini" and model == "gemini-2.5-pro":
+        chain.append(("gemini", "gemini-2.5-flash"))
     elif backend == "nvidia" and model == "nvidia/nemotron-3.5-super-vl-120b-a12b":
         chain.append(("nvidia", "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"))
+        chain.append(("nvidia", "google/gemma-3-12b-it"))
     if allow_fallback and backend != "ollama":
         for cb in available_cloud_backends():
             if cb != backend:
                 chain.append((cb, resolve_model(cb, "")))
+                if cb == "gemini":
+                    chain.append(("gemini", "gemini-2.5-flash"))
+                elif cb == "nvidia":
+                    chain.append(("nvidia", "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"))
         chain.append(("ollama", resolve_model("ollama", "")))
 
     last_err: Exception | None = None
@@ -1474,7 +1479,7 @@ def process_single_pdf(
             emit({"stage": "transcribing", "percent": pct, "page": _i, "total_pages": total, "tokens": tok_count, "model": model, "message": f"Transcribing page {_i} of {total} ({tok_count} tokens)..."})
 
         def on_ret(next_attempt: int, _err: str, _i: int = i, _s: int = start_pct) -> None:
-            emit({"stage": "retrying", "percent": _s, "page": _i, "total_pages": total, "model": model, "message": f"Page {_i} of {total}: retrying attempt {next_attempt}/3..."})
+            emit({"stage": "retrying", "percent": _s, "page": _i, "total_pages": total, "model": model, "message": f"Page {_i} of {total} retry {next_attempt}: {_err[:140]}"})
 
         doc = call_vision_with_retry(
             b64_img,
@@ -1901,8 +1906,8 @@ def run_batch(args: argparse.Namespace) -> None:
             print(f"[{idx}/{len(queue)}] OK {pdf_path.name} ({merged['page_count']}p, {q_cnt}q, {dt:.1f}s)", flush=True)
             if processed_ok % 5 == 0:
                 rebuild_index()
-            if backend == "gemini" and idx < len(queue):
-                time.sleep(4.0)
+            if backend == "gemini" and len(clouds) <= 1 and idx < len(queue):
+                time.sleep(2.0)
         except Exception as exc:
             dt = time.time() - t0
             new_attempts = prev_attempts + 1

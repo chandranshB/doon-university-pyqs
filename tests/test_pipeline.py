@@ -85,8 +85,8 @@ class TestOCRFormatting(unittest.TestCase):
         self.assertEqual(audit_t["verdict"], "suspicious_tampering")
 
     def test_resolve_model_matches_backend(self) -> None:
-        self.assertEqual(ocr_pipeline.resolve_model("gemini", "qwen3.5:9b"), "gemini-4-neon")
-        self.assertEqual(ocr_pipeline.resolve_model("gemini", "gemini-4-carbon"), "gemini-4-carbon")
+        self.assertEqual(ocr_pipeline.resolve_model("gemini", "qwen3.5:9b"), "gemini-2.5-pro")
+        self.assertEqual(ocr_pipeline.resolve_model("gemini", "gemini-2.5-flash"), "gemini-2.5-flash")
         self.assertEqual(ocr_pipeline.resolve_model("nvidia", "qwen3.5:9b"), "nvidia/nemotron-3.5-super-vl-120b-a12b")
         self.assertEqual(ocr_pipeline.resolve_model("openai-compat", "qwen3.5:9b"), "qwen/qwen2.5-vl-72b-instruct")
         self.assertEqual(ocr_pipeline.resolve_model("ollama", "qwen3.5:9b"), "qwen3.5:9b")
@@ -105,14 +105,15 @@ class TestOCRFormatting(unittest.TestCase):
             ocr_pipeline._call_nvidia = lambda *a, **k: (calls.append(f"nvidia:{a[1]}"), (_ for _ in ()).throw(err_429))[1]
             ocr_pipeline._call_ollama = lambda *a, **k: (calls.append(f"ollama:{a[1]}"), fake_ok)[1]
 
-            res = ocr_pipeline.call_vision_with_retry("abc", "gemini", "gemini-4-neon", 1, 1)
+            res = ocr_pipeline.call_vision_with_retry("abc", "gemini", "gemini-2.5-pro", 1, 1)
             self.assertEqual(res, fake_ok)
             self.assertEqual(
                 calls,
                 [
-                    "gemini:gemini-4-neon",
-                    "gemini:gemini-3.8-flash",
+                    "gemini:gemini-2.5-pro",
+                    "gemini:gemini-2.5-flash",
                     "nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b",
+                    "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
                     f"ollama:{ocr_pipeline.resolve_model('ollama', '')}",
                 ],
             )

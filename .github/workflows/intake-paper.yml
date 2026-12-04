@@ -24,7 +24,7 @@ jobs:
       NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
       OCR_API_BASE: ${{ secrets.OCR_API_BASE }}
       OCR_API_KEY: ${{ secrets.OCR_API_KEY }}
-      PYQ_GEMINI_MODEL: ${{ vars.PYQ_GEMINI_MODEL || 'gemini-4-neon' }}
+      PYQ_GEMINI_MODEL: ${{ vars.PYQ_GEMINI_MODEL || 'gemini-2.5-pro' }}
       PYQ_NVIDIA_MODEL: ${{ vars.PYQ_NVIDIA_MODEL || 'nvidia/nemotron-3.5-super-vl-120b-a12b' }}
       PYQ_OPENAI_MODEL: ${{ vars.PYQ_OPENAI_MODEL || 'qwen/qwen2.5-vl-72b-instruct' }}
       PYQ_OCR_MODEL: ${{ vars.PYQ_OCR_MODEL || 'qwen3.5:9b' }}
