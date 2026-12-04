@@ -614,6 +614,7 @@ select.clean-input,
   font-family: inherit; font-size: 14px; padding: 10px 14px; resize: vertical;
 }
 body:has(dialog[open]) { overflow: hidden; }
+body:has(dialog[open]) iframe { visibility: hidden; }
 .report-modal {
   width: min(480px, calc(100vw - 28px));
 }
@@ -651,12 +652,14 @@ body:has(dialog[open]) { overflow: hidden; }
     animation: mdSheetUp 240ms cubic-bezier(0.32, 0.72, 0, 1);
   }
   .md-sheet-handle { display: block; }
-  .modal-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-  .modal-actions .pill-btn { width: 100%; justify-content: center; min-height: 44px; }
 }
 .report-modal h2 { margin: 0 0 4px; font-size: 18px; }
 .report-form { display: flex; flex-direction: column; gap: 12px; margin-top: 12px; }
 .modal-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 4px; }
+@media (max-width: 640px) {
+  .modal-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .modal-actions .pill-btn { width: 100%; min-width: 0; justify-content: center; min-height: 44px; }
+}
 .id-box {
   background: var(--md-surface-container-low); border-radius: 20px; padding: 18px 20px;
   display: flex; flex-direction: column; gap: 14px; border: none;
