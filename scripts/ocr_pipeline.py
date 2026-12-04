@@ -463,11 +463,11 @@ def resolve_model(backend: str, requested: str | None = None) -> str:
     if backend == "gemini":
         if req.startswith("gemini-"):
             return req
-        return os.environ.get("PYQ_GEMINI_MODEL") or ocr_cfg.get("gemini_model") or "gemini-2.5-pro"
+        return os.environ.get("PYQ_GEMINI_MODEL") or ocr_cfg.get("gemini_model") or "gemini-4-neon"
     if backend == "nvidia":
         if "/" in req:
             return req
-        return os.environ.get("PYQ_NVIDIA_MODEL") or ocr_cfg.get("nvidia_model") or "qwen/qwen2.5-vl-72b-instruct"
+        return os.environ.get("PYQ_NVIDIA_MODEL") or ocr_cfg.get("nvidia_model") or "nvidia/nemotron-3.5-super-vl-120b-a12b"
     if backend == "openai-compat":
         if "/" in req:
             return req
@@ -499,8 +499,10 @@ def call_vision_with_retry(
 
     # Build ordered (backend, model) chain: primary -> other cloud providers -> local Ollama fallback
     chain: list[tuple[str, str]] = [(backend, model)]
-    if backend == "gemini" and model == "gemini-2.5-pro":
-        chain.append(("gemini", "gemini-2.5-flash"))
+    if backend == "gemini" and model in ("gemini-4-carbon", "gemini-4-neon", "gemini-2.5-pro"):
+        chain.append(("gemini", "gemini-3.8-flash"))
+    elif backend == "nvidia" and model == "nvidia/nemotron-3.5-super-vl-120b-a12b":
+        chain.append(("nvidia", "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"))
     if allow_fallback and backend != "ollama":
         for cb in available_cloud_backends():
             if cb != backend:
