@@ -5,6 +5,7 @@ import { withBase, type ArchiveData } from "../lib/archive";
 
 const data = archive as ArchiveData;
 const repoSlug = "chandranshB/doon-university-pyqs";
+const sems = [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `Semester 0${n}`);
 ---
 <BaseLayout title="Contribute a Paper — Doon University PYQs">
   <section class="browse-view" id="contributeRoot" data-api={withBase("api/upload")} data-repo={repoSlug} aria-label="Upload question paper">
@@ -15,7 +16,7 @@ const repoSlug = "chandranshB/doon-university-pyqs";
       </a>
       <div class="browse-title-wrap">
         <h1 class="browse-title">Contribute a Paper</h1>
-        <p class="browse-sub">Verified by SHA-256 deduplication and Vision-OCR authenticity check.</p>
+        <p class="browse-sub">Upload a scanned question paper</p>
       </div>
       <div class="view-actions">
         <a class="pill-btn subtle" href={withBase("contributors/")}>Leaderboard</a>
@@ -31,48 +32,76 @@ const repoSlug = "chandranshB/doon-university-pyqs";
         <span class="dropzone-icon" aria-hidden="true">
           <svg class="icon" viewBox="0 0 24 24"><path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM14 13v4h-4v-4H7l5-5 5 5h-3z"/></svg>
         </span>
-        <strong id="fileTitle">Drop a scanned PDF here or click to browse</strong>
-        <p class="browse-sub" id="fileSub" style="margin-top:2px">PDF up to 3.2 MB · Checked locally before upload</p>
+        <strong id="fileTitle">Drop PDF or click to browse</strong>
+        <p class="browse-sub" id="fileSub" style="margin-top:2px">Max 3.2 MB</p>
       </label>
 
-      <div class="md-section-label">1. Document Details</div>
-
       <div class="form-grid">
-        <div class="md-field full">
-          <label for="fDept">Department / School</label>
-          <select class="clean-input" id="fDept" required>
+        <div class="md-field md-field-select full" data-md-select="fDept">
+          <select class="sr-only" id="fDept" required tabindex="-1" aria-hidden="true">
             {data.departments.map((d) => <option value={d.name}>{d.name}</option>)}
           </select>
+          <button class="md-select-trigger" type="button" aria-haspopup="listbox" aria-expanded="false">
+            <span class="md-select-text">
+              <span class="md-select-label">Department / School</span>
+              <span class="md-select-val" data-select-label>{data.departments[0]?.name || "Select department"}</span>
+            </span>
+            <svg class="md-select-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5z"/></svg>
+          </button>
+          <div class="md-menu" role="listbox" hidden>
+            {data.departments.map((d, idx) => (
+              <button class="md-menu-item" type="button" role="option" data-value={d.name} aria-selected={idx === 0 ? "true" : "false"}>
+                <span>{d.name}</span>
+                {idx === 0 && <svg class="md-menu-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>}
+              </button>
+            ))}
+          </div>
         </div>
+
         <div class="md-field">
-          <label for="fTitle">Subject / Paper Title</label>
-          <input class="clean-input" id="fTitle" type="text" required placeholder="e.g. Operating Systems" />
+          <label for="fTitle">Paper Title</label>
+          <input class="clean-input" id="fTitle" type="text" required placeholder="Operating Systems" />
         </div>
         <div class="md-field">
           <label for="fCode">Course Code</label>
-          <input class="clean-input" id="fCode" type="text" placeholder="e.g. CSC-201" />
+          <input class="clean-input" id="fCode" type="text" placeholder="CSC-201" />
         </div>
       </div>
 
       <div class="form-grid-3">
         <div class="md-field">
-          <label for="fProg">Program (optional)</label>
-          <input class="clean-input" id="fProg" type="text" placeholder="e.g. B.Sc. CS" />
+          <label for="fProg">Program</label>
+          <input class="clean-input" id="fProg" type="text" placeholder="Optional" />
         </div>
-        <div class="md-field">
-          <label for="fSem">Semester</label>
-          <select class="clean-input" id="fSem">
+        <div class="md-field md-field-select" data-md-select="fSem">
+          <select class="sr-only" id="fSem" tabindex="-1" aria-hidden="true">
             <option value="">Unspecified</option>
-            {[1, 2, 3, 4, 5, 6, 7, 8].map((n) => <option value={`Semester 0${n}`}>Semester 0{n}</option>)}
+            {sems.map((s) => <option value={s}>{s}</option>)}
           </select>
+          <button class="md-select-trigger" type="button" aria-haspopup="listbox" aria-expanded="false">
+            <span class="md-select-text">
+              <span class="md-select-label">Semester</span>
+              <span class="md-select-val" data-select-label>Unspecified</span>
+            </span>
+            <svg class="md-select-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5z"/></svg>
+          </button>
+          <div class="md-menu" role="listbox" hidden>
+            <button class="md-menu-item" type="button" role="option" data-value="" aria-selected="true">
+              <span>Unspecified</span>
+              <svg class="md-menu-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+            </button>
+            {sems.map((s) => (
+              <button class="md-menu-item" type="button" role="option" data-value={s} aria-selected="false">
+                <span>{s}</span>
+              </button>
+            ))}
+          </div>
         </div>
         <div class="md-field">
-          <label for="fYear">Exam Year</label>
+          <label for="fYear">Year</label>
           <input class="clean-input" id="fYear" type="text" value="2025" pattern="20\d{2}" />
         </div>
       </div>
-
-      <div class="md-section-label">2. Contributor Identity</div>
 
       <div class="id-box">
         <div class="id-row">
@@ -81,32 +110,30 @@ const repoSlug = "chandranshB/doon-university-pyqs";
               <svg class="icon" viewBox="0 0 24 24"><path d="M12.65 10C11.83 7.67 9.61 6 7 6c-3.31 0-6 2.69-6 6s2.69 6 6 6c2.61 0 4.83-1.67 5.65-4H17v4h4v-4h2v-4H12.65zM7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/></svg>
             </span>
             <div>
-              <strong>Browser Identity Key</strong>
-              <div class="browse-sub" id="keyBadge">Preparing passwordless browser key...</div>
+              <strong>Your Key</strong>
+              <div class="browse-sub" id="keyBadge">Preparing key...</div>
             </div>
           </div>
-          <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            <button class="pill-btn tonal" id="toggleRecoveryBtn" type="button" aria-expanded="false">Backup &amp; Recover Key</button>
-          </div>
+          <button class="pill-btn tonal" id="toggleRecoveryBtn" type="button" aria-expanded="false">Key &amp; Recovery</button>
         </div>
 
         <div class="name-action-row">
           <div class="md-field">
-            <label for="fAlias">Display Name / Handle</label>
-            <input class="clean-input" id="fAlias" type="text" required maxlength="48" placeholder="e.g. Ananya_CSE or @ananya" />
+            <label for="fAlias">Display Name</label>
+            <input class="clean-input" id="fAlias" type="text" required maxlength="48" placeholder="Your name or @handle" />
           </div>
-          <button class="pill-btn tonal" id="renameBtn" type="button" title="Update your display name using your saved browser key">Rename</button>
+          <button class="pill-btn tonal" id="renameBtn" type="button" title="Update display name with your key">Rename</button>
         </div>
 
         <div class="form-grid">
           <div class="md-field full">
-            <label for="fEmail" id="fEmailLabel">Email (for attribution &amp; key recovery)</label>
+            <label for="fEmail" id="fEmailLabel">Email</label>
             <input class="clean-input" id="fEmail" type="email" required placeholder="you@example.com" />
           </div>
         </div>
 
         <label class="md-switch-row" for="anonSwitch">
-          <span>Stay anonymous (hide my email from public attribution)</span>
+          <span>Stay anonymous</span>
           <span class="md-switch">
             <input class="md-switch-input" id="anonSwitch" type="checkbox" />
             <span class="md-switch-track" aria-hidden="true"><span class="md-switch-thumb"></span></span>
@@ -114,19 +141,15 @@ const repoSlug = "chandranshB/doon-university-pyqs";
         </label>
 
         <div class="recovery-panel" id="recoveryPanel" hidden>
-          <div class="browse-sub">
-            Your key is automatically saved in this browser. Copy your recovery code, download a backup file, or derive a repeatable key from your email + recovery phrase so you never lose access on a new device.
-          </div>
-
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            <button class="pill-btn tonal" id="copyCodeBtn" type="button">Copy Recovery Code</button>
-            <button class="pill-btn tonal" id="backupKeyBtn" type="button">Download Key File</button>
-            <button class="pill-btn tonal" id="importKeyBtn" type="button">Import Key File</button>
+            <button class="pill-btn tonal" id="copyCodeBtn" type="button">Copy Code</button>
+            <button class="pill-btn tonal" id="backupKeyBtn" type="button">Download</button>
+            <button class="pill-btn tonal" id="importKeyBtn" type="button">Import</button>
           </div>
 
           <div class="name-action-row">
             <div class="md-field">
-              <label for="recoverCodeInput">Paste Recovery Code (dukey1...)</label>
+              <label for="recoverCodeInput">Recovery Code</label>
               <input class="clean-input" id="recoverCodeInput" type="text" placeholder="dukey1...." />
             </div>
             <button class="pill-btn tonal" id="restoreCodeBtn" type="button">Restore</button>
@@ -134,11 +157,11 @@ const repoSlug = "chandranshB/doon-university-pyqs";
 
           <div class="form-grid">
             <div class="md-field">
-              <label for="phraseSecret">Personal Recovery Phrase (min 6 chars)</label>
-              <input class="clean-input" id="phraseSecret" type="password" autocomplete="off" placeholder="Secret phrase to lock/recover via email" />
+              <label for="phraseSecret">Recovery Phrase</label>
+              <input class="clean-input" id="phraseSecret" type="password" autocomplete="off" placeholder="Min 6 characters" />
             </div>
             <div style="display:flex;align-items:center;">
-              <button class="pill-btn tonal" id="derivePhraseBtn" type="button" style="width:100%;justify-content:center;">Use / Recover Phrase Key</button>
+              <button class="pill-btn tonal" id="derivePhraseBtn" type="button" style="width:100%;justify-content:center;">Use Phrase Key</button>
             </div>
           </div>
         </div>
@@ -149,8 +172,7 @@ const repoSlug = "chandranshB/doon-university-pyqs";
         <p class="browse-sub" id="statusMsg"></p>
       </div>
 
-      <div class="contrib-footer">
-        <span class="browse-sub">Passwordless ECDSA key locks your display name so nobody else can upload under it.</span>
+      <div class="contrib-footer" style="justify-content:flex-end;">
         <button class="pill-btn primary" id="submitBtn" type="submit">
           <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20h14v-2H5v2zm0-10h4v6h6v-6h4l-7-7-7 7z"/></svg>
           <span>Submit Paper</span>
@@ -163,6 +185,7 @@ const repoSlug = "chandranshB/doon-university-pyqs";
     const ID_STORAGE_KEY = "du_pyq_identity_v1";
     const IDB_NAME = "du_pyq_store";
     const IDB_STORE = "identities";
+    const CHECK_SVG = '<svg class="md-menu-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>';
 
     function openIdb(): Promise<IDBDatabase | null> {
       return new Promise((resolve) => {
@@ -230,7 +253,6 @@ const repoSlug = "chandranshB/doon-university-pyqs";
       return bytesToB64Url(out);
     }
 
-    // NIST P-256 scalar multiplication so Email + Phrase deterministically recovers the exact same ECDSA key
     const P256_P = 0xffffffff00000001000000000000000000000000ffffffffffffffffffffffffn;
     const P256_A = P256_P - 3n;
     const P256_N = 0xffffffff00000000ffffffffffffffffbce6faada7179e84f3b9cac2fc632551n;
@@ -288,7 +310,6 @@ const repoSlug = "chandranshB/doon-university-pyqs";
       const [px, py] = scalarMultG(d);
       const pubJwk: any = { kty: "EC", crv: "P-256", x: bigIntTo32B64Url(px), y: bigIntTo32B64Url(py), ext: true };
       const privJwk: any = { ...pubJwk, d: bigIntTo32B64Url(d), key_ops: ["sign"] };
-      // Verify WebCrypto accepts the derived key
       await crypto.subtle.importKey("jwk", privJwk, { name: "ECDSA", namedCurve: "P-256" }, false, ["sign"]);
       const thumbBuf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(JSON.stringify({ crv: pubJwk.crv, kty: pubJwk.kty, x: pubJwk.x, y: pubJwk.y })));
       const keyId = [...new Uint8Array(thumbBuf)].map((b) => b.toString(16).padStart(2, "0")).join("").slice(0, 12);
@@ -310,8 +331,7 @@ const repoSlug = "chandranshB/doon-university-pyqs";
 
     function encodeRecoveryCode(rec: any): string {
       const compact = { pubJwk: rec.pubJwk, privJwk: rec.privJwk, keyId: rec.keyId, alias: rec.alias || "", email: rec.email || "" };
-      const bytes = new TextEncoder().encode(JSON.stringify(compact));
-      return "dukey1." + bytesToB64Url(bytes);
+      return "dukey1." + bytesToB64Url(new TextEncoder().encode(JSON.stringify(compact)));
     }
 
     function decodeRecoveryCode(code: string): any {
@@ -326,11 +346,76 @@ const repoSlug = "chandranshB/doon-university-pyqs";
       return parsed;
     }
 
+    function initMdSelects(root: HTMLElement) {
+      const wrappers = Array.from(root.querySelectorAll<HTMLElement>("[data-md-select]"));
+      const closeAll = (except?: HTMLElement) => {
+        wrappers.forEach((w) => {
+          if (w === except) return;
+          w.classList.remove("open");
+          w.querySelector(".md-select-trigger")?.setAttribute("aria-expanded", "false");
+          const m = w.querySelector<HTMLElement>(".md-menu");
+          if (m) m.hidden = true;
+        });
+      };
+
+      const syncSelectUi = (w: HTMLElement) => {
+        const sel = w.querySelector("select") as HTMLSelectElement;
+        const valSpan = w.querySelector<HTMLElement>("[data-select-label]");
+        const items = Array.from(w.querySelectorAll<HTMLButtonElement>(".md-menu-item"));
+        const opt = sel.options[sel.selectedIndex] || sel.options[0];
+        if (valSpan && opt) valSpan.textContent = opt.text;
+        items.forEach((it) => {
+          const active = (it.dataset.value ?? "") === sel.value;
+          it.setAttribute("aria-selected", active ? "true" : "false");
+          it.querySelector(".md-menu-check")?.remove();
+          if (active) it.insertAdjacentHTML("beforeend", CHECK_SVG);
+        });
+      };
+
+      wrappers.forEach((w) => {
+        const sel = w.querySelector("select") as HTMLSelectElement;
+        const trigger = w.querySelector<HTMLButtonElement>(".md-select-trigger")!;
+        const menu = w.querySelector<HTMLElement>(".md-menu")!;
+        const items = Array.from(w.querySelectorAll<HTMLButtonElement>(".md-menu-item"));
+
+        trigger.onclick = (e) => {
+          e.stopPropagation();
+          const willOpen = menu.hidden;
+          closeAll(w);
+          menu.hidden = !willOpen;
+          w.classList.toggle("open", willOpen);
+          trigger.setAttribute("aria-expanded", willOpen ? "true" : "false");
+          if (willOpen) {
+            const active = menu.querySelector<HTMLElement>('[aria-selected="true"]');
+            active?.scrollIntoView({ block: "nearest" });
+          }
+        };
+
+        items.forEach((it) => {
+          it.onclick = (e) => {
+            e.stopPropagation();
+            sel.value = it.dataset.value ?? "";
+            syncSelectUi(w);
+            closeAll();
+            trigger.focus();
+          };
+        });
+
+        w.addEventListener("keydown", (e) => {
+          if (e.key === "Escape") { closeAll(); trigger.focus(); }
+        });
+      });
+
+      document.addEventListener("click", () => closeAll());
+      return () => wrappers.forEach(syncSelectUi);
+    }
+
     document.addEventListener("astro:page-load", async () => {
       const root = document.getElementById("contributeRoot");
       if (!root) return;
       const du = (window as any).__duArchive;
       const apiUrl = root.dataset.api || "/api/upload";
+      const syncAllSelects = initMdSelects(root);
 
       const dropzone = document.getElementById("dropzone") as HTMLLabelElement;
       const fileInp = document.getElementById("pdfFile") as HTMLInputElement;
@@ -352,12 +437,12 @@ const repoSlug = "chandranshB/doon-university-pyqs";
       let identity = await ensureIdentityKey();
       if (identity.alias && !fAlias.value) fAlias.value = identity.alias;
       if (identity.email && !fEmail.value) fEmail.value = identity.email;
-      keyBadge.textContent = `Key ID: ${identity.keyId} · Saved in this browser`;
+      keyBadge.textContent = `ID ${identity.keyId} · Saved locally`;
 
       function syncAnonState() {
         const anon = anonSwitch.checked;
         fEmail.required = !anon;
-        fEmailLabel.textContent = anon ? "Recovery Email (optional, never published)" : "Email (for attribution & key recovery)";
+        fEmailLabel.textContent = anon ? "Recovery Email (optional)" : "Email";
       }
       anonSwitch.onchange = syncAnonState;
       syncAnonState();
@@ -373,7 +458,7 @@ const repoSlug = "chandranshB/doon-university-pyqs";
         if (!file) return;
         const mb = (file.size / (1024 * 1024)).toFixed(2);
         fileTitle.textContent = file.name;
-        fileSub.textContent = `${mb} MB${file.size > 3_400_000 ? " — Exceeds 3.2 MB direct upload limit" : " · Ready to verify & upload"}`;
+        fileSub.textContent = `${mb} MB${file.size > 3_400_000 ? " — Exceeds 3.2 MB limit" : " · Ready"}`;
       }
 
       fileInp.onchange = () => inspectFile(fileInp.files?.[0]);
@@ -413,7 +498,7 @@ const repoSlug = "chandranshB/doon-university-pyqs";
         await saveIdentityPersisted(parsed);
         if (parsed.alias) fAlias.value = parsed.alias;
         if (parsed.email) fEmail.value = parsed.email;
-        keyBadge.textContent = `Key ID: ${identity.keyId} · ${sourceLabel}`;
+        keyBadge.textContent = `ID ${identity.keyId} · ${sourceLabel}`;
         du.showToast(sourceLabel);
       }
 
@@ -427,7 +512,7 @@ const repoSlug = "chandranshB/doon-university-pyqs";
           try {
             const parsed = JSON.parse(await f.text());
             if (!parsed?.pubJwk || !parsed?.privJwk || !parsed?.keyId) throw new Error("Invalid key file");
-            await applyRecoveredIdentity(parsed, "Recovery key imported");
+            await applyRecoveredIdentity(parsed, "Key imported");
           } catch (err: any) {
             du.showToast(err.message || "Invalid key file");
           }
@@ -439,7 +524,7 @@ const repoSlug = "chandranshB/doon-university-pyqs";
         const raw = (document.getElementById("recoverCodeInput") as HTMLInputElement).value;
         try {
           const parsed = decodeRecoveryCode(raw);
-          await applyRecoveredIdentity(parsed, "Key restored from code");
+          await applyRecoveredIdentity(parsed, "Key restored");
         } catch (err: any) {
           du.showToast(err?.message || "Invalid recovery code");
         }
@@ -449,11 +534,11 @@ const repoSlug = "chandranshB/doon-university-pyqs";
         const em = fEmail.value.trim();
         const ph = (document.getElementById("phraseSecret") as HTMLInputElement).value;
         if (!em) { du.showToast("Enter your email first"); fEmail.focus(); return; }
-        if (ph.length < 6) { du.showToast("Recovery phrase must be at least 6 characters"); return; }
+        if (ph.length < 6) { du.showToast("Phrase must be at least 6 characters"); return; }
         try {
           const derived = await deriveIdentityFromPhrase(em, ph);
           derived.alias = fAlias.value.trim();
-          await applyRecoveredIdentity(derived, "Phrase key active (recoverable on any device)");
+          await applyRecoveredIdentity(derived, "Phrase key active");
         } catch (err: any) {
           du.showToast(err?.message || "Could not derive key");
         }
@@ -461,11 +546,11 @@ const repoSlug = "chandranshB/doon-university-pyqs";
 
       renameBtn.onclick = async () => {
         const newAlias = fAlias.value.trim();
-        if (!newAlias) { du.showToast("Enter your new display name"); fAlias.focus(); return; }
+        if (!newAlias) { du.showToast("Enter your display name"); fAlias.focus(); return; }
         renameBtn.disabled = true;
-        renameBtn.textContent = "Renaming...";
+        renameBtn.textContent = "Saving...";
         statusBox.hidden = false;
-        statusTitle.textContent = "Signing display name update...";
+        statusTitle.textContent = "Updating display name...";
         statusMsg.textContent = "";
         try {
           const signedAt = new Date().toISOString();
@@ -493,11 +578,11 @@ const repoSlug = "chandranshB/doon-university-pyqs";
           if (!resp.ok || !data.ok) throw new Error(data.error || `Rename failed (${resp.status})`);
           identity.alias = newAlias;
           await saveIdentityPersisted(identity);
-          statusTitle.textContent = "Display name update queued!";
-          statusMsg.textContent = `Your leaderboard name will update to "${newAlias}" shortly.`;
+          statusTitle.textContent = "Display name updated!";
+          statusMsg.textContent = `Queued rename to "${newAlias}".`;
           du.showToast(`Renamed to ${newAlias}`);
         } catch (err: any) {
-          statusTitle.textContent = "Rename could not complete";
+          statusTitle.textContent = "Rename failed";
           statusMsg.textContent = err?.message || "Server unavailable";
           du.showToast(err?.message || "Rename error");
         } finally {
@@ -510,27 +595,27 @@ const repoSlug = "chandranshB/doon-university-pyqs";
         e.preventDefault();
         const file = fileInp.files?.[0];
         if (!file) { du.showToast("Please select a PDF file"); return; }
-        if (file.size > 3_400_000) { du.showToast("PDF must be under 3.2 MB for direct upload"); return; }
+        if (file.size > 3_400_000) { du.showToast("PDF must be under 3.2 MB"); return; }
 
         const alias = fAlias.value.trim();
         const email = fEmail.value.trim();
         const anon = anonSwitch.checked;
-        if (!anon && !email) { du.showToast("Please enter your email or enable anonymous mode"); fEmail.focus(); return; }
+        if (!anon && !email) { du.showToast("Enter email or enable anonymous"); fEmail.focus(); return; }
 
         identity.alias = alias;
         identity.email = email;
         await saveIdentityPersisted(identity);
 
         submitBtn.disabled = true;
-        submitBtn.textContent = "Verifying & Uploading...";
+        submitBtn.textContent = "Uploading...";
         statusBox.hidden = false;
-        statusTitle.textContent = "Checking PDF & signing upload...";
+        statusTitle.textContent = "Signing & uploading...";
         statusMsg.textContent = "";
 
         try {
           const buf = await file.arrayBuffer();
           const hdr = new TextDecoder("latin1").decode(buf.slice(0, 12)).trimStart();
-          if (!hdr.startsWith("%PDF-")) throw new Error("Selected file is not a valid PDF document.");
+          if (!hdr.startsWith("%PDF-")) throw new Error("Selected file is not a valid PDF.");
 
           const hashBuf = await crypto.subtle.digest("SHA-256", buf);
           const pdfSha = [...new Uint8Array(hashBuf)].map((b) => b.toString(16).padStart(2, "0")).join("");
@@ -542,7 +627,6 @@ const repoSlug = "chandranshB/doon-university-pyqs";
             new TextEncoder().encode(`${pdfSha}|${alias}|${signedAt}`)
           );
 
-          statusTitle.textContent = "Sending to automated verification queue...";
           const payload = {
             department: (document.getElementById("fDept") as HTMLSelectElement).value,
             title: (document.getElementById("fTitle") as HTMLInputElement).value.trim(),
@@ -571,19 +655,20 @@ const repoSlug = "chandranshB/doon-university-pyqs";
           if (!resp.ok || !data.ok) {
             throw new Error(data.error || `Upload failed (${resp.status})`);
           }
-          statusTitle.textContent = "Queued for automated verification!";
-          statusMsg.textContent = `${data.message} Upload ID: ${data.uploadId}`;
-          du.showToast("Uploaded cleanly!");
+          statusTitle.textContent = "Queued for verification!";
+          statusMsg.textContent = `Upload ID: ${data.uploadId}`;
+          du.showToast("Uploaded!");
           (document.getElementById("uploadForm") as HTMLFormElement).reset();
+          syncAllSelects();
           fAlias.value = alias;
           fEmail.value = email;
           anonSwitch.checked = anon;
           syncAnonState();
           dropzone.classList.remove("has-file");
-          fileTitle.textContent = "Drop a scanned PDF here or click to browse";
-          fileSub.textContent = "PDF up to 3.2 MB · Checked locally before upload";
+          fileTitle.textContent = "Drop PDF or click to browse";
+          fileSub.textContent = "Max 3.2 MB";
         } catch (err: any) {
-          statusTitle.textContent = "Upload could not complete";
+          statusTitle.textContent = "Upload failed";
           statusMsg.textContent = err?.message || "Server unavailable";
           du.showToast(err?.message || "Upload error");
         } finally {
