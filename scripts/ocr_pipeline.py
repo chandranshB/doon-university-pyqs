@@ -364,11 +364,19 @@ def _call_ollama(
     return parse_json_payload("".join(chunks))
 
 
-def _call_openai_compat(b64_img: str, model: str, prompt: str, num_predict: int) -> dict[str, Any]:
-    api_base = os.environ.get("OCR_API_BASE", "").rstrip("/")
-    api_key = os.environ.get("OCR_API_KEY", "")
+def _call_openai_compat(
+    b64_img: str,
+    model: str,
+    prompt: str,
+    num_predict: int,
+    *,
+    api_base: str = "",
+    api_key: str = "",
+) -> dict[str, Any]:
+    api_base = (api_base or os.environ.get("OCR_API_BASE", "")).rstrip("/")
+    api_key = api_key or os.environ.get("OCR_API_KEY", "")
     if not api_base or not api_key:
-        raise RuntimeError("OCR_API_BASE and OCR_API_KEY must be set for openai-compat backend")
+        raise RuntimeError("API base and API key must be set for openai-compat backend")
     payload = {
         "model": model,
         "temperature": 0.05,
@@ -392,6 +400,14 @@ def _call_openai_compat(b64_img: str, model: str, prompt: str, num_predict: int)
     with urllib.request.urlopen(req, timeout=180) as resp:
         raw = json.loads(resp.read().decode("utf-8"))
     return parse_json_payload(raw["choices"][0]["message"]["content"])
+
+
+def _call_nvidia(b64_img: str, model: str, prompt: str, num_predict: int) -> dict[str, Any]:
+    api_base = os.environ.get("NVIDIA_API_BASE", "https://integrate.api.nvidia.com/v1")
+    api_key = os.environ.get("NVIDIA_API_KEY", "")
+    if not api_key:
+        raise RuntimeError("NVIDIA_API_KEY must be set for nvidia backend")
+    return _call_openai_compat(b64_img, model, prompt, num_predict, api_base=api_base, api_key=api_key)
 
 
 def _call_gemini(b64_img: str, model: str, prompt: str, num_predict: int) -> dict[str, Any]:
@@ -423,14 +439,22 @@ def _call_gemini(b64_img: str, model: str, prompt: str, num_predict: int) -> dic
     return parse_json_payload(text)
 
 
+def available_cloud_backends() -> list[str]:
+    clouds: list[str] = []
+    if os.environ.get("GEMINI_API_KEY"):
+        clouds.append("gemini")
+    if os.environ.get("NVIDIA_API_KEY"):
+        clouds.append("nvidia")
+    if os.environ.get("OCR_API_BASE") and os.environ.get("OCR_API_KEY"):
+        clouds.append("openai-compat")
+    return clouds
+
+
 def resolve_backend(requested: str) -> str:
     if requested != "auto":
         return requested
-    if os.environ.get("GEMINI_API_KEY"):
-        return "gemini"
-    if os.environ.get("OCR_API_BASE") and os.environ.get("OCR_API_KEY"):
-        return "openai-compat"
-    return "ollama"
+    clouds = available_cloud_backends()
+    return clouds[0] if clouds else "ollama"
 
 
 def resolve_model(backend: str, requested: str | None = None) -> str:
@@ -439,7 +463,11 @@ def resolve_model(backend: str, requested: str | None = None) -> str:
     if backend == "gemini":
         if req.startswith("gemini-"):
             return req
-        return os.environ.get("PYQ_GEMINI_MODEL") or ocr_cfg.get("gemini_model") or "gemini-2.5-flash"
+        return os.environ.get("PYQ_GEMINI_MODEL") or ocr_cfg.get("gemini_model") or "gemini-2.5-pro"
+    if backend == "nvidia":
+        if "/" in req:
+            return req
+        return os.environ.get("PYQ_NVIDIA_MODEL") or ocr_cfg.get("nvidia_model") or "qwen/qwen2.5-vl-72b-instruct"
     if backend == "openai-compat":
         if "/" in req:
             return req
@@ -459,39 +487,55 @@ def call_vision_with_retry(
     total_pages: int,
     on_token: Callable[[int], None] | None = None,
     on_retry: Callable[[int, str], None] | None = None,
+    allow_fallback: bool = True,
 ) -> dict[str, Any]:
     prompt = f"{PAGE_PROMPT}\n\nNote: This is PDF scan image {page_num} of {total_pages} (scan order may be shuffled; transcribe whatever is printed on THIS image)."
-    call_fn = {
+    callers = {
         "ollama": _call_ollama,
         "openai-compat": _call_openai_compat,
+        "nvidia": _call_nvidia,
         "gemini": _call_gemini,
-    }[backend]
+    }
+
+    # Build ordered (backend, model) chain: primary -> other cloud providers -> local Ollama fallback
+    chain: list[tuple[str, str]] = [(backend, model)]
+    if backend == "gemini" and model == "gemini-2.5-pro":
+        chain.append(("gemini", "gemini-2.5-flash"))
+    if allow_fallback and backend != "ollama":
+        for cb in available_cloud_backends():
+            if cb != backend:
+                chain.append((cb, resolve_model(cb, "")))
+        chain.append(("ollama", resolve_model("ollama", "")))
 
     last_err: Exception | None = None
-    cur_model = model
-    for attempt in range(3):
-        num_predict = 4096 if attempt == 0 else 6144
-        try:
-            if backend == "ollama" and on_token is not None:
-                return _call_ollama(b64_img, cur_model, prompt, num_predict, on_token=on_token)
-            return call_fn(b64_img, cur_model, prompt, num_predict)
-        except Exception as exc:
-            last_err = exc
-            if attempt < 2:
-                wait_sec = 2.0 * (attempt + 1)
-                if isinstance(exc, urllib.error.HTTPError):
-                    if backend == "gemini" and cur_model == "gemini-2.5-pro" and exc.code in (403, 404, 429):
-                        cur_model = "gemini-2.5-flash"
-                    if exc.code in (429, 503):
+    for idx, (cur_backend, cur_model) in enumerate(chain):
+        call_fn = callers[cur_backend]
+        max_tries = 2 if idx < len(chain) - 1 else 3
+        for attempt in range(max_tries):
+            num_predict = 4096 if attempt == 0 else 6144
+            try:
+                if cur_backend == "ollama" and on_token is not None:
+                    return _call_ollama(b64_img, cur_model, prompt, num_predict, on_token=on_token)
+                return call_fn(b64_img, cur_model, prompt, num_predict)
+            except Exception as exc:
+                last_err = exc
+                is_rate_or_quota = isinstance(exc, urllib.error.HTTPError) and exc.code in (402, 403, 404, 429, 503)
+                if is_rate_or_quota and idx < len(chain) - 1:
+                    if on_retry is not None:
+                        on_retry(attempt + 2, f"{cur_backend}/{cur_model} hit {exc.code}; switching provider")
+                    break
+                if attempt < max_tries - 1:
+                    wait_sec = 2.0 * (attempt + 1)
+                    if isinstance(exc, urllib.error.HTTPError) and exc.code in (429, 503):
                         ra = exc.headers.get("Retry-After") if exc.headers else None
                         try:
                             wait_sec = min(60.0, float(ra)) if ra else 15.0 * (attempt + 1)
                         except ValueError:
                             wait_sec = 15.0 * (attempt + 1)
-                if on_retry is not None:
-                    on_retry(attempt + 2, str(exc))
-                time.sleep(wait_sec)
-    raise RuntimeError(f"Vision call failed after 3 attempts: {last_err}")
+                    if on_retry is not None:
+                        on_retry(attempt + 2, str(exc))
+                    time.sleep(wait_sec)
+    raise RuntimeError(f"Vision call failed after exhausting providers: {last_err}")
 
 
 def _parse_section_or_q_marks(expr: str) -> float:
@@ -1805,12 +1849,16 @@ def run_batch(args: argparse.Namespace) -> None:
             print(f"Time budget reached ({args.max_minutes}m). Stopping gracefully for next cron run.", flush=True)
             break
 
+        clouds = available_cloud_backends() if args.backend == "auto" else []
+        cur_backend = clouds[(idx - 1) % len(clouds)] if clouds else backend
+        cur_model = resolve_model(cur_backend, args.model if not clouds else "")
+
         t0 = time.time()
         elapsed_min = (t0 - t_start) / 60.0
         size_kb = max(1, pdf_path.stat().st_size // 1024)
         is_prio = rel in prio_votes
         print(
-            f"[{idx}/{len(queue)} | {elapsed_min:.1f}m/{args.max_minutes}m] "
+            f"[{idx}/{len(queue)} | {elapsed_min:.1f}m/{args.max_minutes}m | {cur_backend}/{cur_model}] "
             f"START {pdf_path.name} ({size_kb} KB{' | PRIORITY' if is_prio else ''})",
             flush=True,
         )
@@ -1830,7 +1878,7 @@ def run_batch(args: argparse.Namespace) -> None:
         prev_rec = state["papers"].get(rel) or {}
         prev_attempts = int(prev_rec.get("attempts") or 0) if prev_rec.get("sha256") == sha else 0
         try:
-            merged = process_single_pdf(pdf_path, backend, model, progress_cb=log_progress)
+            merged = process_single_pdf(pdf_path, cur_backend, cur_model, progress_cb=log_progress)
             dt = time.time() - t0
             q_cnt = sum(len(s.get("questions") or []) for s in merged.get("sections") or [])
             state["papers"][rel] = {

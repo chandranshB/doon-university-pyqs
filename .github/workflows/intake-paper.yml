@@ -21,9 +21,11 @@ jobs:
     runs-on: ubuntu-latest
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
       OCR_API_BASE: ${{ secrets.OCR_API_BASE }}
       OCR_API_KEY: ${{ secrets.OCR_API_KEY }}
       PYQ_GEMINI_MODEL: ${{ vars.PYQ_GEMINI_MODEL || 'gemini-2.5-pro' }}
+      PYQ_NVIDIA_MODEL: ${{ vars.PYQ_NVIDIA_MODEL || 'qwen/qwen2.5-vl-72b-instruct' }}
       PYQ_OPENAI_MODEL: ${{ vars.PYQ_OPENAI_MODEL || 'qwen/qwen2.5-vl-72b-instruct' }}
       PYQ_OCR_MODEL: ${{ vars.PYQ_OCR_MODEL || 'qwen3.5:9b' }}
     steps:
@@ -39,15 +41,15 @@ jobs:
       - name: Install dependencies
         run: python -m pip install -r requirements.txt
 
-      - name: Cache Ollama 9B Vision model (fallback when no API key is set)
-        if: env.GEMINI_API_KEY == '' && env.OCR_API_KEY == '' && runner.os == 'Linux'
+      - name: Cache Ollama 9B Vision model (fallback when cloud keys are absent)
+        if: env.GEMINI_API_KEY == '' && env.NVIDIA_API_KEY == '' && env.OCR_API_KEY == '' && runner.os == 'Linux'
         uses: actions/cache@v4
         with:
           path: ~/.ollama
           key: ollama-qwen35-9b-${{ runner.os }}
 
-      - name: Install and start Ollama 9B (if no API key is set)
-        if: env.GEMINI_API_KEY == '' && env.OCR_API_KEY == '' && runner.os == 'Linux'
+      - name: Install and start Ollama 9B (if no cloud API key is set)
+        if: env.GEMINI_API_KEY == '' && env.NVIDIA_API_KEY == '' && env.OCR_API_KEY == '' && runner.os == 'Linux'
         run: |
           if ! command -v ollama >/dev/null 2>&1; then
             curl -fsSL https://ollama.com/install.sh | sh

@@ -87,8 +87,42 @@ class TestOCRFormatting(unittest.TestCase):
     def test_resolve_model_matches_backend(self) -> None:
         self.assertEqual(ocr_pipeline.resolve_model("gemini", "qwen3.5:9b"), "gemini-2.5-pro")
         self.assertEqual(ocr_pipeline.resolve_model("gemini", "gemini-2.5-pro"), "gemini-2.5-pro")
+        self.assertEqual(ocr_pipeline.resolve_model("nvidia", "qwen3.5:9b"), "qwen/qwen2.5-vl-72b-instruct")
         self.assertEqual(ocr_pipeline.resolve_model("openai-compat", "qwen3.5:9b"), "qwen/qwen2.5-vl-72b-instruct")
         self.assertEqual(ocr_pipeline.resolve_model("ollama", "qwen3.5:9b"), "qwen3.5:9b")
+
+    def test_cloud_rotation_falls_back_to_ollama_on_429(self) -> None:
+        calls: list[str] = []
+        fake_ok = {"sections": [{"heading": "A", "questions": [{"num": "Q1", "text": "Ok"}]}]}
+        err_429 = ocr_pipeline.urllib.error.HTTPError("https://api.example.com", 429, "Rate limited", {}, None)
+
+        orig_env = {k: os.environ.get(k) for k in ("GEMINI_API_KEY", "NVIDIA_API_KEY")}
+        orig_gem, orig_nv, orig_ol = ocr_pipeline._call_gemini, ocr_pipeline._call_nvidia, ocr_pipeline._call_ollama
+        try:
+            os.environ["GEMINI_API_KEY"] = "test-gem"
+            os.environ["NVIDIA_API_KEY"] = "test-nv"
+            ocr_pipeline._call_gemini = lambda *a, **k: (calls.append(f"gemini:{a[1]}"), (_ for _ in ()).throw(err_429))[1]
+            ocr_pipeline._call_nvidia = lambda *a, **k: (calls.append(f"nvidia:{a[1]}"), (_ for _ in ()).throw(err_429))[1]
+            ocr_pipeline._call_ollama = lambda *a, **k: (calls.append(f"ollama:{a[1]}"), fake_ok)[1]
+
+            res = ocr_pipeline.call_vision_with_retry("abc", "gemini", "gemini-2.5-pro", 1, 1)
+            self.assertEqual(res, fake_ok)
+            self.assertEqual(
+                calls,
+                [
+                    "gemini:gemini-2.5-pro",
+                    "gemini:gemini-2.5-flash",
+                    "nvidia:qwen/qwen2.5-vl-72b-instruct",
+                    f"ollama:{ocr_pipeline.resolve_model('ollama', '')}",
+                ],
+            )
+        finally:
+            ocr_pipeline._call_gemini, ocr_pipeline._call_nvidia, ocr_pipeline._call_ollama = orig_gem, orig_nv, orig_ol
+            for k, v in orig_env.items():
+                if v is None:
+                    os.environ.pop(k, None)
+                else:
+                    os.environ[k] = v
 
     def test_merge_pages_repairs_scrambled_3_1_2_page_order(self) -> None:
         # Case A: [Page 3, Page 1 (cover), Page 2] sorted using cover + section + question continuity
