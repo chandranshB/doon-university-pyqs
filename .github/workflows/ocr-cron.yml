@@ -2,8 +2,8 @@ name: Vision-OCR Cron Pipeline
 
 on:
   schedule:
-    # Runs every 30 minutes (free & unlimited on public repos) and resumes from data/ocr_data/ocr_state.json
-    - cron: "*/30 * * * *"
+    # Runs at :15 and :45 past every hour (off-peak minutes avoid GitHub :00/:30 cron queue drops)
+    - cron: "15,45 * * * *"
   workflow_dispatch:
     inputs:
       dept:
@@ -99,14 +99,71 @@ jobs:
 
       - name: Commit and push OCR progress
         run: |
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/ocr_data/
-          if git diff --cached --quiet; then
+
+          if git status --porcelain data/ocr_data/ | grep -q .; then
+            mkdir -p /tmp/ocr_sync
+            cp -a data/ocr_data /tmp/ocr_sync/
+          else
             echo "No new OCR changes to commit."
             exit 0
           fi
-          DONE_COUNT=$(python -c "import json; s=json.load(open('data/ocr_data/ocr_state.json')); print(sum(1 for v in s['papers'].values() if v.get('status')=='done'))")
-          git commit -m "chore(ocr): update progress (${DONE_COUNT} papers transcribed)"
-          git pull --rebase origin main || true
-          git push origin HEAD:main
+
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            python - << 'PY'
+          import json, shutil
+          from pathlib import Path
+          import sys
+          sys.path.insert(0, "scripts")
+          import ocr_pipeline
+
+          src = Path("/tmp/ocr_sync/ocr_data")
+          dst = Path("data/ocr_data")
+          for sub in ("papers", "html", "figures"):
+              sdir = src / sub
+              if sdir.exists():
+                  shutil.copytree(sdir, dst / sub, dirs_exist_ok=True)
+
+          # Merge ocr_state.json without clobbering concurrent commits
+          local_state = json.loads((src / "ocr_state.json").read_text(encoding="utf-8"))
+          remote_state_file = dst / "ocr_state.json"
+          remote_state = json.loads(remote_state_file.read_text(encoding="utf-8")) if remote_state_file.exists() else {"papers": {}}
+          merged_papers = dict(remote_state.get("papers") or {})
+          done_paths = set()
+          for k, v in (local_state.get("papers") or {}).items():
+              cur = merged_papers.get(k)
+              if not cur or v.get("status") == "done" or (v.get("updated_at", "") > cur.get("updated_at", "")):
+                  merged_papers[k] = v
+              if merged_papers[k].get("status") == "done":
+                  done_paths.add(k)
+          remote_state["papers"] = merged_papers
+          ocr_pipeline.atomic_write_json(remote_state_file, remote_state)
+
+          # Remove completed papers from priority_queue.json
+          pq_file = dst / "priority_queue.json"
+          if pq_file.exists():
+              pq = json.loads(pq_file.read_text(encoding="utf-8"))
+              pq["requests"] = [r for r in (pq.get("requests") or []) if r.get("path") not in done_paths]
+              ocr_pipeline.atomic_write_json(pq_file, pq)
+
+          ocr_pipeline.rebuild_index()
+          PY
+            git add data/ocr_data/
+            if git diff --cached --quiet; then
+              echo "No new OCR changes after merge."
+              exit 0
+            fi
+            DONE_COUNT=$(python -c "import json; s=json.load(open('data/ocr_data/ocr_state.json')); print(sum(1 for v in s['papers'].values() if v.get('status')=='done'))")
+            git commit -m "chore(ocr): update progress (${DONE_COUNT} papers transcribed)"
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push raced (attempt ${attempt}/3); retrying..."
+            sleep 2
+          done
+          echo "Failed to push OCR progress after 3 attempts" >&2
+          exit 1
