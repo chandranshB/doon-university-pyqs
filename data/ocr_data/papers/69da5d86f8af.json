@@ -1,0 +1,147 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Semester Final Examination",
+  "academic_year": null,
+  "school_department": null,
+  "program": "M.A. Communication (3rd Semester)",
+  "course_code": "Comm 611",
+  "course_title": "Public Relations Management",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt ALL sections"
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Answer ONE of the following (15 Marks)",
+      "questions": [
+        {
+          "num": "1)",
+          "text": "Elaborate on the importance of Strategy and Planning in Public Relations ,explaining about the scope of a PR Plan,steps of strategising-and using basic planning tools etc.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "Media Relations is the “lifeblood of Public Relations”. Explain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Answer ONE of the following : ( 10 Marks)",
+      "questions": [
+        {
+          "num": "1)",
+          "text": "Describe the structure and functions of a PR Agency.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "Explain the importance of Exhibition as a PR Medium /Tool.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Write Notes on any FIVE of the following (5 Marks each).",
+      "questions": [
+        {
+          "num": "1)",
+          "text": "Any six points from A to Z of PR",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "Advertorial",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3)",
+          "text": "Activity Calendar",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4)",
+          "text": "Media Matching",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5)",
+          "text": "Make a Gantt Chart",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6)",
+          "text": "Six scenarios for a press conference",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7)",
+          "text": "Ten commandments for a PR campaign",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8)",
+          "text": "Points to be kept in mind while-holding a press conference",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "5/12/16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 30,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 30 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "69da5d86f8af",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 03/Public Relations Management [comm 611].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T21:12:52",
+  "plain_text": "Doon University\nSemester Final Examination\nM.A. Communication (3rd Semester)\nComm 611\nPublic Relations Management\n3 Hours\n50\nAttempt ALL sections\nSection A\nAnswer ONE of the following (15 Marks)\n1) Elaborate on the importance of Strategy and Planning in Public Relations ,explaining about the scope of a PR Plan,steps of strategising-and using basic planning tools etc.\n2) Media Relations is the “lifeblood of Public Relations”. Explain.\nSection B\nAnswer ONE of the following : ( 10 Marks)\n1) Describe the structure and functions of a PR Agency.\n2) Explain the importance of Exhibition as a PR Medium /Tool.\nSection C\nWrite Notes on any FIVE of the following (5 Marks each).\n1) Any six points from A to Z of PR\n2) Advertorial\n3) Activity Calendar\n4) Media Matching\n5) Make a Gantt Chart\n6) Six scenarios for a press conference\n7) Ten commandments for a PR campaign\n8) Points to be kept in mind while-holding a press conference"
+}

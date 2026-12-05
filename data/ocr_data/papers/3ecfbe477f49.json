@@ -1,0 +1,154 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, even Semester, 2016",
+  "academic_year": "2016",
+  "school_department": "School of social science",
+  "program": "M.Sc. (Economics) 8th th Sem",
+  "course_code": "582",
+  "course_title": "Advanced Econometrics",
+  "time_allowed": "2Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Sec A",
+      "subheading": null,
+      "instructions": "Attempt Any two (10 marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write down about-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A)",
+              "text": "Pooled estimators",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "first difference estimators.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "text": "How to deal with the dynamic panel data model.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain the quantile regression coefficient and marginal effect.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Sec B",
+      "subheading": null,
+      "instructions": "Attempt Any two (10 marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Differentiate between censoring and truncated data. When we have to apply left censoring.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is sample selection model and its application area. Explain with suitable example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Why we use maximum likelihood model in regression.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Sec C",
+      "subheading": null,
+      "instructions": "Attempt Any two (10 marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is duration modeling and what are its application areas.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explan the parametric, semi parametric and non-parametric regression model with example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Write a short notes on",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Duration effect",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Consequences of omitted variables.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "location": "header",
+      "printed_text": "SSEI-",
+      "corrected_text": "582",
+      "kind": "struck_through",
+      "likely_intent": "genuine_correction"
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "25/5/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "minor_errata",
+    "score": 94,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [
+      "'SSEI-' corrected to '582' in scan (header)"
+    ],
+    "warnings": []
+  },
+  "id": "3ecfbe477f49",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 08/Advanced Econometrics [ssei-522].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T20:46:42",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, even Semester, 2016\n2016\nSchool of social science\nM.Sc. (Economics) 8th th Sem\n582\nAdvanced Econometrics\n2Hours\n30\nSec A\nAttempt Any two (10 marks)\n1 Write down about-\nA) Pooled estimators\nb) first difference estimators.\n2 How to deal with the dynamic panel data model.\n3 Explain the quantile regression coefficient and marginal effect.\nSec B\nAttempt Any two (10 marks)\n1 Differentiate between censoring and truncated data. When we have to apply left censoring.\n2 What is sample selection model and its application area. Explain with suitable example.\n3 Why we use maximum likelihood model in regression.\nSec C\nAttempt Any two (10 marks)\n1 What is duration modeling and what are its application areas.\n2 Explan the parametric, semi parametric and non-parametric regression model with example.\n3 Write a short notes on\na) Duration effect\nb) Consequences of omitted variables."
+}

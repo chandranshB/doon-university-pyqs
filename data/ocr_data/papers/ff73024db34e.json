@@ -1,0 +1,125 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Term Examinations, Fourth Semester, 2013",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "MA Integrated . (Communication)",
+  "course_code": "COMM -254",
+  "course_title": "Television Production",
+  "time_allowed": "1 ½ Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Part A",
+      "subheading": "Written Examination",
+      "instructions": "Note: Attempt all Questions",
+      "questions": [
+        {
+          "num": "Q1-",
+          "text": "Describe different stages of Television Production. Or Discus the responsibilities of different Crew Members involved in television Production, in brief.",
+          "marks": "(4Marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2-",
+          "text": "Write short notes on any one of the following :",
+          "marks": "(2 Marks)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Story Board",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Multi Camera Shoot",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q3-",
+          "text": "Explain in very brief ( any four)",
+          "marks": "(1+1+1+1Marks)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Aspect Ratio",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "HD Technology",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "White Balance",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "Tele Prompter",
+              "marks": null
+            },
+            {
+              "label": "(e)",
+              "text": "Voice –Over",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Part B",
+      "subheading": "Viva",
+      "instructions": null,
+      "questions": []
+    },
+    {
+      "heading": "Part C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": null,
+          "text": "Television Production related practical assignments",
+          "marks": "(Maximum Marks: 15)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "5.4.2013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 22,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 22 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "ff73024db34e",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 04/Television Production [comm-254(2013)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T20:45:29",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Term Examinations, Fourth Semester, 2013\nSchool of Communication\nMA Integrated . (Communication)\nCOMM -254\nTelevision Production\n1 ½ Hours\n30\nPart A\nWritten Examination\nNote: Attempt all Questions\nQ1- Describe different stages of Television Production. Or Discus the responsibilities of different Crew Members involved in television Production, in brief.\nQ2- Write short notes on any one of the following :\n(a) Story Board\n(b) Multi Camera Shoot\nQ3- Explain in very brief ( any four)\n(a) Aspect Ratio\n(b) HD Technology\n(c) White Balance\n(d) Tele Prompter\n(e) Voice –Over\nPart B\nViva\nPart C\nNone Television Production related practical assignments"
+}

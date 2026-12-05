@@ -1,0 +1,147 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Semester Final Examination",
+  "academic_year": null,
+  "school_department": null,
+  "program": "M.A. Communication",
+  "course_code": "Comm 613",
+  "course_title": "Advertising Management",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt All Sections"
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Answer ONE of the following (15 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Describe the steps of the Advertising Process.",
+          "marks": "15",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain Copywriting with reference to writing a Print Advertisement",
+          "marks": "15",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Answer any ONE of the following : (10 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What do you understand by USP? Explain.",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Discuss the structure and functions of an Advertising Agency.",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Write notes on any FIVE of the following (5 marks each) :",
+      "questions": [
+        {
+          "num": "1)",
+          "text": "Digital Advertising",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "Advertising Situations",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3)",
+          "text": "ASCI",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4)",
+          "text": "Choose any TV commercial and analyse it from any angle of your choice",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5)",
+          "text": "Writing copy for a TV ad",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6)",
+          "text": "Positive effects of advertising on society",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7)",
+          "text": "Creative strategies in advertising",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8)",
+          "text": "Ad appeals",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "12/12/16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 30,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 30 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "7f2973321c01",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 03/Advertising Management [comm 613].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T20:38:50",
+  "plain_text": "Doon University\nSemester Final Examination\nM.A. Communication\nComm 613\nAdvertising Management\n3 Hours\n50\nAttempt All Sections\nSection A\nAnswer ONE of the following (15 Marks)\n1 Describe the steps of the Advertising Process.\n2 Explain Copywriting with reference to writing a Print Advertisement\nSection B\nAnswer any ONE of the following : (10 Marks)\n1 What do you understand by USP? Explain.\n2 Discuss the structure and functions of an Advertising Agency.\nSection C\nWrite notes on any FIVE of the following (5 marks each) :\n1) Digital Advertising\n2) Advertising Situations\n3) ASCI\n4) Choose any TV commercial and analyse it from any angle of your choice\n5) Writing copy for a TV ad\n6) Positive effects of advertising on society\n7) Creative strategies in advertising\n8) Ad appeals"
+}

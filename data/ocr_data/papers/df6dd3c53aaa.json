@@ -1,0 +1,137 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examinations, Fourth Semester, 2016",
+  "academic_year": null,
+  "school_department": "Department of German Studies",
+  "program": "M.A. Integrated (German)",
+  "course_code": "SLG: 208",
+  "course_title": "Contemporary German Speaking Countries",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "( 5X2 = 10 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Was wissen Sie über Manipulation der Medien während Studentenbewegung",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Wer war Benno Ohnesorg . Warum wurde er erschossen",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Wer war der Bundeskanzler von Deutschland während Studenten Revolution. Wann kam er in den Besitz",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Was bedeutet Berliner Blockade",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Wer war Andreas Baader",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "( 4X5=20 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Was bedeutet RAF. Was wissen Sie über RAF",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Was wissen Sie über Vietnam Krieg",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Welche Ziele von Studentenbewegung kennen Sie",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Erklären Sie Bitte die Einflüsse von Studentenbewegung auf der Gesellschaft",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "(2X10 = 20 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Schreiben Sie die Ursachen von Studentenbewegung",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Was wissen Sie über den Begriff „Wirtschaftswunders”",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24/8/2016",
+    "231572016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "df6dd3c53aaa",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 04/Contemperory German Speaking Countries [slg-208].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T20:45:44",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examinations, Fourth Semester, 2016\nDepartment of German Studies\nM.A. Integrated (German)\nSLG: 208\nContemporary German Speaking Countries\n3 Hours\n50\nSection A\n( 5X2 = 10 Marks)\n1 Was wissen Sie über Manipulation der Medien während Studentenbewegung\n2 Wer war Benno Ohnesorg . Warum wurde er erschossen\n3 Wer war der Bundeskanzler von Deutschland während Studenten Revolution. Wann kam er in den Besitz\n4 Was bedeutet Berliner Blockade\n5 Wer war Andreas Baader\nSection B\n( 4X5=20 Marks)\n1 Was bedeutet RAF. Was wissen Sie über RAF\n2 Was wissen Sie über Vietnam Krieg\n3 Welche Ziele von Studentenbewegung kennen Sie\n4 Erklären Sie Bitte die Einflüsse von Studentenbewegung auf der Gesellschaft\nSection C\n(2X10 = 20 Marks)\n1 Schreiben Sie die Ursachen von Studentenbewegung\n2 Was wissen Sie über den Begriff „Wirtschaftswunders”"
+}

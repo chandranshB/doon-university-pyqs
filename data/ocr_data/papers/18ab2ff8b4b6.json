@@ -1,0 +1,105 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Mid Term Examination, 2016",
+  "academic_year": null,
+  "school_department": "School of Social Science",
+  "program": "M.Phil (Economics); Semester-2nd",
+  "course_code": "SSER705",
+  "course_title": "Case Studies in Different Paradigms in Economics",
+  "time_allowed": "2hrs",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section - A",
+      "subheading": null,
+      "instructions": "Attempt all questions Marks:2x4= 8",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Write a short note on",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A.",
+              "text": "Invisible Hands",
+              "marks": null
+            },
+            {
+              "label": "B.",
+              "text": "Division of labour",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section - B",
+      "subheading": null,
+      "instructions": "Attempt all questions Marks: 2x6=12",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "What are the main features of Classical Paradigm.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "“History of class struggle is the dominant feature of social life.” Discuss.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - C",
+      "subheading": null,
+      "instructions": "Attempt any one question Marks:1x10 =10",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Discuss the main elements of Walrasian General Equilibrium Analysis.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Discuss in brief Karl Marxian Model of Income Distribution.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "4 - 4 - 2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "18ab2ff8b4b6",
+  "source_path": "01_Question_Papers (PYQs)/School of Social Science/M.Phil/Semester 02/Case Studies in Different Paradigms in Economics [M.Phill(sser-705].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T20:32:36",
+  "plain_text": "Doon University\nMid Term Examination, 2016\nSchool of Social Science\nM.Phil (Economics); Semester-2nd\nSSER705\nCase Studies in Different Paradigms in Economics\n2hrs\n30\nSection - A\nAttempt all questions Marks:2x4= 8\nQ.1 Write a short note on\nA. Invisible Hands\nB. Division of labour\nSection - B\nAttempt all questions Marks: 2x6=12\nQ.1 What are the main features of Classical Paradigm.\nQ.2 “History of class struggle is the dominant feature of social life.” Discuss.\nSection - C\nAttempt any one question Marks:1x10 =10\nQ.1 Discuss the main elements of Walrasian General Equilibrium Analysis.\nQ.2 Discuss in brief Karl Marxian Model of Income Distribution."
+}

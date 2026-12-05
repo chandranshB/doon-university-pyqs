@@ -1,0 +1,110 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Exam – 2016, Semester - VI",
+  "academic_year": null,
+  "school_department": null,
+  "program": null,
+  "course_code": "SLJ- 308",
+  "course_title": "Introduction of Japanese Literature",
+  "time_allowed": "10 - 12 AM",
+  "max_marks": "30",
+  "general_instructions": [
+    "All questions are compulsory."
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Answer the following questions in 3 – 5 sentences.",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Explain the following terms in Japanese: Kotodama, Norito, Manyougana, Setsuwa, Shinwa, Densetsu",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Answer the following questions in 300- 400 words.",
+      "questions": [
+        {
+          "num": "Q.2",
+          "text": "Write about the contents of Kojiki. Explain in detail about any one of the mythologies from Kojiki.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "Write a short note on any two: Emperor Tenmu, Hieda no Are, Onoyasumarou, Amaterasu",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.4",
+          "text": "What is Fudoki? Give a detailed account of any one Fudoki.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Answer the following questions in 800 – 1200 words.",
+      "questions": [
+        {
+          "num": "Q.5",
+          "text": "What is Literature? Write the characteristic features of Japanese Literature.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.6",
+          "text": "Write in detail about the similarities and differences between Kojiki and Nihonshoki.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.7",
+          "text": "What is Manyoushu? Explain in detail about the classification of poems in Manyoushu.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "4-4-2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 1103,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "5ded3d59c5c6",
+  "source_path": "01_Question_Papers (PYQs)/Department of Japanese Studies/Semester 06/Introduction to Japanese Literature [slj-308].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T20:33:34",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Exam – 2016, Semester - VI\nSLJ- 308\nIntroduction of Japanese Literature\n10 - 12 AM\n30\nAll questions are compulsory.\nSection A\nAnswer the following questions in 3 – 5 sentences.\nQ.1 Explain the following terms in Japanese: Kotodama, Norito, Manyougana, Setsuwa, Shinwa, Densetsu\nSection B\nAnswer the following questions in 300- 400 words.\nQ.2 Write about the contents of Kojiki. Explain in detail about any one of the mythologies from Kojiki.\nQ.3 Write a short note on any two: Emperor Tenmu, Hieda no Are, Onoyasumarou, Amaterasu\nQ.4 What is Fudoki? Give a detailed account of any one Fudoki.\nSection C\nAnswer the following questions in 800 – 1200 words.\nQ.5 What is Literature? Write the characteristic features of Japanese Literature.\nQ.6 Write in detail about the similarities and differences between Kojiki and Nihonshoki.\nQ.7 What is Manyoushu? Explain in detail about the classification of poems in Manyoushu."
+}

@@ -1,0 +1,84 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination, Fourth Semester, 2013",
+  "academic_year": null,
+  "school_department": "School of Management",
+  "program": "MBA",
+  "course_code": "MMS- 534",
+  "course_title": "Project Management & Entrepreneurship Development",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Attempt any three questions: (Marks 3x10=30)",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "\"Entrepreneurs are made, not born.\" Comment and discuss the qualities and functions of an entrepreneur.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "\"Developing rural entrepreneurship is highly important for India.\" Comment and suggest measures to improve this sector.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "What are the main problems with small scale industry in new economy? Suggest measures to strengthen small scale sector in India.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.4",
+          "text": "Write short notes on the following:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Achievement Motivation",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Sources of business ideas",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "1.4.2013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "4f53e7753388",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 04/Project Management & Entrepreneurship Development [mms-534(2013)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T20:33:08",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination, Fourth Semester, 2013\nSchool of Management\nMBA\nMMS- 534\nProject Management & Entrepreneurship Development\n2 Hours\n30\nSECTION: A\nAttempt any three questions: (Marks 3x10=30)\nQ.1 \"Entrepreneurs are made, not born.\" Comment and discuss the qualities and functions of an entrepreneur.\nQ.2 \"Developing rural entrepreneurship is highly important for India.\" Comment and suggest measures to improve this sector.\nQ.3 What are the main problems with small scale industry in new economy? Suggest measures to strengthen small scale sector in India.\nQ.4 Write short notes on the following:\n(a) Achievement Motivation\n(b) Sources of business ideas"
+}

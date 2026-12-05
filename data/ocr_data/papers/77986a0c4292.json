@@ -1,0 +1,97 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Term Examination, Fourth Semester-2013",
+  "academic_year": "2013",
+  "school_department": "School of Communication",
+  "program": "M.A in Communication (EMP Specialization)",
+  "course_code": "COMM-634",
+  "course_title": "Direction and Production.",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "What are the directing tools available to a television director/producer so as to make his/her programme aesthetically and technically effective? Discuss with examples.",
+          "marks": "10 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "How will you prepare yourself for live production of a seminar organized in your university senate hall? Elaborate with necessary sketch diagram.",
+          "marks": "08 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain the following( Max 100 words each):",
+          "marks": "12 Marks (02 Marks each)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "i)",
+              "text": "Colour Temperature",
+              "marks": null
+            },
+            {
+              "label": "ii)",
+              "text": "Cameo and limbo lighting",
+              "marks": null
+            },
+            {
+              "label": "iii)",
+              "text": "Three-point lighting",
+              "marks": null
+            },
+            {
+              "label": "iv)",
+              "text": "Production Control Room(PCR)",
+              "marks": null
+            },
+            {
+              "label": "v)",
+              "text": "Studio cues and commands.",
+              "marks": null
+            },
+            {
+              "label": "vi)",
+              "text": "Production Design",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "4-9-013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "77986a0c4292",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 04/Direction and Production [comm-634(2013)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T20:35:03",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Term Examination, Fourth Semester-2013\n2013\nSchool of Communication\nM.A in Communication (EMP Specialization)\nCOMM-634\nDirection and Production.\n2 Hours\n30\n1 What are the directing tools available to a television director/producer so as to make his/her programme aesthetically and technically effective? Discuss with examples.\n2 How will you prepare yourself for live production of a seminar organized in your university senate hall? Elaborate with necessary sketch diagram.\n3 Explain the following( Max 100 words each):\ni) Colour Temperature\nii) Cameo and limbo lighting\niii) Three-point lighting\niv) Production Control Room(PCR)\nv) Studio cues and commands.\nvi) Production Design"
+}

@@ -1,0 +1,142 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": null,
+  "exam_title": "Mid Semester Exam 2017",
+  "academic_year": null,
+  "school_department": null,
+  "program": "5 years Integrated M.A. in Media & Communication Studies, Semester – II",
+  "course_code": "COMM:151",
+  "course_title": "Mass communication: Concept and process",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A: Attempt all questions, each question carries 2 marks.",
+      "subheading": null,
+      "instructions": "(Total Marks - 6)",
+      "questions": [
+        {
+          "num": "i)",
+          "text": "Define Mass Communication.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "ii)",
+          "text": "Explain any two features of Mass Communication.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "iii)",
+          "text": "What is the difference between “Mass Communications” and “Communication”?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B: Attempt all questions, each question carries 4 marks",
+      "subheading": null,
+      "instructions": "(Total Marks - 12)",
+      "questions": [
+        {
+          "num": "i)",
+          "text": "How NEWS helps in increasing individuals personal esteem?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "ii)",
+          "text": "Explain the importance of Mass Communication.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "iii)",
+          "text": "What are the factors of Persuasiveness of mass communication?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C: Attempt all questions, each question carries 6 marks.",
+      "subheading": null,
+      "instructions": "(Total Marks - 12)",
+      "questions": [
+        {
+          "num": "i)",
+          "text": "Explain any two of the following:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "•",
+              "text": "Advertising",
+              "marks": null
+            },
+            {
+              "label": "•",
+              "text": "Public Relations",
+              "marks": null
+            },
+            {
+              "label": "•",
+              "text": "Journalism",
+              "marks": null
+            },
+            {
+              "label": "•",
+              "text": "Film making / Theatre.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "ii)",
+          "text": "How is Mass Culture affecting our society?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "Or",
+              "text": "Write a note on ‘Mass Culture’.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "0e3adeed5193",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 02/Concept and Process [COMM 151].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T21:09:41",
+  "plain_text": "Mid Semester Exam 2017\n5 years Integrated M.A. in Media & Communication Studies, Semester – II\nCOMM:151\nMass communication: Concept and process\n2 hours\n30\nSection A: Attempt all questions, each question carries 2 marks.\n(Total Marks - 6)\ni) Define Mass Communication.\nii) Explain any two features of Mass Communication.\niii) What is the difference between “Mass Communications” and “Communication”?\nSection B: Attempt all questions, each question carries 4 marks\n(Total Marks - 12)\ni) How NEWS helps in increasing individuals personal esteem?\nii) Explain the importance of Mass Communication.\niii) What are the factors of Persuasiveness of mass communication?\nSection C: Attempt all questions, each question carries 6 marks.\n(Total Marks - 12)\ni) Explain any two of the following:\n• Advertising\n• Public Relations\n• Journalism\n• Film making / Theatre.\nii) How is Mass Culture affecting our society?\nOr Write a note on ‘Mass Culture’."
+}

@@ -1,0 +1,163 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADOON",
+  "exam_title": "Midterm Examination, Forth Semester, 2016",
+  "academic_year": null,
+  "school_department": "School of Chinese Language",
+  "program": null,
+  "course_code": "SLC – 206",
+  "course_title": "SELECTED READING-II",
+  "time_allowed": "2Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt questions from all 2 sections"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION-A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "造句子",
+          "marks": "1*4=4",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "各种各样",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "因为。。。的缘故",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "不由得",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "弄虚作假",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "text": "整理句子",
+          "marks": "1*3=3",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "5.",
+              "text": "某些 决不 在。。 上 问题 发表 轻易 意见 麦克",
+              "marks": null
+            },
+            {
+              "label": "6.",
+              "text": "秘密 他们 并 被 发现 没 人 的",
+              "marks": null
+            },
+            {
+              "label": "7.",
+              "text": "都 都安 之一 城市 印度 说 最大家 的 是 美丽",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3",
+          "text": "完成句子",
+          "marks": "1*3=3",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "8.",
+              "text": "邻居故意大声说话。。。。。。。。。（怎么。也。不）",
+              "marks": null
+            },
+            {
+              "label": "9.",
+              "text": "他每天都看中国电影。。。。。。。。。。。（是为了）",
+              "marks": null
+            },
+            {
+              "label": "10.",
+              "text": "我故乡的天气很舒服。。。。。。。。。（像。。。似的）",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION-B",
+      "subheading": null,
+      "instructions": "回答问题 (任选四题) 5*4=20",
+      "questions": [
+        {
+          "num": "1",
+          "text": "新郎新娘举行结婚时遇到了什么可笑的事？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "好的一个广告应该是怎么样？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "李群工作，生活得怎么样",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "“我” 和李群有一样的看法吗？介绍介绍。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "对你来说李群那个女孩显得怎么样？你觉得 “我” 对她的看法有里的没有？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "31/03/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "3452f618eafe",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 04/Selected Readings-II [slc-206(31.3.2016)]_372.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T20:56:29",
+  "plain_text": "DOON UNIVERSITY, DEHRADOON\nMidterm Examination, Forth Semester, 2016\nSchool of Chinese Language\nSLC – 206\nSELECTED READING-II\n2Hours\n30\nNote: Attempt questions from all 2 sections\nSECTION-A\n1 造句子\n1. 各种各样\n2. 因为。。。的缘故\n3. 不由得\n4. 弄虚作假\n2 整理句子\n5. 某些 决不 在。。 上 问题 发表 轻易 意见 麦克\n6. 秘密 他们 并 被 发现 没 人 的\n7. 都 都安 之一 城市 印度 说 最大家 的 是 美丽\n3 完成句子\n8. 邻居故意大声说话。。。。。。。。。（怎么。也。不）\n9. 他每天都看中国电影。。。。。。。。。。。（是为了）\n10. 我故乡的天气很舒服。。。。。。。。。（像。。。似的）\nSECTION-B\n回答问题 (任选四题) 5*4=20\n1 新郎新娘举行结婚时遇到了什么可笑的事？\n2 好的一个广告应该是怎么样？\n3 李群工作，生活得怎么样\n4 “我” 和李群有一样的看法吗？介绍介绍。\n5 对你来说李群那个女孩显得怎么样？你觉得 “我” 对她的看法有里的没有？"
+}

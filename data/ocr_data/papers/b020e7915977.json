@@ -1,0 +1,122 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": null,
+  "exam_title": "Mid-Term Examination",
+  "academic_year": "2016",
+  "school_department": null,
+  "program": "iMBA- 4th Sem",
+  "course_code": "MM. 30",
+  "course_title": "Management Information System",
+  "time_allowed": null,
+  "max_marks": "30 Mark",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": "Explain the following: (All Questions Carry Equal marks) [10X3=30 Mark]",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Definition and scope of Management Information System",
+          "marks": "10 Mark",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Software Development Life Cycle",
+          "marks": "10 Mark",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Role of Functional Managers in Defining and implementing Management Information System in a Commercial Organization",
+          "marks": "10 Mark",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": "Explain the following: (All Questions Carry Equal marks) [10X3=30 Mark]",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Definition and scope of Management Information System",
+          "marks": "10 Mark",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Software Development Life Cycle",
+          "marks": "10 Mark",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Role of Functional Managers in Defining and implementing Management Information System in a Commercial Organization",
+          "marks": "10 Mark",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": "Explain the following: (All Questions Carry Equal marks) [10X3=30 Mark]",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Definition and scope of Management Information System",
+          "marks": "10 Mark",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Software Development Life Cycle",
+          "marks": "10 Mark",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Role of Functional Managers in Defining and implementing Management Information System in a Commercial Organization",
+          "marks": "10 Mark",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "2+4/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 90,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "b020e7915977",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 04/Management Information System [imba].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T20:50:33",
+  "plain_text": "Mid-Term Examination\n2016\niMBA- 4th Sem\nMM. 30\nManagement Information System\n30 Mark\nExplain the following: (All Questions Carry Equal marks) [10X3=30 Mark]\n1. Definition and scope of Management Information System\n2. Software Development Life Cycle\n3. Role of Functional Managers in Defining and implementing Management Information System in a Commercial Organization\nExplain the following: (All Questions Carry Equal marks) [10X3=30 Mark]\n1. Definition and scope of Management Information System\n2. Software Development Life Cycle\n3. Role of Functional Managers in Defining and implementing Management Information System in a Commercial Organization\nExplain the following: (All Questions Carry Equal marks) [10X3=30 Mark]\n1. Definition and scope of Management Information System\n2. Software Development Life Cycle\n3. Role of Functional Managers in Defining and implementing Management Information System in a Commercial Organization"
+}

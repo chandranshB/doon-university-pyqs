@@ -1,0 +1,82 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Mid-Term Examination, 2017",
+  "academic_year": null,
+  "school_department": "School of Management",
+  "program": "IMBA-4th Semester",
+  "course_code": "IMBA-406",
+  "course_title": "Entrepreneurship Development",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt any three questions from the following:"
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Define entrepreneur & Entrepreneurship. What are the various types of entrepreneurs?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What is Women Entrepreneurship? What are various factors which influence women entrepreneur?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What are the essential qualities required to be an entrepreneur? Differentiate entrepreneur and manager.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "What do you mean by rural entrepreneur? What are its types? Explain the major problem faced by them.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "What is the role of an entrepreneur in the economic development of country?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "22-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "5ee85332f037",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 04/Entrepreneurship Development [IMBA 406].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T20:32:55",
+  "plain_text": "Doon University\nMid-Term Examination, 2017\nSchool of Management\nIMBA-4th Semester\nIMBA-406\nEntrepreneurship Development\n2 Hours\n30\nAttempt any three questions from the following:\n1. Define entrepreneur & Entrepreneurship. What are the various types of entrepreneurs?\n2. What is Women Entrepreneurship? What are various factors which influence women entrepreneur?\n3. What are the essential qualities required to be an entrepreneur? Differentiate entrepreneur and manager.\n4. What do you mean by rural entrepreneur? What are its types? Explain the major problem faced by them.\n5. What is the role of an entrepreneur in the economic development of country?"
+}

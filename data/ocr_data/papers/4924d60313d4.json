@@ -1,0 +1,77 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Make up Examination",
+  "academic_year": "2011-16",
+  "school_department": "School of Communication",
+  "program": "5-Years Integrated M.A in Communication",
+  "course_code": "COMM-202",
+  "course_title": "Communication for Development & Social Change",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "What are the different paradigm relating communication to development? Which of them is a viable model for a country like ours. Elaborate with relevant examples.",
+          "marks": "12 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Discuss a few successful experiences and experiences with regard to community radio broadcasting in India. What's the scenario in Uttarakhand? Discuss with examples.",
+          "marks": "10 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Write short notes on the following:",
+          "marks": "4 x 2 = 08 Marks",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Meaning of development.",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Different stages of communication programmes and campaigns.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "11/11/12"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "4924d60313d4",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 03/Communication for Development and Social Change [COMM-202(2012)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T20:33:53",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMake up Examination\n2011-16\nSchool of Communication\n5-Years Integrated M.A in Communication\nCOMM-202\nCommunication for Development & Social Change\n2 Hours\n30\n1 What are the different paradigm relating communication to development? Which of them is a viable model for a country like ours. Elaborate with relevant examples.\n2 Discuss a few successful experiences and experiences with regard to community radio broadcasting in India. What's the scenario in Uttarakhand? Discuss with examples.\n3 Write short notes on the following:\n(a) Meaning of development.\n(b) Different stages of communication programmes and campaigns."
+}

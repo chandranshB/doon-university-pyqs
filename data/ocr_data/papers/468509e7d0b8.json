@@ -1,0 +1,68 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Fifth Semester; 2012",
+  "academic_year": "2012",
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated (Spanish)",
+  "course_code": "SLS-303",
+  "course_title": "Grammar & Oral V",
+  "time_allowed": "3 hours (15-20 minutes each student)",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A and B"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Attempt all Questions.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Giving opinion about a subject choosen by the Course In charge.",
+          "marks": "15",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Attempt all Questions.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Conversation.",
+          "marks": "35",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "13/12/2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "468509e7d0b8",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 05/Grammer and Oral V [sls-303].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T21:00:44",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Fifth Semester; 2012\n2012\nSchool of Languages\nM.A. Integrated (Spanish)\nSLS-303\nGrammar & Oral V\n3 hours (15-20 minutes each student)\n50\nNote: Attempt All Questions from Sections A and B\nSECTION: A\nAttempt all Questions.\n1 Giving opinion about a subject choosen by the Course In charge.\nSECTION: B\nAttempt all Questions.\n1 Conversation."
+}

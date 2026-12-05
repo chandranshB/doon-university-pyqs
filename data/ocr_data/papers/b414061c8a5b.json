@@ -1,0 +1,103 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2nd Semester, 2017",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated–Japanese",
+  "course_code": "SLJ-408",
+  "course_title": "Linguistics",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions."
+  ],
+  "sections": [
+    {
+      "heading": "I.",
+      "subheading": null,
+      "instructions": "(Marks: 10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is affix? Give 5 examples each for all types of affixes from English, Hindi and Japanese.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Give 5 examples each for free and bound morphemes, derivational morphemes and inflectional morphemes.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "II.",
+      "subheading": null,
+      "instructions": "Answer any four of the following: (Marks: 5X4=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is word? What is its role in the languages?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is morphology? Discuss in detail.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is backformation? Discuss with examples from English and Japanese.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is the difference between a language and a dialect?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "State with examples what kind of structural differences do you observe between Hindi, English and Japanese.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "23/3/17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "b414061c8a5b",
+  "source_path": "01_Question_Papers (PYQs)/Department of Japanese Studies/Semester 02/Linguistics [SLJ 408].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T20:57:59",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2nd Semester, 2017\nSchool of Languages\nM.A. Integrated–Japanese\nSLJ-408\nLinguistics\n2 Hours\n30\nNote: Attempt All Questions.\nI.\n(Marks: 10)\n1 What is affix? Give 5 examples each for all types of affixes from English, Hindi and Japanese.\n2 Give 5 examples each for free and bound morphemes, derivational morphemes and inflectional morphemes.\nII.\nAnswer any four of the following: (Marks: 5X4=20)\n1 What is word? What is its role in the languages?\n2 What is morphology? Discuss in detail.\n3 What is backformation? Discuss with examples from English and Japanese.\n4 What is the difference between a language and a dialect?\n5 State with examples what kind of structural differences do you observe between Hindi, English and Japanese."
+}

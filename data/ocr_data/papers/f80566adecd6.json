@@ -1,0 +1,115 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2016",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "M.A. (Mass Communication)-2 Year",
+  "course_code": "COMM – 505",
+  "course_title": "Introduction to Strategic Communication",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Short Answer Type Questions/ to be answered in about 25 words.",
+      "instructions": "Attempt all FIVE Questions. (Marks:2*5=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Define ‘Opinion Leader’.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Define propaganda.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Define publics in PR.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Define Strategic Communication.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Name any two PR agencies.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Short Answer Type Questions to be answered in about 75 words.",
+      "instructions": "Attempt all FOUR Questions. (Marks:4*5=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "On the basis of the class discussion, define ‘limited effects’ paradigm.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Define ‘Audience Analysis’ and ‘Change Agent’ as principles of PR.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "How are symmetrical and asymmetrical models of PR different from each other?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is RPCT model? Explain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "4-4-2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "f80566adecd6",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 02/Introduction to Strategic Communication [comm-505].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T20:47:42",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2016\nSchool of Communication\nM.A. (Mass Communication)-2 Year\nCOMM – 505\nIntroduction to Strategic Communication\n2 Hours\n30\nSECTION: A\n(Short Answer Type Questions/ to be answered in about 25 words.\nAttempt all FIVE Questions. (Marks:2*5=10)\n1 Define ‘Opinion Leader’.\n2 Define propaganda.\n3 Define publics in PR.\n4 Define Strategic Communication.\n5 Name any two PR agencies.\nSECTION: B\n(Short Answer Type Questions to be answered in about 75 words.\nAttempt all FOUR Questions. (Marks:4*5=20)\n1 On the basis of the class discussion, define ‘limited effects’ paradigm.\n2 Define ‘Audience Analysis’ and ‘Change Agent’ as principles of PR.\n3 How are symmetrical and asymmetrical models of PR different from each other?\n4 What is RPCT model? Explain."
+}

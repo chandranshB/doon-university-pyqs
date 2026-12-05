@@ -1,0 +1,128 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "दून विश्वविद्यालय",
+  "exam_title": "अन्तिम सत्र परीक्षा, द्वितीय सेमेस्टर, 2013",
+  "academic_year": "2013",
+  "school_department": "स्कूल ऑफ कम्युनिकेशन",
+  "program": "एम०ए० ए० इन कम्युनिकेशन (पंचवर्षीय पाठ्यक्रम)",
+  "course_code": "COMM-149",
+  "course_title": "Language skills II (English/Hindi)",
+  "time_allowed": "1 घंटा",
+  "max_marks": "50 अंक",
+  "general_instructions": [
+    "अंग्रेजी: 25 अंक",
+    "हिन्दी: 25 अंक"
+  ],
+  "sections": [
+    {
+      "heading": "(खण्ड क)",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "गर्मी की छुट्टियों में स्वयं की रचनात्मकता (क्रिएटिविटी) बढ़ाने के लिए कार्ययोजना का वर्णन अथवा आप स्वयं को परिवार के सदस्य के रूप में कितना महत्वपूर्ण पाते हैं, बताइये। (लगभग 400 शब्द)",
+          "marks": "6 अंक",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "निम्नलिखित में से किन्हीं 4 मुहावरों का प्रयोग करते हुए कम से कम 200 शब्दों की कहानी विकसित करें।",
+          "marks": "4 अंक",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(अ)",
+              "text": "झूठ के पाँव नहीं होते",
+              "marks": null
+            },
+            {
+              "label": "(आ)",
+              "text": "मुँह में राम बगल में छुरी",
+              "marks": null
+            },
+            {
+              "label": "(इ)",
+              "text": "पूत के पाँव पालने में दिखना",
+              "marks": null
+            },
+            {
+              "label": "(ई)",
+              "text": "पानी – पानी होना",
+              "marks": null
+            },
+            {
+              "label": "(उ)",
+              "text": "जो जीता वही सिकंदर",
+              "marks": null
+            },
+            {
+              "label": "(ऊ)",
+              "text": "अपने मुँह मिट्टी-मिट्टू बनना",
+              "marks": null
+            },
+            {
+              "label": "(ए)",
+              "text": "अन्त भला तो सब भला",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "(खण्ड ख)",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "मौखिक परीक्षा",
+          "text": null,
+          "marks": "5 अंक",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "(खण्ड ग)",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "एक्टिविटी बेस एसाइनमेंट",
+          "text": null,
+          "marks": "10 अंक",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "4-6-013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 25,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 25 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "1c17b44eb727",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 02/Language Skills [comm-149(2013)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T21:21:05",
+  "plain_text": "दून विश्वविद्यालय\nअन्तिम सत्र परीक्षा, द्वितीय सेमेस्टर, 2013\n2013\nस्कूल ऑफ कम्युनिकेशन\nएम०ए० ए० इन कम्युनिकेशन (पंचवर्षीय पाठ्यक्रम)\nCOMM-149\nLanguage skills II (English/Hindi)\n1 घंटा\n50 अंक\nअंग्रेजी: 25 अंक\nहिन्दी: 25 अंक\n(खण्ड क)\n1. गर्मी की छुट्टियों में स्वयं की रचनात्मकता (क्रिएटिविटी) बढ़ाने के लिए कार्ययोजना का वर्णन अथवा आप स्वयं को परिवार के सदस्य के रूप में कितना महत्वपूर्ण पाते हैं, बताइये। (लगभग 400 शब्द)\n2. निम्नलिखित में से किन्हीं 4 मुहावरों का प्रयोग करते हुए कम से कम 200 शब्दों की कहानी विकसित करें।\n(अ) झूठ के पाँव नहीं होते\n(आ) मुँह में राम बगल में छुरी\n(इ) पूत के पाँव पालने में दिखना\n(ई) पानी – पानी होना\n(उ) जो जीता वही सिकंदर\n(ऊ) अपने मुँह मिट्टी-मिट्टू बनना\n(ए) अन्त भला तो सब भला\n(खण्ड ख)\nमौखिक परीक्षा None\n(खण्ड ग)\nएक्टिविटी बेस एसाइनमेंट None"
+}

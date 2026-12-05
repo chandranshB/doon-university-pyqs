@@ -1,0 +1,152 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Make Up Mid Sem Examination, 2012",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "5 Yrs Intg. Mass Communication, 2nd Sem",
+  "course_code": "COMM 205: Digital Media & Information Age",
+  "course_title": null,
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A : ( Very Short Answer Type Questions-100-150 words )",
+      "subheading": null,
+      "instructions": "Write brief notes on any five:",
+      "questions": [
+        {
+          "num": "1",
+          "text": "HTML",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Yongi, Mozilla Masuda",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Twitter",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Broadband Society",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "MODulation and DEModulation",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "A.R.A",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "E-Banking",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B ( Short Answer Type Questions to be answered in about 200-300 words.)",
+      "subheading": null,
+      "instructions": "Attempt any two",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is the difference between traditional media and the new media? Explain in detail?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Describe the main advantages of Online Journalism? Discuss the main challenges before it?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What do you mean by the Digital Age? Discuss the Digital Age Ethics?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C : ( Long answer type question to be answered in 400-500 words)",
+      "subheading": null,
+      "instructions": "Attempt any one.",
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "Explain the concept of Information society as mentioned by UNESCO in one of its reports?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "OR",
+          "text": null,
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2",
+          "text": "What are the origins of Internet? How has the Internet changed the nature of Communication?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "30/1/12"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "1f911babf2f7",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 02/Digital Media and Information Age [COMM-205(2012)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T21:14:06",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMake Up Mid Sem Examination, 2012\nSchool of Communication\n5 Yrs Intg. Mass Communication, 2nd Sem\nCOMM 205: Digital Media & Information Age\n2 Hours\n30\nNote: Attempt All Questions from Sections A,B,C.\nSECTION A : ( Very Short Answer Type Questions-100-150 words )\nWrite brief notes on any five:\n1 HTML\n2 Yongi, Mozilla Masuda\n3 Twitter\n4 Broadband Society\n5 MODulation and DEModulation\n6 A.R.A\n7 E-Banking\nSECTION B ( Short Answer Type Questions to be answered in about 200-300 words.)\nAttempt any two\n1 What is the difference between traditional media and the new media? Explain in detail?\n2 Describe the main advantages of Online Journalism? Discuss the main challenges before it?\n3 What do you mean by the Digital Age? Discuss the Digital Age Ethics?\nSECTION C : ( Long answer type question to be answered in 400-500 words)\nAttempt any one.\nQ1 Explain the concept of Information society as mentioned by UNESCO in one of its reports?\nOR None\nQ2 What are the origins of Internet? How has the Internet changed the nature of Communication?"
+}

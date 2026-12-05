@@ -1,0 +1,110 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2016",
+  "academic_year": null,
+  "school_department": "School of Social Sciences",
+  "program": null,
+  "course_code": "SSEI-638",
+  "course_title": "Development and Political Economy",
+  "time_allowed": "2Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A and two from section B"
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Attempt all Questions. (5x2=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is the significance of the subject Political Economy",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Differentiate Political Economy and Economics",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Define Feudalism. What were the chief characteristics of feudalistic society?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Compare the doctrines of Adam Smith and Physiocrats",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What do you understand by Mercantilism?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt any two Questions. (10x2=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write a note on historical development of Political Economy",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain the causes of the rise of Mercantilism. Write the characteristics of mercantilism",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is Capitalism? Explain its basic features, advantages and disadvantages. Write a brief note on rise of capitalism",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "30.3.2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "7e86254cebe8",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 06/Development and Political Economy [ssei-638].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T20:47:24",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2016\nSchool of Social Sciences\nSSEI-638\nDevelopment and Political Economy\n2Hours\n30\nNote: Attempt All Questions from Sections A and two from section B\nSection A\nAttempt all Questions. (5x2=10)\n1 What is the significance of the subject Political Economy\n2 Differentiate Political Economy and Economics\n3 Define Feudalism. What were the chief characteristics of feudalistic society?\n4 Compare the doctrines of Adam Smith and Physiocrats\n5 What do you understand by Mercantilism?\nSection B\nAttempt any two Questions. (10x2=20)\n1 Write a note on historical development of Political Economy\n2 Explain the causes of the rise of Mercantilism. Write the characteristics of mercantilism\n3 What is Capitalism? Explain its basic features, advantages and disadvantages. Write a brief note on rise of capitalism"
+}

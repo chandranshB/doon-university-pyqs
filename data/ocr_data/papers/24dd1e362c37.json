@@ -1,0 +1,180 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADOON",
+  "exam_title": "Midterm Examination, Forth Semester, 2016",
+  "academic_year": null,
+  "school_department": "School of Chinese Language",
+  "program": null,
+  "course_code": "SLC - 209",
+  "course_title": "INTRODUCTION TO CHINESE CULTURE",
+  "time_allowed": "2Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt questions from all 3sections"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION-A",
+      "subheading": null,
+      "instructions": "回答问题(任选十题) 10*1=10",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "中国古代最辉煌的“四大发明”是哪些？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "中国造纸术大约哪一世纪转入了日本？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "雕版印刷在哪一个时期发明的？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "宋代人毕升发明了什么印刷术？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "什么是长城的主体。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "根据历史公元前 221 年谁统一了中国？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "长城的长度是多少？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "长城里兵士睡觉的地方是那一个？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9.",
+          "text": "诗人节是什么？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10.",
+          "text": "屈原投江的时期是什么？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "11.",
+          "text": "嫦娥奔月是什么？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION-B",
+      "subheading": null,
+      "instructions": "写下来短文 4*2.5=10",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "嫦娥奔月",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "屈原",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "关隘",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "活字印刷术",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION-C",
+      "subheading": null,
+      "instructions": "回答问题(任选一题) 1*10=10",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "介绍一下长城的历史",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "介绍一下造纸术",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "6/4/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "24dd1e362c37",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 04/Introduction to Chinese Culture [slc-209(6.4.2016)]_374.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T20:36:36",
+  "plain_text": "DOON UNIVERSITY, DEHRADOON\nMidterm Examination, Forth Semester, 2016\nSchool of Chinese Language\nSLC - 209\nINTRODUCTION TO CHINESE CULTURE\n2Hours\n30\nNote: Attempt questions from all 3sections\nSECTION-A\n回答问题(任选十题) 10*1=10\n1. 中国古代最辉煌的“四大发明”是哪些？\n2. 中国造纸术大约哪一世纪转入了日本？\n3. 雕版印刷在哪一个时期发明的？\n4. 宋代人毕升发明了什么印刷术？\n5. 什么是长城的主体。\n6. 根据历史公元前 221 年谁统一了中国？\n7. 长城的长度是多少？\n8. 长城里兵士睡觉的地方是那一个？\n9. 诗人节是什么？\n10. 屈原投江的时期是什么？\n11. 嫦娥奔月是什么？\nSECTION-B\n写下来短文 4*2.5=10\n1. 嫦娥奔月\n2. 屈原\n3. 关隘\n4. 活字印刷术\nSECTION-C\n回答问题(任选一题) 1*10=10\n1. 介绍一下长城的历史\n2. 介绍一下造纸术"
+}

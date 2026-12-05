@@ -1,0 +1,186 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid- Term Examination, Second Semester-2013",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A Integrated (Chinese)",
+  "course_code": "SLC 109",
+  "course_title": "Writing Chinese II",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "(1)",
+          "text": "请用下词语组成“把”字句：",
+          "marks": "(1x5=5)",
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "书 放 桌子里",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "纸 笔 拿",
+              "marks": null
+            },
+            {
+              "label": "(iii)",
+              "text": "问题 看 清楚",
+              "marks": null
+            },
+            {
+              "label": "(iv)",
+              "text": "回答 写 问题后边",
+              "marks": null
+            },
+            {
+              "label": "(v)",
+              "text": "字 写 清楚",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "(2)",
+          "text": "请用下列字造句：",
+          "marks": "(1x10=10)",
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "比",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "听说",
+              "marks": null
+            },
+            {
+              "label": "(iii)",
+              "text": "提高",
+              "marks": null
+            },
+            {
+              "label": "(iv)",
+              "text": "。。。分之。。。",
+              "marks": null
+            },
+            {
+              "label": "(v)",
+              "text": "只好",
+              "marks": null
+            },
+            {
+              "label": "(vi)",
+              "text": "一样",
+              "marks": null
+            },
+            {
+              "label": "(vii)",
+              "text": "被",
+              "marks": null
+            },
+            {
+              "label": "(viii)",
+              "text": "后来",
+              "marks": null
+            },
+            {
+              "label": "(ix)",
+              "text": "一。。。就",
+              "marks": null
+            },
+            {
+              "label": "(x)",
+              "text": "除了。。。以外",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "(2)",
+          "text": "请回答下列问题：",
+          "marks": "(2x5=10)",
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "谢刚和李兰英，谁帮助了谁？",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "去年冬天你回家了没有？你家都有谁？他们作什么工作？",
+              "marks": null
+            },
+            {
+              "label": "(iii)",
+              "text": "“南辕北辙”教我们什么？",
+              "marks": null
+            },
+            {
+              "label": "(iv)",
+              "text": "刘向为什么是一个“不平常的运动员”？",
+              "marks": null
+            },
+            {
+              "label": "(v)",
+              "text": "汉语字典常见的查字方法有哪几个？",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "(3)",
+          "text": "简单地介绍“中国”。",
+          "marks": "(1x5=5)",
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "5.4.2013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "140235ba6ca8",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 02/Writing Chinese- II [slc-10992013)]_540.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T21:09:13",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid- Term Examination, Second Semester-2013\nSchool of Languages\nM.A Integrated (Chinese)\nSLC 109\nWriting Chinese II\n2 Hours\n30\nSECTION A\n(1) 请用下词语组成“把”字句：\n(i) 书 放 桌子里\n(ii) 纸 笔 拿\n(iii) 问题 看 清楚\n(iv) 回答 写 问题后边\n(v) 字 写 清楚\n(2) 请用下列字造句：\n(i) 比\n(ii) 听说\n(iii) 提高\n(iv) 。。。分之。。。\n(v) 只好\n(vi) 一样\n(vii) 被\n(viii) 后来\n(ix) 一。。。就\n(x) 除了。。。以外\nSECTION B\n(2) 请回答下列问题：\n(i) 谢刚和李兰英，谁帮助了谁？\n(ii) 去年冬天你回家了没有？你家都有谁？他们作什么工作？\n(iii) “南辕北辙”教我们什么？\n(iv) 刘向为什么是一个“不平常的运动员”？\n(v) 汉语字典常见的查字方法有哪几个？\nSECTION C\n(3) 简单地介绍“中国”。"
+}

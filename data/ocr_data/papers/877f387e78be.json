@@ -1,0 +1,123 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "Mid-Term Examination, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Management",
+  "program": "IMBA",
+  "course_code": "IMBA 201",
+  "course_title": "Business Economics II",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Time Allowed: 2 Hours",
+    "Maximum Marks: 30"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(attempt any 3)",
+      "instructions": "Attempt any 3",
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "Explain the important steps of real business cycle theory?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2",
+          "text": "What do you mean by the price rigidity, under oligopoly?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3",
+          "text": "What are the important features of perfect competition? And how can we determine price under perfect competition?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4",
+          "text": "Explain the concept of circular flow of income?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B:",
+      "subheading": null,
+      "instructions": "Write short notes on: (any 4)",
+      "questions": [
+        {
+          "num": "B",
+          "text": "Write short notes on: (any 4)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "National income",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Monopolistic competition",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Features of monopoly",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "Aggregate demand and supply",
+              "marks": null
+            },
+            {
+              "label": "(e)",
+              "text": "Stock and flow variable",
+              "marks": null
+            },
+            {
+              "label": "(f)",
+              "text": "Macroeconomics",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "2 1 4 12016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 7,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 7 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "877f387e78be",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 02/Business Economics-II [imba-201].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T20:42:53",
+  "plain_text": "DOON UNIVERSITY\nMid-Term Examination, 2016\n2016\nSchool of Management\nIMBA\nIMBA 201\nBusiness Economics II\n2 Hours\n30\nTime Allowed: 2 Hours\nMaximum Marks: 30\nSECTION: A\n(attempt any 3)\nAttempt any 3\nQ1 Explain the important steps of real business cycle theory?\nQ2 What do you mean by the price rigidity, under oligopoly?\nQ3 What are the important features of perfect competition? And how can we determine price under perfect competition?\nQ4 Explain the concept of circular flow of income?\nSECTION B:\nWrite short notes on: (any 4)\nB Write short notes on: (any 4)\n(a) National income\n(b) Monopolistic competition\n(c) Features of monopoly\n(d) Aggregate demand and supply\n(e) Stock and flow variable\n(f) Macroeconomics"
+}

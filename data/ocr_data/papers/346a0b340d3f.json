@@ -1,0 +1,136 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Final Semester Examination, Second Semester, 2016",
+  "academic_year": null,
+  "school_department": "Department of German Studies",
+  "program": "M.A. Integrated (German)",
+  "course_code": "SLG: 110",
+  "course_title": "India and Germany –II",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "(5X2= 10 Marks)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Name the biggest and largest Universities of Germany",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What is “DFG” write its contribution in the field of Research",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "How can we say that living is biggest expense in Germany",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Who was Conrad Röntgen? When and why he won Noble Prize",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "What is Homeopathy. Who gave the idea of Homeopathy",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "( 4X5= 20 Marks)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Write a short note about “German Academic Exchange Service (DAAD) ”",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Explain the role of men and women in working life of Germany",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "How can we say that elderly people in Germany are more active and independent than other countries",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "What is the importance of SME’s in the German Economy",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "( 2X10 = 20 Marks)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Explain the foreign Policies of Germany’",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Write a short note on Contribution of German Scientists in the field of Science and Technology",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "27/15/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "346a0b340d3f",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 02/India and Germany-II [slg-110].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T21:01:04",
+  "plain_text": "Doon University, Dehradun\nFinal Semester Examination, Second Semester, 2016\nDepartment of German Studies\nM.A. Integrated (German)\nSLG: 110\nIndia and Germany –II\n3 Hours\n50\nSection A\n(5X2= 10 Marks)\n1. Name the biggest and largest Universities of Germany\n2. What is “DFG” write its contribution in the field of Research\n3. How can we say that living is biggest expense in Germany\n4. Who was Conrad Röntgen? When and why he won Noble Prize\n5. What is Homeopathy. Who gave the idea of Homeopathy\nSection B\n( 4X5= 20 Marks)\n1. Write a short note about “German Academic Exchange Service (DAAD) ”\n2. Explain the role of men and women in working life of Germany\n3. How can we say that elderly people in Germany are more active and independent than other countries\n4. What is the importance of SME’s in the German Economy\nSection C\n( 2X10 = 20 Marks)\n1. Explain the foreign Policies of Germany’\n2. Write a short note on Contribution of German Scientists in the field of Science and Technology"
+}

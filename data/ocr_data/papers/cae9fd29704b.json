@@ -1,0 +1,115 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examinations, Fourth Semester, 2016",
+  "academic_year": null,
+  "school_department": "School Of Languages",
+  "program": "M.A. Integrated (German)",
+  "course_code": "SLG: 208",
+  "course_title": "Contemporary German Speaking Countries",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "(3X2= 6 Marks)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Warum und zu wem bezeichnet man als der Vater von Wirtschaftswunders",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Wer war der Bundeskanzler von Deutschland während Wirtschaftswunders und für wie viele Jahre war er in Besitz",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Erklären Sie Bitte die Wirtschaftslage von Deutschland nach dem zweiten Weltkrieg",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "(3X4= 12 Marks)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Was bedeutet Währungsreform in Deutschland",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Erklären Sie Bitte der Begriff „Berliner Blockade”",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Was bedeutet Gastarbeiter. Schreiben Sie einen kurz Aufsatz darüber",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "( 2X6=12 Marks)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Erklären Sie Bitte der Begriff „Wirtschaftwunders”. War es wirklich ein Wunder. Bitte Geben Sie Ihre Meinung darüber",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Wie können wir sagen , dass die Gesellschaft während der Zeit von Wirtschaftwunders ein Wohlstandgesellschaft war",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "4-4-2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "cae9fd29704b",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 04/Contemperory German Speaking Countries [slg-208]_627.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T20:34:10",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examinations, Fourth Semester, 2016\nSchool Of Languages\nM.A. Integrated (German)\nSLG: 208\nContemporary German Speaking Countries\n2 Hours\n30\nSection A\n(3X2= 6 Marks)\n1. Warum und zu wem bezeichnet man als der Vater von Wirtschaftswunders\n2. Wer war der Bundeskanzler von Deutschland während Wirtschaftswunders und für wie viele Jahre war er in Besitz\n3. Erklären Sie Bitte die Wirtschaftslage von Deutschland nach dem zweiten Weltkrieg\nSection B\n(3X4= 12 Marks)\n1. Was bedeutet Währungsreform in Deutschland\n2. Erklären Sie Bitte der Begriff „Berliner Blockade”\n3. Was bedeutet Gastarbeiter. Schreiben Sie einen kurz Aufsatz darüber\nSection C\n( 2X6=12 Marks)\n1. Erklären Sie Bitte der Begriff „Wirtschaftwunders”. War es wirklich ein Wunder. Bitte Geben Sie Ihre Meinung darüber\n2. Wie können wir sagen , dass die Gesellschaft während der Zeit von Wirtschaftwunders ein Wohlstandgesellschaft war"
+}

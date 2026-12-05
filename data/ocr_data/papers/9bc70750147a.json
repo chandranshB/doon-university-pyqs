@@ -1,0 +1,117 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": null,
+  "exam_title": "Mid Semester Exam 2017",
+  "academic_year": null,
+  "school_department": null,
+  "program": "5 years Integrated M.A. in Media & Communication Studies, Semester – II",
+  "course_code": "COMM:154",
+  "course_title": "Media Laws and Ethics",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Attempt all questions, each question carries 2 marks. (Total Marks - 6)",
+      "questions": [
+        {
+          "num": "i",
+          "text": "What do you understand by Media Ethics?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "ii",
+          "text": "What are the objectives of Press And Registration of Books Act,1867?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "iii",
+          "text": "What is a difference between “Ethics” and “Laws”?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt all questions, each question carries 4 marks (Total Marks - 12)",
+      "questions": [
+        {
+          "num": "i",
+          "text": "Define Defamation?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "ii",
+          "text": "What do you think was the need to establish first Press Commission?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "iii",
+          "text": "What are the functions of RNI?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Attempt all questions, each question carries 6 marks. (Total Marks - 12)",
+      "questions": [
+        {
+          "num": "i",
+          "text": "AS per you what should be the Ethics of Media?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "ii",
+          "text": "What were the major recommendations by the Two Press Commissions of India?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "27/3/17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 12,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 12 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "9bc70750147a",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 02/Media Law and Ethics [COMM 154].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T20:34:45",
+  "plain_text": "Mid Semester Exam 2017\n5 years Integrated M.A. in Media & Communication Studies, Semester – II\nCOMM:154\nMedia Laws and Ethics\n2 hours\n30\nSection A\nAttempt all questions, each question carries 2 marks. (Total Marks - 6)\ni What do you understand by Media Ethics?\nii What are the objectives of Press And Registration of Books Act,1867?\niii What is a difference between “Ethics” and “Laws”?\nSection B\nAttempt all questions, each question carries 4 marks (Total Marks - 12)\ni Define Defamation?\nii What do you think was the need to establish first Press Commission?\niii What are the functions of RNI?\nSection C\nAttempt all questions, each question carries 6 marks. (Total Marks - 12)\ni AS per you what should be the Ethics of Media?\nii What were the major recommendations by the Two Press Commissions of India?"
+}

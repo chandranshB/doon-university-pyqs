@@ -1,0 +1,117 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": null,
+  "exam_title": "Mid Semester Exam 2017",
+  "academic_year": null,
+  "school_department": null,
+  "program": "5 years Integrated M.A. in Media & Communication Studies, Semester – IV",
+  "course_code": "COMM: 251",
+  "course_title": "Advertising",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Attempt all questions, each question carries 2 marks. (Total Marks - 6)",
+      "questions": [
+        {
+          "num": "i",
+          "text": "Define Advertising.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "ii",
+          "text": "What do you understand by Appeal?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "iii",
+          "text": "Define Ad copy.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt all questions, each question carries 4 marks (Total Marks - 12)",
+      "questions": [
+        {
+          "num": "i",
+          "text": "How Advertising helps to promote Research?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "ii",
+          "text": "Explain the Active Participants in Advertising.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "iii",
+          "text": "What are the characteristics of an Ad copy?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Attempt all questions, each question carries 6 marks. (Total Marks - 12)",
+      "questions": [
+        {
+          "num": "i",
+          "text": "Explain any two of the following:\n• Public Service Advertising\n• Institutional Advertising\n• Surrogate Advertising",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "ii",
+          "text": "Explain any four types of Advertisement Appeal.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "23/3/2017"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 12,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 12 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "733855497fee",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 04/Advertising [COMM 251].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T20:58:21",
+  "plain_text": "Mid Semester Exam 2017\n5 years Integrated M.A. in Media & Communication Studies, Semester – IV\nCOMM: 251\nAdvertising\n2 hours\n30\nSection A\nAttempt all questions, each question carries 2 marks. (Total Marks - 6)\ni Define Advertising.\nii What do you understand by Appeal?\niii Define Ad copy.\nSection B\nAttempt all questions, each question carries 4 marks (Total Marks - 12)\ni How Advertising helps to promote Research?\nii Explain the Active Participants in Advertising.\niii What are the characteristics of an Ad copy?\nSection C\nAttempt all questions, each question carries 6 marks. (Total Marks - 12)\ni Explain any two of the following:\n• Public Service Advertising\n• Institutional Advertising\n• Surrogate Advertising\nii Explain any four types of Advertisement Appeal."
+}

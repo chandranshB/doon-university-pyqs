@@ -1,0 +1,66 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid –Term Examination, Fourth Semester- 2013",
+  "academic_year": "2013",
+  "school_department": "School of Communication",
+  "program": "M.A. Integrated ( Communication)",
+  "course_code": "COMM-255",
+  "course_title": "Radio Production",
+  "time_allowed": "1Hour",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": "(Written)",
+      "instructions": "Attempt both the questions from section A and it will carry 10 marks.",
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "Discuss about the journey of radio in India.",
+          "marks": "5marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2",
+          "text": "As a medium of communication radio is having a lot of positive features which make this medium different from other medium. What are these features? At the same time also discuss the limitation of radio.",
+          "marks": "5marks",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": "(Assignment)",
+      "instructions": "Section B is based on the assignments that are related with actual radio production output and it will carry 20marks.",
+      "questions": []
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "21.",
+    "3.4.2013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "d4e3ee66c115",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 04/Radio Production [comm-255(2013)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T20:48:15",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid –Term Examination, Fourth Semester- 2013\n2013\nSchool of Communication\nM.A. Integrated ( Communication)\nCOMM-255\nRadio Production\n1Hour\n30\nSection A\n(Written)\nAttempt both the questions from section A and it will carry 10 marks.\nQ1 Discuss about the journey of radio in India.\nQ2 As a medium of communication radio is having a lot of positive features which make this medium different from other medium. What are these features? At the same time also discuss the limitation of radio.\nSection B\n(Assignment)\nSection B is based on the assignments that are related with actual radio production output and it will carry 20marks."
+}

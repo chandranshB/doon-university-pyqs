@@ -1,0 +1,144 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-term/First Semester Examination, Dec 2012",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "M.A. (Five Years)",
+  "course_code": "CWM: 100",
+  "course_title": "Language Skills",
+  "time_allowed": "2 Hours",
+  "max_marks": "15",
+  "general_instructions": [
+    "Note: Attempt All Questions"
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write a paragraph of about 200 words on any one of the following topics:",
+          "marks": "(5)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Use any three of the following idioms in your own sentence:",
+          "marks": "(3)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "My Favourite Pastime.",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "My Career Plans.",
+              "marks": null
+            },
+            {
+              "label": "(iii)",
+              "text": "The Book I Like Most.",
+              "marks": null
+            },
+            {
+              "label": "(iv)",
+              "text": "City Life.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3",
+          "text": "Complete any four of the following sentences:",
+          "marks": "(4)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "He is senior .......",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "I come to the university to .......",
+              "marks": null
+            },
+            {
+              "label": "(iii)",
+              "text": "I have been staying in Dehradun .......",
+              "marks": null
+            },
+            {
+              "label": "(iv)",
+              "text": "Either Suresh or Mohan .......",
+              "marks": null
+            },
+            {
+              "label": "(v)",
+              "text": "I prefer tea .......",
+              "marks": null
+            },
+            {
+              "label": "(vi)",
+              "text": "If you had worked hard .......",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "4",
+          "text": "Correct the following sentences:",
+          "marks": "(3)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "He had left the house yesterday.",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "If you will work hard, you will pass the exam.",
+              "marks": null
+            },
+            {
+              "label": "(iii)",
+              "text": "He behaves as if he owns the place.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "- 11/12/2012",
+    "0"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 15,
+    "declared_max_marks": 15,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "da2e3593867c",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 01/Language Skills [COMM-100(2012)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T21:12:34",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-term/First Semester Examination, Dec 2012\nSchool of Communication\nM.A. (Five Years)\nCWM: 100\nLanguage Skills\n2 Hours\n15\nNote: Attempt All Questions\n1 Write a paragraph of about 200 words on any one of the following topics:\n2 Use any three of the following idioms in your own sentence:\n(i) My Favourite Pastime.\n(ii) My Career Plans.\n(iii) The Book I Like Most.\n(iv) City Life.\n3 Complete any four of the following sentences:\n(i) He is senior .......\n(ii) I come to the university to .......\n(iii) I have been staying in Dehradun .......\n(iv) Either Suresh or Mohan .......\n(v) I prefer tea .......\n(vi) If you had worked hard .......\n4 Correct the following sentences:\n(i) He had left the house yesterday.\n(ii) If you will work hard, you will pass the exam.\n(iii) He behaves as if he owns the place."
+}

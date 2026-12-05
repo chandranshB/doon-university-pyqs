@@ -1,0 +1,110 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Sixth Semester-2013",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A Integrated (Chinese)",
+  "course_code": "SLC- 308",
+  "course_title": "Composition-IV",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt all the questions"
+  ],
+  "sections": [
+    {
+      "heading": "Section A: Attempt all questions.",
+      "subheading": null,
+      "instructions": "(Marks: 2X10=20)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "根据下列题目写一篇议论文，字数在 250 左右。（选其中两个）",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "i)",
+              "text": "人生最大的幸福。",
+              "marks": null
+            },
+            {
+              "label": "ii)",
+              "text": "成功与失败",
+              "marks": null
+            },
+            {
+              "label": "iii)",
+              "text": "男女应该平等。",
+              "marks": null
+            },
+            {
+              "label": "iv)",
+              "text": "人口是印度发展最大的障碍。",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section B: Attempt any two questions. (700 字左右)",
+      "subheading": null,
+      "instructions": "(Marks: 2X15=30)",
+      "questions": [
+        {
+          "num": "Q 1.",
+          "text": "写一篇《药》的评论",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q 2.",
+          "text": "写一篇《荷花》的评论",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q 3.",
+          "text": "写一篇《我的父亲母亲》的观后感或评论。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q 4.",
+          "text": "谈“美”与“丑”",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "3-6-2013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "2a16f6eda9ce",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 06/Composition- IV [slc-308(2013)]_222.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T20:44:31",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Sixth Semester-2013\nSchool of Languages\nM.A Integrated (Chinese)\nSLC- 308\nComposition-IV\n3 Hours\n50\nNote: Attempt all the questions\nSection A: Attempt all questions.\n(Marks: 2X10=20)\nQ1. 根据下列题目写一篇议论文，字数在 250 左右。（选其中两个）\ni) 人生最大的幸福。\nii) 成功与失败\niii) 男女应该平等。\niv) 人口是印度发展最大的障碍。\nSection B: Attempt any two questions. (700 字左右)\n(Marks: 2X15=30)\nQ 1. 写一篇《药》的评论\nQ 2. 写一篇《荷花》的评论\nQ 3. 写一篇《我的父亲母亲》的观后感或评论。\nQ 4. 谈“美”与“丑”"
+}

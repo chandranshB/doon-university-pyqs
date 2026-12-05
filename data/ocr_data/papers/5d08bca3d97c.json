@@ -1,0 +1,92 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination, 2014",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated German Semester IX",
+  "course_code": "SLG- 503",
+  "course_title": "Texts of German literature I",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Attempt all questions. (Marks: 3 x 5= 15) F.I. Erläutern Sie die folgenden Begriffe.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Postmemory",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "die Figue des Zeugen",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Trauma",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt all questions. (Marks: 1x 5= 5)",
+      "questions": [
+        {
+          "num": "F.I.",
+          "text": "“wir haben das 20. Jahrhundert verlassen, aber es hat uns nicht verlassen.” Was meint Aleida Assmann damit?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Attempt all questions. (Marks: 1x 10= 10)",
+      "questions": [
+        {
+          "num": "F.I.",
+          "text": "“Abwesend und doch anwesend hat er mich durch meine Kindheit begleitet, in der Trauer der Mutter, den Zweifeln des Vaters, den Andeutungen zwischen den Eltern.” Uwe Timm: “Am Beispiel meines Bruders”(S. 8) Worauf weist der erwachsene Uwe Timm? Wie war seine Kindheit? Erklären Sie die Familiendynamik.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "5d08bca3d97c",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 09/Texts of German Literature-I [slg-503].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T20:43:58",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination, 2014\nSchool of Languages\nM.A. Integrated German Semester IX\nSLG- 503\nTexts of German literature I\n2 hours\n30\nSection A\nAttempt all questions. (Marks: 3 x 5= 15) F.I. Erläutern Sie die folgenden Begriffe.\n1 Postmemory\n2 die Figue des Zeugen\n3 Trauma\nSection B\nAttempt all questions. (Marks: 1x 5= 5)\nF.I. “wir haben das 20. Jahrhundert verlassen, aber es hat uns nicht verlassen.” Was meint Aleida Assmann damit?\nSection C\nAttempt all questions. (Marks: 1x 10= 10)\nF.I. “Abwesend und doch anwesend hat er mich durch meine Kindheit begleitet, in der Trauer der Mutter, den Zweifeln des Vaters, den Andeutungen zwischen den Eltern.” Uwe Timm: “Am Beispiel meines Bruders”(S. 8) Worauf weist der erwachsene Uwe Timm? Wie war seine Kindheit? Erklären Sie die Familiendynamik."
+}

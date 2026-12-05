@@ -1,0 +1,86 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Term Examinations, Second Semester; 2013",
+  "academic_year": "2013",
+  "school_department": "School of Communication",
+  "program": "MA Communication",
+  "course_code": "Comm. 510",
+  "course_title": "Communication Research",
+  "time_allowed": "2Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt all the following questions."
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "What do you understand by Research? What are the things that should be considered before conducting a research?",
+          "marks": "(05Marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Discuss different types of research.",
+          "marks": "(05Marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Write short note on the following:",
+          "marks": "(10Marks)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Scope of communication research",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "The sources of primary data and secondary data",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "4",
+          "text": "Identify different steps of the research process. Elaborate each step with proper example.",
+          "marks": "(10 marks)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "2.4.2013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "b82d8a2eb0ee",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 02/Communication Research [comm-510(2013)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T20:32:19",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Term Examinations, Second Semester; 2013\n2013\nSchool of Communication\nMA Communication\nComm. 510\nCommunication Research\n2Hours\n30\nNote: Attempt all the following questions.\n1 What do you understand by Research? What are the things that should be considered before conducting a research?\n2 Discuss different types of research.\n3 Write short note on the following:\n(a) Scope of communication research\n(b) The sources of primary data and secondary data\n4 Identify different steps of the research process. Elaborate each step with proper example."
+}

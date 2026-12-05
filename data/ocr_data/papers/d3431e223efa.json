@@ -1,0 +1,117 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "Mid Semester Examination, Fourth Semester, 2017",
+  "academic_year": "2017",
+  "school_department": "School of Media and Communication Studies",
+  "program": "5-Year Integrated MA in Communication",
+  "course_code": "COMM-254",
+  "course_title": "Television Production",
+  "time_allowed": "1 ½ Hour",
+  "max_marks": "20",
+  "general_instructions": [
+    "Note: Attempt all questions from Sections A and B"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "Write brief notes on: 1. Telecine 2. Beam splitter 3. Offline Editing (analogue and digital) 4. The Fourth Wall (Marks: 0.5x4=2)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Telecine",
+          "marks": "0.5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Beam splitter",
+          "marks": "0.5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Offline Editing (analogue and digital)",
+          "marks": "0.5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "The Fourth Wall",
+          "marks": "0.5",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": "Explain in detail: 1. Hollywood Style of Editing 2. Multi and Single Camera Productions (Marks: 3x2=6)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Hollywood Style of Editing",
+          "marks": "3",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Multi and Single Camera Productions",
+          "marks": "3",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": "Explain the set-up and functioning of a TV studio. Explain the process of image formation in LCD and Plasma TVs. (Marks: 6x2=12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain the set-up and functioning of a TV studio.",
+          "marks": "6",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain the process of image formation in LCD and Plasma TVs.",
+          "marks": "6",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "2-1-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 20,
+    "declared_max_marks": 20,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "d3431e223efa",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 04/Television Production [COmm 254].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T20:55:17",
+  "plain_text": "DOON UNIVERSITY\nMid Semester Examination, Fourth Semester, 2017\n2017\nSchool of Media and Communication Studies\n5-Year Integrated MA in Communication\nCOMM-254\nTelevision Production\n1 ½ Hour\n20\nNote: Attempt all questions from Sections A and B\nSECTION A\nWrite brief notes on: 1. Telecine 2. Beam splitter 3. Offline Editing (analogue and digital) 4. The Fourth Wall (Marks: 0.5x4=2)\n1 Telecine\n2 Beam splitter\n3 Offline Editing (analogue and digital)\n4 The Fourth Wall\nSECTION B\nExplain in detail: 1. Hollywood Style of Editing 2. Multi and Single Camera Productions (Marks: 3x2=6)\n1 Hollywood Style of Editing\n2 Multi and Single Camera Productions\nSECTION C\nExplain the set-up and functioning of a TV studio. Explain the process of image formation in LCD and Plasma TVs. (Marks: 6x2=12)\n1 Explain the set-up and functioning of a TV studio.\n2 Explain the process of image formation in LCD and Plasma TVs."
+}

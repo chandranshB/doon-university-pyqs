@@ -1,0 +1,122 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Second Semester 2014",
+  "academic_year": null,
+  "school_department": "School of Management",
+  "program": "MBA 2 year (3rd Semester)",
+  "course_code": "MMS – 522",
+  "course_title": "Working Capital Management",
+  "time_allowed": "1 1/2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All the Sections A,B&C. Read instruction carefully."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A)",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "",
+          "text": "Explain operating cycle. Also write a short note on profitability vs. Risk trade off.",
+          "marks": "(Marks: 10x1=10)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B)",
+      "subheading": null,
+      "instructions": "Define the following. Write short notes (not more than 40 words).",
+      "questions": [
+        {
+          "num": "",
+          "text": "",
+          "marks": "(Marks: 1x 5=5)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Inventory.",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "Put option.",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "Future.",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "Option premium.",
+              "marks": null
+            },
+            {
+              "label": "e.",
+              "text": "Hedger.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C)",
+      "subheading": null,
+      "instructions": "Attempt any two questions.",
+      "questions": [
+        {
+          "num": "",
+          "text": "",
+          "marks": "(Marks: 7.5 x2 =15)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A)",
+              "text": "Explain Hedging through option.",
+              "marks": null
+            },
+            {
+              "label": "B)",
+              "text": "Explain various methods for cash forecasting.",
+              "marks": null
+            },
+            {
+              "label": "C)",
+              "text": "Explain different types of Working Capital Policies.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 65,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "48aec1b8a0f8",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 02/Working Capital Management [mms-522(2014)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T20:35:29",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Second Semester 2014\nSchool of Management\nMBA 2 year (3rd Semester)\nMMS – 522\nWorking Capital Management\n1 1/2 Hours\n30\nNote: Attempt All the Sections A,B&C. Read instruction carefully.\nSECTION: A)\nExplain operating cycle. Also write a short note on profitability vs. Risk trade off.\nSECTION: B)\nDefine the following. Write short notes (not more than 40 words).\na. Inventory.\nb. Put option.\nc. Future.\nd. Option premium.\ne. Hedger.\nSECTION: C)\nAttempt any two questions.\nA) Explain Hedging through option.\nB) Explain various methods for cash forecasting.\nC) Explain different types of Working Capital Policies."
+}

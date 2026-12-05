@@ -1,0 +1,124 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "Mid Semester Examination, Second Semester 2014",
+  "academic_year": "2014",
+  "school_department": "School of Management",
+  "program": "MBA 2 year (3rd Semester)",
+  "course_code": "MMS – 531",
+  "course_title": "Foreign Exchange Management",
+  "time_allowed": "1 1/2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All the Sections A,B&C. Read instruction carefully."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A)",
+      "subheading": null,
+      "instructions": "(Marks:10×1=10)",
+      "questions": [
+        {
+          "num": "A)",
+          "text": "Explain various types of Financial Derivation. Through a light on its importance in International business.",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B)",
+      "subheading": null,
+      "instructions": "Define the following. Write short notes (not more than 40 words).",
+      "questions": [
+        {
+          "num": "a",
+          "text": "Pip.",
+          "marks": "1",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "b",
+          "text": "Bid.",
+          "marks": "1",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "c",
+          "text": "Swap.",
+          "marks": "1",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "d",
+          "text": "Forward exchange rate.",
+          "marks": "1",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "e",
+          "text": "Spot exchange rate.",
+          "marks": "1",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C)",
+      "subheading": "Attempt any two questions.",
+      "instructions": "(Marks: 7.5 x2 =15)",
+      "questions": [
+        {
+          "num": "A)",
+          "text": "Explain purchase power parity.",
+          "marks": "7.5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "B)",
+          "text": "Explain theory of balance of payment.",
+          "marks": "7.5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "C)",
+          "text": "Explain role and importance of forex market.",
+          "marks": "7.5",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "handwritten correction of course number"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 65,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "1ffe8bd90408",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 02/Foreign Exchange Management [mms-531(2014)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T20:53:47",
+  "plain_text": "DOON UNIVERSITY\nMid Semester Examination, Second Semester 2014\n2014\nSchool of Management\nMBA 2 year (3rd Semester)\nMMS – 531\nForeign Exchange Management\n1 1/2 Hours\n30\nNote: Attempt All the Sections A,B&C. Read instruction carefully.\nSECTION: A)\n(Marks:10×1=10)\nA) Explain various types of Financial Derivation. Through a light on its importance in International business.\nSECTION: B)\nDefine the following. Write short notes (not more than 40 words).\na Pip.\nb Bid.\nc Swap.\nd Forward exchange rate.\ne Spot exchange rate.\nSECTION: C)\nAttempt any two questions.\n(Marks: 7.5 x2 =15)\nA) Explain purchase power parity.\nB) Explain theory of balance of payment.\nC) Explain role and importance of forex market."
+}

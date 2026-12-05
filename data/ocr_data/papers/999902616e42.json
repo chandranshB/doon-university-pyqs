@@ -1,0 +1,87 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination",
+  "academic_year": "July- December, 2014",
+  "school_department": "School of Communication",
+  "program": "Ph.D. in Communication",
+  "course_code": "COMM-652",
+  "course_title": "Communication Theory and Concept.",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Answer all questions"
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Discuss with relevant examples a few significant communication theories which define, analyze and interpret the relationship between mass media and society.",
+          "marks": "10 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Write a reflective essay on political economy of communication citing relevant examples from our country.",
+          "marks": "08 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Write short notes (200 words each) on the following:",
+          "marks": "03x04=12 Marks",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "i)",
+              "text": "Base-Super structure.",
+              "marks": null
+            },
+            {
+              "label": "ii)",
+              "text": "Digital India.",
+              "marks": null
+            },
+            {
+              "label": "iii)",
+              "text": "Global village.",
+              "marks": null
+            },
+            {
+              "label": "iv)",
+              "text": "Stages of research.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "999902616e42",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/Ph.D- Communication/Semester 01/Communication Theory and Concept [comm-652(2014)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T20:57:39",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination\nJuly- December, 2014\nSchool of Communication\nPh.D. in Communication\nCOMM-652\nCommunication Theory and Concept.\n2 Hours\n30\nAnswer all questions\n1 Discuss with relevant examples a few significant communication theories which define, analyze and interpret the relationship between mass media and society.\n2 Write a reflective essay on political economy of communication citing relevant examples from our country.\n3 Write short notes (200 words each) on the following:\ni) Base-Super structure.\nii) Digital India.\niii) Global village.\niv) Stages of research."
+}

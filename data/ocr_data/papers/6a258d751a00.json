@@ -1,0 +1,90 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, March 2017",
+  "academic_year": null,
+  "school_department": "School of Media and Communication Studies",
+  "program": "5 Years Integrated MA in Media and Communication Studies, Semester IV",
+  "course_code": "COMM 255",
+  "course_title": "Radio Production",
+  "time_allowed": "1 Hour for written Examination",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Part A (10 Marks)",
+      "subheading": null,
+      "instructions": "Attempt ant two of the followings, each question carries equal marks.",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "What are the qualities of Radio medium? Discuss.",
+          "marks": "(5 Marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "“Writing for Radio is an art” Describe.",
+          "marks": "(5 Marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "Write short notes on any two of the following",
+          "marks": "(Marks 2.5X2= 5Marks)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Presentation of a radio talk.",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "FM and AM",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Radio in digital era.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Part B (20 Marks)",
+      "subheading": null,
+      "instructions": "Related Assignments/Production",
+      "questions": []
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "25-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 15,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 15 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "6a258d751a00",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 04/Radio Production [COMM 255].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T21:13:12",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, March 2017\nSchool of Media and Communication Studies\n5 Years Integrated MA in Media and Communication Studies, Semester IV\nCOMM 255\nRadio Production\n1 Hour for written Examination\n30\nPart A (10 Marks)\nAttempt ant two of the followings, each question carries equal marks.\nQ.1 What are the qualities of Radio medium? Discuss.\nQ.2 “Writing for Radio is an art” Describe.\nQ.3 Write short notes on any two of the following\n(a) Presentation of a radio talk.\n(b) FM and AM\n(c) Radio in digital era.\nPart B (20 Marks)\nRelated Assignments/Production"
+}

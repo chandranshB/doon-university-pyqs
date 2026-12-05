@@ -1,0 +1,180 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADOON",
+  "exam_title": "Semester Examination, Forth Semester, 2016",
+  "academic_year": null,
+  "school_department": "School of Chinese Language",
+  "program": null,
+  "course_code": "SLC - 209",
+  "course_title": "INTRODUCTION TO CHINESE CULTURE",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt questions from all 3sections"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION-A",
+      "subheading": null,
+      "instructions": "回答问题(任选八题) 8*1=8",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "除了李白外写下来唐代文学中最有名两位诗人的名字。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "<<西游记>>是谁写的？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "《聊斋志异》是什么？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "“曹雪芹”写的最有名的小说是哪一个？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "关于指南针中国有多少年的历史？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "唐代僧人玄奘沿着。。。。到达印度。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "什么时候马可。波罗来过中国？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "张骞是哪一时代的人？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9.",
+          "text": "诗人节是什么？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION-B",
+      "subheading": null,
+      "instructions": "写下来短文 （任选三题） 3*4=12",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "李白",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "火药",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "指南针",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "诗经",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION-C",
+      "subheading": null,
+      "instructions": "回答问题(任选三题) 3*10=30",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "介绍一下中国古代文学史",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "介绍一下丝绸之路的主要性",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "长城对中国有了怎么多重要？描写长城的构成",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "写下来端午节的历史。中国人怎么过这个传统节日？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "30/12/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "678ed1ef11ec",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 04/INTRODUCTION TO CHINESE CULTURE [slc-209]_581.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T21:10:15",
+  "plain_text": "DOON UNIVERSITY, DEHRADOON\nSemester Examination, Forth Semester, 2016\nSchool of Chinese Language\nSLC - 209\nINTRODUCTION TO CHINESE CULTURE\n3Hours\n50\nNote: Attempt questions from all 3sections\nSECTION-A\n回答问题(任选八题) 8*1=8\n1. 除了李白外写下来唐代文学中最有名两位诗人的名字。\n2. <<西游记>>是谁写的？\n3. 《聊斋志异》是什么？\n4. “曹雪芹”写的最有名的小说是哪一个？\n5. 关于指南针中国有多少年的历史？\n6. 唐代僧人玄奘沿着。。。。到达印度。\n7. 什么时候马可。波罗来过中国？\n8. 张骞是哪一时代的人？\n9. 诗人节是什么？\nSECTION-B\n写下来短文 （任选三题） 3*4=12\n1. 李白\n2. 火药\n3. 指南针\n4. 诗经\nSECTION-C\n回答问题(任选三题) 3*10=30\n1. 介绍一下中国古代文学史\n2. 介绍一下丝绸之路的主要性\n3. 长城对中国有了怎么多重要？描写长城的构成\n4. 写下来端午节的历史。中国人怎么过这个传统节日？"
+}

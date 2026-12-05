@@ -1,0 +1,105 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2017",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated Japanese (Fourth Semester)",
+  "course_code": "SLJ - 210",
+  "course_title": "Contemporary Japan and Japanese Society",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": "Short answer type question",
+      "instructions": "(Marks 8)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Write short note on:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Family registration system and its importance.",
+              "marks": "(4)"
+            },
+            {
+              "label": "b.",
+              "text": "Changes in Japanese society classification.",
+              "marks": "(4)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": "Medium answer type question",
+      "instructions": "(Marks 10)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "“Japan is a homogenous society”. Comment.",
+          "marks": "(5)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "“Ie is regarded as perpetual”. Explain.",
+          "marks": "(5)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": "Long answer type question",
+      "instructions": "(Marks 12)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Explain the Ie system, its two advantages and disadvantages.",
+          "marks": "(6)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "“Vertical Hierarchy dominates the Japanese society”. Explain.",
+          "marks": "(6)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "22-314"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "76b3a9e34496",
+  "source_path": "01_Question_Papers (PYQs)/Department of Japanese Studies/Semester 04/Contemporary Japan and Japanese Society [SLJ 210].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T20:47:56",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2017\nSchool of Languages\nM.A. Integrated Japanese (Fourth Semester)\nSLJ - 210\nContemporary Japan and Japanese Society\n2 Hours\n30\nSECTION A\nShort answer type question\n(Marks 8)\nQ1. Write short note on:\na. Family registration system and its importance.\nb. Changes in Japanese society classification.\nSECTION B\nMedium answer type question\n(Marks 10)\nQ1. “Japan is a homogenous society”. Comment.\nQ2. “Ie is regarded as perpetual”. Explain.\nSECTION C\nLong answer type question\n(Marks 12)\nQ1. Explain the Ie system, its two advantages and disadvantages.\nQ2. “Vertical Hierarchy dominates the Japanese society”. Explain."
+}

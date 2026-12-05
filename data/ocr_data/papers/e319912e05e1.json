@@ -1,0 +1,136 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "END SEMESTER EXAMINATION DEC 2015",
+  "academic_year": null,
+  "school_department": "SCHOOL OF MANAGEMENT",
+  "program": "IMBA-III-SEMESTER",
+  "course_code": "IMBA-301",
+  "course_title": "FOUNDATIONS OF MARKETING MANAGAMENT",
+  "time_allowed": null,
+  "max_marks": null,
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION-A",
+      "subheading": null,
+      "instructions": "5x2=10",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Define societal marketing.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is a segment?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is a fad?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is a brand?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Define advertising.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION-B",
+      "subheading": null,
+      "instructions": "5x4=20",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is marketing macro environment?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain STP Marketing.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain PLC.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Define the elements of promotion.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION-C",
+      "subheading": null,
+      "instructions": "10x2=20",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is marketing audit?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain the New Product Development Process.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "15-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 0,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "e319912e05e1",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 03/Foundation of Marketing Management [imba-301].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T20:44:15",
+  "plain_text": "DOON UNIVERSITY\nEND SEMESTER EXAMINATION DEC 2015\nSCHOOL OF MANAGEMENT\nIMBA-III-SEMESTER\nIMBA-301\nFOUNDATIONS OF MARKETING MANAGAMENT\nSECTION-A\n5x2=10\n1 Define societal marketing.\n2 What is a segment?\n3 What is a fad?\n4 What is a brand?\n5 Define advertising.\nSECTION-B\n5x4=20\n1 What is marketing macro environment?\n2 Explain STP Marketing.\n3 Explain PLC.\n4 Define the elements of promotion.\nSECTION-C\n10x2=20\n1 What is marketing audit?\n2 Explain the New Product Development Process."
+}

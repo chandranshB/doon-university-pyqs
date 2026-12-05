@@ -1,0 +1,154 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "FINAL EXAMINATION, Sixth Semester 2016",
+  "academic_year": null,
+  "school_department": "Department of German Studies",
+  "program": "M.A. (Integrated German )",
+  "course_code": null,
+  "course_title": "German Linguistics-306",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "( 2X5=10 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Welche Kategorien von Phrasen kennen Sie",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Was bedeutet Wahrnehmungsraum",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Was bedeutet Valenz. Erklären Sie dreiwertige Verben",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Unter welcher Bestandteile von Sprechakten kommt Fragen Stellen",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Erklären Sie bitte die Gegenstand von Semiotik",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "( 5X4=20 Marks)\n(Antworten Sie nur Vier)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Machen Sie eine Tabelle von SituationsKomponenten",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Was ist der Unterschied zwischen Semantik und Pragmatik",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Was bedeutet Sprechereinstellungen",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Was bedeutet Minimalpaaren. Bitte Geben Sie die Beispiele auf Englisch und auf Deutsch",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Wie können wir sagen ,dass das Präsens am vielseitigsten verwendbare Tempuform ist",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "(10X2= 20 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Welche semantische Relationen kennen Sie",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": null,
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A",
+              "text": "Was bedeutet IC Analyse",
+              "marks": null
+            },
+            {
+              "label": "B",
+              "text": "Was ist der Unterschied zwischen Kompetenz und Performance",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "28/11/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "969d1f0f0cb9",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 06/German Linguistics [slg-306].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T21:11:45",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFINAL EXAMINATION, Sixth Semester 2016\nDepartment of German Studies\nM.A. (Integrated German )\nGerman Linguistics-306\n3 Hours\n50\nSection A\n( 2X5=10 Marks)\n1 Welche Kategorien von Phrasen kennen Sie\n2 Was bedeutet Wahrnehmungsraum\n3 Was bedeutet Valenz. Erklären Sie dreiwertige Verben\n4 Unter welcher Bestandteile von Sprechakten kommt Fragen Stellen\n5 Erklären Sie bitte die Gegenstand von Semiotik\nSection B\n( 5X4=20 Marks)\n(Antworten Sie nur Vier)\n1 Machen Sie eine Tabelle von SituationsKomponenten\n2 Was ist der Unterschied zwischen Semantik und Pragmatik\n3 Was bedeutet Sprechereinstellungen\n4 Was bedeutet Minimalpaaren. Bitte Geben Sie die Beispiele auf Englisch und auf Deutsch\n5 Wie können wir sagen ,dass das Präsens am vielseitigsten verwendbare Tempuform ist\nSection C\n(10X2= 20 Marks)\n1 Welche semantische Relationen kennen Sie\n2 None\nA Was bedeutet IC Analyse\nB Was ist der Unterschied zwischen Kompetenz und Performance"
+}

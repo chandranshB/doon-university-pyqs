@@ -1,0 +1,118 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "MID-TERM EXAMINATIONS, MARCH-2017, SCHOOL OF PHYSICAL SCIENCES",
+  "academic_year": "MARCH-2017",
+  "school_department": "SCHOOL OF PHYSICAL SCIENCES",
+  "program": "M.Sc. INTEGRATED HONOURS IN PHYSICS, CHEMISTRY, IIND SEMESTER",
+  "course_code": "ENG-151",
+  "course_title": "COMPULSORY ABILITY ENHANCEMENT",
+  "time_allowed": "2hrs",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section-A",
+      "subheading": "(4x2=8)",
+      "instructions": "Define the following terms with suitable examples in sentences of your own.",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Abstract Noun",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Personal Pronouns",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Transitive Verb",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Emotional Quotient",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section-B",
+      "subheading": "(5x2=10)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "5.",
+          "text": "Write a medical leave application to inform your HOD about your medical condition.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Why is Emotional Quotient more important than IQ (Intellectual Quotient) in communication?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section-C",
+      "subheading": "12m",
+      "instructions": "Write an essay on any ONE of the following topics and explain the usage of any six kinds of Pronouns and Verbs you have used in the essay.",
+      "questions": [
+        {
+          "num": "7.",
+          "text": "Indian people have very little knowledge about politics therefore they cannot use their power to vote to improve the conditions of their life.\n\nOr\n\nWe could be the creators of a wonderful life without stress and expectations; if we could draw lessons from nature and learn to grow (in every way).",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "location": "header",
+      "printed_text": "ENG-151]",
+      "corrected_text": "ENG-151",
+      "kind": "handwritten_override",
+      "likely_intent": "genuine_correction"
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "22-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "minor_errata",
+    "score": 94,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [
+      "'ENG-151]' corrected to 'ENG-151' in scan (header)"
+    ],
+    "warnings": []
+  },
+  "id": "40d69d1270bd",
+  "source_path": "01_Question_Papers (PYQs)/Department of Physics/M.Sc- Integrated Physics/Semester 02/Compulsory Ability Enhancement [ENG 151].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T21:08:23",
+  "plain_text": "DOON UNIVERSITY\nMID-TERM EXAMINATIONS, MARCH-2017, SCHOOL OF PHYSICAL SCIENCES\nMARCH-2017\nSCHOOL OF PHYSICAL SCIENCES\nM.Sc. INTEGRATED HONOURS IN PHYSICS, CHEMISTRY, IIND SEMESTER\nENG-151\nCOMPULSORY ABILITY ENHANCEMENT\n2hrs\n30\nSection-A\n(4x2=8)\nDefine the following terms with suitable examples in sentences of your own.\n1. Abstract Noun\n2. Personal Pronouns\n3. Transitive Verb\n4. Emotional Quotient\nSection-B\n(5x2=10)\n5. Write a medical leave application to inform your HOD about your medical condition.\n6. Why is Emotional Quotient more important than IQ (Intellectual Quotient) in communication?\nSection-C\n12m\nWrite an essay on any ONE of the following topics and explain the usage of any six kinds of Pronouns and Verbs you have used in the essay.\n7. Indian people have very little knowledge about politics therefore they cannot use their power to vote to improve the conditions of their life.\n\nOr\n\nWe could be the creators of a wonderful life without stress and expectations; if we could draw lessons from nature and learn to grow (in every way)."
+}

@@ -1,0 +1,68 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination, Fourth Semester, 2013",
+  "academic_year": null,
+  "school_department": "School of Management",
+  "program": "MBA",
+  "course_code": "MMS- 542",
+  "course_title": "Organization Development and Change",
+  "time_allowed": "2Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt all questions:"
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "\"Organization Development is a process for teaching people how to solve problems, take advantage of opportunities and learn how to do that better and better over time.\" Amplify the statement and explain the nature of Organization Development.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "The action research model will continue to be the dominant methodological basis for planned change in near future\". In the light of this statement explain the Action Research Model in detail.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "“OD is more than a set of tools and techniques “. Discuss the evolution of Organization Development in the light of this statement.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "4.4.203"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "4334ade5645e",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 04/Organization Development and Change [mms-542(2013)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T20:50:52",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination, Fourth Semester, 2013\nSchool of Management\nMBA\nMMS- 542\nOrganization Development and Change\n2Hours\n30\nNote: Attempt all questions:\n1 \"Organization Development is a process for teaching people how to solve problems, take advantage of opportunities and learn how to do that better and better over time.\" Amplify the statement and explain the nature of Organization Development.\n2 The action research model will continue to be the dominant methodological basis for planned change in near future\". In the light of this statement explain the Action Research Model in detail.\n3 “OD is more than a set of tools and techniques “. Discuss the evolution of Organization Development in the light of this statement."
+}

@@ -1,0 +1,73 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination, 2014",
+  "academic_year": null,
+  "school_department": "Department of Spanish, School of Languages",
+  "program": "M.A. Integrated Spanish Semester IX",
+  "course_code": "SLS-504",
+  "course_title": "History of Ideas: Latin America & India",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A and B"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "Attempt all Questions.",
+      "instructions": "Responde a cualquier tres de los siguientes: (Marks: 3x10=30)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "¿Cómo refleja la India Julio Cortázar en sus obras?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Comenta: “Lo que son las cosas, Mauricio Silva, llamado el Ojo, siempre intentó escapar de la violencia aun a riesgo de ser considerado un cobarde, pero de la violencia, de la verdadera violencia, no se puede escapar, al menos no nosotros, los nacidos en Latinoamérica en la década de los cincuenta, los que rondábamos los veinte años cuando murió Salvador Allende.”",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Refleja sobre la génesis del término ‘América Latina’ y también su primer uso en la literatura.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Escribe sobre la India de Octavio Paz.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "4cb7e77f151c",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 09/History of Ideas_ Latin America and India [sls-504(2014)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T20:59:50",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination, 2014\nDepartment of Spanish, School of Languages\nM.A. Integrated Spanish Semester IX\nSLS-504\nHistory of Ideas: Latin America & India\n2 hours\n30\nNote: Attempt All Questions from Sections A and B\nSECTION: A\nAttempt all Questions.\nResponde a cualquier tres de los siguientes: (Marks: 3x10=30)\n1 ¿Cómo refleja la India Julio Cortázar en sus obras?\n2 Comenta: “Lo que son las cosas, Mauricio Silva, llamado el Ojo, siempre intentó escapar de la violencia aun a riesgo de ser considerado un cobarde, pero de la violencia, de la verdadera violencia, no se puede escapar, al menos no nosotros, los nacidos en Latinoamérica en la década de los cincuenta, los que rondábamos los veinte años cuando murió Salvador Allende.”\n3 Refleja sobre la génesis del término ‘América Latina’ y también su primer uso en la literatura.\n4 Escribe sobre la India de Octavio Paz."
+}

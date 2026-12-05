@@ -1,0 +1,108 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examinations, Fourth Semester -2016",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A Integrated German",
+  "course_code": "SLG- 207",
+  "course_title": "Aufsatzkurs ( Written and oral Communication )",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Beschreiben Sie die folgenden Begriffe",
+          "marks": "12 marks ( 50 Wörter)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Konflikte am Arbeitsplatz",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "Erinnerungen",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "Stationen des Lebens",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "Migration",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q2.",
+          "text": "Fassen Sie den Text Diese Nacht war nicht zum Schlafen da zusammen.",
+          "marks": "6 marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Zu Hause ist es doch am schönsten!\nDer neue Trend zeigt, dass die Kinder länger bei den Eltern wohnen, obwohl sie schon lange arbeiten und Geld verdienen. Sie genießen den Rund um die Uhr Service und müssen keine Hausarbeiten machen.\nSind Sie damit einverstanden? Begründen Sie Ihre Antwort.",
+          "marks": "4 marks",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "8 marks",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Schreiben Sie einen Aufsatz zum Thema Wer nicht liest, ist doof Oder Meine Reise nach ......",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "31/03/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "92459a9c9b89",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 04/Written and Oral Communication [slg-207].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T20:30:05",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examinations, Fourth Semester -2016\nSchool of Languages\nM.A Integrated German\nSLG- 207\nAufsatzkurs ( Written and oral Communication )\n2 Hours\n30\nSection A\nQ1. Beschreiben Sie die folgenden Begriffe\na. Konflikte am Arbeitsplatz\nb. Erinnerungen\nc. Stationen des Lebens\nd. Migration\nSection B\nQ2. Fassen Sie den Text Diese Nacht war nicht zum Schlafen da zusammen.\nQ3. Zu Hause ist es doch am schönsten!\nDer neue Trend zeigt, dass die Kinder länger bei den Eltern wohnen, obwohl sie schon lange arbeiten und Geld verdienen. Sie genießen den Rund um die Uhr Service und müssen keine Hausarbeiten machen.\nSind Sie damit einverstanden? Begründen Sie Ihre Antwort.\nSection C\n8 marks\nQ1. Schreiben Sie einen Aufsatz zum Thema Wer nicht liest, ist doof Oder Meine Reise nach ......"
+}

@@ -1,0 +1,96 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination, Second Semester, 2013",
+  "academic_year": "2013",
+  "school_department": "SCHOOL OF LANGUAGES",
+  "program": "MA Integrated (Chinese)",
+  "course_code": "SLC-110",
+  "course_title": "Modern China (from 1840-1949)",
+  "time_allowed": "2 hour",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt all Questions from Section A, B, and C"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION – A",
+      "subheading": null,
+      "instructions": "(Attempt all Questions) (in 300 words)",
+      "questions": [
+        {
+          "num": "Q. 1.",
+          "text": "Explain, the impact of Nanjing Treaty on China.",
+          "marks": "(Marks: 8 x 1=8)",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION – B",
+      "subheading": null,
+      "instructions": "(Attempt all Questions) (in 300 words)",
+      "questions": [
+        {
+          "num": "Q.1.",
+          "text": "Discuss, the Taiping Revolution (1850 – 1864) in detail and also mention about the leader of Taiping.",
+          "marks": "(Marks: 8 x 1=8)",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION – C",
+      "subheading": null,
+      "instructions": "(Attempt all Questions) (in 300 words)",
+      "questions": [
+        {
+          "num": "Q.1.",
+          "text": "Discuss, the positive and negative aspects of Self Strengthening Movement of China.",
+          "marks": "(Marks: 8 x 1=8)",
+          "subquestions": []
+        },
+        {
+          "num": "Q.2.",
+          "text": "Write short notes (75 words each)",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "A-",
+              "text": "Conservative Reformers",
+              "marks": "(Marks: 3 x 1=3)"
+            },
+            {
+              "label": "B-",
+              "text": "Radical Reformers",
+              "marks": "(Marks: 3 x 1=3)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "4-4-2013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 900,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "901ab6ef95da",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 02/Modern China [slc-110(2013)]_532.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T20:47:01",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination, Second Semester, 2013\n2013\nSCHOOL OF LANGUAGES\nMA Integrated (Chinese)\nSLC-110\nModern China (from 1840-1949)\n2 hour\n30\nAttempt all Questions from Section A, B, and C\nSECTION – A\n(Attempt all Questions) (in 300 words)\nQ. 1. Explain, the impact of Nanjing Treaty on China.\nSECTION – B\n(Attempt all Questions) (in 300 words)\nQ.1. Discuss, the Taiping Revolution (1850 – 1864) in detail and also mention about the leader of Taiping.\nSECTION – C\n(Attempt all Questions) (in 300 words)\nQ.1. Discuss, the positive and negative aspects of Self Strengthening Movement of China.\nQ.2. Write short notes (75 words each)\nA- Conservative Reformers\nB- Radical Reformers"
+}

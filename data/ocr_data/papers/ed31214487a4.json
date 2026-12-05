@@ -1,0 +1,120 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Term Examinations, Second Semester, 2013",
+  "academic_year": "2013",
+  "school_department": "School of Communication",
+  "program": "MA Integrated (Communication)",
+  "course_code": "COMM -153",
+  "course_title": "Photography",
+  "time_allowed": "1 ½ Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Part A",
+      "subheading": "Written Examination",
+      "instructions": "Time Allowed: 1 ½ Hours. Maximum Marks: 10. Note: Attempt all Questions",
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "Describe the pin hole concept and image formation system in a camera..",
+          "marks": "(4Marks)",
+          "subquestions": [
+            {
+              "label": "Or",
+              "text": "Describe different shots and camera angles with suitable diagrams.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q2",
+          "text": "Write short notes on any one of the following :",
+          "marks": "(2 Marks)",
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Uses of different lenses",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Shutter speed and aperture relation for right exposure",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q3",
+          "text": "Explain in very brief (any four)",
+          "marks": "(1+1+1+1Marks)",
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Depth of Field",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Law of Third",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "White Balance",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "ISO",
+              "marks": null
+            },
+            {
+              "label": "(e)",
+              "text": "Bulb shutter speed",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Part B",
+      "subheading": "Viva",
+      "instructions": "(Maximum Marks: 5)",
+      "questions": []
+    },
+    {
+      "heading": "Part C",
+      "subheading": "Photography related practical assignments",
+      "instructions": "(Maximum Marks: 15)",
+      "questions": []
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "5.4.2013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 21,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 21 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "ed31214487a4",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 02/Photography [comm-153(2013)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T20:51:12",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Term Examinations, Second Semester, 2013\n2013\nSchool of Communication\nMA Integrated (Communication)\nCOMM -153\nPhotography\n1 ½ Hours\n30\nPart A\nWritten Examination\nTime Allowed: 1 ½ Hours. Maximum Marks: 10. Note: Attempt all Questions\nQ1 Describe the pin hole concept and image formation system in a camera..\nOr Describe different shots and camera angles with suitable diagrams.\nQ2 Write short notes on any one of the following :\n(a) Uses of different lenses\n(b) Shutter speed and aperture relation for right exposure\nQ3 Explain in very brief (any four)\n(a) Depth of Field\n(b) Law of Third\n(c) White Balance\n(d) ISO\n(e) Bulb shutter speed\nPart B\nViva\n(Maximum Marks: 5)\nPart C\nPhotography related practical assignments\n(Maximum Marks: 15)"
+}

@@ -1,0 +1,101 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "MID-TERM EXAM, MARCH-2017, SPECIAL PAPER, SCHOOL OF LANGUAGES",
+  "academic_year": null,
+  "school_department": "SCHOOL OF LANGUAGES",
+  "program": null,
+  "course_code": "SLE-110",
+  "course_title": "ADVANCED ENGLISH",
+  "time_allowed": "2hrs",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "10m",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write a paragraph, poem or short story on any ONE of the topics given below;",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "i)",
+              "text": "This is who I am and this is who I would like to be.",
+              "marks": null
+            },
+            {
+              "label": "ii)",
+              "text": "I love building my world, my way.",
+              "marks": null
+            },
+            {
+              "label": "iii)",
+              "text": "I am my best friend.",
+              "marks": null
+            },
+            {
+              "label": "iv)",
+              "text": "A scene inside an examination hall.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section-B",
+      "subheading": null,
+      "instructions": "8m",
+      "questions": [
+        {
+          "num": "2",
+          "text": "Write a letter to your HOD asking his guidance, as a member of your family is in the hospital with terminal illness. You need to care for the patient, which might affect your attendance. Write an application seeking permission to take leave. Also ask how you could make up for your attendance without losing a year. Provide a copy of the medical condition with the application.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section-C",
+      "subheading": null,
+      "instructions": "12m",
+      "questions": [
+        {
+          "num": "3",
+          "text": "Write the critical appreciation of any novel, play or movie that you may have read or seen.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "27/3/17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "61ffa6b49807",
+  "source_path": "01_Question_Papers (PYQs)/Department of English/M.A. English/Semester 05/Advanced English [SLE 110].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T20:36:16",
+  "plain_text": "DOON UNIVERSITY\nMID-TERM EXAM, MARCH-2017, SPECIAL PAPER, SCHOOL OF LANGUAGES\nSCHOOL OF LANGUAGES\nSLE-110\nADVANCED ENGLISH\n2hrs\n30\nSection A\n10m\n1 Write a paragraph, poem or short story on any ONE of the topics given below;\ni) This is who I am and this is who I would like to be.\nii) I love building my world, my way.\niii) I am my best friend.\niv) A scene inside an examination hall.\nSection-B\n8m\n2 Write a letter to your HOD asking his guidance, as a member of your family is in the hospital with terminal illness. You need to care for the patient, which might affect your attendance. Write an application seeking permission to take leave. Also ask how you could make up for your attendance without losing a year. Provide a copy of the medical condition with the application.\nSection-C\n12m\n3 Write the critical appreciation of any novel, play or movie that you may have read or seen."
+}
