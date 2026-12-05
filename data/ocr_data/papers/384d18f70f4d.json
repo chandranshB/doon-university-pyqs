@@ -1,0 +1,220 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, IV Semester, 2025",
+  "academic_year": "2024-2025 (Even Semester)",
+  "school_department": "School of Technology",
+  "program": "B. Tech. (CSE).",
+  "course_code": "CEC252",
+  "course_title": "Numerical and Statistical Computing",
+  "time_allowed": "1.30 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "I Attempt all questions. Each question is of one mark. (1X 6 = 06 Marks)",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "In a floating-point number, the 'mantissa' (or 'significand') represents:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "The position of the decimal point.",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "The range of the number.",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "The significant digits of the number.",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "The sign of the number.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.2",
+          "text": "Round-off error occurs when:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "A number is truncated.",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "A number is approximated by its nearest representable floating-point number.",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "An operation results in a number larger than the maximum representable number.",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "An operation results in a number smaller than the minimum representable number.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.3",
+          "text": "The relationship between δ and E is:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "δ=E^{1/2}-E^{-1/2}",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "δ=E^{1/2}+E^{-1/2}",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "δ=E-E^{-1}",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "δ=E+E^{-1}",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.4",
+          "text": "The Bisection method relies on the principle of:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Tangent lines.",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Intermediate Value Theorem.",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Linear interpolation.",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "Newton's method.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.5",
+          "text": "Compared to the Secant method, the Regula Falsi method:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "II Attempt any three questions. Each question is of four marks. (3 X 4 = 12 Marks)",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Find cube root of 5.",
+          "marks": "4",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Find real root of the following equation by Regula-falsi method, correct to four places of decimal: F(x)=xlogx-1.2",
+          "marks": "4",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "Find the second forward difference of x^2-5x+6, the interval of difference being 1.",
+          "marks": "4",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.4",
+          "text": "Evaluate (Δ^2/E)sin(x+h)+Δ^2 sin(x+h)/E sin(x+h).",
+          "marks": "4",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "III Attempt all questions. Each question is of six marks. (2 X 6=12 Marks)",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Solve the following system of equations accurate to four significant digits using Jacobi's method.\n20x1+x2-2x3=17\n3x1+20x2-x3=-18\n2x1-3x2+20x3=25",
+          "marks": "6",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Solve the following equations using LU decomposition:\nx+y+z=1\n4x+3y-z=6\n3x+5y+3z=4",
+          "marks": "6",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "21/3/25"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "384d18f70f4d",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Tech. Computer Science & Engineering/Semester 04/Numerical and Statistical Computuing [B.Tech. Computer Science 4th Sem 20].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T03:11:03",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, IV Semester, 2025\n2024-2025 (Even Semester)\nSchool of Technology\nB. Tech. (CSE).\nCEC252\nNumerical and Statistical Computing\n1.30 Hours\n30\nSECTION: A\nI Attempt all questions. Each question is of one mark. (1X 6 = 06 Marks)\nQ.1 In a floating-point number, the 'mantissa' (or 'significand') represents:\n(a) The position of the decimal point.\n(b) The range of the number.\n(c) The significant digits of the number.\n(d) The sign of the number.\nQ.2 Round-off error occurs when:\n(a) A number is truncated.\n(b) A number is approximated by its nearest representable floating-point number.\n(c) An operation results in a number larger than the maximum representable number.\n(d) An operation results in a number smaller than the minimum representable number.\nQ.3 The relationship between δ and E is:\n(a) δ=E^{1/2}-E^{-1/2}\n(b) δ=E^{1/2}+E^{-1/2}\n(c) δ=E-E^{-1}\n(d) δ=E+E^{-1}\nQ.4 The Bisection method relies on the principle of:\n(a) Tangent lines.\n(b) Intermediate Value Theorem.\n(c) Linear interpolation.\n(d) Newton's method.\nQ.5 Compared to the Secant method, the Regula Falsi method:\nSECTION: B\nII Attempt any three questions. Each question is of four marks. (3 X 4 = 12 Marks)\nQ.1 Find cube root of 5.\nQ.2 Find real root of the following equation by Regula-falsi method, correct to four places of decimal: F(x)=xlogx-1.2\nQ.3 Find the second forward difference of x^2-5x+6, the interval of difference being 1.\nQ.4 Evaluate (Δ^2/E)sin(x+h)+Δ^2 sin(x+h)/E sin(x+h).\nSECTION: C\nIII Attempt all questions. Each question is of six marks. (2 X 6=12 Marks)\nQ.1 Solve the following system of equations accurate to four significant digits using Jacobi's method.\n20x1+x2-2x3=17\n3x1+20x2-x3=-18\n2x1-3x2+20x3=25\nQ.2 Solve the following equations using LU decomposition:\nx+y+z=1\n4x+3y-z=6\n3x+5y+3z=4"
+}

@@ -1,0 +1,83 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "MID SEMESTER EXAMINATION",
+  "academic_year": "MARCH 2017",
+  "school_department": "SCHOOL OF MANAGEMENT",
+  "program": "INTEGRATED MBA",
+  "course_code": "404",
+  "course_title": "HUMAN VALUES AND PROFESSIONAL ETHICS",
+  "time_allowed": null,
+  "max_marks": null,
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "What are values?",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What are the types of values?",
+          "marks": "15",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is spirituality?",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is value crisis?",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "location": "header",
+      "printed_text": "[unclear]",
+      "corrected_text": "404",
+      "kind": "handwritten_override",
+      "likely_intent": "genuine_correction"
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "2/5-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "minor_errata",
+    "score": 94,
+    "accounted_marks": 30,
+    "declared_max_marks": 0,
+    "header_errata": [
+      "'[unclear]' corrected to '404' in scan (header)"
+    ],
+    "warnings": []
+  },
+  "id": "b9ae2ea6c149",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 04/Human Values and Profissional Ethics [IMBA 404].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T03:49:21",
+  "plain_text": "DOON UNIVERSITY\nMID SEMESTER EXAMINATION\nMARCH 2017\nSCHOOL OF MANAGEMENT\nINTEGRATED MBA\n404\nHUMAN VALUES AND PROFESSIONAL ETHICS\n1 What are values?\n2 What are the types of values?\n3 What is spirituality?\n4 What is value crisis?"
+}

@@ -1,0 +1,66 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "MID SEMESTER EXAMINATION",
+  "academic_year": "MARCH 2017",
+  "school_department": "SCHOOL OF MANAGEMENT",
+  "program": "INTEGRATED MBA",
+  "course_code": "IMBA-809",
+  "course_title": "ORGANIZATION DEVELOPMENT AND CHANGE",
+  "time_allowed": null,
+  "max_marks": null,
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Discuss the forces for change.",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Discuss the sources of resistance to Change.",
+          "marks": "15",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "List any two strategies for overcoming resistance to change.",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "28/3/17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 0,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "54ede15ffb51",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 08/Organization Development and Change [IMBA 809].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T03:52:38",
+  "plain_text": "DOON UNIVERSITY\nMID SEMESTER EXAMINATION\nMARCH 2017\nSCHOOL OF MANAGEMENT\nINTEGRATED MBA\nIMBA-809\nORGANIZATION DEVELOPMENT AND CHANGE\n1 Discuss the forces for change.\n2 Discuss the sources of resistance to Change.\n3 List any two strategies for overcoming resistance to change."
+}

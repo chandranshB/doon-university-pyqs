@@ -1,0 +1,73 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "MID SEMESTER EXAMINATION",
+  "academic_year": "MARCH 2017",
+  "school_department": "SCHOOL OF MANAGEMENT",
+  "program": "INTEGRATED MBA",
+  "course_code": "IMBA-801",
+  "course_title": "TOTAL QUALITY MANAGEMENT",
+  "time_allowed": null,
+  "max_marks": null,
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What is the essence of TQM?",
+          "marks": "5 marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Discuss Juran's Trilogy.",
+          "marks": "5 marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Discuss Deming award .",
+          "marks": "15",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "What are Crosby's absolute of quality? Name them.",
+          "marks": "5 marks",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "20-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 0,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "9181b9c0b0d2",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 08/Total Quality Management [IMBA 801].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T03:50:01",
+  "plain_text": "DOON UNIVERSITY\nMID SEMESTER EXAMINATION\nMARCH 2017\nSCHOOL OF MANAGEMENT\nINTEGRATED MBA\nIMBA-801\nTOTAL QUALITY MANAGEMENT\n1. What is the essence of TQM?\n2. Discuss Juran's Trilogy.\n3. Discuss Deming award .\n4. What are Crosby's absolute of quality? Name them."
+}

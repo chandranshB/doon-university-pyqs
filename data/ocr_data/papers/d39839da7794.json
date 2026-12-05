@@ -1,0 +1,122 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Semester-6th",
+  "academic_year": "Academic Year 2024-25 (Even Semester)",
+  "school_department": "School of Technology, Department of Computer Science",
+  "program": "B.Sc. (Hons. / With Research) Computer Science",
+  "course_code": "CSC-352",
+  "course_title": "Compiler Design",
+  "time_allowed": "1.5 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Very Short Answer Type Questions)",
+      "instructions": "3x2= 6",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Count the number of tokens in the given code fragment:\nint a = 10;\nFloat b = 20.5;\nPrintf(\"c=%d, d= %s\", ++a, b++);",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Differentiate Lexemes and Tokens.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "Write a short note on: (i) Bootstrapping (ii) LEX Compiler",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Short Answer Type Questions)",
+      "instructions": "4x3= 12",
+      "questions": [
+        {
+          "num": "Q.4",
+          "text": "Explain the parsing techniques with a hierarchical diagram.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.5",
+          "text": "Consider the following Grammar:\nA-> ABd | Aa | a\nB-> Be | b\nRemove left recursion.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.6",
+          "text": "What is do you mean by left factoring the grammars? Explain",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.7",
+          "text": "Check whether the given grammar is ambiguous or not-\nE → E + T / T,\nT → T * F / F,\nF → id",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Long Answer Type Questions)",
+      "instructions": "2 x6= 12",
+      "questions": [
+        {
+          "num": "Q.8",
+          "text": "Explain various phases of compiler with an illustrative example",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "Find the First and follow for the following set of production rule and also create the LL(1) parsing table.\nS → ACB / CbB / Ba, A → da / BC, B → g / ∈, C → h / ∈",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "20/3/25"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "d39839da7794",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 06/Compiler Design [B Sc. Computer Science 6th Sem 2025].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T03:12:11",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Semester-6th\nAcademic Year 2024-25 (Even Semester)\nSchool of Technology, Department of Computer Science\nB.Sc. (Hons. / With Research) Computer Science\nCSC-352\nCompiler Design\n1.5 Hours\n30\nSECTION: A\n(Very Short Answer Type Questions)\n3x2= 6\nQ.1 Count the number of tokens in the given code fragment:\nint a = 10;\nFloat b = 20.5;\nPrintf(\"c=%d, d= %s\", ++a, b++);\nQ.2 Differentiate Lexemes and Tokens.\nQ.3 Write a short note on: (i) Bootstrapping (ii) LEX Compiler\nSECTION: B\n(Short Answer Type Questions)\n4x3= 12\nQ.4 Explain the parsing techniques with a hierarchical diagram.\nQ.5 Consider the following Grammar:\nA-> ABd | Aa | a\nB-> Be | b\nRemove left recursion.\nQ.6 What is do you mean by left factoring the grammars? Explain\nQ.7 Check whether the given grammar is ambiguous or not-\nE → E + T / T,\nT → T * F / F,\nF → id\nSECTION: C\n(Long Answer Type Questions)\n2 x6= 12\nQ.8 Explain various phases of compiler with an illustrative example\n9 Find the First and follow for the following set of production rule and also create the LL(1) parsing table.\nS → ACB / CbB / Ba, A → da / BC, B → g / ∈, C → h / ∈"
+}

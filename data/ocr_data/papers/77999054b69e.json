@@ -1,0 +1,73 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "MID SEMESTER EXAMINATION",
+  "academic_year": "MARCH 2017",
+  "school_department": "SCHOOL OF MANAGEMENT",
+  "program": "INTEGRATED MBA",
+  "course_code": "IMBA-403",
+  "course_title": "FOUNDATIONS OF INTERNATIONAL BUSINESS",
+  "time_allowed": null,
+  "max_marks": null,
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Why going international is become more and more imperative for organizations across the globe?",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Define a multinational and a transnational corporation.",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Discuss any three modes of entry in International Business.",
+          "marks": "9",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Define ethnocentric, polycentric and geocentric orientations.",
+          "marks": "6",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "27/3/17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 0,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "77999054b69e",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 04/Foundation of International Business [IMBA 403].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T03:53:25",
+  "plain_text": "DOON UNIVERSITY\nMID SEMESTER EXAMINATION\nMARCH 2017\nSCHOOL OF MANAGEMENT\nINTEGRATED MBA\nIMBA-403\nFOUNDATIONS OF INTERNATIONAL BUSINESS\n1 Why going international is become more and more imperative for organizations across the globe?\n2 Define a multinational and a transnational corporation.\n3 Discuss any three modes of entry in International Business.\n4 Define ethnocentric, polycentric and geocentric orientations."
+}

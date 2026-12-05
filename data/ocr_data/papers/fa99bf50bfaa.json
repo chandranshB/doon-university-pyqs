@@ -1,0 +1,312 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Even Semester, 2018",
+  "academic_year": "Academic Year 2017-18 ( Even Semester)",
+  "school_department": "School of Physical Sciences (Computer Science)",
+  "program": "Integrated M.Sc. (Computer Science), VI semester",
+  "course_code": "CSC-253",
+  "course_title": "Computer Networks [Backpaper: IV SEM]",
+  "time_allowed": "2.00 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": null,
+      "instructions": "(Total Marks: 3 x 2 = 6)",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Which layer act as a interface between user support layer and network support layer?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Network layer",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Transport layer",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Session layer",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "Data link layer",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.2",
+          "text": "Burst error is",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Frame contain only one bit corrupted",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Frame contain more than one bit corrupted",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Frame contain more than one consecutive bit corrupted",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "None of the above",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.3",
+          "text": "If m bit message is to be sent by using r bits parity, then length of message to be transmitted is",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "m",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "r",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "m+r",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "m+r+1",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.4",
+          "text": "Frame is a data unit of",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Physical layer",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Data link layer",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Network layer",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "Transport layer",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.5",
+          "text": "IPv6 is of",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "32 bit",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "64 bit",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "128 bit",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "256 bit",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.6",
+          "text": "Slotted aloha has maximum throughput ______ pure aloha.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Equal to",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Twice of",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Half of",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "None of the above",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": "(Answer any four)",
+      "instructions": "(Total Marks: 4 × 3 = 12)",
+      "questions": [
+        {
+          "num": "Q.7",
+          "text": "Define types of transmission media.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.8",
+          "text": "Differentiate between global and local routing protocol.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.9",
+          "text": "Discuss count to infinity problem.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.10",
+          "text": "Station A uses 32 byte packets to transmit messages to Station B using a sliding window protocol. The round trip delay between A and B is 80 milliseconds and the bottleneck bandwidth on the path between A and B is 128 kbps. What is the optimal window size that A should use?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.11",
+          "text": "The reference polynomial used in CRC scheme is x⁴ + x³ + 1. A data sequence 1010101010 is to be send. Determine the actual bit string that is to be transmitted.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C",
+      "subheading": "(Answer any three)",
+      "instructions": "(Total Marks: 3 x 4 = 12)",
+      "questions": [
+        {
+          "num": "Q.12",
+          "text": "Define OSI model with function of each layer.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.13",
+          "text": "Construct hamming code for bit pattern 1010. Suppose while transmitting, error occurred in 6th bit. Explain how will you detect & correct the error.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.14",
+          "text": "An organization has IP address 200.17.81.93 using subnet mask 255.255.255.224. Determine the :",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Network id",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Broadcast address of network",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Total no. of subnet and no. of host in each subnet",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Second host address and broadcast address of each subnet",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.15",
+          "text": "A 20 Kbps satellite link has a propagation delay of 400 ms. The transmitter employs the “go back n ARQ” scheme with n set to 10. Assuming that each frame is 100 bytes long, what is the maximum data rate possible?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24/3/2018",
+    "27"
+  ],
+  "page_count": 3,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "fa99bf50bfaa",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 06/Computer Networks [CSC-253].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T03:32:30",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Even Semester, 2018\nAcademic Year 2017-18 ( Even Semester)\nSchool of Physical Sciences (Computer Science)\nIntegrated M.Sc. (Computer Science), VI semester\nCSC-253\nComputer Networks [Backpaper: IV SEM]\n2.00 Hours\n30\nSECTION : A\n(Total Marks: 3 x 2 = 6)\nQ.1 Which layer act as a interface between user support layer and network support layer?\n(a) Network layer\n(b) Transport layer\n(c) Session layer\n(d) Data link layer\nQ.2 Burst error is\n(a) Frame contain only one bit corrupted\n(b) Frame contain more than one bit corrupted\n(c) Frame contain more than one consecutive bit corrupted\n(d) None of the above\nQ.3 If m bit message is to be sent by using r bits parity, then length of message to be transmitted is\n(a) m\n(b) r\n(c) m+r\n(d) m+r+1\nQ.4 Frame is a data unit of\n(a) Physical layer\n(b) Data link layer\n(c) Network layer\n(d) Transport layer\nQ.5 IPv6 is of\n(a) 32 bit\n(b) 64 bit\n(c) 128 bit\n(d) 256 bit\nQ.6 Slotted aloha has maximum throughput ______ pure aloha.\n(a) Equal to\n(b) Twice of\n(c) Half of\n(d) None of the above\nSECTION : B\n(Answer any four)\n(Total Marks: 4 × 3 = 12)\nQ.7 Define types of transmission media.\nQ.8 Differentiate between global and local routing protocol.\nQ.9 Discuss count to infinity problem.\nQ.10 Station A uses 32 byte packets to transmit messages to Station B using a sliding window protocol. The round trip delay between A and B is 80 milliseconds and the bottleneck bandwidth on the path between A and B is 128 kbps. What is the optimal window size that A should use?\nQ.11 The reference polynomial used in CRC scheme is x⁴ + x³ + 1. A data sequence 1010101010 is to be send. Determine the actual bit string that is to be transmitted.\nSECTION : C\n(Answer any three)\n(Total Marks: 3 x 4 = 12)\nQ.12 Define OSI model with function of each layer.\nQ.13 Construct hamming code for bit pattern 1010. Suppose while transmitting, error occurred in 6th bit. Explain how will you detect & correct the error.\nQ.14 An organization has IP address 200.17.81.93 using subnet mask 255.255.255.224. Determine the :\na) Network id\nb) Broadcast address of network\nc) Total no. of subnet and no. of host in each subnet\nd) Second host address and broadcast address of each subnet\nQ.15 A 20 Kbps satellite link has a propagation delay of 400 ms. The transmitter employs the “go back n ARQ” scheme with n set to 10. Assuming that each frame is 100 bytes long, what is the maximum data rate possible?"
+}

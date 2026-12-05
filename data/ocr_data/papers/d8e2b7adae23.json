@@ -1,0 +1,68 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "MID SEMESTER EXAMINATION MARCH 2016",
+  "academic_year": null,
+  "school_department": "SCHOOL OF MANAGEMENT",
+  "program": "IMBA-II SEMESTER",
+  "course_code": "IMBA-205",
+  "course_title": "FOUNDATIONS OF ORGANIZATIONAL BEHAVIOR",
+  "time_allowed": null,
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt all questions"
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Why is managing people so complex and so imperative?",
+          "marks": "8",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What are the challenges before OB? (any six)",
+          "marks": "12",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain the Big-5 model of personality.",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "5/4/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "d8e2b7adae23",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 02/Foundations of Organizational Behaviour [imba-205].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T03:48:24",
+  "plain_text": "DOON UNIVERSITY\nMID SEMESTER EXAMINATION MARCH 2016\nSCHOOL OF MANAGEMENT\nIMBA-II SEMESTER\nIMBA-205\nFOUNDATIONS OF ORGANIZATIONAL BEHAVIOR\n30\nAttempt all questions\n1 Why is managing people so complex and so imperative?\n2 What are the challenges before OB? (any six)\n3 Explain the Big-5 model of personality."
+}

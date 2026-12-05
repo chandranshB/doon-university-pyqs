@@ -1,0 +1,317 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Even Semester, 2018",
+  "academic_year": "Academic Year 2017-18 ( Even Semester)",
+  "school_department": "School of Physical Sciences (Computer Science)",
+  "program": "Integrated M.Sc. (Computer Science), II semester",
+  "course_code": "CSC-151",
+  "course_title": "Programming in C",
+  "time_allowed": "2.00 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": null,
+      "instructions": "(Total Marks: 6 × 1 = 6)\nMultiple choice questions:",
+      "questions": [
+        {
+          "num": "Q.1)",
+          "text": "In what sequence the initialization, testing and execution of body is done in a do-while loop",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Initialization, execution of body, testing",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Execution of body, initialization, testing",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Initialization, testing, execution of body",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "None of the above",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.2)",
+          "text": "The break statement is used to exit from:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "an if statement",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "for loop",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "a program",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "the main( ) function",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.3)",
+          "text": "What is the difference between the 5’s in these two expressions?\nint num[5] ;      num[5] = 11 ;",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "first is particular element, second is type",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "first is array size, second is particular element",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "first is particular element, second is array size",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "both specify array size",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.4",
+          "text": "A C variable cannot start with",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "An alphabet",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "A number",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "A special symbol other than underscore",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "Both (2) & (3) above",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.5",
+          "text": "The statement char ch = 'Z' would store in ch",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "The character Z",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "ASCII value of Z",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Z along with the single inverted commas",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "Both (1) and (2)",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.6",
+          "text": "An array is a collection of",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "different data types scattered throughout memory",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "the same data type scattered throughout memory",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "the same data type placed next to each other in memory",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "different data types placed next to each other in memory",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": "(Answer any four)",
+      "instructions": "(Total Marks: 4 x 3 = 12)",
+      "questions": [
+        {
+          "num": "Q.7",
+          "text": "What would be the output of the following program:\nmain( )\n{\n    int x = 4, y = 0, z ;\n    while ( x >= 0 )\n    {\n        if ( x == y )\n        break ;\n        else\n        printf ( \"\\n%d %d\", x, y ) ;\n        x-- ;\n        y++ ;\n    }\n}",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.8",
+          "text": "Determine the header file for each of the library function:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "clrscr();",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "getch();",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "strcmp();",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.9",
+          "text": "Evaluate the following expressions :",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "s = 1 / 3 * a / 4 - 6 / 2 + 2 / 3 * 6 / g ; (a = 4, g = 3, assume s to be an int)",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "g = big / 2 + big * 4 / big - big + abc / 3 ; (abc = 2.5, big = 2, assume g to be a float)",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.10",
+          "text": "How gets() function differ from scanf() function? Elaborate by taking suitable example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.11",
+          "text": "What would be the output of the following program:\nmain( )\n{\n    int a[5] = { 5, 1, 15, 20, 25 } ;\n    int i, j, k = 1, m ;\n    i = ++a[1] ;\n    j = a[1]++ ;\n    m = a[i++] ;\n    printf ( \"\\n%d %d %d\", i, j, m ) ;\n}",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C",
+      "subheading": null,
+      "instructions": "(Answer any three) (Total Marks: 3 x 4 = 12)",
+      "questions": [
+        {
+          "num": "Q.12",
+          "text": "Write a program to add first seven terms of the following series using a for loop:\n1/1! + 2/2! + 3/3! + ......",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.13",
+          "text": "Write a program to read a four digit integer and print the sum of its digits.\nHint: Use of / and % operators.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "14",
+          "text": "Write a program to reverse a string.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "15",
+          "text": "Write a program to calculate the sum of right and left diagonal of a matrix.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "23/3/2018"
+  ],
+  "page_count": 4,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "d2d242b527c0",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 02/Programming in C [CSC-151].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T03:34:31",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Even Semester, 2018\nAcademic Year 2017-18 ( Even Semester)\nSchool of Physical Sciences (Computer Science)\nIntegrated M.Sc. (Computer Science), II semester\nCSC-151\nProgramming in C\n2.00 Hours\n30\nSECTION : A\n(Total Marks: 6 × 1 = 6)\nMultiple choice questions:\nQ.1) In what sequence the initialization, testing and execution of body is done in a do-while loop\n(a) Initialization, execution of body, testing\n(b) Execution of body, initialization, testing\n(c) Initialization, testing, execution of body\n(d) None of the above\nQ.2) The break statement is used to exit from:\n(a) an if statement\n(b) for loop\n(c) a program\n(d) the main( ) function\nQ.3) What is the difference between the 5’s in these two expressions?\nint num[5] ;      num[5] = 11 ;\n(a) first is particular element, second is type\n(b) first is array size, second is particular element\n(c) first is particular element, second is array size\n(d) both specify array size\nQ.4 A C variable cannot start with\n(a) An alphabet\n(b) A number\n(c) A special symbol other than underscore\n(d) Both (2) & (3) above\nQ.5 The statement char ch = 'Z' would store in ch\n(a) The character Z\n(b) ASCII value of Z\n(c) Z along with the single inverted commas\n(d) Both (1) and (2)\nQ.6 An array is a collection of\n(a) different data types scattered throughout memory\n(b) the same data type scattered throughout memory\n(c) the same data type placed next to each other in memory\n(d) different data types placed next to each other in memory\nSECTION : B\n(Answer any four)\n(Total Marks: 4 x 3 = 12)\nQ.7 What would be the output of the following program:\nmain( )\n{\n    int x = 4, y = 0, z ;\n    while ( x >= 0 )\n    {\n        if ( x == y )\n        break ;\n        else\n        printf ( \"\\n%d %d\", x, y ) ;\n        x-- ;\n        y++ ;\n    }\n}\nQ.8 Determine the header file for each of the library function:\na) clrscr();\nb) getch();\nc) strcmp();\nQ.9 Evaluate the following expressions :\n(a) s = 1 / 3 * a / 4 - 6 / 2 + 2 / 3 * 6 / g ; (a = 4, g = 3, assume s to be an int)\n(b) g = big / 2 + big * 4 / big - big + abc / 3 ; (abc = 2.5, big = 2, assume g to be a float)\nQ.10 How gets() function differ from scanf() function? Elaborate by taking suitable example.\nQ.11 What would be the output of the following program:\nmain( )\n{\n    int a[5] = { 5, 1, 15, 20, 25 } ;\n    int i, j, k = 1, m ;\n    i = ++a[1] ;\n    j = a[1]++ ;\n    m = a[i++] ;\n    printf ( \"\\n%d %d %d\", i, j, m ) ;\n}\nSECTION : C\n(Answer any three) (Total Marks: 3 x 4 = 12)\nQ.12 Write a program to add first seven terms of the following series using a for loop:\n1/1! + 2/2! + 3/3! + ......\nQ.13 Write a program to read a four digit integer and print the sum of its digits.\nHint: Use of / and % operators.\n14 Write a program to reverse a string.\n15 Write a program to calculate the sum of right and left diagonal of a matrix."
+}

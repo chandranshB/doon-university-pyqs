@@ -1,0 +1,129 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": null,
+  "exam_title": "Mid Term-2016",
+  "academic_year": "Fourth Semester, Mid Term-2016",
+  "school_department": null,
+  "program": "MA Economics",
+  "course_code": "SSE 513",
+  "course_title": "Development Economics",
+  "time_allowed": "2 hours",
+  "max_marks": null,
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": "Short Answer Type: Explain following concept in concise form. (All questions are compulsory) (2 marks each)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Rostow's stages of growth",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Demographic transition",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Vicious circle of poverty",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Population pyramid",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Lewis model",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": "Medium Answer Type (Do any two) (5 marks each)",
+      "questions": [
+        {
+          "num": "6",
+          "text": "Explain the paradigm of non-convergence.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Explain rural urban interaction in case of population growth and demographic transition.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Discuss the difference between poverty and inequality.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": "Long Answer Type (Do any one) (10 marks each)",
+      "questions": [
+        {
+          "num": "9",
+          "text": "Discuss growth theories in light of paradigms of convergence and non-convergence.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "Explain effects of population growth in detail.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "31|03|2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 17,
+    "declared_max_marks": 0,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "4b89ccff2077",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/M.A. Economics/Semester 04/Development Economics [sse-513]_757.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T03:55:37",
+  "plain_text": "Mid Term-2016\nFourth Semester, Mid Term-2016\nMA Economics\nSSE 513\nDevelopment Economics\n2 hours\nShort Answer Type: Explain following concept in concise form. (All questions are compulsory) (2 marks each)\n1 Rostow's stages of growth\n2 Demographic transition\n3 Vicious circle of poverty\n4 Population pyramid\n5 Lewis model\nMedium Answer Type (Do any two) (5 marks each)\n6 Explain the paradigm of non-convergence.\n7 Explain rural urban interaction in case of population growth and demographic transition.\n8 Discuss the difference between poverty and inequality.\nLong Answer Type (Do any one) (10 marks each)\n9 Discuss growth theories in light of paradigms of convergence and non-convergence.\n10 Explain effects of population growth in detail."
+}

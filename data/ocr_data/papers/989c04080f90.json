@@ -1,0 +1,115 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, 1st Semester, 2023",
+  "academic_year": "2023-2024",
+  "school_department": "School of Technology",
+  "program": "B. Tech. (CSE)",
+  "course_code": "CEC 101",
+  "course_title": "Problem solving concepts and programming in C",
+  "time_allowed": "2.00 Hours",
+  "max_marks": "60",
+  "general_instructions": [
+    "Attempt all questions. Each question is of one marks."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Attempt all questions.",
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "Attempt all questions. Each question is of one marks.",
+          "marks": "1",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "i",
+              "text": "If an Integer number begin with 0x66, it is _______.",
+              "marks": "1"
+            },
+            {
+              "label": "ii",
+              "text": "Who is the father of C language?",
+              "marks": "1"
+            },
+            {
+              "label": "iii",
+              "text": "Mark the incorrect statement",
+              "marks": "1"
+            },
+            {
+              "label": "iv",
+              "text": "Mark the correct output of the following C code:",
+              "marks": "1"
+            },
+            {
+              "label": "v",
+              "text": "The process of removing errors is called _______.",
+              "marks": "1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Attempt any four questions out of five. Each question is of six marks.",
+      "questions": [
+        {
+          "num": "Q2",
+          "text": "a) Explain various primitive and derived datatype along with size.\nb) Define following terms: header file, compiler, low level language, HLL.\nc) What is pointer? Explain with help of a C program.\nd) Define file? Explain various file functions with suitable example.\ne) Differentiate between union and structure with suitable examples and definitions.",
+          "marks": "(6 X 4 = 24 Marks)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "Each question contains two parts a & b. Attempt any one part of your choice from each question.",
+      "questions": [
+        {
+          "num": "Q3",
+          "text": "a. Write a C program to compute the grade of students using switch case. Read the total marks from the user (out of 100) and then calculate the grade and display the user.\nMarks\tGrade\nMarks<40\tF\n40<=marks<60\tC\n60<=marks<70\tB\n70<=marks<80\tB+\n80<=marks<90\tA\n90<=marks<100\tA+\nOR\nb. Write a C program which performs following computation: i) count the number of vowels in the string given by user ii) reverse the string. Implement this program using function.",
+          "marks": "(12X 1 = 12 Marks)",
+          "table_markdown": "| Marks | Grade |\n|---|---|\n| Marks<40 | F |\n| 40<=marks<60 | C |\n| 60<=marks<70 | B |\n| 70<=marks<80 | B+ |\n| 80<=marks<90 | A |\n| 90<=marks<100 | A+ |",
+          "subquestions": []
+        },
+        {
+          "num": "Q4",
+          "text": "a. Write a program to read and print the record (name, rollno, branch, admission year, phone no, total marks) of 40 students using structure.\nOR\nb. Write a program in C to copy the contents of a file from one file to another file.",
+          "marks": "(12X 1 = 12 Marks)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 49,
+    "declared_max_marks": 60,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 49 of 60 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "989c04080f90",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 01/Problem solving concepts and programming in C [CEC101].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T03:28:59",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, 1st Semester, 2023\n2023-2024\nSchool of Technology\nB. Tech. (CSE)\nCEC 101\nProblem solving concepts and programming in C\n2.00 Hours\n60\nAttempt all questions. Each question is of one marks.\nSECTION: A\nAttempt all questions.\nQ1 Attempt all questions. Each question is of one marks.\ni If an Integer number begin with 0x66, it is _______.\nii Who is the father of C language?\niii Mark the incorrect statement\niv Mark the correct output of the following C code:\nv The process of removing errors is called _______.\nSECTION: B\nAttempt any four questions out of five. Each question is of six marks.\nQ2 a) Explain various primitive and derived datatype along with size.\nb) Define following terms: header file, compiler, low level language, HLL.\nc) What is pointer? Explain with help of a C program.\nd) Define file? Explain various file functions with suitable example.\ne) Differentiate between union and structure with suitable examples and definitions.\nSECTION: C\nEach question contains two parts a & b. Attempt any one part of your choice from each question.\nQ3 a. Write a C program to compute the grade of students using switch case. Read the total marks from the user (out of 100) and then calculate the grade and display the user.\nMarks\tGrade\nMarks<40\tF\n40<=marks<60\tC\n60<=marks<70\tB\n70<=marks<80\tB+\n80<=marks<90\tA\n90<=marks<100\tA+\nOR\nb. Write a C program which performs following computation: i) count the number of vowels in the string given by user ii) reverse the string. Implement this program using function.\n| Marks | Grade |\n|---|---|\n| Marks<40 | F |\n| 40<=marks<60 | C |\n| 60<=marks<70 | B |\n| 70<=marks<80 | B+ |\n| 80<=marks<90 | A |\n| 90<=marks<100 | A+ |\nQ4 a. Write a program to read and print the record (name, rollno, branch, admission year, phone no, total marks) of 40 students using structure.\nOR\nb. Write a program in C to copy the contents of a file from one file to another file."
+}

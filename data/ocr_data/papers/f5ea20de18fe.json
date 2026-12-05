@@ -1,0 +1,393 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2025 Academic Year 2025 (2nd Semester) (Summer)",
+  "academic_year": "2025 (2nd Semester) (Summer)",
+  "school_department": "School of Technology, Computer Science",
+  "program": "Bachelor of Technology (Computer Science)",
+  "course_code": "CEC-152",
+  "course_title": "Discrete Mathematics",
+  "time_allowed": "2:00 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "All questions are compulsory. There is no choice.",
+    "Scientific calculators and all types of digital gadgets are not permitted.",
+    "Proper sequencing and section numbers must be included in the answer sheet."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Comprehensive based questions)",
+      "instructions": "Attempt any five out of eight.",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Explain the Universal Quantifier in First Order Logic (FOL) with a proper example?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Explain the Euler Cycle and Hamiltonian Cycle with a proper example?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What is the minimum number of vertices possible in a simple graph with 41 edges, where the degree of each vertex is at most 5?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Explain Walks, Paths, Trails, Circuits, and Cycles in a Graph.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Prove that the number of odd-degree vertices in a finite graph is always even.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Write the adjacency matrix representation of the graph given in below figure.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [],
+          "figures": [
+            {
+              "path": "data/ocr_data/figures/f5ea20de18fe_p1_f1.jpg",
+              "caption": "Directed graph with vertices P1, P2, P3, P4, P5 and labeled arrows indicating direction of edges."
+            }
+          ]
+        },
+        {
+          "num": "7.",
+          "text": "Explain the Equivalence Relation with proper example?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "How many symmetric, antisymmetric, and Not reflexive relations are possible on a set of n numbers?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Reasoning based questions)",
+      "instructions": "Attempt any two out of four.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "G is an undirected graph with n vertices and 25 edges such that each vertex of G has degree at least 3. Then the maximum possible value of n is:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Let U be the Natural number N, Define P(x, y): x < y: Evaluate: ∀x∀yP(x, y), ∀x∃yP(x, y), ∃x∀yP(x, y), ∃x∃yP(x, y)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is degree sequencing in graph Explain the concept of Havel-Hakimi theorem?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is number of simple graph possible with 'n' vertices and 'e' edges.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": "(Multiple Choice Questions) MCQ",
+      "instructions": "Attempt all MCQs.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "The degree sequence of a simple graph is the sequence of the degrees of the nodes in the graph in decreasing order. Which of the following sequences cannot be the degree sequence of any graph?\n1) 7,6,5,4,4,3,2,1\n2) 6,6,6,6,3,3,2,2\n3) 7,6,6,4,4,3,2,2\n4) 8,7,7,6,4,2,1,1\nA: I and II B. III and IV C. IV only D. II and IV",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Which one of the following is the most appropriate logical formula to represent the statement?\n“Gold and silver ornaments are precious.”\nThe following notations are used:\nG(x): x is gold ornament.\nS(x): x is silver ornament\nP(x): x is precious\nA: ∀x (P(x) → (G(x) ∧ S(x))) B: ∀x ((G(x) ∧ S(x)) → P(x)) C: ∃x ((G(x) ∧ S(x)) → P(x)) D: ∀x ((G(x) ∨ S(x)) → P(x))",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Consider the following well-formed formulae:\n1. ¬∀x(P(x))\n2. ¬∃x(P(x))\n3. ¬∃x(¬P(x))\n4. ∃x(¬P(x))\nwhich of the above are equivalent?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A",
+              "text": "I and III",
+              "marks": null
+            },
+            {
+              "label": "B",
+              "text": "I and IV",
+              "marks": null
+            },
+            {
+              "label": "C",
+              "text": "II and III",
+              "marks": null
+            },
+            {
+              "label": "D",
+              "text": "II and IV",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "4",
+          "text": "Which one of the first order predicate calculus statements given below correctly expresses the following English statement?\nTigers and lions attack if they are hungry or threatened.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A",
+              "text": "∀x[(tiger(x) ∧ lion(x)) → (hungry(x) ∨ threatened(x)) → attacks(x)]",
+              "marks": null
+            },
+            {
+              "label": "B",
+              "text": "∀x[(tiger(x) ∨ lion(x)) → (hungry(x) ∨ threatened(x)) ∧ attacks(x)]",
+              "marks": null
+            },
+            {
+              "label": "C",
+              "text": "∀x[(tiger(x) ∨ lion(x)) → attacks(x) → (hungry(x) ∨ threatened(x))]",
+              "marks": null
+            },
+            {
+              "label": "D",
+              "text": "∀x[(tiger(x) ∨ lion(x)) → (hungry(x) ∨ threatened(x)) → attacks(x)]",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "5",
+          "text": "Let Graph(x) be a predicate which denotes that x is a graph. Let Connected(x) be a predicate which denotes that x is connected. Which of the following first order logic sentences does not represent the sentence?\n\"Not every graph is connected\"",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A",
+              "text": "¬∀x(Graph(x) → Connected(x))",
+              "marks": null
+            },
+            {
+              "label": "B",
+              "text": "∃x(Graph(x) ∧ ¬Connected(x))",
+              "marks": null
+            },
+            {
+              "label": "C",
+              "text": "¬∀x(¬Graph(x) ∨ Connected(x))",
+              "marks": null
+            },
+            {
+              "label": "D",
+              "text": "∀x(Graph(x) → ¬Connected(x))",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "6",
+          "text": "A binary operation ⊕ on a set of integers is defined as x⊕y = x² + y². Which one of the following statements is True about ⊕:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A",
+              "text": "Commutative but not Associative",
+              "marks": null
+            },
+            {
+              "label": "B",
+              "text": "Both Commutative and Associative",
+              "marks": null
+            },
+            {
+              "label": "C",
+              "text": "Associative but not Commutative",
+              "marks": null
+            },
+            {
+              "label": "D",
+              "text": "Neither Commutative nor Associative",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "7",
+          "text": "The number of elements in the power set P(S) of the set S={{φ}, 1, {2,3}} is",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A",
+              "text": "2",
+              "marks": null
+            },
+            {
+              "label": "B",
+              "text": "4",
+              "marks": null
+            },
+            {
+              "label": "C",
+              "text": "8",
+              "marks": null
+            },
+            {
+              "label": "D",
+              "text": "None of the above",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "8",
+          "text": "Let (Z,*) be an algebraic structure where Z is the set of integers and the operation * is defined by n * m = max(n, m). Which of the following statements is true for (Z,*)?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A",
+              "text": "(Z, *) is a monoid",
+              "marks": null
+            },
+            {
+              "label": "B",
+              "text": "(Z, *) is an Abelian Group",
+              "marks": null
+            },
+            {
+              "label": "C",
+              "text": "(Z, *) is a group",
+              "marks": null
+            },
+            {
+              "label": "D",
+              "text": "None",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "9",
+          "text": "Which one of the following is Not necessarily a property of a Group?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A",
+              "text": "Commutativity",
+              "marks": null
+            },
+            {
+              "label": "B",
+              "text": "Associativity",
+              "marks": null
+            },
+            {
+              "label": "C",
+              "text": "Inverse",
+              "marks": null
+            },
+            {
+              "label": "D",
+              "text": "Identity",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "10",
+          "text": "The binary relation $S = \\phi$ on a set $A = \\{1,2,3\\} is",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A",
+              "text": "Neither reflexive nor symmetric",
+              "marks": null
+            },
+            {
+              "label": "B",
+              "text": "Symmetric and reflexive",
+              "marks": null
+            },
+            {
+              "label": "C",
+              "text": "Transitive and reflexive",
+              "marks": null
+            },
+            {
+              "label": "D",
+              "text": "Transitive and Symmetric",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": true,
+  "diagram_notes": [
+    "Graph figure for Question 6 showing vertices P1, P2, P3, P4, P5 with directed edges."
+  ],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "20/3/25"
+  ],
+  "page_count": 4,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "f5ea20de18fe",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Tech. Computer Science & Engineering/Semester 02/Discrete Mathematics [B.Tech.Computer Science 2nd Sem 202].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T03:47:34",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2025 Academic Year 2025 (2nd Semester) (Summer)\n2025 (2nd Semester) (Summer)\nSchool of Technology, Computer Science\nBachelor of Technology (Computer Science)\nCEC-152\nDiscrete Mathematics\n2:00 Hours\n30\nAll questions are compulsory. There is no choice.\nScientific calculators and all types of digital gadgets are not permitted.\nProper sequencing and section numbers must be included in the answer sheet.\nSECTION: A\n(Comprehensive based questions)\nAttempt any five out of eight.\n1. Explain the Universal Quantifier in First Order Logic (FOL) with a proper example?\n2. Explain the Euler Cycle and Hamiltonian Cycle with a proper example?\n3. What is the minimum number of vertices possible in a simple graph with 41 edges, where the degree of each vertex is at most 5?\n4. Explain Walks, Paths, Trails, Circuits, and Cycles in a Graph.\n5. Prove that the number of odd-degree vertices in a finite graph is always even.\n6. Write the adjacency matrix representation of the graph given in below figure.\n7. Explain the Equivalence Relation with proper example?\n8. How many symmetric, antisymmetric, and Not reflexive relations are possible on a set of n numbers?\nSECTION: B\n(Reasoning based questions)\nAttempt any two out of four.\n1 G is an undirected graph with n vertices and 25 edges such that each vertex of G has degree at least 3. Then the maximum possible value of n is:\n2 Let U be the Natural number N, Define P(x, y): x < y: Evaluate: ∀x∀yP(x, y), ∀x∃yP(x, y), ∃x∀yP(x, y), ∃x∃yP(x, y)\n3 What is degree sequencing in graph Explain the concept of Havel-Hakimi theorem?\n4 What is number of simple graph possible with 'n' vertices and 'e' edges.\nSECTION C\n(Multiple Choice Questions) MCQ\nAttempt all MCQs.\n1 The degree sequence of a simple graph is the sequence of the degrees of the nodes in the graph in decreasing order. Which of the following sequences cannot be the degree sequence of any graph?\n1) 7,6,5,4,4,3,2,1\n2) 6,6,6,6,3,3,2,2\n3) 7,6,6,4,4,3,2,2\n4) 8,7,7,6,4,2,1,1\nA: I and II B. III and IV C. IV only D. II and IV\n2 Which one of the following is the most appropriate logical formula to represent the statement?\n“Gold and silver ornaments are precious.”\nThe following notations are used:\nG(x): x is gold ornament.\nS(x): x is silver ornament\nP(x): x is precious\nA: ∀x (P(x) → (G(x) ∧ S(x))) B: ∀x ((G(x) ∧ S(x)) → P(x)) C: ∃x ((G(x) ∧ S(x)) → P(x)) D: ∀x ((G(x) ∨ S(x)) → P(x))\n3 Consider the following well-formed formulae:\n1. ¬∀x(P(x))\n2. ¬∃x(P(x))\n3. ¬∃x(¬P(x))\n4. ∃x(¬P(x))\nwhich of the above are equivalent?\nA I and III\nB I and IV\nC II and III\nD II and IV\n4 Which one of the first order predicate calculus statements given below correctly expresses the following English statement?\nTigers and lions attack if they are hungry or threatened.\nA ∀x[(tiger(x) ∧ lion(x)) → (hungry(x) ∨ threatened(x)) → attacks(x)]\nB ∀x[(tiger(x) ∨ lion(x)) → (hungry(x) ∨ threatened(x)) ∧ attacks(x)]\nC ∀x[(tiger(x) ∨ lion(x)) → attacks(x) → (hungry(x) ∨ threatened(x))]\nD ∀x[(tiger(x) ∨ lion(x)) → (hungry(x) ∨ threatened(x)) → attacks(x)]\n5 Let Graph(x) be a predicate which denotes that x is a graph. Let Connected(x) be a predicate which denotes that x is connected. Which of the following first order logic sentences does not represent the sentence?\n\"Not every graph is connected\"\nA ¬∀x(Graph(x) → Connected(x))\nB ∃x(Graph(x) ∧ ¬Connected(x))\nC ¬∀x(¬Graph(x) ∨ Connected(x))\nD ∀x(Graph(x) → ¬Connected(x))\n6 A binary operation ⊕ on a set of integers is defined as x⊕y = x² + y². Which one of the following statements is True about ⊕:\nA Commutative but not Associative\nB Both Commutative and Associative\nC Associative but not Commutative\nD Neither Commutative nor Associative\n7 The number of elements in the power set P(S) of the set S={{φ}, 1, {2,3}} is\nA 2\nB 4\nC 8\nD None of the above\n8 Let (Z,*) be an algebraic structure where Z is the set of integers and the operation * is defined by n * m = max(n, m). Which of the following statements is true for (Z,*)?\nA (Z, *) is a monoid\nB (Z, *) is an Abelian Group\nC (Z, *) is a group\nD None\n9 Which one of the following is Not necessarily a property of a Group?\nA Commutativity\nB Associativity\nC Inverse\nD Identity\n10 The binary relation $S = \\phi$ on a set $A = \\{1,2,3\\} is\nA Neither reflexive nor symmetric\nB Symmetric and reflexive\nC Transitive and reflexive\nD Transitive and Symmetric"
+}

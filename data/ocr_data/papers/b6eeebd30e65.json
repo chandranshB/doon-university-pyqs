@@ -1,0 +1,256 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2018",
+  "academic_year": "Academic Year 2017-18 (Even Semester)",
+  "school_department": "DEPARTMENT OF COMPUTER SCIENCE, SCHOOL OF PHYSICAL SCIENCES",
+  "program": "Integrated M.Sc. (Computer Science), Fourth Semester",
+  "course_code": "CSC-153",
+  "course_title": "Discrete Mathematical Structures",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "(Total Marks: 6 × 1 = 6)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Give the converse, and inverse of the following statement: “If it rains today, I will go to market tomorrow.”",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Determine whether the following argument is correct or incorrect. “Every CS student takes Discrete Mathematics. Mr. Z is taking Discrete Mathematics. Therefore, Mr. Z is a CS student.”",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": null,
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "$\\sum_{k=1}^{100} \\binom{100}{k} = \\_\\_\\_\\_\\_.$",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "$A - (B \\cap C) = (A - B) \\cap (A - C)$. (True/False)?",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "4",
+          "text": "Your Discrete Mathematics professor decide the grading policy on the basis of two exams as follows: A student will get an ‘A’ grade if she did well in both the exams, will get a ‘B’ if she did well in one of the two exams, and will get a ‘C’ if she did poorly in both the exams. Let X be the set of students who did well in the first exam, and Y be the set of students who did well in the second exam. Answer the following in terms of X and Y.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "What set of students will get ‘A’?",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "What set of students will get ‘B’?",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "5",
+          "text": "Define countable and uncountable sets. Give an example of each type.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "How many bit strings of length 10 contain an equal number of 0s and 1s?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": "(Total Marks: 4 × 3 = 12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Consider the predicates F(x): x is your friend and S(x): x can keep secret.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Express the statement “At least one of your friends can keep secret” using First Order Logic.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Form the negation of the formula obtained in a) above.",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Translate the formula obtained in b) in English.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "text": "Prove that for an integer n, if 3n + 2 is even, then n is even using",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "a proof by contraposition.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "a proof by contradiction.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3",
+          "text": null,
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Prove by the first principle of induction that for any $n \\ge 1$, $1.1! + 2.2! + 3.3! + ... + n.n! = (n + 1)! - 1$",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "State the second principle of induction.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "4",
+          "text": "Find the number of outcomes when three dice are rolled, if",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "all three dice are distinct.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "all three dice are identical.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": "(Total Marks: 3 × 4 = 12)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "State the inclusion-exclusion principle. Obtain the formula for the cardinality of the union of three finite sets.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "How many integers between 1 and 250 are divisible by any of the integers 2, 3, and 7?",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "text": "",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Prove that if any 14 numbers from 1 to 26 are chosen, then one of them must be a multiple of another.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "A bag contains a dozen blue socks and a dozen black socks, all unmatched. You take socks out at random in the dark.\ni) How many socks you must take out to be sure that you have at least two socks of the same colour?\nii) How many socks you must take out to be sure that you have at least two blue socks?",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3",
+          "text": "",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Obtain PCNF and PDNF of the wff (¬p ∨ ¬q) → (p ↔ ¬q).",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "\"Everyone has exactly one favourite subject.\"\nSymbolize the above statement, and transform it into Prenex Normal Form.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "26-3-18"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 18,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 18 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "b6eeebd30e65",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 04/Discrete Mathematical Structures [CSC-153].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T03:20:34",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2018\nAcademic Year 2017-18 (Even Semester)\nDEPARTMENT OF COMPUTER SCIENCE, SCHOOL OF PHYSICAL SCIENCES\nIntegrated M.Sc. (Computer Science), Fourth Semester\nCSC-153\nDiscrete Mathematical Structures\n2 hours\n30\nSECTION A\n(Total Marks: 6 × 1 = 6)\n1 Give the converse, and inverse of the following statement: “If it rains today, I will go to market tomorrow.”\n2 Determine whether the following argument is correct or incorrect. “Every CS student takes Discrete Mathematics. Mr. Z is taking Discrete Mathematics. Therefore, Mr. Z is a CS student.”\n3 None\na) $\\sum_{k=1}^{100} \\binom{100}{k} = \\_\\_\\_\\_\\_.$\nb) $A - (B \\cap C) = (A - B) \\cap (A - C)$. (True/False)?\n4 Your Discrete Mathematics professor decide the grading policy on the basis of two exams as follows: A student will get an ‘A’ grade if she did well in both the exams, will get a ‘B’ if she did well in one of the two exams, and will get a ‘C’ if she did poorly in both the exams. Let X be the set of students who did well in the first exam, and Y be the set of students who did well in the second exam. Answer the following in terms of X and Y.\na) What set of students will get ‘A’?\nb) What set of students will get ‘B’?\n5 Define countable and uncountable sets. Give an example of each type.\n6 How many bit strings of length 10 contain an equal number of 0s and 1s?\nSECTION B\n(Total Marks: 4 × 3 = 12)\n1 Consider the predicates F(x): x is your friend and S(x): x can keep secret.\na) Express the statement “At least one of your friends can keep secret” using First Order Logic.\nb) Form the negation of the formula obtained in a) above.\nc) Translate the formula obtained in b) in English.\n2 Prove that for an integer n, if 3n + 2 is even, then n is even using\na) a proof by contraposition.\nb) a proof by contradiction.\n3 None\na) Prove by the first principle of induction that for any $n \\ge 1$, $1.1! + 2.2! + 3.3! + ... + n.n! = (n + 1)! - 1$\nb) State the second principle of induction.\n4 Find the number of outcomes when three dice are rolled, if\na) all three dice are distinct.\nb) all three dice are identical.\nSECTION C\n(Total Marks: 3 × 4 = 12)\n1\na) State the inclusion-exclusion principle. Obtain the formula for the cardinality of the union of three finite sets.\nb) How many integers between 1 and 250 are divisible by any of the integers 2, 3, and 7?\n2\na) Prove that if any 14 numbers from 1 to 26 are chosen, then one of them must be a multiple of another.\nb) A bag contains a dozen blue socks and a dozen black socks, all unmatched. You take socks out at random in the dark.\ni) How many socks you must take out to be sure that you have at least two socks of the same colour?\nii) How many socks you must take out to be sure that you have at least two blue socks?\n3\na) Obtain PCNF and PDNF of the wff (¬p ∨ ¬q) → (p ↔ ¬q).\nb) \"Everyone has exactly one favourite subject.\"\nSymbolize the above statement, and transform it into Prenex Normal Form."
+}

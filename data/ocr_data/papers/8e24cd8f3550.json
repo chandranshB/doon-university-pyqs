@@ -1,0 +1,66 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2017",
+  "academic_year": null,
+  "school_department": "Department of Spanish Studies, School of Languages",
+  "program": "M.A. Integrated Spanish Semester II",
+  "course_code": "SLS-307",
+  "course_title": "Spanish for Specific Means II",
+  "time_allowed": null,
+  "max_marks": null,
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": "CONVERSATION",
+      "instructions": "MARKS 30",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Centro de llamadas.BPO'S",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "How to negotiate? ( In Asia)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Travelling ,does it open minds or close them?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "25-9-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 0,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "8e24cd8f3550",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 02/Spanish For Spacific Means-II [SLS 307].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T03:52:20",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2017\nDepartment of Spanish Studies, School of Languages\nM.A. Integrated Spanish Semester II\nSLS-307\nSpanish for Specific Means II\nCONVERSATION\nMARKS 30\n1 Centro de llamadas.BPO'S\n2 How to negotiate? ( In Asia)\n3 Travelling ,does it open minds or close them?"
+}

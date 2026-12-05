@@ -1,0 +1,80 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination, Fourth Semester, 2013",
+  "academic_year": "2013",
+  "school_department": "School of Management",
+  "program": "MBA",
+  "course_code": "MMS-543",
+  "course_title": "Performance Management",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt all questions"
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain the concept of performance management.",
+          "marks": "5 marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain performance management cycle.",
+          "marks": "5 marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is performance planning?",
+          "marks": "5 marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Discuss a few performance appraisal methods.",
+          "marks": "5 marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Devise a PMS for a public utility-electric supply company.",
+          "marks": "10 marks",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "517164242d39",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 04/Performance Management [mms-543(2013)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T03:55:03",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination, Fourth Semester, 2013\n2013\nSchool of Management\nMBA\nMMS-543\nPerformance Management\n2 Hours\n30\nNote: Attempt all questions\n1 Explain the concept of performance management.\n2 Explain performance management cycle.\n3 What is performance planning?\n4 Discuss a few performance appraisal methods.\n5 Devise a PMS for a public utility-electric supply company."
+}

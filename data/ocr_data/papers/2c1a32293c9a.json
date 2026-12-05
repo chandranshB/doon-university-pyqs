@@ -1,0 +1,61 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination, Fourth Semester, 2013",
+  "academic_year": "2013",
+  "school_department": "School of Management",
+  "program": "MBA",
+  "course_code": "MMS-544",
+  "course_title": "Industrial and Labour Legislation",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Both questions are compulsory"
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "How does the Constitution of India relate to Industrial and labour legislation.",
+          "marks": "15 marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Discuss the Factories Act 1948",
+          "marks": "15 marks",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "5.4.2013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "2c1a32293c9a",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 04/Industrial and Labour Legislation [mms-544(2013)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T03:49:53",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination, Fourth Semester, 2013\n2013\nSchool of Management\nMBA\nMMS-544\nIndustrial and Labour Legislation\n2 hours\n30\nNote: Both questions are compulsory\n1 How does the Constitution of India relate to Industrial and labour legislation.\n2 Discuss the Factories Act 1948"
+}

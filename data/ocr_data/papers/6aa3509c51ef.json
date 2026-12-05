@@ -1,0 +1,103 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination, 2014",
+  "academic_year": null,
+  "school_department": "Department of Spanish, School of Languages",
+  "program": "M.A. Integrated Spanish Semester III",
+  "course_code": "SLS-201",
+  "course_title": "Introduction to Literature-I (Focus on Spain)",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A and B"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Escribe sobre los siguientes con ejemplos:",
+          "marks": "(Marks: 5x4=20)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "El verso",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "La prosa",
+              "marks": null
+            },
+            {
+              "label": "(iii)",
+              "text": "El ritmo",
+              "marks": null
+            },
+            {
+              "label": "(iv)",
+              "text": "La rima",
+              "marks": null
+            },
+            {
+              "label": "(v)",
+              "text": "La sinalefa",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Escribe sobre los siguientes.",
+          "marks": "(Marks: 5x2=10)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "La lengua literaria",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "Los recursos de la lengua literaria",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "6aa3509c51ef",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 03/Introduction to Literature- I (Focus on Spain) [sls-20192014)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T03:51:47",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination, 2014\nDepartment of Spanish, School of Languages\nM.A. Integrated Spanish Semester III\nSLS-201\nIntroduction to Literature-I (Focus on Spain)\n2 hours\n30\nNote: Attempt All Questions from Sections A and B\nSECTION: A\n1. Escribe sobre los siguientes con ejemplos:\n(i) El verso\n(ii) La prosa\n(iii) El ritmo\n(iv) La rima\n(v) La sinalefa\nSECTION: B\n1. Escribe sobre los siguientes.\n(i) La lengua literaria\n(ii) Los recursos de la lengua literaria"
+}

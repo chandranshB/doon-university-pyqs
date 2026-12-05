@@ -1,0 +1,101 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, Fourth Semester, 2014",
+  "academic_year": "2014",
+  "school_department": "School of Management",
+  "program": "MBA",
+  "course_code": "MMS-544",
+  "course_title": "Industrial and Labour Legislation",
+  "time_allowed": "3 hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain the Payment of Bonus Act, 1965- Compulsory",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain the workers compensation Act, 1923. Compulsory",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": "DO ANY THREE 3X10=30",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain any four chapters of Factories Act, 1948.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain Payment of Gratuity Act, 1972.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain contract Labour(regulation & abolition )Act 1950",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Explain PF Act, 1952",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Explain minimum Wages Act, 1948.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "30/5/2014"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "e825bfffa20a",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 04/Industrial and Labour Legislation [MMS-544(20140].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T03:55:59",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, Fourth Semester, 2014\n2014\nSchool of Management\nMBA\nMMS-544\nIndustrial and Labour Legislation\n3 hours\n50\n1 Explain the Payment of Bonus Act, 1965- Compulsory\n2 Explain the workers compensation Act, 1923. Compulsory\nDO ANY THREE 3X10=30\n1 Explain any four chapters of Factories Act, 1948.\n2 Explain Payment of Gratuity Act, 1972.\n3 Explain contract Labour(regulation & abolition )Act 1950\n4 Explain PF Act, 1952\n5 Explain minimum Wages Act, 1948."
+}

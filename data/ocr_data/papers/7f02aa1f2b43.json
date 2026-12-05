@@ -1,0 +1,287 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination",
+  "academic_year": "2024-25 (Even Semester)",
+  "school_department": "School of Physical Science, Department Physics",
+  "program": "B.Tech. Computer Science 2th Sem",
+  "course_code": "PHG-153",
+  "course_title": "Electrical Circuit Analysis",
+  "time_allowed": "1.5 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: All questions are compulsory and marks are indicated in front of each section."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "(Very Short Answer Type Questions; 1×6 = 6)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "An ideal current source has internal resistance",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A.",
+              "text": "Infinite",
+              "marks": null
+            },
+            {
+              "label": "B.",
+              "text": "Zero",
+              "marks": null
+            },
+            {
+              "label": "C.",
+              "text": "Small",
+              "marks": null
+            },
+            {
+              "label": "D.",
+              "text": "large",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q2.",
+          "text": "The numerical value in terms nano that is the unit of measurement is",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A.",
+              "text": "10³",
+              "marks": null
+            },
+            {
+              "label": "B.",
+              "text": "10⁶",
+              "marks": null
+            },
+            {
+              "label": "C.",
+              "text": "10⁻³",
+              "marks": null
+            },
+            {
+              "label": "D.",
+              "text": "10⁻⁹",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q3.",
+          "text": "What parameters can be calculated based on Kirchoff's laws?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A.",
+              "text": "Voltage",
+              "marks": null
+            },
+            {
+              "label": "B.",
+              "text": "Current",
+              "marks": null
+            },
+            {
+              "label": "C.",
+              "text": "Temperature",
+              "marks": null
+            },
+            {
+              "label": "D.",
+              "text": "Both A and B",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q4.",
+          "text": "An ideal source consists of 50 V in series with 100 k Ω resistance. The current magnitude of equivalent circuit source is",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A.",
+              "text": "2 mA",
+              "marks": null
+            },
+            {
+              "label": "B.",
+              "text": "3.5 mA",
+              "marks": null
+            },
+            {
+              "label": "C.",
+              "text": "0.5 mA",
+              "marks": null
+            },
+            {
+              "label": "D.",
+              "text": "1 mA",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q5",
+          "text": "For RL circuit with external DC excitation the value of time constant τ is",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A.",
+              "text": "$\\frac{L}{R}$",
+              "marks": null
+            },
+            {
+              "label": "B.",
+              "text": "$\\frac{R}{L}$",
+              "marks": null
+            },
+            {
+              "label": "C.",
+              "text": "$\\frac{L}{LR}$",
+              "marks": null
+            },
+            {
+              "label": "D.",
+              "text": "$\\frac{1}{LR}$",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q6",
+          "text": "Relationship between average value and peak value of an AC voltage",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A.",
+              "text": "$V_{ave} = 0.707V_p$",
+              "marks": null
+            },
+            {
+              "label": "B.",
+              "text": "$V_{ave} = 0.637V_p$",
+              "marks": null
+            },
+            {
+              "label": "C.",
+              "text": "$V_{ave} = V_p$",
+              "marks": null
+            },
+            {
+              "label": "D.",
+              "text": "None of the above",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(Short Answer Type Questions; 4×3=12)",
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "What is an ohm’s law? Explain KCL and KVL law by using an electrical circuit.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2",
+          "text": "Plot different type of periodic waveform. Define peak amplitude, time period, cycle, frequency for sinusoidal AC voltage along with its characteristics.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3",
+          "text": "Explain Form factor and crest factor for any AC signal.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4",
+          "text": "Two cells of e.m.f. 1.5 V and 2.0 V and internal resistances 1 Ω and 2 Ω respectively are connected in parallel so as to send current in the same direction through an external resistance of 5 Ω. Then",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Draw the circuit diagram.",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Using Kirchhoff’s laws, calculate current through each branch of the circuit.",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Potential across the 5 Ω resistance.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "(Long Answer Type Questions; 2×6=12)",
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "What are ideal and practical voltage sources. Draw and explain their characteristics.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2",
+          "text": "Explain the transient response of series RL circuit for DC excitation and explain its graphical representation. Also calculate and represent the value of voltage across components R and L at time (t) = time constant (τ) on the graph.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "25/3/25"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "7f02aa1f2b43",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Tech. Computer Science & Engineering/Semester 02/Electrical Circuit Analysis [B.Tech Computer Science 2nd Sem 202].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T03:37:21",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination\n2024-25 (Even Semester)\nSchool of Physical Science, Department Physics\nB.Tech. Computer Science 2th Sem\nPHG-153\nElectrical Circuit Analysis\n1.5 Hours\n30\nNote: All questions are compulsory and marks are indicated in front of each section.\nSECTION: A\n(Very Short Answer Type Questions; 1×6 = 6)\nQ1. An ideal current source has internal resistance\nA. Infinite\nB. Zero\nC. Small\nD. large\nQ2. The numerical value in terms nano that is the unit of measurement is\nA. 10³\nB. 10⁶\nC. 10⁻³\nD. 10⁻⁹\nQ3. What parameters can be calculated based on Kirchoff's laws?\nA. Voltage\nB. Current\nC. Temperature\nD. Both A and B\nQ4. An ideal source consists of 50 V in series with 100 k Ω resistance. The current magnitude of equivalent circuit source is\nA. 2 mA\nB. 3.5 mA\nC. 0.5 mA\nD. 1 mA\nQ5 For RL circuit with external DC excitation the value of time constant τ is\nA. $\\frac{L}{R}$\nB. $\\frac{R}{L}$\nC. $\\frac{L}{LR}$\nD. $\\frac{1}{LR}$\nQ6 Relationship between average value and peak value of an AC voltage\nA. $V_{ave} = 0.707V_p$\nB. $V_{ave} = 0.637V_p$\nC. $V_{ave} = V_p$\nD. None of the above\nSECTION: B\n(Short Answer Type Questions; 4×3=12)\nQ1 What is an ohm’s law? Explain KCL and KVL law by using an electrical circuit.\nQ2 Plot different type of periodic waveform. Define peak amplitude, time period, cycle, frequency for sinusoidal AC voltage along with its characteristics.\nQ3 Explain Form factor and crest factor for any AC signal.\nQ4 Two cells of e.m.f. 1.5 V and 2.0 V and internal resistances 1 Ω and 2 Ω respectively are connected in parallel so as to send current in the same direction through an external resistance of 5 Ω. Then\n(a) Draw the circuit diagram.\n(b) Using Kirchhoff’s laws, calculate current through each branch of the circuit.\n(c) Potential across the 5 Ω resistance.\nSECTION: C\n(Long Answer Type Questions; 2×6=12)\nQ1 What are ideal and practical voltage sources. Draw and explain their characteristics.\nQ2 Explain the transient response of series RL circuit for DC excitation and explain its graphical representation. Also calculate and represent the value of voltage across components R and L at time (t) = time constant (τ) on the graph."
+}

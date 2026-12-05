@@ -1,0 +1,117 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": null,
+  "exam_title": "SSER 704 Economics of Development and Growth",
+  "academic_year": null,
+  "school_department": null,
+  "program": "MPhil –Second Semester Mid Semester",
+  "course_code": "SSER 704",
+  "course_title": "Economics of Development and Growth",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": "Short Answer Type: Explain following concept in concise form. (All questions are compulsory) (2 marks each)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Convergence",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Growth v/s development",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Measurement of economic inequality",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": "Medium Answer Type (Do any two) (6 marks each)",
+      "questions": [
+        {
+          "num": "4",
+          "text": "How decentralization affects development?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Describe the role of state and market in development.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Describe stages in economic growth.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": "Long Answer Type (Do any one) (12 marks each)",
+      "questions": [
+        {
+          "num": "7",
+          "text": "Discuss poverty in detail. State whether it is an absolute or relative concept.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Explain effects of population growth in detail.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "21/4/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 20,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 20 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "45d1c5321d24",
+  "source_path": "01_Question_Papers (PYQs)/School of Social Science/M.Phil/Semester 02/Economic Development and Growth [M.Phill(2016)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T03:50:42",
+  "plain_text": "SSER 704 Economics of Development and Growth\nMPhil –Second Semester Mid Semester\nSSER 704\nEconomics of Development and Growth\n2 hours\n30\nShort Answer Type: Explain following concept in concise form. (All questions are compulsory) (2 marks each)\n1 Convergence\n2 Growth v/s development\n3 Measurement of economic inequality\nMedium Answer Type (Do any two) (6 marks each)\n4 How decentralization affects development?\n5 Describe the role of state and market in development.\n6 Describe stages in economic growth.\nLong Answer Type (Do any one) (12 marks each)\n7 Discuss poverty in detail. State whether it is an absolute or relative concept.\n8 Explain effects of population growth in detail."
+}

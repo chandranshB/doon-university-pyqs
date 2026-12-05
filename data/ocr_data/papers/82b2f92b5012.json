@@ -1,0 +1,80 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid- Semester Examination, Fourth Semester",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A Integrated (Chinese)",
+  "course_code": "SLC 208",
+  "course_title": "Composition II",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "写一个晚会的请柬。",
+          "marks": "(1x3=3)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "根据自己的情况写一个启示。",
+          "marks": "(1x3=3)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "请用 400 个字写一个印度成语故事。",
+          "marks": "(1x8=8)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "请用 400 个字介绍你的故乡。",
+          "marks": "(1x8=8)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "请用 400 个字写一件难忘的事。",
+          "marks": "(1x8=8)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "2-4-2013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "82b2f92b5012",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 04/Composition-II [slc-208(2013)]_534.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T03:51:18",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid- Semester Examination, Fourth Semester\nSchool of Languages\nM.A Integrated (Chinese)\nSLC 208\nComposition II\n2 Hours\n30\n1 写一个晚会的请柬。\n2 根据自己的情况写一个启示。\n3 请用 400 个字写一个印度成语故事。\n4 请用 400 个字介绍你的故乡。\n5 请用 400 个字写一件难忘的事。"
+}

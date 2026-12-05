@@ -1,0 +1,68 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "MID SEMESTER EXAMINATION MARCH 2016",
+  "academic_year": null,
+  "school_department": "SCHOOL OF MANAGEMENT",
+  "program": "IMBA-VI SEMESTER",
+  "course_code": "IMBA-601",
+  "course_title": "BUSINESS POLICY",
+  "time_allowed": null,
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt all questions"
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain vision, mission and vector",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain the various kinds of strategies",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Write a short note on environmental appraisal.",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "30-3-2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "2e3c739ee779",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 06/Business Policy [imba-601].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T03:47:59",
+  "plain_text": "DOON UNIVERSITY\nMID SEMESTER EXAMINATION MARCH 2016\nSCHOOL OF MANAGEMENT\nIMBA-VI SEMESTER\nIMBA-601\nBUSINESS POLICY\n30\nAttempt all questions\n1 Explain vision, mission and vector\n2 Explain the various kinds of strategies\n3 Write a short note on environmental appraisal."
+}
