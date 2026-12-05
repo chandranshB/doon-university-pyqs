@@ -1,0 +1,96 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination, 2014",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated German Semester VII",
+  "course_code": "SLG-404",
+  "course_title": "German history through films and/ or texts",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Attempt all questions (Marks: 2 x 5 = 10)",
+      "questions": [
+        {
+          "num": "F.1",
+          "text": "Erklären Sie zwei aus den folgenden",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Expressionismus",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Weimarer Zeit",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Das dritte Reich",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt all questions (Marks: 1 x 10 = 10)",
+      "questions": [
+        {
+          "num": "F.1",
+          "text": "Nach dem Historiker Leopold von Ranke sei es die Aufgabe des Geschichtsschreibers, die Vergangenheit so aufzuzeigen, wie es eigentlich gewesen sei. Stimme Sie ihm zu?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Attempt all questions (Marks: 1 x 10 = 10)",
+      "questions": [
+        {
+          "num": "F.1",
+          "text": "Wählen Sie einen Film aus und erläutern Sie dadurch die sozialpolitische Situation Deutschlands nach dem ersten Weltkrieg.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24/9/2014"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "08197221ae97",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 07/German history through films and_ or text [slg-404].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T12:28:19",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination, 2014\nSchool of Languages\nM.A. Integrated German Semester VII\nSLG-404\nGerman history through films and/ or texts\n2 hours\n30\nSection A\nAttempt all questions (Marks: 2 x 5 = 10)\nF.1 Erklären Sie zwei aus den folgenden\n1. Expressionismus\n2. Weimarer Zeit\n3. Das dritte Reich\nSection B\nAttempt all questions (Marks: 1 x 10 = 10)\nF.1 Nach dem Historiker Leopold von Ranke sei es die Aufgabe des Geschichtsschreibers, die Vergangenheit so aufzuzeigen, wie es eigentlich gewesen sei. Stimme Sie ihm zu?\nSection C\nAttempt all questions (Marks: 1 x 10 = 10)\nF.1 Wählen Sie einen Film aus und erläutern Sie dadurch die sozialpolitische Situation Deutschlands nach dem ersten Weltkrieg."
+}

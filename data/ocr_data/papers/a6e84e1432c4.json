@@ -1,0 +1,106 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": null,
+  "exam_title": null,
+  "academic_year": null,
+  "school_department": "School of Management",
+  "program": "MBA",
+  "course_code": "MBA-505",
+  "course_title": "Computer Applications and Information Systems",
+  "time_allowed": null,
+  "max_marks": "30 Marks",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "(Attempt any two) [ 2X3 = 15 Marks]",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Define the term “Computer Systems”.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain ICT and its components.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain the term Database Management System.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Define the term Hardware, Software and firmware.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt any three (2X3= 15 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain the term – Information Systems. How Business firm uses Information systems for effective processes.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain the relevance of MIS in a manufacturing firm.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Define brief on Decision Support System (DSS) for highly demand oriented business.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Explain Strategic Information Systems. Also, Refer Michael Porter ’s value chain model.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "a6e84e1432c4",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 01/Computer Applications and Information Systems [mba-505(2014)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T12:04:36",
+  "plain_text": "School of Management\nMBA\nMBA-505\nComputer Applications and Information Systems\n30 Marks\nSection A\n(Attempt any two) [ 2X3 = 15 Marks]\n1 Define the term “Computer Systems”.\n2 Explain ICT and its components.\n3 Explain the term Database Management System.\n4 Define the term Hardware, Software and firmware.\nSection B\nAttempt any three (2X3= 15 Marks)\n1 Explain the term – Information Systems. How Business firm uses Information systems for effective processes.\n2 Explain the relevance of MIS in a manufacturing firm.\n3 Define brief on Decision Support System (DSS) for highly demand oriented business.\n4 Explain Strategic Information Systems. Also, Refer Michael Porter ’s value chain model."
+}

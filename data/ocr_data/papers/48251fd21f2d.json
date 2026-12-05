@@ -1,0 +1,75 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination, 2016",
+  "academic_year": null,
+  "school_department": "Department of Spanish Studies, School of Languages",
+  "program": "M.A. Integrated Spanish Semester X",
+  "course_code": "SLS-509",
+  "course_title": "Applied Linguistics with reference to Spanish as foreign language teaching",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A and B"
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": "SECTION: A Attempt all Questions. Responde a cualquier tres de las siguientes preguntas: (Marks: 10x3=30)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "La lingüística aplicada",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Historia de la enseñanza de la lengua extranjera",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Los diferentes métodos de la enseñanza de las lenguas extranjeras",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Escribe en breve sobre el método, el enfoque, el papel del profesor y el del alumno y la evaluación en cuanto a la enseñanza de la lengua extranjera.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "5/4/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "48251fd21f2d",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 10/Applied Linguistics with reference to Spanish as foreign language teaching [sls-509].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T12:16:22",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination, 2016\nDepartment of Spanish Studies, School of Languages\nM.A. Integrated Spanish Semester X\nSLS-509\nApplied Linguistics with reference to Spanish as foreign language teaching\n2 hours\n30\nNote: Attempt All Questions from Sections A and B\nSECTION: A Attempt all Questions. Responde a cualquier tres de las siguientes preguntas: (Marks: 10x3=30)\n1 La lingüística aplicada\n2 Historia de la enseñanza de la lengua extranjera\n3 Los diferentes métodos de la enseñanza de las lenguas extranjeras\n4 Escribe en breve sobre el método, el enfoque, el papel del profesor y el del alumno y la evaluación en cuanto a la enseñanza de la lengua extranjera."
+}

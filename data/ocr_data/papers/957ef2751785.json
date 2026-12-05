@@ -1,0 +1,82 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Make Up Examination, 2012",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "5-Years Integrated MA in Communication, IIIrd Sem",
+  "course_code": "COMM-201",
+  "course_title": "Reporting and Writing for Print Media",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt any three questions in 1000 words each. (3x10=30)"
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Critically examine the Attribution, and its context in the print media.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain what is a nut graph. Why it is important in the news reporting.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What do you understand by soft news. Explain its importance in today's context",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "How relevant is online journalism, give relevant examples",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "With examples explain what is an interview",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "29/11/12"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "957ef2751785",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 03/Reporting and Writing for Print Media [comm-201(2012)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T12:24:48",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMake Up Examination, 2012\nSchool of Communication\n5-Years Integrated MA in Communication, IIIrd Sem\nCOMM-201\nReporting and Writing for Print Media\n2 Hours\n30\nNote: Attempt any three questions in 1000 words each. (3x10=30)\n1 Critically examine the Attribution, and its context in the print media.\n2 Explain what is a nut graph. Why it is important in the news reporting.\n3 What do you understand by soft news. Explain its importance in today's context\n4 How relevant is online journalism, give relevant examples\n5 With examples explain what is an interview"
+}

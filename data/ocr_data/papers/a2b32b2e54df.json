@@ -1,0 +1,74 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "MID TERM MAKE UP EXAM OCT-NOV 2014",
+  "academic_year": null,
+  "school_department": "SCHOOL OF MANAGEMENT",
+  "program": "MBA-III SEMESTER",
+  "course_code": "MMS- 52D",
+  "course_title": "INDUSTRIAL RELATIONS",
+  "time_allowed": null,
+  "max_marks": "30 MARKS",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Describe the objectives of IR.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain the characteristics of IR.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What are the major parties in IR?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "location": "header",
+      "printed_text": "MMS-",
+      "corrected_text": "MMS- 52D",
+      "kind": "handwritten_override",
+      "likely_intent": "genuine_correction"
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "minor_errata",
+    "score": 94,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [
+      "'MMS-' corrected to 'MMS- 52D' in scan (header)"
+    ],
+    "warnings": []
+  },
+  "id": "a2b32b2e54df",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 03/Industrial Relations [mms-528].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T12:06:24",
+  "plain_text": "DOON UNIVERSITY\nMID TERM MAKE UP EXAM OCT-NOV 2014\nSCHOOL OF MANAGEMENT\nMBA-III SEMESTER\nMMS- 52D\nINDUSTRIAL RELATIONS\n30 MARKS\n1 Describe the objectives of IR.\n2 Explain the characteristics of IR.\n3 What are the major parties in IR?"
+}

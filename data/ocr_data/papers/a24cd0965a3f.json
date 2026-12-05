@@ -1,0 +1,65 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examinations-Fourth Semester- 2013",
+  "academic_year": "2013",
+  "school_department": "School of Communication",
+  "program": "M.A. Integrated Communication",
+  "course_code": "COMM: 255",
+  "course_title": "Radio Production",
+  "time_allowed": "1 Hour",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": "(Written)",
+      "instructions": "Attempt both the questions from section A and it will carry 10 marks. Time Allowed: 1 Hour",
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "Discuss different types of radio program formats.",
+          "marks": "5marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2",
+          "text": "What do you know about different types of microphones?",
+          "marks": "5marks",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": "(Assignment)",
+      "instructions": "Section B is based on the assignments that are related with actual radio production output and it will carry 40marks.",
+      "questions": []
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "31-5-013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "a24cd0965a3f",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 04/Radio Production [Comm-255(2013)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T12:44:25",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examinations-Fourth Semester- 2013\n2013\nSchool of Communication\nM.A. Integrated Communication\nCOMM: 255\nRadio Production\n1 Hour\n50\nSection A\n(Written)\nAttempt both the questions from section A and it will carry 10 marks. Time Allowed: 1 Hour\nQ1 Discuss different types of radio program formats.\nQ2 What do you know about different types of microphones?\nSection B\n(Assignment)\nSection B is based on the assignments that are related with actual radio production output and it will carry 40marks."
+}

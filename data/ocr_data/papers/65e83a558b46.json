@@ -1,0 +1,75 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-term Examination, First Semester, 2012-13 (Make-up)",
+  "academic_year": "2012-13",
+  "school_department": "School of Communication",
+  "program": "M.A.",
+  "course_code": "COM-625",
+  "course_title": "Communication and Social Theory",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt any THREE questions. Each question is to be answered in about 1000 words. (Marks: 10 x 3 = 30)"
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Discuss Bell's account of the transformation of society in the context of technology.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Discuss the concept of, 'network society,' and its applicability to developing communities.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is meant by the term, 'cyborg?' How would you characterize, 'cyborg subjectivity?' Discuss.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is Virilio's perspective on the relationship between democracy and the 'dictatorship of speed?' Do you agree with him? Discuss.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24/11/12"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "65e83a558b46",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 01/Communication and Social Theory [comm-625(2012)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T12:30:29",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-term Examination, First Semester, 2012-13 (Make-up)\n2012-13\nSchool of Communication\nM.A.\nCOM-625\nCommunication and Social Theory\n2 Hours\n30\nAttempt any THREE questions. Each question is to be answered in about 1000 words. (Marks: 10 x 3 = 30)\n1 Discuss Bell's account of the transformation of society in the context of technology.\n2 Discuss the concept of, 'network society,' and its applicability to developing communities.\n3 What is meant by the term, 'cyborg?' How would you characterize, 'cyborg subjectivity?' Discuss.\n4 What is Virilio's perspective on the relationship between democracy and the 'dictatorship of speed?' Do you agree with him? Discuss."
+}

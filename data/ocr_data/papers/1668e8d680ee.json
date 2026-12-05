@@ -1,0 +1,113 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examinations, fourth Semester 2016.",
+  "academic_year": "2016",
+  "school_department": null,
+  "program": "M.A Integrated (German)",
+  "course_code": "SLG -210",
+  "course_title": "Cultural History of Europe",
+  "time_allowed": "2HOURS",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Maximum Marks : 30",
+      "questions": [
+        {
+          "num": "Q1 .",
+          "text": "Write short note on the following-",
+          "marks": "15 marks",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "The Anabaptists",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "DevotioModerna",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Lutherans",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Peace of Augsburg",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "Indulgence",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "What is Calvinism? How did it come into existence?",
+          "marks": "4 marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Did women play any role in the Reformation? Explain by giving few examples?",
+          "marks": "3 marks",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "8 marks",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Discuss Reformation in detail and also throw light on the causes of the Reformation. What were the religious and social effects of the Reformation?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "514)2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 45,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "1668e8d680ee",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 04/Cultural History of Europe [slg-210]_629.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T12:01:25",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examinations, fourth Semester 2016.\n2016\nM.A Integrated (German)\nSLG -210\nCultural History of Europe\n2HOURS\n30\nSection A\nMaximum Marks : 30\nQ1 . Write short note on the following-\n1. The Anabaptists\n2. DevotioModerna\n3. Lutherans\n4. Peace of Augsburg\n5. Indulgence\nSection B\nQ1. What is Calvinism? How did it come into existence?\nQ2. Did women play any role in the Reformation? Explain by giving few examples?\nSection C\n8 marks\nQ1. Discuss Reformation in detail and also throw light on the causes of the Reformation. What were the religious and social effects of the Reformation?"
+}

@@ -1,0 +1,152 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Sem Examination, 2012",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "5 yrs Integrated Mass Communication, 1st Sem Make UP Exam",
+  "course_code": "COMM 104",
+  "course_title": "Development of Media",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "Attempt any Five.\nWrite in short about:",
+      "questions": [
+        {
+          "num": "1",
+          "text": "INSAT",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Reality Shows",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Cable TV",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Yu-vani",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Bengal Gazette",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "TOI",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Vidh Bharti",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": "Attempt any two",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Briefly trace the development of TV in India.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What are the constitutional provisions regarding the freedom of press.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Describe the powers and functions of Prasar Bharati?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Attempt any two",
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "Indian press played a remarkable role in the freedom struggle.Comment",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2",
+          "text": "What are the advantages and disadvantages of Internet.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3",
+          "text": "Write about contemporary trends of TV broadcasting in India?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "30/11/12"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "eb962782e8b6",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 01/Development of Media [COMM-104(2012)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T12:21:02",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Sem Examination, 2012\nSchool of Communication\n5 yrs Integrated Mass Communication, 1st Sem Make UP Exam\nCOMM 104\nDevelopment of Media\n2 Hours\n30\nNote: Attempt All Questions from Sections A,B,C\nSECTION A\nAttempt any Five.\nWrite in short about:\n1 INSAT\n2 Reality Shows\n3 Cable TV\n4 Yu-vani\n5 Bengal Gazette\n6 TOI\n7 Vidh Bharti\nSECTION B\nAttempt any two\n1 Briefly trace the development of TV in India.\n2 What are the constitutional provisions regarding the freedom of press.\n3 Describe the powers and functions of Prasar Bharati?\nSection C\nAttempt any two\nQ1 Indian press played a remarkable role in the freedom struggle.Comment\nQ2 What are the advantages and disadvantages of Internet.\nQ3 Write about contemporary trends of TV broadcasting in India?"
+}

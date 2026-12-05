@@ -1,0 +1,73 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination, September 2014",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated Languages Semester V",
+  "course_code": "SLS-303",
+  "course_title": "Spanish for Specific Means I",
+  "time_allowed": "15 min per student",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Attempt all Questions. (Marks= 30 points)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Presente el tema escogido a través de una presentación en PPT. Deberá utilizar el vocabulario relacionado con el sector que se ha enseñado en la clase.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Desarrollo del tema",
+              "marks": "( 5 points)"
+            },
+            {
+              "label": "b)",
+              "text": "Contenido",
+              "marks": "(5 points)"
+            },
+            {
+              "label": "c)",
+              "text": "Vocabulario y expresiones sector",
+              "marks": "(15 points)"
+            },
+            {
+              "label": "d)",
+              "text": "Expresión Oral",
+              "marks": "( 5 points)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "816789f940cc",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 05/Spanish for Specific Means I [sls-303(2014)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T12:11:49",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination, September 2014\nSchool of Languages\nM.A. Integrated Languages Semester V\nSLS-303\nSpanish for Specific Means I\n15 min per student\n30\nNote: Attempt All Questions from Sections A\nSECTION: A\nAttempt all Questions. (Marks= 30 points)\n1 Presente el tema escogido a través de una presentación en PPT. Deberá utilizar el vocabulario relacionado con el sector que se ha enseñado en la clase.\na) Desarrollo del tema\nb) Contenido\nc) Vocabulario y expresiones sector\nd) Expresión Oral"
+}

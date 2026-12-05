@@ -1,0 +1,71 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid term Examination September 2014",
+  "academic_year": null,
+  "school_department": "SCHOOL OF MANAGEMENT",
+  "program": "MBA-I Semester",
+  "course_code": "MMS – 506",
+  "course_title": "ORGANIZATIONAL BEHAVIOR",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Why is Psychology so important in organizational behavior ?",
+          "marks": "7",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "“OB is relevant for managers of all functional areas”. Discuss",
+          "marks": "7",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "“OB is all a game of dependent –independent variables”. Discuss",
+          "marks": "7",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Discuss Hofsteede’s framework.",
+          "marks": "9",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "3a98c0445876",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 01/Organizational Behaviour [mms-506(2014)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T12:13:47",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid term Examination September 2014\nSCHOOL OF MANAGEMENT\nMBA-I Semester\nMMS – 506\nORGANIZATIONAL BEHAVIOR\n2 hours\n30\n1 Why is Psychology so important in organizational behavior ?\n2 “OB is relevant for managers of all functional areas”. Discuss\n3 “OB is all a game of dependent –independent variables”. Discuss\n4 Discuss Hofsteede’s framework."
+}

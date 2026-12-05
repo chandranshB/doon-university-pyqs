@@ -1,0 +1,82 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "MID SEMESTER EXAMINATION March 2017",
+  "academic_year": null,
+  "school_department": "SCHOOL OF MANAGEMENT",
+  "program": "IMBA-VIII SEMESTER",
+  "course_code": "IMBA -804",
+  "course_title": "BUSINESS TO BUSINESS MARKETING",
+  "time_allowed": null,
+  "max_marks": null,
+  "general_instructions": [
+    "Attempt all five questions .All questions carry equal marks."
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Define Business to Business Marketing?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What are the areas of differences in industrial vs consumer marketing?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Give the characteristics of Distribution Channels of B2B?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Give the characteristics of B2B demands?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What are the goals of purchasing in case of B2B markets?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "22-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 0,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "773781345292",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 08/Business to Business Marketing [IMBA 804].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T12:20:17",
+  "plain_text": "DOON UNIVERSITY\nMID SEMESTER EXAMINATION March 2017\nSCHOOL OF MANAGEMENT\nIMBA-VIII SEMESTER\nIMBA -804\nBUSINESS TO BUSINESS MARKETING\nAttempt all five questions .All questions carry equal marks.\n1 Define Business to Business Marketing?\n2 What are the areas of differences in industrial vs consumer marketing?\n3 Give the characteristics of Distribution Channels of B2B?\n4 Give the characteristics of B2B demands?\n5 What are the goals of purchasing in case of B2B markets?"
+}

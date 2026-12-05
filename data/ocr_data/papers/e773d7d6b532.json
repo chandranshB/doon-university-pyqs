@@ -1,0 +1,89 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination",
+  "academic_year": "2013",
+  "school_department": "School of Management",
+  "program": "MBA",
+  "course_code": "MMS-517",
+  "course_title": "Leadership Skills And Practices",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt all questions"
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Define Leadership",
+          "marks": "3 marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What is the importance of leadership",
+          "marks": "5 marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Explain the various leadership theory paradigms",
+          "marks": "8 marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Explain the various leadership traits",
+          "marks": "5 marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Explain managerial grid",
+          "marks": "5 marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Explain LMP",
+          "marks": "4 marks",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "4-4-13"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "e773d7d6b532",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 02/Leadership skills and Practices [mms-517(2013)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T12:01:46",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination\n2013\nSchool of Management\nMBA\nMMS-517\nLeadership Skills And Practices\n2 Hours\n30\nAttempt all questions\n1. Define Leadership\n2. What is the importance of leadership\n3. Explain the various leadership theory paradigms\n4. Explain the various leadership traits\n5. Explain managerial grid\n6. Explain LMP"
+}

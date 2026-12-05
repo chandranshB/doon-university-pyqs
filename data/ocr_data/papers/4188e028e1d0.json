@@ -1,0 +1,121 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid semester Examination, 2016",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "5 years Integrated MA Communication 4th sem",
+  "course_code": "COMMM 250",
+  "course_title": "Reporting and writing for Electronic media",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION- A",
+      "subheading": null,
+      "instructions": "Q.1 Write short notes on the following. Attempt any five. Very short answer type question.",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Write short notes on the following.",
+          "marks": "3X5=15 Marks",
+          "subquestions": [
+            {
+              "label": "i.",
+              "text": "Voice over",
+              "marks": null
+            },
+            {
+              "label": "ii.",
+              "text": "ENG",
+              "marks": null
+            },
+            {
+              "label": "iii.",
+              "text": "Stand up",
+              "marks": null
+            },
+            {
+              "label": "iv.",
+              "text": "Anchor- Byte",
+              "marks": null
+            },
+            {
+              "label": "v.",
+              "text": "Phono",
+              "marks": null
+            },
+            {
+              "label": "vi.",
+              "text": "Live telecast",
+              "marks": null
+            },
+            {
+              "label": "vii.",
+              "text": "SILSOT",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION – B",
+      "subheading": null,
+      "instructions": "Attempt any one. Short answer type question.",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "What is the difference between the Television and Print journalism?",
+          "marks": "5X1=5 Marks",
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Discuss the role of a news team in TV?",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – C",
+      "subheading": null,
+      "instructions": "Attempt the question. Applied question type.",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Write a Television news script in News package format related to any current issue in your city.",
+          "marks": "10X1=10 Marks",
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "2/4/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 16,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 16 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "4188e028e1d0",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 04/Reporting and Writing for Electronic Media [comm-250].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T12:44:50",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid semester Examination, 2016\nSchool of Communication\n5 years Integrated MA Communication 4th sem\nCOMMM 250\nReporting and writing for Electronic media\n2 Hours\n30\nSECTION- A\nQ.1 Write short notes on the following. Attempt any five. Very short answer type question.\nQ.1 Write short notes on the following.\ni. Voice over\nii. ENG\niii. Stand up\niv. Anchor- Byte\nv. Phono\nvi. Live telecast\nvii. SILSOT\nSECTION – B\nAttempt any one. Short answer type question.\nQ.1 What is the difference between the Television and Print journalism?\nQ.2 Discuss the role of a news team in TV?\nSection – C\nAttempt the question. Applied question type.\nQ.1 Write a Television news script in News package format related to any current issue in your city."
+}

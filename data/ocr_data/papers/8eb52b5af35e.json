@@ -1,0 +1,80 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2017",
+  "academic_year": null,
+  "school_department": "Department of Spanish Studies, School of Languages",
+  "program": "M.A. Integrated Spanish Semester II",
+  "course_code": "SLS-208",
+  "course_title": "Communicative Spanish-II",
+  "time_allowed": "15-20 minutes per student",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION A:",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Conversation",
+          "marks": "(Marks: 15)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "sentences with verbs",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "sentences with conjunciones",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "dialogo en condicional",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "preposiciones",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "text": "Audio.",
+          "marks": "(Marks: 15)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "23/3/2017 X"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "8eb52b5af35e",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 02/Communicative Spanish II [SLS 208].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T12:11:26",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2017\nDepartment of Spanish Studies, School of Languages\nM.A. Integrated Spanish Semester II\nSLS-208\nCommunicative Spanish-II\n15-20 minutes per student\n30\nSECTION A:\n1 Conversation\na. sentences with verbs\nb. sentences with conjunciones\nc. dialogo en condicional\nd. preposiciones\n2 Audio."
+}

@@ -1,0 +1,122 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Final Semester Examination, Second Semester, 2016",
+  "academic_year": null,
+  "school_department": "Department of German Studies",
+  "program": "M.A. Integrated (German)",
+  "course_code": "SLG: 110",
+  "course_title": "India and Germany –II",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section: A",
+      "subheading": null,
+      "instructions": "(3X2 = 6 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is October fest? How it is celebrated.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Who is known as father of Economic Miracle of Germany. Was is really a Miracle.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "How many times and when Germany hosted Olympic Games.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section: B",
+      "subheading": null,
+      "instructions": "(3X4= 12 Marks) (Answer any three:)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is Berlin Blockade",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain the legal System of Germany",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Write a short note about Sports in Germany",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What do you know about Konference of Potsdam",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section: C",
+      "subheading": null,
+      "instructions": "(6X2= 12 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain the foreign policies of Germany",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is the importance of SME's in Germany Economy",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "11/04/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "66590303adbd",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 02/India and Germany -II [slg-110].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T12:18:47",
+  "plain_text": "Doon University, Dehradun\nFinal Semester Examination, Second Semester, 2016\nDepartment of German Studies\nM.A. Integrated (German)\nSLG: 110\nIndia and Germany –II\n2 Hours\n30\nSection: A\n(3X2 = 6 Marks)\n1 What is October fest? How it is celebrated.\n2 Who is known as father of Economic Miracle of Germany. Was is really a Miracle.\n3 How many times and when Germany hosted Olympic Games.\nSection: B\n(3X4= 12 Marks) (Answer any three:)\n1 What is Berlin Blockade\n2 Explain the legal System of Germany\n3 Write a short note about Sports in Germany\n4 What do you know about Konference of Potsdam\nSection: C\n(6X2= 12 Marks)\n1 Explain the foreign policies of Germany\n2 What is the importance of SME's in Germany Economy"
+}

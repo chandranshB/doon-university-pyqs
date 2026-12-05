@@ -1,0 +1,85 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2017",
+  "academic_year": null,
+  "school_department": "Department of Spanish Studies, School of Languages",
+  "program": "M.A. Integrated Spanish Semester II",
+  "course_code": "SLS-106",
+  "course_title": "Everyday Spanish-II",
+  "time_allowed": "15 minutes per student",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION A:",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Reading",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Conversation",
+          "marks": "20",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "tienda de ropa",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "physical and personality description of your classmate",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "sentences with: conjunciones",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "sentences with adverbios.",
+              "marks": null
+            },
+            {
+              "label": "e.",
+              "text": "say which are the preposiciones.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "22-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "ae14310dd878",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 02/Everyday Spanish-II [SLS 106].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T12:19:51",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2017\nDepartment of Spanish Studies, School of Languages\nM.A. Integrated Spanish Semester II\nSLS-106\nEveryday Spanish-II\n15 minutes per student\n30\nSECTION A:\n1 Reading\n2 Conversation\na. tienda de ropa\nb. physical and personality description of your classmate\nc. sentences with: conjunciones\nd. sentences with adverbios.\ne. say which are the preposiciones."
+}

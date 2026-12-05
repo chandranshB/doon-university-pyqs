@@ -1,0 +1,127 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination, Third Semester, 2014",
+  "academic_year": "2014",
+  "school_department": "School of Management",
+  "program": null,
+  "course_code": "IMBA-302",
+  "course_title": "Foundation of Human Resource Management",
+  "time_allowed": "90 Minutes",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Attempt all questions in 25 words each. (Marks: 7*2=14)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Define HRM.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Define Recruitment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What is meant by Human Resource Planning?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Define selection.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "What is reference checking in selection?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Who are Generation Y?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Mention the steps involved in selection process.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Attempt any two questions: (Marks: 2*8=16)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What are the different sources of recruitment? Explain any three external sources of recruitment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Explain in detail the process of Human Resource Planning? Write its importance in organizations.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "“There has been a knowledge explosion in the field of Human Resource Management in the recent past and the trend is likely to continue in future.” Elaborate the statement and mention the functions of HRM.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Explain any two methods of selection process in detail.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "2fb20cf6affb",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 01/Foundation of Human Resource Management [imba-302(2014)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T12:30:46",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination, Third Semester, 2014\n2014\nSchool of Management\nIMBA-302\nFoundation of Human Resource Management\n90 Minutes\n30\nSECTION: A\nAttempt all questions in 25 words each. (Marks: 7*2=14)\n1. Define HRM.\n2. Define Recruitment.\n3. What is meant by Human Resource Planning?\n4. Define selection.\n5. What is reference checking in selection?\n6. Who are Generation Y?\n7. Mention the steps involved in selection process.\nSECTION: B\nAttempt any two questions: (Marks: 2*8=16)\n1. What are the different sources of recruitment? Explain any three external sources of recruitment.\n2. Explain in detail the process of Human Resource Planning? Write its importance in organizations.\n3. “There has been a knowledge explosion in the field of Human Resource Management in the recent past and the trend is likely to continue in future.” Elaborate the statement and mention the functions of HRM.\n4. Explain any two methods of selection process in detail."
+}

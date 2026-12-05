@@ -1,0 +1,110 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Mid Term Examination March, 2016",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "MA Integrated (Chinese)",
+  "course_code": "SLC-210",
+  "course_title": "China 1949 on words",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt all questions section from A,B and C"
+  ],
+  "sections": [
+    {
+      "heading": "Section – A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "What do you know about Hua Guafeng? Was he a successful successor of Mao? (300 words)",
+          "marks": "(Marks 1x6=6)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Discuss, the features of Deng’s Socialism (300 words)",
+          "marks": "(Marks 1x6=6)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Explain, Mao was fond of equality, Deng was fond of prosperity. (300 words)",
+          "marks": "(Marks 1x6=6)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Write shorts notes on the following. (150 words each)",
+          "marks": "(Marks 3x4=12)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Fifth Modernization",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "Four Modernizations",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "Four Cardinal Principles",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "12th Party Congress",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "2/4/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "ea289e55d867",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 02/China 1949 onwords [slc-210(2.4.2016)]_375.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T12:14:08",
+  "plain_text": "Doon University, Dehradun\nMid Term Examination March, 2016\nSchool of Languages\nMA Integrated (Chinese)\nSLC-210\nChina 1949 on words\n2 hours\n30\nAttempt all questions section from A,B and C\nSection – A\nQ.1 What do you know about Hua Guafeng? Was he a successful successor of Mao? (300 words)\nSection – B\nQ.1 Discuss, the features of Deng’s Socialism (300 words)\nQ.2 Explain, Mao was fond of equality, Deng was fond of prosperity. (300 words)\nSection – C\nQ.1 Write shorts notes on the following. (150 words each)\na. Fifth Modernization\nb. Four Modernizations\nc. Four Cardinal Principles\nd. 12th Party Congress"
+}

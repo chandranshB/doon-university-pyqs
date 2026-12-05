@@ -1,0 +1,135 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination, First Semester, 2014",
+  "academic_year": "2014",
+  "school_department": "School of Management",
+  "program": null,
+  "course_code": "IMBA 101",
+  "course_title": "Foundations of Management",
+  "time_allowed": "90 Minutes",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt all sections."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "I Attempt all questions in about 25 words each. (Marks: 7*2=14)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Define management.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Briefly explain the functions of management?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is the concept of differential piece rate system?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What are the three administrative skills used by managers?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What is scalar chain?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Define planning.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Define effectiveness and efficiency.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "II. Attempt any two questions: (Marks: 2*8=16)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain the theory of Scientific Management given by F.W.Taylor. Why was this theory criticised?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Write short notes on the following:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a",
+              "text": "Management Art or Science.",
+              "marks": null
+            },
+            {
+              "label": "b",
+              "text": "Planning process",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3",
+          "text": "What are the Fourteen principles given by Henry Fayol? Explain any seven principles in detail.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24/9/2014"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "3461d0ad8060",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 01/Foundation of Management [imba-101(2014)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T12:27:03",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination, First Semester, 2014\n2014\nSchool of Management\nIMBA 101\nFoundations of Management\n90 Minutes\n30\nNote: Attempt all sections.\nSECTION: A\nI Attempt all questions in about 25 words each. (Marks: 7*2=14)\n1 Define management.\n2 Briefly explain the functions of management?\n3 What is the concept of differential piece rate system?\n4 What are the three administrative skills used by managers?\n5 What is scalar chain?\n6 Define planning.\n7 Define effectiveness and efficiency.\nSECTION: B\nII. Attempt any two questions: (Marks: 2*8=16)\n1 Explain the theory of Scientific Management given by F.W.Taylor. Why was this theory criticised?\n2 Write short notes on the following:\na Management Art or Science.\nb Planning process\n3 What are the Fourteen principles given by Henry Fayol? Explain any seven principles in detail."
+}

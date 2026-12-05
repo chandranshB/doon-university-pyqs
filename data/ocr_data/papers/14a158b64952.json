@@ -1,0 +1,105 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, March 2016",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "2 Years M.A. in Communication, Semester IV And 5 Years Integrated MA in Communication, Semester X",
+  "course_code": "COMM 635",
+  "course_title": "Producing for Radio",
+  "time_allowed": "3 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Part A",
+      "subheading": null,
+      "instructions": "(20 Marks)",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Discuss the qualities and limitations of Radio.",
+          "marks": "(8 Marks)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "OR",
+              "text": "Discuss the basic principles of writing for Radio.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.2",
+          "text": "Write short notes on any three of the following",
+          "marks": "(Marks 4X3= 12Marks)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Objectives of All India Radio",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Popularity of F.M. Radio",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Three tier broadcasting system of All India Radio.",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "Special target audience based program",
+              "marks": null
+            },
+            {
+              "label": "(e)",
+              "text": "Propagation of radio waves.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Part B",
+      "subheading": null,
+      "instructions": "(10 Marks)",
+      "questions": [
+        {
+          "num": "",
+          "text": "Related Assignments/Production",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "21/4/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "14a158b64952",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 04/Producing for Radio [comm-635].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T12:44:04",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, March 2016\nSchool of Communication\n2 Years M.A. in Communication, Semester IV And 5 Years Integrated MA in Communication, Semester X\nCOMM 635\nProducing for Radio\n3 Hours\n30\nPart A\n(20 Marks)\nQ.1 Discuss the qualities and limitations of Radio.\nOR Discuss the basic principles of writing for Radio.\nQ.2 Write short notes on any three of the following\n(a) Objectives of All India Radio\n(b) Popularity of F.M. Radio\n(c) Three tier broadcasting system of All India Radio.\n(d) Special target audience based program\n(e) Propagation of radio waves.\nPart B\n(10 Marks)\nRelated Assignments/Production"
+}

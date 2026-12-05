@@ -1,0 +1,119 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Final Semester Examination, Fifth Semester, 2015-2016",
+  "academic_year": "2015-2016",
+  "school_department": "Department of German Studies",
+  "program": "M.A. integrated German",
+  "course_code": "SLG-306",
+  "course_title": "German Linguistics-II",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "(2X3=6 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Wie heißen die kleinste und oberste Einheit der Syntax",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Was ist eine Phrase. Welche Typen von Phrase kennen Sie",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "was bedeutet logikbezogene Satz und psychologischebezone Satz",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "(5X3=15 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Was ist der Unterschied zwischen Kompetenz und Performance",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Was bedeutet Verbvalenz. Stellen Sie die Typen von Verbvalenz vor",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Was verstehen Sie unter dem Begriff „IC Analyse“ oder PS- Regeln",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "(3X3= 9 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Welche Syntaktische Kategorien kennen Sie Machen Sie Bitte die Baum Strukturen für ;",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Das Kind spielt in den Garten",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "The boy saw the man with the Telescope",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "4.4.2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "bb9f6f195580",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 05/German Linguistics-II [slg-306].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T12:23:37",
+  "plain_text": "Doon University, Dehradun\nFinal Semester Examination, Fifth Semester, 2015-2016\n2015-2016\nDepartment of German Studies\nM.A. integrated German\nSLG-306\nGerman Linguistics-II\n2 Hours\n30\nSection A\n(2X3=6 Marks)\n1 Wie heißen die kleinste und oberste Einheit der Syntax\n2 Was ist eine Phrase. Welche Typen von Phrase kennen Sie\n3 was bedeutet logikbezogene Satz und psychologischebezone Satz\nSection B\n(5X3=15 Marks)\n1 Was ist der Unterschied zwischen Kompetenz und Performance\n2 Was bedeutet Verbvalenz. Stellen Sie die Typen von Verbvalenz vor\n3 Was verstehen Sie unter dem Begriff „IC Analyse“ oder PS- Regeln\nSection C\n(3X3= 9 Marks)\n1 Welche Syntaktische Kategorien kennen Sie Machen Sie Bitte die Baum Strukturen für ;\n1. Das Kind spielt in den Garten\n2. The boy saw the man with the Telescope"
+}

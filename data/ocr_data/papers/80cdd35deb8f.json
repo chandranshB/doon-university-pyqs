@@ -1,0 +1,90 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination, Sixth Semester-2013",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A Integrated (Chinese)",
+  "course_code": "SLC 308",
+  "course_title": "Composition-IV",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt all the questions"
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Attempt any one question. (300 字左右) (Marks: 1X6=6)",
+      "questions": [
+        {
+          "num": "Q 1.",
+          "text": "对你来说什么是友谊？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q 2.",
+          "text": "谈谈印度妇女结婚后的工作问题。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt any two questions. (500 字左右) (Marks: 2X12=24)",
+      "questions": [
+        {
+          "num": "Q 1.",
+          "text": "写一篇《我的父亲母亲》的观后感。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q 2.",
+          "text": "谈“美”和“丑”。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q 3.",
+          "text": "论“学习”。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "7",
+    "3.4.2013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "80cdd35deb8f",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 06/Composition-IV [slc-308(2013)]_539.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T12:12:04",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination, Sixth Semester-2013\nSchool of Languages\nM.A Integrated (Chinese)\nSLC 308\nComposition-IV\n2 Hours\n30\nNote: Attempt all the questions\nSection A\nAttempt any one question. (300 字左右) (Marks: 1X6=6)\nQ 1. 对你来说什么是友谊？\nQ 2. 谈谈印度妇女结婚后的工作问题。\nSection B\nAttempt any two questions. (500 字左右) (Marks: 2X12=24)\nQ 1. 写一篇《我的父亲母亲》的观后感。\nQ 2. 谈“美”和“丑”。\nQ 3. 论“学习”。"
+}

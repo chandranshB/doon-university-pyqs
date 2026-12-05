@@ -1,0 +1,120 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "END SEMESTER PAPER, MAY 2016, SCHOOL OF SOCIAL SCIENCES, Second Semester",
+  "academic_year": "MAY 2016",
+  "school_department": "SCHOOL OF SOCIAL SCIENCES",
+  "program": "MSc INTEGRATED ECONOMICS, ENGLISH LANGUAGE, LITERATURE AND APPLICATIONS",
+  "course_code": "SSG-571",
+  "course_title": null,
+  "time_allowed": "3 hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section-A",
+      "subheading": null,
+      "instructions": "(2x5=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Define the following terms: (with suitable examples)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "i)",
+              "text": "Direct Speech",
+              "marks": null
+            },
+            {
+              "label": "ii)",
+              "text": "active voice",
+              "marks": null
+            },
+            {
+              "label": "iii)",
+              "text": "past perfect tense",
+              "marks": null
+            },
+            {
+              "label": "iv)",
+              "text": "modal verb",
+              "marks": null
+            },
+            {
+              "label": "v)",
+              "text": "adverb",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section-B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "2",
+          "text": "Write a letter to the Prime Minister of India, giving your suggestions to end unemployment.",
+          "marks": "10m",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "How does non-verbal communication help to assess the personality of an individual?",
+          "marks": "5m",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section- C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "4",
+          "text": "Explain the various sectors where PPT i.e. Power Point Presentations are used.",
+          "marks": "5m",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What are the points you should keep in mind while preparing and presenting a PPT?",
+          "marks": "20m",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "31/5/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "3dbf6a70a0cc",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 02/English Language,Literature and Applications [ssg-571].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T12:16:45",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEND SEMESTER PAPER, MAY 2016, SCHOOL OF SOCIAL SCIENCES, Second Semester\nMAY 2016\nSCHOOL OF SOCIAL SCIENCES\nMSc INTEGRATED ECONOMICS, ENGLISH LANGUAGE, LITERATURE AND APPLICATIONS\nSSG-571\n3 hours\n50\nSection-A\n(2x5=10)\n1 Define the following terms: (with suitable examples)\ni) Direct Speech\nii) active voice\niii) past perfect tense\niv) modal verb\nv) adverb\nSection-B\n2 Write a letter to the Prime Minister of India, giving your suggestions to end unemployment.\n3 How does non-verbal communication help to assess the personality of an individual?\nSection- C\n4 Explain the various sectors where PPT i.e. Power Point Presentations are used.\n5 What are the points you should keep in mind while preparing and presenting a PPT?"
+}

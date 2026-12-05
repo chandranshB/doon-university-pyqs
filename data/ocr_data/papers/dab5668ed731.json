@@ -1,0 +1,108 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "MID-TERM EXAMINATIONS, MARCH-2017",
+  "academic_year": null,
+  "school_department": "SCHOOL OF TECHNOLOGY",
+  "program": "MCA INTEGRATED HONOURS, IIND SEMESTER",
+  "course_code": "STM-510",
+  "course_title": "TECHNICAL WRITING",
+  "time_allowed": "2hrs",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section- A",
+      "subheading": null,
+      "instructions": "Define.the following terms:",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Communication",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Non- Verbal Communication",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Memorandum",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Group Discussion",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section- B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "5.",
+          "text": "What are the barriers to communication?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Explain the difference between active and passive listening?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section- C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "7.",
+          "text": "Explain the various kinds of interviews used in the selection process to choose the most deserving candidate.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "22/3/17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "dab5668ed731",
+  "source_path": "01_Question_Papers (PYQs)/School of Technology/MCA/Semester 02/Technical Writing [STM 510].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T12:02:06",
+  "plain_text": "DOON UNIVERSITY\nMID-TERM EXAMINATIONS, MARCH-2017\nSCHOOL OF TECHNOLOGY\nMCA INTEGRATED HONOURS, IIND SEMESTER\nSTM-510\nTECHNICAL WRITING\n2hrs\n30\nSection- A\nDefine.the following terms:\n1. Communication\n2. Non- Verbal Communication\n3. Memorandum\n4. Group Discussion\nSection- B\n5. What are the barriers to communication?\n6. Explain the difference between active and passive listening?\nSection- C\n7. Explain the various kinds of interviews used in the selection process to choose the most deserving candidate."
+}

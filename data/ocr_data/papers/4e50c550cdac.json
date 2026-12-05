@@ -1,0 +1,112 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Fourth Semester 2017",
+  "academic_year": "2017",
+  "school_department": null,
+  "program": "M.A Integrated (German)",
+  "course_code": "SLG 207",
+  "course_title": "Aufsatzkurs",
+  "time_allowed": "2 HOURS",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Beschreiben Sie die folgenden Begriffe.",
+          "marks": "12 Marks",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "",
+              "text": "Karneval",
+              "marks": null
+            },
+            {
+              "label": "",
+              "text": "Bioprodukte",
+              "marks": null
+            },
+            {
+              "label": "",
+              "text": "Ferien auf Balkonien",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Schreiben Sie einen Aufsatz zum Thema",
+          "marks": "8 Marks",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "",
+              "text": "Europa",
+              "marks": null
+            },
+            {
+              "label": "",
+              "text": "oder",
+              "marks": null
+            },
+            {
+              "label": "",
+              "text": "Wer nicht liest, ist doof",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Mündliche Prüfung",
+          "marks": "10 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24/3/2017"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "4e50c550cdac",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 04/Aufsatzkurs [SLG 207].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T12:09:31",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Fourth Semester 2017\n2017\nM.A Integrated (German)\nSLG 207\nAufsatzkurs\n2 HOURS\n30\nSection A\nQ1. Beschreiben Sie die folgenden Begriffe.\nKarneval\nBioprodukte\nFerien auf Balkonien\nSection B\nQ1. Schreiben Sie einen Aufsatz zum Thema\nEuropa\noder\nWer nicht liest, ist doof\nSection C\nQ1. Mündliche Prüfung"
+}

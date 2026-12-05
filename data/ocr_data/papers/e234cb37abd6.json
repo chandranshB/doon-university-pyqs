@@ -1,0 +1,82 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Mid-Term Examination, 2017",
+  "academic_year": null,
+  "school_department": "School of Management",
+  "program": "IMBA-2nd Semester",
+  "course_code": "IMBA- 201",
+  "course_title": "Business Economics",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt any three questions from the following:"
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "What do you understand by macro economics? Explain its nature and scope.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain the features of monopolistic competition.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is monopoly market? What are its features? How does it differentiate from oligopoly market?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Explain business cycle. What is the process of business cycle?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Define pricing strategy. What are the various types of pricing strategies?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "20-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "e234cb37abd6",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 02/Business Economics [IMBA 201].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T12:20:03",
+  "plain_text": "Doon University\nMid-Term Examination, 2017\nSchool of Management\nIMBA-2nd Semester\nIMBA- 201\nBusiness Economics\n2 Hours\n30\nAttempt any three questions from the following:\n1 What do you understand by macro economics? Explain its nature and scope.\n2 Explain the features of monopolistic competition.\n3 What is monopoly market? What are its features? How does it differentiate from oligopoly market?\n4 Explain business cycle. What is the process of business cycle?\n5 Define pricing strategy. What are the various types of pricing strategies?"
+}

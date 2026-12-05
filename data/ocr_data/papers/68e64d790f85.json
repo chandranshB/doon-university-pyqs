@@ -1,0 +1,88 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, 2016",
+  "academic_year": "2016",
+  "school_department": "Department of Spanish Studies, School of Languages",
+  "program": "M.A. Integrated Spanish Semester X",
+  "course_code": "SLS-507",
+  "course_title": "Latin American Literature-II: XX Century",
+  "time_allowed": "3 hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Responde a cualquier cinco de las siguientes preguntas: (Marks: 10x5=50)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "El tiempo y el espacio borgesiano.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "El Modernismo latinoamericano.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "El Postboom como una reacción al Boom literario",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Escribe sobre la muerte y el horror en el repertorio literario de Horacio Quiroga.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "El destino en Cien Años de Soledad.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "La dicotomía de la civilización y la barbarie en la literatura latinoamericana del siglo XX.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "29/5/2016",
+    "231872016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "68e64d790f85",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 10/Latin American Literature-II_XX Century [sls-507].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T12:19:12",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, 2016\n2016\nDepartment of Spanish Studies, School of Languages\nM.A. Integrated Spanish Semester X\nSLS-507\nLatin American Literature-II: XX Century\n3 hours\n50\nSECTION: A\nResponde a cualquier cinco de las siguientes preguntas: (Marks: 10x5=50)\n1 El tiempo y el espacio borgesiano.\n2 El Modernismo latinoamericano.\n3 El Postboom como una reacción al Boom literario\n4 Escribe sobre la muerte y el horror en el repertorio literario de Horacio Quiroga.\n5 El destino en Cien Años de Soledad.\n6 La dicotomía de la civilización y la barbarie en la literatura latinoamericana del siglo XX."
+}

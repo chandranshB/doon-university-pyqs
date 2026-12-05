@@ -1,0 +1,133 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Mid-Semester Examination",
+  "academic_year": null,
+  "school_department": null,
+  "program": "M.A.Communication (2nd Semester)",
+  "course_code": "Comm 521",
+  "course_title": "Mainstream Cinema and Society",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt All Sections"
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Attempt ONE of the following ( 10 Marks):",
+      "questions": [
+        {
+          "num": "1)",
+          "text": "Take up any one mainstream Hindi film and discuss it from the aspect of the social theme or themes it deals with. .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "Write about some significant themes, characters, genres , styles and techniques of mainstream cinema.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Write Notes on any TWO of the following ( 5 Marks each) :",
+      "questions": [
+        {
+          "num": "1)",
+          "text": "The Golden 60s",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "Bimal Roy and his films",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3)",
+          "text": "Manoj Kumar's patriotic cinema",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4)",
+          "text": "Alam Ara",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Write Notes on any TWO of the following(5 Marks Each):",
+      "questions": [
+        {
+          "num": "1)",
+          "text": "Guru Dutt's Pyaasa and Kagaz ke Phool",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "Studio System",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3)",
+          "text": "Raj Kapoor's socially –oriented films",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4)",
+          "text": "Any film that has made a great impact on you",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "30-3-2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 20,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 20 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "a96c6eeb20e0",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 02/Mainstream Cinema and Society [comm-521].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T12:31:08",
+  "plain_text": "Doon University\nMid-Semester Examination\nM.A.Communication (2nd Semester)\nComm 521\nMainstream Cinema and Society\n2 Hours\n30\nAttempt All Sections\nSection A\nAttempt ONE of the following ( 10 Marks):\n1) Take up any one mainstream Hindi film and discuss it from the aspect of the social theme or themes it deals with. .\n2) Write about some significant themes, characters, genres , styles and techniques of mainstream cinema.\nSection B\nWrite Notes on any TWO of the following ( 5 Marks each) :\n1) The Golden 60s\n2) Bimal Roy and his films\n3) Manoj Kumar's patriotic cinema\n4) Alam Ara\nSection C\nWrite Notes on any TWO of the following(5 Marks Each):\n1) Guru Dutt's Pyaasa and Kagaz ke Phool\n2) Studio System\n3) Raj Kapoor's socially –oriented films\n4) Any film that has made a great impact on you"
+}

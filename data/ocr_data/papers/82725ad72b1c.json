@@ -1,0 +1,122 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Mid-Semester Examination 2015-16",
+  "academic_year": "2015-16",
+  "school_department": "School of Technology, Doon University Dehradun",
+  "program": "Integrated MCA-I (Second Semester)",
+  "course_code": "STM-511",
+  "course_title": "Mathematics-II",
+  "time_allowed": "2:00-4:00PM",
+  "max_marks": "30",
+  "general_instructions": [
+    "(i) Attempt ALL the questions.",
+    "(ii) Do neat and clean work."
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Attempt ALL: (3x2=6)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Evaluate \\(\\int_{0}^{\\pi/2} \\int_{0}^{a} \\int_{0}^{\\sqrt{a^2-r^2}} r dz dr d\\theta\\).",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Change the order of integration \\(\\int_{0}^{a} dx \\int_{x}^{a^2/x} f(x,y) dy\\).",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "If \\(u = xlog(xy)\\) where \\(x^3 + y^3 + 3xy = 1\\), find \\(\\frac{du}{dx}\\).",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt ALL: (4x3=12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "If \\(v = (x^2 + y^2 + z^2)^{m/2}\\), then find the value of \\(m (m \\neq 0)\\), which make \\(\\frac{\\partial^2 v}{\\partial x^2} + \\frac{\\partial^2 v}{\\partial y^2} + \\frac{\\partial^2 v}{\\partial z^2} = 0\\).",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "If \\(x^x y^y z^z = c\\), show that at \\(x = y = z\\), \\(\\frac{\\partial^2 z}{\\partial x \\partial y} = -(xlogex)^{-1}\\).",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Find the area of curve \\((\\frac{x}{a})^{2/3} + (\\frac{y}{b})^{2/3} = 1\\).",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Attempt any THREE: (4x3=12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Prove that if the perimeter of a triangle is constant. Its area is maximum when the triangle is equilateral.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "State and prove Euler's theorem on homogeneous function.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Change the order of integration \\(\\int_{0}^{a} dx \\int_{x}^{a^2/x} f(x,y) dy\\).",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Find the volume bounded by the cylinder \\(y^2 = x, x^2 = y\\) and the planes \\(z = 0\\), \\(x + y + z = 2\\).",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "4-4-2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "82725ad72b1c",
+  "source_path": "01_Question_Papers (PYQs)/School of Technology/MCA/Semester 02/Mathematics-II [STm-511].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T12:30:11",
+  "plain_text": "Doon University\nMid-Semester Examination 2015-16\n2015-16\nSchool of Technology, Doon University Dehradun\nIntegrated MCA-I (Second Semester)\nSTM-511\nMathematics-II\n2:00-4:00PM\n30\n(i) Attempt ALL the questions.\n(ii) Do neat and clean work.\nSection A\nAttempt ALL: (3x2=6)\n1 Evaluate \\(\\int_{0}^{\\pi/2} \\int_{0}^{a} \\int_{0}^{\\sqrt{a^2-r^2}} r dz dr d\\theta\\).\n2 Change the order of integration \\(\\int_{0}^{a} dx \\int_{x}^{a^2/x} f(x,y) dy\\).\n3 If \\(u = xlog(xy)\\) where \\(x^3 + y^3 + 3xy = 1\\), find \\(\\frac{du}{dx}\\).\nSection B\nAttempt ALL: (4x3=12)\n1 If \\(v = (x^2 + y^2 + z^2)^{m/2}\\), then find the value of \\(m (m \\neq 0)\\), which make \\(\\frac{\\partial^2 v}{\\partial x^2} + \\frac{\\partial^2 v}{\\partial y^2} + \\frac{\\partial^2 v}{\\partial z^2} = 0\\).\n2 If \\(x^x y^y z^z = c\\), show that at \\(x = y = z\\), \\(\\frac{\\partial^2 z}{\\partial x \\partial y} = -(xlogex)^{-1}\\).\n3 Find the area of curve \\((\\frac{x}{a})^{2/3} + (\\frac{y}{b})^{2/3} = 1\\).\nSection C\nAttempt any THREE: (4x3=12)\n1 Prove that if the perimeter of a triangle is constant. Its area is maximum when the triangle is equilateral.\n2 State and prove Euler's theorem on homogeneous function.\n3 Change the order of integration \\(\\int_{0}^{a} dx \\int_{x}^{a^2/x} f(x,y) dy\\).\n4 Find the volume bounded by the cylinder \\(y^2 = x, x^2 = y\\) and the planes \\(z = 0\\), \\(x + y + z = 2\\)."
+}

@@ -1,0 +1,161 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Sem Examination, 2012",
+  "academic_year": "2012",
+  "school_department": "School of Communication",
+  "program": "M.A. Mass Communication, 1st Sem",
+  "course_code": "COMM 517",
+  "course_title": "Media Laws & Ethics",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C.",
+    "SECTION : A Attempt any Five."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": null,
+      "instructions": "Write in short about:",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "RNI",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Sedition",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Public Order",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Objectivity",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "OSA",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Mass Media",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Editorial",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": null,
+      "instructions": "Attempt any two",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "What were the major recommendations of the 1st Press Commission?",
+          "marks": "(8 marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Discuss the significance of the PRB act.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Write about the main provisions of the Copyright act. Mention the recent amendments in the act.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section:C",
+      "subheading": null,
+      "instructions": "Attempt any two",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "What are the power and functions of PCI. Do you think it should be made more Powerful?",
+          "marks": "(12 Marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Describe the standard norms of Journalistic Ethics with reference to the Social Responsibility of Press.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Write about the constitutional provisions regarding the Freedom of Press. What are reasonable restrictions?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [],
+          "figures": [
+            {
+              "path": "data/ocr_data/figures/a16f971ce959_p1_f1.jpg",
+              "caption": "Doon University crest"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "30/11/12"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 20,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 20 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "a16f971ce959",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 01/Media Laws and Ethics [COMM-517(2012)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T12:43:02",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Sem Examination, 2012\n2012\nSchool of Communication\nM.A. Mass Communication, 1st Sem\nCOMM 517\nMedia Laws & Ethics\n2 Hours\n30\nNote: Attempt All Questions from Sections A,B,C.\nSECTION : A Attempt any Five.\nSECTION : A\nWrite in short about:\n1. RNI\n2. Sedition\n3. Public Order\n4. Objectivity\n5. OSA\n6. Mass Media\n7. Editorial\nSECTION : B\nAttempt any two\nQ1. What were the major recommendations of the 1st Press Commission?\nQ2. Discuss the significance of the PRB act.\nQ3. Write about the main provisions of the Copyright act. Mention the recent amendments in the act.\nSection:C\nAttempt any two\nQ1. What are the power and functions of PCI. Do you think it should be made more Powerful?\nQ2. Describe the standard norms of Journalistic Ethics with reference to the Social Responsibility of Press.\nQ3. Write about the constitutional provisions regarding the Freedom of Press. What are reasonable restrictions?"
+}

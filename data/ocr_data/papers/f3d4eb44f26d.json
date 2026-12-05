@@ -1,0 +1,89 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Exam , 2016, (Fourth Semester)",
+  "academic_year": null,
+  "school_department": null,
+  "program": null,
+  "course_code": "SLG-209",
+  "course_title": "Introduction to the Study of Literature – II",
+  "time_allowed": "2 hrs",
+  "max_marks": "30",
+  "general_instructions": [
+    "Alle Fragen sind obligatorisch."
+  ],
+  "sections": [
+    {
+      "heading": "Bereich A:",
+      "subheading": null,
+      "instructions": "Punkt: 10",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Warum geht es eigentlich in dem Text Der andorranische Jude von Max Frisch? Benennen Sie und erläutern Sie Grundidee des Textes? Was meint er wohl, wenn er schlussfolgert, dass die Andorraner selber die Züge des judas tragen jeder von ihnen?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Bereich B:",
+      "subheading": null,
+      "instructions": "Punkt: 10",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Was haben Sie mit dem Text Wenn die Haifische Menschen wären von Bertolt Brecht verstanden?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Bereich C:",
+      "subheading": null,
+      "instructions": "Punkt: 10",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Warum verfasst Paul einen Abschiedsbrief? Arbeiten Sie heraus, wie die Beziehung der Ehepartner im Text San Salvador( 1963) von Peter Bichsel gestaltet ist?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Fassen Sie den Text von Erich Kästner Aus meinem Leben zusammen!",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "21/4/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "f3d4eb44f26d",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 04/Introduction to the Study of Literature-II [slg-209].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T12:10:41",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Exam , 2016, (Fourth Semester)\nSLG-209\nIntroduction to the Study of Literature – II\n2 hrs\n30\nAlle Fragen sind obligatorisch.\nBereich A:\nPunkt: 10\n1 Warum geht es eigentlich in dem Text Der andorranische Jude von Max Frisch? Benennen Sie und erläutern Sie Grundidee des Textes? Was meint er wohl, wenn er schlussfolgert, dass die Andorraner selber die Züge des judas tragen jeder von ihnen?\nBereich B:\nPunkt: 10\n1 Was haben Sie mit dem Text Wenn die Haifische Menschen wären von Bertolt Brecht verstanden?\nBereich C:\nPunkt: 10\n1 Warum verfasst Paul einen Abschiedsbrief? Arbeiten Sie heraus, wie die Beziehung der Ehepartner im Text San Salvador( 1963) von Peter Bichsel gestaltet ist?\n2 Fassen Sie den Text von Erich Kästner Aus meinem Leben zusammen!"
+}

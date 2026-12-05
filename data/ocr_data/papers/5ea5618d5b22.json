@@ -1,0 +1,100 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Mid Term Examination March, 2016",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "MA Integrated (Chinese)",
+  "course_code": "SLC-110",
+  "course_title": "Introduction to China (1840 to 49)",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt all questions section from A,B and C"
+  ],
+  "sections": [
+    {
+      "heading": "Section –A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1.",
+          "text": "Explain, the positive and the negative aspects of self strengthening Movement of China. (300 words)",
+          "marks": "(Marks 1x8=8)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1.",
+          "text": "Discuss, in detail, the Reform Movement of 1898. Also mention, who was Kang Yuwei and Liang Qichao? (300 words)",
+          "marks": "(Marks 1x8=8)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1.",
+          "text": "Discuss Taiping raised the issues of Gender Equality and Land to the tillers\". (300 worlds)",
+          "marks": "(Marks 1x8=8)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2.",
+          "text": "Write Short notes on (150 words each)",
+          "marks": "(Marks 3x2=6)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Nanjing Treaty",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "Sino-French and Sino Japanese war",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "2/4/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "5ea5618d5b22",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 02/Introduction to China [slc-110(2.4.2016)]_371.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T12:19:31",
+  "plain_text": "Doon University, Dehradun\nMid Term Examination March, 2016\nSchool of Languages\nMA Integrated (Chinese)\nSLC-110\nIntroduction to China (1840 to 49)\n2 hours\n30\nAttempt all questions section from A,B and C\nSection –A\nQ.1. Explain, the positive and the negative aspects of self strengthening Movement of China. (300 words)\nSection – B\nQ.1. Discuss, in detail, the Reform Movement of 1898. Also mention, who was Kang Yuwei and Liang Qichao? (300 words)\nSection – C\nQ.1. Discuss Taiping raised the issues of Gender Equality and Land to the tillers\". (300 worlds)\nQ.2. Write Short notes on (150 words each)\na. Nanjing Treaty\nb. Sino-French and Sino Japanese war"
+}

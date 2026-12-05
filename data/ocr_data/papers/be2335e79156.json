@@ -1,0 +1,73 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid term Examination September 2014",
+  "academic_year": null,
+  "school_department": "SCHOOL OF MANAGEMENT",
+  "program": "MBA-III Semester",
+  "course_code": "MMS – 529",
+  "course_title": "COMPENSATION MANAGEMENT",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "All 7.5 each."
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Discuss extrinsic vs intrinsic motivators. Which are more powerful?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Why is compensation so important?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What are the factors affecting compensation?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Differentiate between monetary and non-monetary compensation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "be2335e79156",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 03/Compensation Management [mms-529(2014)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T12:14:23",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid term Examination September 2014\nSCHOOL OF MANAGEMENT\nMBA-III Semester\nMMS – 529\nCOMPENSATION MANAGEMENT\n2 hours\n30\nAll 7.5 each.\n1. Discuss extrinsic vs intrinsic motivators. Which are more powerful?\n2. Why is compensation so important?\n3. What are the factors affecting compensation?\n4. Differentiate between monetary and non-monetary compensation."
+}

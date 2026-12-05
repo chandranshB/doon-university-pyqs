@@ -1,0 +1,93 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "END SEMESTER EXAMINATION, IV SEMESTER, 2014",
+  "academic_year": null,
+  "school_department": "SCHOOL OF MANAGEMENT",
+  "program": "MBA",
+  "course_code": "MMS-543",
+  "course_title": "PERFORMANCE MANAGEMENT",
+  "time_allowed": "3 hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "ALL QUESTIONS ARE COMPULSORY"
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": "5X10=50",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is performance management ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain methods of performance appraisal.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Write an essay on enhancing self awareness.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is performance review discussion",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": null,
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a",
+              "text": "PMS from systems to spiritual approach-Explain.",
+              "marks": null
+            },
+            {
+              "label": "b",
+              "text": "Explain PMS of any one organization.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "29/5/2014"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "e5be963f1a9e",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 04/Performance Management [MMS-543(2014)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T12:05:05",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEND SEMESTER EXAMINATION, IV SEMESTER, 2014\nSCHOOL OF MANAGEMENT\nMBA\nMMS-543\nPERFORMANCE MANAGEMENT\n3 hours\n50\nALL QUESTIONS ARE COMPULSORY\n5X10=50\n1 What is performance management ?\n2 Explain methods of performance appraisal.\n3 Write an essay on enhancing self awareness.\n4 What is performance review discussion\n5 None\na PMS from systems to spiritual approach-Explain.\nb Explain PMS of any one organization."
+}

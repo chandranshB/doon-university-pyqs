@@ -1,0 +1,81 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid- Semester Examination, 2014- 15 (1st Semester)",
+  "academic_year": "2014- 15",
+  "school_department": "School of Languages",
+  "program": "M.A Integrated (Chinese), Semester VII",
+  "course_code": "SLC 411",
+  "course_title": "Selected Readings in Modern and Contemporary Chinese Literature",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "请用中文回答下列问题：",
+          "marks": "(5x6=30)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "“狂人日记”的开头为什么是用文言文写的，可是狂人的日记是用白话文写的？",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "“吃人的社会”指的是怎么样的一个社会？",
+              "marks": null
+            },
+            {
+              "label": "(iii)",
+              "text": "“没有吃过人的孩子或者还有？ 救救孩子。。。。。”！ 这一句是什么意思？",
+              "marks": null
+            },
+            {
+              "label": "(iv)",
+              "text": "请简单的介绍祥林嫂这个故事的内容。",
+              "marks": null
+            },
+            {
+              "label": "(v)",
+              "text": "你怎么分析祥林嫂这个人物？",
+              "marks": null
+            },
+            {
+              "label": "(vi)",
+              "text": "人家一直叫祥林嫂“祥林嫂”，这种习惯揭露了宗法制度的什么方面？",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "a29aa945f0cb",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 07/Selected Readings in Modern and Contemporary Chinese Literature [slc-411].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T12:25:40",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid- Semester Examination, 2014- 15 (1st Semester)\n2014- 15\nSchool of Languages\nM.A Integrated (Chinese), Semester VII\nSLC 411\nSelected Readings in Modern and Contemporary Chinese Literature\n2 Hours\n30\n1 请用中文回答下列问题：\n(i) “狂人日记”的开头为什么是用文言文写的，可是狂人的日记是用白话文写的？\n(ii) “吃人的社会”指的是怎么样的一个社会？\n(iii) “没有吃过人的孩子或者还有？ 救救孩子。。。。。”！ 这一句是什么意思？\n(iv) 请简单的介绍祥林嫂这个故事的内容。\n(v) 你怎么分析祥林嫂这个人物？\n(vi) 人家一直叫祥林嫂“祥林嫂”，这种习惯揭露了宗法制度的什么方面？"
+}

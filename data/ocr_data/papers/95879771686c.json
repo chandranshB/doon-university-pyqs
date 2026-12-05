@@ -1,0 +1,75 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination, Fourth Semester, 2013",
+  "academic_year": null,
+  "school_department": "School of Management",
+  "program": "MBA",
+  "course_code": "MMS-538",
+  "course_title": "Banking and Financial Services",
+  "time_allowed": "2 Hrs",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt any three questions. All questions carry equal marks. (Marks: 10x3=30)"
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Explain how the developments in the banking sector took place?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Explain in brief the primary functions of a bank?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Explain in brief the secondary functions of a bank?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "What do you understand by the term money? Explain the main characteristics of money?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "2.4.2013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "95879771686c",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 04/Banking and Financial Services [mms-538(2013)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T12:10:00",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination, Fourth Semester, 2013\nSchool of Management\nMBA\nMMS-538\nBanking and Financial Services\n2 Hrs\n30\nNote: Attempt any three questions. All questions carry equal marks. (Marks: 10x3=30)\nQ1. Explain how the developments in the banking sector took place?\nQ2. Explain in brief the primary functions of a bank?\nQ3. Explain in brief the secondary functions of a bank?\nQ4. What do you understand by the term money? Explain the main characteristics of money?"
+}

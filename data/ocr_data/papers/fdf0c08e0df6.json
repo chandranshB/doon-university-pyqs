@@ -1,0 +1,80 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination",
+  "academic_year": "2017",
+  "school_department": "School of Languages",
+  "program": null,
+  "course_code": "LEL 435",
+  "course_title": "STRUCTURE AND FUNCTIONING OF EUROPEAN UNION - II",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Specify few (at least 12) official languages of European Union?",
+          "marks": "3 marks",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "(500 words)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "How do applicant countries perform after becoming a member of the EU and what is the overall effect of enlargement on EU ?",
+          "marks": "12 marks",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "( 750 words)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Give a detailed account of EU – Russia relations.",
+          "marks": "15 marks",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "2017-18"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 1253,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "fdf0c08e0df6",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 04/Structure and Functioning of European Union-II [LEL 435].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T12:06:10",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination\n2017\nSchool of Languages\nLEL 435\nSTRUCTURE AND FUNCTIONING OF EUROPEAN UNION - II\n2 Hours\n30\nSection A\nQ1. Specify few (at least 12) official languages of European Union?\nSection B\n(500 words)\nQ1. How do applicant countries perform after becoming a member of the EU and what is the overall effect of enlargement on EU ?\nSection C\n( 750 words)\nQ1. Give a detailed account of EU – Russia relations."
+}

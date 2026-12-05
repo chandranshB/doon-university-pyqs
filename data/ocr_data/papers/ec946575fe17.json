@@ -1,0 +1,87 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End-Term Examination, 2016",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated (German), Semester III",
+  "course_code": "SLG-205",
+  "course_title": "Cultural History of Europe - I",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Write about 200 words on the Founders of Europe: The Greeks, The Romans, The Vikings.",
+          "marks": "15 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q2.",
+          "text": "Write a short note on Pagan Europe before the advent of Christianity.",
+          "marks": "10 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Discuss Dark Ages.",
+          "marks": "10 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q4.",
+          "text": "Who were the Barbarians? Discuss!",
+          "marks": "15 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "6/12/16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "ec946575fe17",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 03/Cultural History of Europe-I [slg 205].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T12:44:37",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd-Term Examination, 2016\nSchool of Languages\nM.A. Integrated (German), Semester III\nSLG-205\nCultural History of Europe - I\n3 Hours\n50\nSECTION A\nQ1. Write about 200 words on the Founders of Europe: The Greeks, The Romans, The Vikings.\nSECTION B\nQ2. Write a short note on Pagan Europe before the advent of Christianity.\nQ3. Discuss Dark Ages.\nSECTION C\nQ4. Who were the Barbarians? Discuss!"
+}

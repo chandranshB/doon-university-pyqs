@@ -1,0 +1,136 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Final Semester Examination, Fourth Semester, 2016",
+  "academic_year": null,
+  "school_department": "Department of German Studies",
+  "program": "M.A (German, Spanish, Chinese, Japanese)",
+  "course_code": "LEL- 435",
+  "course_title": "Structure and Functioning of EU-II",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "(2X5=10 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is third Generation Cooperation Act",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is “G.A.T.T”",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is Erasmus Mundus",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Write two Prospects of EU and India Relations",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "When and where the third India- EU Summit signed",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "(5X4 =20 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What do you know about trade Relations between EU and US",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Write a short note on “C.A.P”",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain the political relations between EU and US",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "When was fifth India- EU Summit signed. Write its main aim",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "(10X2=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write a short note on relations between EU and China",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Write a short note on relations between EU and Russia",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "11612016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "73766fcc463f",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 04/Structure and Functioning of EU-II [lel-435]_678.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T12:25:13",
+  "plain_text": "Doon University, Dehradun\nFinal Semester Examination, Fourth Semester, 2016\nDepartment of German Studies\nM.A (German, Spanish, Chinese, Japanese)\nLEL- 435\nStructure and Functioning of EU-II\n3 Hours\n50\nSection A\n(2X5=10 Marks)\n1 What is third Generation Cooperation Act\n2 What is “G.A.T.T”\n3 What is Erasmus Mundus\n4 Write two Prospects of EU and India Relations\n5 When and where the third India- EU Summit signed\nSection B\n(5X4 =20 Marks)\n1 What do you know about trade Relations between EU and US\n2 Write a short note on “C.A.P”\n3 Explain the political relations between EU and US\n4 When was fifth India- EU Summit signed. Write its main aim\nSection C\n(10X2=20)\n1 Write a short note on relations between EU and China\n2 Write a short note on relations between EU and Russia"
+}

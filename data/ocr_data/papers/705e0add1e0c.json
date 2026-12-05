@@ -1,0 +1,101 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "Mid Semester Examination, Integrated MBA- Third Semester, 2014",
+  "academic_year": "2014",
+  "school_department": "SCHOOL OF MANAGEMENT",
+  "program": "Integrated MBA- Third Semester",
+  "course_code": "IMBA– 301",
+  "course_title": "Marketing Management",
+  "time_allowed": "1.5 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt all Questions."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Define the following (in about 50 words)",
+          "marks": "(2x5=10)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Sales",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Selling",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Retailer",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Advertising",
+              "marks": null
+            },
+            {
+              "label": "e)",
+              "text": "Margin",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(To be answered in about 200 words)",
+      "instructions": "(10x2=20)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Describe the concept of Marketing in detail. How major MNCs are able to encash high volume sales on the basis of Marketing? Quote examples from Industry .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "What are the constraints faced by Retailers in Indian Market ? Take any product into consideration and support it with examples?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24/9/2014"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "705e0add1e0c",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 01/Marketing Management [imba-301(2014)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T12:20:44",
+  "plain_text": "DOON UNIVERSITY\nMid Semester Examination, Integrated MBA- Third Semester, 2014\n2014\nSCHOOL OF MANAGEMENT\nIntegrated MBA- Third Semester\nIMBA– 301\nMarketing Management\n1.5 Hours\n30\nAttempt all Questions.\nSECTION: A\nQ1. Define the following (in about 50 words)\na) Sales\nb) Selling\nc) Retailer\nd) Advertising\ne) Margin\nSECTION: B\n(To be answered in about 200 words)\n(10x2=20)\nQ1. Describe the concept of Marketing in detail. How major MNCs are able to encash high volume sales on the basis of Marketing? Quote examples from Industry .\nQ2. What are the constraints faced by Retailers in Indian Market ? Take any product into consideration and support it with examples?"
+}

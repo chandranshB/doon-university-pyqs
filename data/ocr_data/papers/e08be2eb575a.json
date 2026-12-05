@@ -1,0 +1,92 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination, 2014",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated German Semester VII",
+  "course_code": "SLG- 403",
+  "course_title": "Specialized study of literature I",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "F.I. Erläutern Sie die folgenden Begriffe. Attempt all questions. (Marks: 3 x 5= 15)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Gattung",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Katharsis / Reinigung",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Erzählperspektive",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt all questions. (Marks: 1x 5= 5)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "“Die Langeweile ist der Traumvogel, der das Ei der Erfahrung ausbrütet” Walter Benjamin: “Der Erzähler” Was meint Walter Benjamin damit? Wie wird ein Roman geboren?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Attempt all questions. (Marks: 1x 10= 10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Erklären Sie die Elemente des Sturm und Drangs in den “Leiden des jungen Werthers”. Wie stellt der Roman die damalige gesellschaftliche Situation dar?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "e08be2eb575a",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 07/Specialized study of Literature- I [slg-403].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T12:29:27",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination, 2014\nSchool of Languages\nM.A. Integrated German Semester VII\nSLG- 403\nSpecialized study of literature I\n2 hours\n30\nSection A\nF.I. Erläutern Sie die folgenden Begriffe. Attempt all questions. (Marks: 3 x 5= 15)\n1 Gattung\n2 Katharsis / Reinigung\n3 Erzählperspektive\nSection B\nAttempt all questions. (Marks: 1x 5= 5)\n1 “Die Langeweile ist der Traumvogel, der das Ei der Erfahrung ausbrütet” Walter Benjamin: “Der Erzähler” Was meint Walter Benjamin damit? Wie wird ein Roman geboren?\nSection C\nAttempt all questions. (Marks: 1x 10= 10)\n1 Erklären Sie die Elemente des Sturm und Drangs in den “Leiden des jungen Werthers”. Wie stellt der Roman die damalige gesellschaftliche Situation dar?"
+}

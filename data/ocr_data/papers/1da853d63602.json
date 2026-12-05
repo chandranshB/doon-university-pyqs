@@ -1,0 +1,132 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Final Semester Examination, Fourth Semester, 2016",
+  "academic_year": null,
+  "school_department": "Department of German Studies",
+  "program": "M.A (German, Spanish, Chinese, Japanese)",
+  "course_code": "LEL- 435",
+  "course_title": "Structure and Functioning of EU-II",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "(2X4=8 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "When and where did First India and EU Summit takes place?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "When was Sarva Siksha Abhiyan started. Write its main aim.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain the terms non Proliferation and disarmament.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is ITER. When did india sign it?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "(4X3=12 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "When was third Generation Cooperation Act held. What were its main Issues.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What are the Problems in India and EU Relations?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What are the future Prospects of India and EU Relation?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Write short notes on the following Topics: (6X2=12 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Fifth India and EU Summit",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Sixth India and EU Summit",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "location": "header",
+      "printed_text": "3",
+      "corrected_text": null,
+      "kind": "struck_through",
+      "likely_intent": "genuine_correction"
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "6/4/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "minor_errata",
+    "score": 94,
+    "accounted_marks": 32,
+    "declared_max_marks": 30,
+    "header_errata": [
+      "'3' struck out in scan (header)"
+    ],
+    "warnings": []
+  },
+  "id": "1da853d63602",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 04/Structure and Functioning of EU-II [lel-435].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T12:22:10",
+  "plain_text": "Doon University, Dehradun\nFinal Semester Examination, Fourth Semester, 2016\nDepartment of German Studies\nM.A (German, Spanish, Chinese, Japanese)\nLEL- 435\nStructure and Functioning of EU-II\n2 Hours\n30\nSection A\n(2X4=8 Marks)\n1 When and where did First India and EU Summit takes place?\n2 When was Sarva Siksha Abhiyan started. Write its main aim.\n3 Explain the terms non Proliferation and disarmament.\n4 What is ITER. When did india sign it?\nSection B\n(4X3=12 Marks)\n1 When was third Generation Cooperation Act held. What were its main Issues.\n2 What are the Problems in India and EU Relations?\n3 What are the future Prospects of India and EU Relation?\nSection C\nWrite short notes on the following Topics: (6X2=12 Marks)\n1 Fifth India and EU Summit\n2 Sixth India and EU Summit"
+}

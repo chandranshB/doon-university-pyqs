@@ -1,0 +1,93 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination, 2014",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated German Semester III",
+  "course_code": "SLG- 205",
+  "course_title": "Cultural History of Europe I",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Attempt all questions.",
+      "questions": [
+        {
+          "num": "F.I",
+          "text": "Write brief notes on the following.",
+          "marks": "(Marks: 2 x 5 = 10)",
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Idea of Europe",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Facts vs. Information",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt all questions.",
+      "questions": [
+        {
+          "num": "F.1",
+          "text": "Explain the role of the historian in the process of history writing.",
+          "marks": null
+        },
+        {
+          "num": "F.2",
+          "text": "How would you define the term “cultured” and “civilized”.",
+          "marks": null
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Attempt all questions.",
+      "questions": [
+        {
+          "num": "F.1",
+          "text": "Describe the structure of the society in medieval Europe.",
+          "marks": null
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24/9/2014"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 10,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 10 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "339d0d00802b",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 03/Cultural History of Europe I [slg-205(2014)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T12:13:29",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination, 2014\nSchool of Languages\nM.A. Integrated German Semester III\nSLG- 205\nCultural History of Europe I\n2 hours\n30\nSection A\nAttempt all questions.\nF.I Write brief notes on the following.\n1. Idea of Europe\n2. Facts vs. Information\nSection B\nAttempt all questions.\nF.1 Explain the role of the historian in the process of history writing.\nF.2 How would you define the term “cultured” and “civilized”.\nSection C\nAttempt all questions.\nF.1 Describe the structure of the society in medieval Europe."
+}

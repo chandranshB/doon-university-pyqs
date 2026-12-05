@@ -1,0 +1,75 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Second Semester- 2013",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated Spanish",
+  "course_code": "SLS-106",
+  "course_title": "Everyday Spanish II",
+  "time_allowed": "20 min each student",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A and B"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Attempt all Questions.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Reading of the text chosen by the Course In charge.",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Describe a picture chosen by the Course In Charge",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Attempt all Questions.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Conversation.",
+          "marks": "30",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "31-5-2013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "f4fd78cf2ca9",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 02/Everyday Spanish II [sls-106(2013)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T12:14:48",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Second Semester- 2013\nSchool of Languages\nM.A. Integrated Spanish\nSLS-106\nEveryday Spanish II\n20 min each student\n50\nNote: Attempt All Questions from Sections A and B\nSECTION: A\nAttempt all Questions.\n1 Reading of the text chosen by the Course In charge.\n2 Describe a picture chosen by the Course In Charge\nSECTION: B\nAttempt all Questions.\n1 Conversation."
+}

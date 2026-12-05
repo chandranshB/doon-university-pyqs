@@ -1,0 +1,96 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Exam, 4th Semester 2016",
+  "academic_year": null,
+  "school_department": null,
+  "program": null,
+  "course_code": "SLG- 209",
+  "course_title": "Einführung der Literatur- 2",
+  "time_allowed": "3 hrs",
+  "max_marks": "50",
+  "general_instructions": [
+    "Alle Fragen sind obligatorisch."
+  ],
+  "sections": [
+    {
+      "heading": "Bereich A:",
+      "subheading": null,
+      "instructions": "10*1= 10",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Charakterisieren Sie Michael und Hanna die Figuren des Romans Der Vorleser! Wie wurde ihre Beziehung gestaltet und beendet?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Bereich B:",
+      "subheading": null,
+      "instructions": "10*2= 20",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Fassen Sie die Aussage des Textes von Heinrich Böll Anekdote von der Senkung der Arbeitsmoral in ihren eigenen Worten zusammen!",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Warum hat Max von der Grün diese Geschichte Masken genannt? Was ist die Ironie dieser Erzählung?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Bereich C:",
+      "subheading": null,
+      "instructions": "10*2= 20",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Welche Rolle spielte die deutsche Frau im Nationalsozialismus?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Analysieren Sie Schampproblematik von Michael und Hanna in Bernhard Schlinks Der Vorleser!",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "27/5/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "db332b90994d",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 04/Einfuhrung der Literatur-2 [slg-209].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-05T12:06:48",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Exam, 4th Semester 2016\nSLG- 209\nEinführung der Literatur- 2\n3 hrs\n50\nAlle Fragen sind obligatorisch.\nBereich A:\n10*1= 10\n1. Charakterisieren Sie Michael und Hanna die Figuren des Romans Der Vorleser! Wie wurde ihre Beziehung gestaltet und beendet?\nBereich B:\n10*2= 20\n1. Fassen Sie die Aussage des Textes von Heinrich Böll Anekdote von der Senkung der Arbeitsmoral in ihren eigenen Worten zusammen!\n2. Warum hat Max von der Grün diese Geschichte Masken genannt? Was ist die Ironie dieser Erzählung?\nBereich C:\n10*2= 20\n1. Welche Rolle spielte die deutsche Frau im Nationalsozialismus?\n2. Analysieren Sie Schampproblematik von Michael und Hanna in Bernhard Schlinks Der Vorleser!"
+}

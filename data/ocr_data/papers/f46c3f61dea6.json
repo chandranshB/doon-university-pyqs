@@ -1,0 +1,91 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2017",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated Japanese (Eighth Semester)",
+  "course_code": "SLJ - 405",
+  "course_title": "Socio Cultural History of Japan-II",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": "Short answer type question",
+      "instructions": "(Marks 2 * 5 = 10)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Write short note on:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Nanbokucho Jidai",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "Sengoku jidai",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": "Medium answer type question",
+      "instructions": "(Marks 10)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "“The Momoyama period stands as a distinct and important era for the development of the arts and architecture”. Explain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": "Long answer type question",
+      "instructions": "(Marks 10)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "“The polity of the Tokugawa era was a multifaceted but comprehensive governmental organism” Explain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "22-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "f46c3f61dea6",
+  "source_path": "01_Question_Papers (PYQs)/Department of Japanese Studies/Semester 08/Socio and Cultural History of Japan-II [SLJ 405].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T12:45:08",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2017\nSchool of Languages\nM.A. Integrated Japanese (Eighth Semester)\nSLJ - 405\nSocio Cultural History of Japan-II\n2 Hours\n30\nSECTION A\nShort answer type question\n(Marks 2 * 5 = 10)\nQ1. Write short note on:\na. Nanbokucho Jidai\nb. Sengoku jidai\nSECTION B\nMedium answer type question\n(Marks 10)\nQ1. “The Momoyama period stands as a distinct and important era for the development of the arts and architecture”. Explain.\nSECTION C\nLong answer type question\n(Marks 10)\nQ1. “The polity of the Tokugawa era was a multifaceted but comprehensive governmental organism” Explain."
+}

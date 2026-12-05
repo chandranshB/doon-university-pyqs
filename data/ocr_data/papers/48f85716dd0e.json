@@ -1,0 +1,64 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "MID TERM MAKE UP EXAM OCT-NOV 2014",
+  "academic_year": null,
+  "school_department": "SCHOOL OF MANAGEMENT",
+  "program": "MBA-III SEMESTER",
+  "course_code": "MMS- 529.",
+  "course_title": "COMPENSATION MANAGEMENT",
+  "time_allowed": null,
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": "MM:30 MARKS (10 each)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain the importance of compensation management",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "How do you reward employees?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain intrinsic and extrinsic motivators.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "48f85716dd0e",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 03/Compensation Management [mms-529].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-05T12:05:43",
+  "plain_text": "DOON UNIVERSITY\nMID TERM MAKE UP EXAM OCT-NOV 2014\nSCHOOL OF MANAGEMENT\nMBA-III SEMESTER\nMMS- 529.\nCOMPENSATION MANAGEMENT\n30\nMM:30 MARKS (10 each)\n1 Explain the importance of compensation management\n2 How do you reward employees?\n3 Explain intrinsic and extrinsic motivators."
+}
