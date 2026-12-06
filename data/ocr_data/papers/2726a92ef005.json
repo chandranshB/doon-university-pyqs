@@ -1,0 +1,124 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Mid-Semester Examination 2017-18",
+  "academic_year": "2017-18",
+  "school_department": "Department of Mathematics, SOPS, Doon University Dehradun",
+  "program": "M.Sc. (Mathematics)-I (Second Semester)",
+  "course_code": "MAC-453",
+  "course_title": "Partial Differential Equations",
+  "time_allowed": "02 Hour",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: (i) Attempt ALL the questions. (ii) Do neat and clean work."
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Attempt ALL: (3x2=6)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Find the complete integral of the equation \\(p^2 + q^2 - 2pqx - 2qy + 2xy = 0\\)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Find the family orthogonal to \\(\\theta[z((x^2 + y^2)^2, x^2 - y^2] = 0\\)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Find the complete integral of the pde \\(z^2 p^2 y + 6zpxy + 2zqx^2 + 4x^2y = 0\\)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt ALL: (3x4=12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Prove that the system of PDE \\(f(x, y, z, p, q) = 0\\) & \\(g(x, y, z, p, q) = 0\\) are compatible to each-other",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Solve \\((z^2 - 2yz - y^2)p + (xy + zx)q = xy - zx\\), if the solution of the given equation represents a sphere, what will be the coordinates of its center.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Prove that the complete integral of \\(z = px + qy + [pq/(pq - p - q)]\\) represents all planes such that the algebraic sum of the intercepts on three coordinate axes is unity.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Attempt ALL: (3x4=12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Solve \\((t + y + z) \\frac{\\partial t}{\\partial x} + (t + z + x) \\frac{\\partial t}{\\partial y} + (t + x + y) \\frac{\\partial t}{\\partial z} = (x + y + z)\\).",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Find the integral surface of the differential equation \\(2y(z - 3)p + (2x - z)q = y(2x - 3)\\) which passes through the circle \\(z=0\\), and \\(x^2 + y^2 = 2x\\),",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Find the complete integral of \\(pqz = p^2(xq + p^2) + q^2(yp + q^2)\\)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "25/3/17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "2726a92ef005",
+  "source_path": "01_Question_Papers (PYQs)/Department of Mathematics/M.Sc- Integrated Mathematics/Semester 02/Partial Diffrential Equations [MAC 453].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T10:30:03",
+  "plain_text": "Doon University\nMid-Semester Examination 2017-18\n2017-18\nDepartment of Mathematics, SOPS, Doon University Dehradun\nM.Sc. (Mathematics)-I (Second Semester)\nMAC-453\nPartial Differential Equations\n02 Hour\n30\nNote: (i) Attempt ALL the questions. (ii) Do neat and clean work.\nSection A\nAttempt ALL: (3x2=6)\n1 Find the complete integral of the equation \\(p^2 + q^2 - 2pqx - 2qy + 2xy = 0\\)\n2 Find the family orthogonal to \\(\\theta[z((x^2 + y^2)^2, x^2 - y^2] = 0\\)\n3 Find the complete integral of the pde \\(z^2 p^2 y + 6zpxy + 2zqx^2 + 4x^2y = 0\\)\nSection B\nAttempt ALL: (3x4=12)\n1 Prove that the system of PDE \\(f(x, y, z, p, q) = 0\\) & \\(g(x, y, z, p, q) = 0\\) are compatible to each-other\n2 Solve \\((z^2 - 2yz - y^2)p + (xy + zx)q = xy - zx\\), if the solution of the given equation represents a sphere, what will be the coordinates of its center.\n3 Prove that the complete integral of \\(z = px + qy + [pq/(pq - p - q)]\\) represents all planes such that the algebraic sum of the intercepts on three coordinate axes is unity.\nSection C\nAttempt ALL: (3x4=12)\n1 Solve \\((t + y + z) \\frac{\\partial t}{\\partial x} + (t + z + x) \\frac{\\partial t}{\\partial y} + (t + x + y) \\frac{\\partial t}{\\partial z} = (x + y + z)\\).\n2 Find the integral surface of the differential equation \\(2y(z - 3)p + (2x - z)q = y(2x - 3)\\) which passes through the circle \\(z=0\\), and \\(x^2 + y^2 = 2x\\),\n3 Find the complete integral of \\(pqz = p^2(xq + p^2) + q^2(yp + q^2)\\)"
+}

@@ -1,0 +1,145 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination, 2016",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. integrated Semester IV",
+  "course_code": "LEL-441",
+  "course_title": "Hispanic World: Culture and Civilization-II",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "(8)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Who was Che Guevara?",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Name five important Leaders of Independence revolutions for Latin-America.",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is American Dream?",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Write down the dates of independence of following countries.",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a",
+              "text": "Argentina",
+              "marks": null
+            },
+            {
+              "label": "b",
+              "text": "Cuba",
+              "marks": null
+            },
+            {
+              "label": "c",
+              "text": "Mexico",
+              "marks": null
+            },
+            {
+              "label": "d",
+              "text": "Venezuela",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(2+2+4=8)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain what Latin America is and where it is located.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain the phenomena of Immigration to US in 20th Century. Talk about the problem that they faced or are still facing.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "How did dictatorship & Civil wars effect the Society & Countries of Latin America?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "(7+4+3=14)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What were all the possible reasons for the revolutions for Independence of America.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "In your opinion, do you think that the methods used by the people in South America were the most effective? Did they have any other way of breaking free from the countries that controlled them?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "5 | 4 | 2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 17,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 17 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "dac63ac38910",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 04/Hispanic World_Culture and Civilization-II [lel-441].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T10:27:49",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination, 2016\nSchool of Languages\nM.A. integrated Semester IV\nLEL-441\nHispanic World: Culture and Civilization-II\n2 hours\n30\nSECTION: A\n(8)\n1 Who was Che Guevara?\n2 Name five important Leaders of Independence revolutions for Latin-America.\n3 What is American Dream?\n4 Write down the dates of independence of following countries.\na Argentina\nb Cuba\nc Mexico\nd Venezuela\nSECTION: B\n(2+2+4=8)\n1 Explain what Latin America is and where it is located.\n2 Explain the phenomena of Immigration to US in 20th Century. Talk about the problem that they faced or are still facing.\n3 How did dictatorship & Civil wars effect the Society & Countries of Latin America?\nSECTION: C\n(7+4+3=14)\n1 What were all the possible reasons for the revolutions for Independence of America.\n2 In your opinion, do you think that the methods used by the people in South America were the most effective? Did they have any other way of breaking free from the countries that controlled them?"
+}

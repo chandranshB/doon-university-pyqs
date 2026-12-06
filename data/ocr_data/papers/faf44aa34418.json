@@ -1,0 +1,136 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "MID SEMESTER- MARCH 2017",
+  "academic_year": null,
+  "school_department": "School of Social Sciences ( Economics )",
+  "program": "Msc Intg 10th and 6th. and MA. 4th Semester ECONOMICS",
+  "course_code": "SSEI 660",
+  "course_title": "Economics of Discrimination",
+  "time_allowed": "2.hrs",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": ":Very short answers",
+      "instructions": "Attempt all questions 1x5=5",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Define ‘Prejudice’ in your own words .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Differentiate between Absolute and Relative Poverty .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "What is the Basis of ‘Discrimination ‘according to Neo – classical model?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "Is Discrimination legal ? Give reason for your answer .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q5.",
+          "text": "Name the three Lenses as given by Political Economy model .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": ":Medium answers",
+      "instructions": "Attempt any three questions 5x3=15",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Explain four ‘C ’s of Political Economy model.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Discuss any five reasons of Poverty in India .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Explain WEALTH and GOVERMENT PROVISION as indicators of Poverty.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "Explain what do you understand by Vicious Cycle of Poverty .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": ":Long answers",
+      "instructions": "Attempt any one question 10x1=10",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Discuss the theories of Poverty .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "How do four ‘C ’s justify the individual cases of Discrimination.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "25-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "faf44aa34418",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/M.A. Economics/Semester 04/Economics of Discrimination [SSEI 660].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T10:28:56",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMID SEMESTER- MARCH 2017\nSchool of Social Sciences ( Economics )\nMsc Intg 10th and 6th. and MA. 4th Semester ECONOMICS\nSSEI 660\nEconomics of Discrimination\n2.hrs\n30\nSECTION A\n:Very short answers\nAttempt all questions 1x5=5\nQ1. Define ‘Prejudice’ in your own words .\nQ2. Differentiate between Absolute and Relative Poverty .\nQ3. What is the Basis of ‘Discrimination ‘according to Neo – classical model?\nQ4. Is Discrimination legal ? Give reason for your answer .\nQ5. Name the three Lenses as given by Political Economy model .\nSECTION B\n:Medium answers\nAttempt any three questions 5x3=15\nQ1. Explain four ‘C ’s of Political Economy model.\nQ2. Discuss any five reasons of Poverty in India .\nQ3. Explain WEALTH and GOVERMENT PROVISION as indicators of Poverty.\nQ4. Explain what do you understand by Vicious Cycle of Poverty .\nSECTION C\n:Long answers\nAttempt any one question 10x1=10\nQ1. Discuss the theories of Poverty .\nQ2. How do four ‘C ’s justify the individual cases of Discrimination."
+}

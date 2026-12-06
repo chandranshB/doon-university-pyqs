@@ -1,0 +1,129 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY DEHRADUN",
+  "exam_title": "MID SEMESTER EXAMINATION",
+  "academic_year": "2016",
+  "school_department": "SCHOOL OF SOCIAL SCIENCE",
+  "program": "MSC. INTEGRATED",
+  "course_code": "SSEI-151",
+  "course_title": "MACROECONOMICS II",
+  "time_allowed": "2 hrs.",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Short answer type (Attempt all questions.) (1*5=5)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What is Labour Augmenting?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Explain what do you understand by MPK ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What are the three factors that affect the growth of an Economy ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Why do countries with high population have less GDP per worker ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "What do you understand by Break Even investment when population and technology are improving?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Medium answer type (Attempt all Questions) (5*3=15)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Explain with the help of a diagram how Savings affect growth and Steady State ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Discuss the effect of Population growth on Steady State .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "How can an economy find out Steady State value of k that maximizes Consumption (golden rule steady state) ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C.",
+      "subheading": null,
+      "instructions": "Long answer type (Answer any one ) (10*1=10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What might happen when Policy makers choose a steady state with more capital OR less capital than in Golden rule steady state ? Explain your answer .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Explain how with the help of Demand [consumption function] and Supply (production function) of goods we can find the output produced and how can it be divided and allocated per worker ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "1-4-2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "62d0a0740d91",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 02/Macroeconomics-II [ssei-151].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T10:35:24",
+  "plain_text": "DOON UNIVERSITY DEHRADUN\nMID SEMESTER EXAMINATION\n2016\nSCHOOL OF SOCIAL SCIENCE\nMSC. INTEGRATED\nSSEI-151\nMACROECONOMICS II\n2 hrs.\n30\nSection A\nShort answer type (Attempt all questions.) (1*5=5)\n1. What is Labour Augmenting?\n2. Explain what do you understand by MPK ?\n3. What are the three factors that affect the growth of an Economy ?\n4. Why do countries with high population have less GDP per worker ?\n5. What do you understand by Break Even investment when population and technology are improving?\nSection B\nMedium answer type (Attempt all Questions) (5*3=15)\n1. Explain with the help of a diagram how Savings affect growth and Steady State ?\n2. Discuss the effect of Population growth on Steady State .\n3. How can an economy find out Steady State value of k that maximizes Consumption (golden rule steady state) ?\nSection C.\nLong answer type (Answer any one ) (10*1=10)\n1. What might happen when Policy makers choose a steady state with more capital OR less capital than in Golden rule steady state ? Explain your answer .\n2. Explain how with the help of Demand [consumption function] and Supply (production function) of goods we can find the output produced and how can it be divided and allocated per worker ?"
+}

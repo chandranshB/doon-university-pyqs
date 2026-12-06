@@ -1,0 +1,120 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "END SEMESTER EXAMS, JUNE 2016",
+  "academic_year": null,
+  "school_department": "SCHOOL OF TECHNOLOGY",
+  "program": "MCA Integrated, 2nd SEMESTER",
+  "course_code": "STM-510",
+  "course_title": "TECHNICAL WRITING",
+  "time_allowed": "2hrs",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section-A",
+      "subheading": null,
+      "instructions": "(5x2=10m)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Define and explain the following terms with the help of suitable examples:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Pause",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Stress",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Modulation",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Tone",
+              "marks": null
+            },
+            {
+              "label": "e)",
+              "text": "Phonetic Transcription (Nuances of delivery – verbal communication during PPTs and Interviews)",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section-B",
+      "subheading": null,
+      "instructions": "15m",
+      "questions": [
+        {
+          "num": "2",
+          "text": "Write a ‘Technical Proposal’ for upgrading the security system for a bank.",
+          "marks": "9m",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain what is meant by the ‘Technical Description’ and ‘Instruction Manual’ of a product by using the example of an HP Laptop as the product.",
+          "marks": "6m",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section-C",
+      "subheading": null,
+      "instructions": "25m",
+      "questions": [
+        {
+          "num": "4",
+          "text": "Describe the types of interviews held for selection of a suitable candidate for various kinds of jobs, giving suitable examples of each. (What kind of interview is suitable for which kind of job selection?)",
+          "marks": "12",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "How would you write a research paper on a subject of your choice? Write the format with one paragraph about the topic and the references you have used in the paragraph.",
+          "marks": "13m",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "1-6-2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "75d842f2d25f",
+  "source_path": "01_Question_Papers (PYQs)/School of Technology/MCA/Semester 02/Technical Writing [stm-510].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T11:00:08",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEND SEMESTER EXAMS, JUNE 2016\nSCHOOL OF TECHNOLOGY\nMCA Integrated, 2nd SEMESTER\nSTM-510\nTECHNICAL WRITING\n2hrs\n50\nSection-A\n(5x2=10m)\n1 Define and explain the following terms with the help of suitable examples:\na) Pause\nb) Stress\nc) Modulation\nd) Tone\ne) Phonetic Transcription (Nuances of delivery – verbal communication during PPTs and Interviews)\nSection-B\n15m\n2 Write a ‘Technical Proposal’ for upgrading the security system for a bank.\n3 Explain what is meant by the ‘Technical Description’ and ‘Instruction Manual’ of a product by using the example of an HP Laptop as the product.\nSection-C\n25m\n4 Describe the types of interviews held for selection of a suitable candidate for various kinds of jobs, giving suitable examples of each. (What kind of interview is suitable for which kind of job selection?)\n5 How would you write a research paper on a subject of your choice? Write the format with one paragraph about the topic and the references you have used in the paragraph."
+}

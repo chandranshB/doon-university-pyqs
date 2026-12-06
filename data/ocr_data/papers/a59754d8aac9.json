@@ -1,0 +1,124 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, 2015",
+  "academic_year": null,
+  "school_department": "School of Management",
+  "program": "IMBA-5 years III Semester",
+  "course_code": "IMBA 305",
+  "course_title": "Research Methodology",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "(Note: Attempt all sections.)"
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "(10)",
+      "questions": [
+        {
+          "num": "Q.",
+          "text": "What do you understand by research process? Discuss various steps involved in research process.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Write short notes on the following: (2*5)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Types of Research",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Research Design",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Hypothesis",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Editing, Coding Classification & Tabulation",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Sample & Population",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Attempt all questions: (10*3)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What do understand by report writing? Discuss various types of report & contents of report.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What do you understand by sampling? Discuss various types of Probability & Non Probability sampling procedures.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Define data collection. Discuss various modes of collecting primary & secondary data.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "a59754d8aac9",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 03/Research Methodology [imba-305].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T10:55:54",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, 2015\nSchool of Management\nIMBA-5 years III Semester\nIMBA 305\nResearch Methodology\n3 Hours\n50\n(Note: Attempt all sections.)\nSection A\n(10)\nQ. What do you understand by research process? Discuss various steps involved in research process.\nSection B\nWrite short notes on the following: (2*5)\n1. Types of Research\n2. Research Design\n3. Hypothesis\n4. Editing, Coding Classification & Tabulation\n5. Sample & Population\nSection C\nAttempt all questions: (10*3)\n1. What do understand by report writing? Discuss various types of report & contents of report.\n2. What do you understand by sampling? Discuss various types of Probability & Non Probability sampling procedures.\n3. Define data collection. Discuss various modes of collecting primary & secondary data."
+}

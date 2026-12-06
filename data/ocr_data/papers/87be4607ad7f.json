@@ -1,0 +1,123 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Term Examination, Fourth Semester; 2013",
+  "academic_year": "2013",
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated (German)",
+  "course_code": "SLG-210",
+  "course_title": "Cultural History of Europe",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Name the two English political thinkers of 1600s whose key ideas initiated the Enlightenment in Europe.",
+          "marks": "2 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "During the Enlightenment in Europe, what were the two views on Government?",
+          "marks": "2 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Who were three great French and Swiss philosophers who advocated the intellectual movement called Enlightenment?",
+          "marks": "3 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "What is cosmopolitan thinking?",
+          "marks": "3 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Explain briefly the five concepts of the Enlightenment.",
+          "marks": "4 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "What do you understand by the “Republic of Letters”?",
+          "marks": "4 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Explain the two terms: the Radical Enlightenment and the Christian Enlightenment.",
+          "marks": "4 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Enlightenment was deeply rooted in the human capacity of reasoning. Explain.",
+          "marks": "4 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "“The problem of God weighed heavily on the enlightened minds”. How did the German philosopher Emanuel Kant deal with the question of God and religion?",
+          "marks": "4 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "3.4.2013",
+    "(17)"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "87be4607ad7f",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 04/Cultural History of Europe [slg-210(2013)]_245.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T10:59:52",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Term Examination, Fourth Semester; 2013\n2013\nSchool of Languages\nM.A. Integrated (German)\nSLG-210\nCultural History of Europe\n2 Hours\n30\nSECTION A\nQ1. Name the two English political thinkers of 1600s whose key ideas initiated the Enlightenment in Europe.\nQ2. During the Enlightenment in Europe, what were the two views on Government?\nQ3. Who were three great French and Swiss philosophers who advocated the intellectual movement called Enlightenment?\nQ4. What is cosmopolitan thinking?\nSECTION B\nQ1. Explain briefly the five concepts of the Enlightenment.\nQ2. What do you understand by the “Republic of Letters”?\nQ3. Explain the two terms: the Radical Enlightenment and the Christian Enlightenment.\nSECTION C\nQ1. Enlightenment was deeply rooted in the human capacity of reasoning. Explain.\nQ2. “The problem of God weighed heavily on the enlightened minds”. How did the German philosopher Emanuel Kant deal with the question of God and religion?"
+}

@@ -1,0 +1,140 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2017",
+  "academic_year": null,
+  "school_department": "School of Management",
+  "program": "IMBA Second Semester",
+  "course_code": "IMBA: 202",
+  "course_title": "Management Accounting",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Short Answer Type Questions to be answered in about 50 words).",
+      "instructions": "Attempt all questions. (Marks: 2 x3=6)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is reconciliation of cost and financial accounting?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Define cost and price.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What do you understand by management accounting?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Short Answer Type Questions to be answered in about 150 words).",
+      "instructions": "Attempt all questions. (Marks: 5 x2=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Differentiate between management accounting and cost accounting.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Differentiate between marginal costing and absorption costing.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Medium Answer Type Questions to be answered in about 300 words).",
+      "instructions": "Attempt all questions. (Marks: 7 x2=14)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "A company producing a single article sells it at Rs. Rs. 100 each. The variable cost is Rs. 60 each and fixed cost is Rs. 800 per annum. Calculate",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "BEP",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "Sales to earn a profit of Rs. 1000",
+              "marks": null
+            },
+            {
+              "label": "(iii)",
+              "text": "Profit at sales of. Rs. 5000",
+              "marks": null
+            },
+            {
+              "label": "(iv)",
+              "text": "New BEP is sale price is reduced by 20%",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "text": "Fixed Cost = Rs. 70,000 BEP (units) = 5,000 units Sales = 8000 units Selling Price = Rs. 60 Calculate",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Variable Cost",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Profit",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "21/3/17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "06e009c8bf77",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 02/Management Accounting [IMBA 202].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T11:07:06",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2017\nSchool of Management\nIMBA Second Semester\nIMBA: 202\nManagement Accounting\n2 Hours\n30\nSECTION: A\n(Short Answer Type Questions to be answered in about 50 words).\nAttempt all questions. (Marks: 2 x3=6)\n1 What is reconciliation of cost and financial accounting?\n2 Define cost and price.\n3 What do you understand by management accounting?\nSECTION: B\n(Short Answer Type Questions to be answered in about 150 words).\nAttempt all questions. (Marks: 5 x2=10)\n1 Differentiate between management accounting and cost accounting.\n2 Differentiate between marginal costing and absorption costing.\nSECTION: C\n(Medium Answer Type Questions to be answered in about 300 words).\nAttempt all questions. (Marks: 7 x2=14)\n1 A company producing a single article sells it at Rs. Rs. 100 each. The variable cost is Rs. 60 each and fixed cost is Rs. 800 per annum. Calculate\n(i) BEP\n(ii) Sales to earn a profit of Rs. 1000\n(iii) Profit at sales of. Rs. 5000\n(iv) New BEP is sale price is reduced by 20%\n2 Fixed Cost = Rs. 70,000 BEP (units) = 5,000 units Sales = 8000 units Selling Price = Rs. 60 Calculate\n(a) Variable Cost\n(b) Profit"
+}

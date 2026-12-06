@@ -1,0 +1,87 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, March 2017",
+  "academic_year": null,
+  "school_department": "School of Media and Communication Studies",
+  "program": "2 Years M.A. in Media and Communication Studies, Semester IV And 5 Years Integrated MA in Media and Communication Studies, Semester X",
+  "course_code": "COMM 635",
+  "course_title": "Producing for Radio",
+  "time_allowed": "1 Hour for written examinations",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Part A",
+      "subheading": "(10 Marks)",
+      "instructions": "Attempt ant two of the followings, each question carries equal marks.",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Discuss the qualities and limitations of Radio.",
+          "marks": "(5 Marks).",
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Discuss the basic principles of writing for Radio.",
+          "marks": "(5 Marks)",
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "Write short notes on any two of the following",
+          "marks": "(Marks 2.5X2= 5 Marks)",
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Objectives of All India Radio",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Popularity of F.M. Radio",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Special target audience based program",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Part B",
+      "subheading": "(20 Marks)",
+      "instructions": "Related Assignments/Production",
+      "questions": []
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "23/3/2017"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 15,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 15 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "f8a6b4ba0928",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 04/Producing for Radio [COMM 635].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T11:06:16",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, March 2017\nSchool of Media and Communication Studies\n2 Years M.A. in Media and Communication Studies, Semester IV And 5 Years Integrated MA in Media and Communication Studies, Semester X\nCOMM 635\nProducing for Radio\n1 Hour for written examinations\n30\nPart A\n(10 Marks)\nAttempt ant two of the followings, each question carries equal marks.\nQ.1 Discuss the qualities and limitations of Radio.\nQ.2 Discuss the basic principles of writing for Radio.\nQ.3 Write short notes on any two of the following\n(a) Objectives of All India Radio\n(b) Popularity of F.M. Radio\n(c) Special target audience based program\nPart B\n(20 Marks)\nRelated Assignments/Production"
+}

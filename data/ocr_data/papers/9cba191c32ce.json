@@ -1,0 +1,110 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": null,
+  "exam_title": "Strategic Management",
+  "academic_year": null,
+  "school_department": "School of Management",
+  "program": "MBA- III Semester",
+  "course_code": "MMS-519",
+  "course_title": "Strategic Management",
+  "time_allowed": null,
+  "max_marks": "30 Marks",
+  "general_instructions": [
+    "Instructions: All questions are of equal weightage. Answer should not exceed 300 words. Corporate / Industry example can be incorporate to support your answers."
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "(Attempt any three) [ 3X5 = 15 Marks]",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain the impact of technologies (Web technologies like e-commerce) on the overall strategy of the firm.",
+          "marks": "5 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Define the term vision. How vision incorporates the business philosophy and envisioned future.",
+          "marks": "5 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain the role of strategic management for a globally competitive firm.",
+          "marks": "5 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "According to Mintzberg, strategists are like blind men who are feeling parts of an elephant and strategy formation is like the elephant thumping across the dessert; the subject area is comprised of different views that make up that elephant. Describe atleast 3 schools of strategy, and explain their premise.",
+          "marks": "5 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt any three (3X5= 15 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Are Porter’s five forces still appropriate for managing today’s business environment?",
+          "marks": "5 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "In what ways is knowledge of industry life cycles helpful to the strategic management of organizations?",
+          "marks": "5 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What are the defining characteristics that determine the internal competitive advantage of an organization?",
+          "marks": "5 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "How can a PEST (EL) analysis be useful for organizational environmental analysis?",
+          "marks": "5 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24/9/2029"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "9cba191c32ce",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 03/Strategic Management [mms-519(2014)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T10:28:11",
+  "plain_text": "Strategic Management\nSchool of Management\nMBA- III Semester\nMMS-519\nStrategic Management\n30 Marks\nInstructions: All questions are of equal weightage. Answer should not exceed 300 words. Corporate / Industry example can be incorporate to support your answers.\nSection A\n(Attempt any three) [ 3X5 = 15 Marks]\n1 Explain the impact of technologies (Web technologies like e-commerce) on the overall strategy of the firm.\n2 Define the term vision. How vision incorporates the business philosophy and envisioned future.\n3 Explain the role of strategic management for a globally competitive firm.\n4 According to Mintzberg, strategists are like blind men who are feeling parts of an elephant and strategy formation is like the elephant thumping across the dessert; the subject area is comprised of different views that make up that elephant. Describe atleast 3 schools of strategy, and explain their premise.\nSection B\nAttempt any three (3X5= 15 Marks)\n1 Are Porter’s five forces still appropriate for managing today’s business environment?\n2 In what ways is knowledge of industry life cycles helpful to the strategic management of organizations?\n3 What are the defining characteristics that determine the internal competitive advantage of an organization?\n4 How can a PEST (EL) analysis be useful for organizational environmental analysis?"
+}

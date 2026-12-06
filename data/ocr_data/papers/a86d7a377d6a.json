@@ -1,0 +1,129 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "End Semester Examination-Sep 2016",
+  "academic_year": null,
+  "school_department": "Department of French and Francophone Studies",
+  "program": "M.A Integrated (French) – Vth Semester",
+  "course_code": "SLF-303",
+  "course_title": "Major Literary Movements in France-I",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt all the Questions from Section A , B & C"
+  ],
+  "sections": [
+    {
+      "heading": "Section-A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Écrivez de courtes notes sur ( Quatre sujets au choix ):",
+          "marks": "4 x 4 = 16",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Un bref schéma de la littérature française du Moyen Âge.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "L’encyclopédie",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "La Renaissance .",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Les traits caractéristiques du classicisme.",
+              "marks": null
+            },
+            {
+              "label": "e)",
+              "text": "Ronsard comme un poète lyrique.",
+              "marks": null
+            },
+            {
+              "label": "f)",
+              "text": "Jean de la Fontaine, un fabuliste unique.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section-B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "2",
+          "text": "Répondez ( Deux au choix )",
+          "marks": "2 x 10 = 20",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Analysez les oeuvres de Jean Racine ; Ses comédies et ses tragédies.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "-Racontez - brièvement - les pièces de Pierre Corneille.",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "L’art Comique de Molière.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section-C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "3",
+          "text": "Expliquez ce que veut dire Voltaire par “Il faut cultiver notre jardin”.",
+          "marks": "(14)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "12/12/16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "a86d7a377d6a",
+  "source_path": "01_Question_Papers (PYQs)/Department of French and Francophone Studies/Semester 05/Major Literary Movements in France-I [SLF 303].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T10:35:43",
+  "plain_text": "Doon University, Dehradun\nEnd Semester Examination-Sep 2016\nDepartment of French and Francophone Studies\nM.A Integrated (French) – Vth Semester\nSLF-303\nMajor Literary Movements in France-I\n3 Hours\n50\nAttempt all the Questions from Section A , B & C\nSection-A\n1 Écrivez de courtes notes sur ( Quatre sujets au choix ):\na) Un bref schéma de la littérature française du Moyen Âge.\nb) L’encyclopédie\nc) La Renaissance .\nd) Les traits caractéristiques du classicisme.\ne) Ronsard comme un poète lyrique.\nf) Jean de la Fontaine, un fabuliste unique.\nSection-B\n2 Répondez ( Deux au choix )\na) Analysez les oeuvres de Jean Racine ; Ses comédies et ses tragédies.\nb) -Racontez - brièvement - les pièces de Pierre Corneille.\nc) L’art Comique de Molière.\nSection-C\n3 Expliquez ce que veut dire Voltaire par “Il faut cultiver notre jardin”."
+}

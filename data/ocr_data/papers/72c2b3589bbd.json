@@ -1,0 +1,149 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Examination, Sixth Semester 2016",
+  "academic_year": "2016",
+  "school_department": "School of Social Sciences",
+  "program": null,
+  "course_code": "SSE - 638",
+  "course_title": "Development and Political Economy",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt All Questions from Section A and Section B and two from Section C"
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Attempt all Questions in this section (4x2.5=10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What do you understand by Fordism?",
+          "marks": "2.5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What scientific principle was adopted by Henry Ford for measuring operation times?",
+          "marks": "2.5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What do you understand by 'Golden age of capitalism'",
+          "marks": "2.5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "What do you understand by term Globalisation",
+          "marks": "2.5",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt all Questions in this section (4x5=20)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What factors led to decline of the golden age of capitalism",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What factors led to emergence of Fordism",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Write a comparative note on the fordism and post-fordism",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Write a note on the \"Workers in the fordist model\"",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Attempt any two Questions. (2x10=20)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Explain in detail the features of the Fordist Model",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "(a) What were the differences between the fordist system and the industrial system before fordism (b) Explain the causes of the decline of fordism",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "What were the differences between the fordist system and the industrial system before fordism",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Explain the causes of the decline of fordism",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3.",
+          "text": "Write a note on the impacts of globalisation with reference to Indian context.",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "27/07/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "72c2b3589bbd",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 06/Development and Political Economy [sse-638].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T10:52:08",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Examination, Sixth Semester 2016\n2016\nSchool of Social Sciences\nSSE - 638\nDevelopment and Political Economy\n3Hours\n50\nAttempt All Questions from Section A and Section B and two from Section C\nSection A\nAttempt all Questions in this section (4x2.5=10)\n1. What do you understand by Fordism?\n2. What scientific principle was adopted by Henry Ford for measuring operation times?\n3. What do you understand by 'Golden age of capitalism'\n4. What do you understand by term Globalisation\nSection B\nAttempt all Questions in this section (4x5=20)\n1. What factors led to decline of the golden age of capitalism\n2. What factors led to emergence of Fordism\n3. Write a comparative note on the fordism and post-fordism\n4. Write a note on the \"Workers in the fordist model\"\nSection C\nAttempt any two Questions. (2x10=20)\n1. Explain in detail the features of the Fordist Model\n2. (a) What were the differences between the fordist system and the industrial system before fordism (b) Explain the causes of the decline of fordism\n(a) What were the differences between the fordist system and the industrial system before fordism\n(b) Explain the causes of the decline of fordism\n3. Write a note on the impacts of globalisation with reference to Indian context."
+}

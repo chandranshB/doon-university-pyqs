@@ -1,0 +1,129 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Second Semester, 2016",
+  "academic_year": null,
+  "school_department": "School of Design",
+  "program": "Bachelor of Design",
+  "course_code": "SDF-111",
+  "course_title": "Media & Communication Studies",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A (Short length answers)",
+      "subheading": null,
+      "instructions": "Attempt any three questions. Each question carries 2 marks. (Marks:2X3=6)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Communication is an everyday experience. Comment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Write a note on the relationship between technology and mass communication.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Imagine a week in your life without your mobile phone.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What do you understand by global media content?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Lack of understanding of a culture can lead to a communication gap or misunderstanding. Discuss Communication as cultural expression.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B (Medium length answers)",
+      "subheading": null,
+      "instructions": "(Attempt any two questions. Each question carries 6 marks. (Marks: 6X2=12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Printing Press is considered to be one the most important inventions in history. Discuss.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What are cultural barriers to communication? Elaborate with examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What impact does television content have on you and your creative self?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C (Long Answer)",
+      "subheading": null,
+      "instructions": "Attempt only one question. The question carries 12 marks. (Marks: 12X1=12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write a detailed note on design as communication.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Economic dominance of rich nations determines the general cultural values around the world. Comment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "31|03|2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "ae538b450584",
+  "source_path": "01_Question_Papers (PYQs)/School of Design/Semester 02/Media and Communication Studies [sdf-111 2ndsem].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T11:09:28",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Second Semester, 2016\nSchool of Design\nBachelor of Design\nSDF-111\nMedia & Communication Studies\n2 Hours\n30\nSECTION: A (Short length answers)\nAttempt any three questions. Each question carries 2 marks. (Marks:2X3=6)\n1 Communication is an everyday experience. Comment.\n2 Write a note on the relationship between technology and mass communication.\n3 Imagine a week in your life without your mobile phone.\n4 What do you understand by global media content?\n5 Lack of understanding of a culture can lead to a communication gap or misunderstanding. Discuss Communication as cultural expression.\nSECTION: B (Medium length answers)\n(Attempt any two questions. Each question carries 6 marks. (Marks: 6X2=12)\n1 Printing Press is considered to be one the most important inventions in history. Discuss.\n2 What are cultural barriers to communication? Elaborate with examples.\n3 What impact does television content have on you and your creative self?\nSECTION: C (Long Answer)\nAttempt only one question. The question carries 12 marks. (Marks: 12X1=12)\n1 Write a detailed note on design as communication.\n2 Economic dominance of rich nations determines the general cultural values around the world. Comment."
+}

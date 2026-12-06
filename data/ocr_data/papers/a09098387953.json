@@ -1,0 +1,122 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Second Semester 2013",
+  "academic_year": null,
+  "school_department": "School of Social Sciences",
+  "program": "M.A. (Economics)",
+  "course_code": "SSE -532",
+  "course_title": "Econometrics",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION-A",
+      "subheading": null,
+      "instructions": "(3 marks X 5 =15)",
+      "questions": [
+        {
+          "num": "Q-1",
+          "text": "Explain the following concepts in words and notations",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Heterosc(k)edasticity as a violation of OLS assumptions",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Endogeneity",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Serial Correlation",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "Additive and Multiplicative Dummy",
+              "marks": null
+            },
+            {
+              "label": "(e)",
+              "text": "Table value of 't'",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION-B",
+      "subheading": null,
+      "instructions": "(5 marks X 3 = 15) Answer any three questions",
+      "questions": [
+        {
+          "num": "Q-1",
+          "text": "What do you mean by the prblem of multicolinearity? What are the causes and consequences of the problem in an OLS system?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q-2",
+          "text": "What do you mean by the issue of heterosc(k)edasticity? How do you test heteroskedasticity in an OLS estimation process? What remedial measures you may take for a dataset affected with heteroskedasticity?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q-3",
+          "text": "Briefly examine the basic assumptions of Classical Linear Regression Model?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q-4",
+          "text": "What are the causes and consequences of auto-correlation in an OLS Estimation process? How do you detect autocorrelation and what steps you may take to overcome autocorrelation in estimating a model?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q-5",
+          "text": "In a typical simple regression model y=a+b x +u (where, y is the dependent and x is the independent variable), find the value of regression coefficients through OLS. Clearly mention the assumptions you make.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "3-6-13"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 8,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 8 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "a09098387953",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/M.A. Economics/Semester 02/Econometrics [sse-532(2013)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T10:36:07",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Second Semester 2013\nSchool of Social Sciences\nM.A. (Economics)\nSSE -532\nEconometrics\n2 Hours\n30\nSECTION-A\n(3 marks X 5 =15)\nQ-1 Explain the following concepts in words and notations\n(a) Heterosc(k)edasticity as a violation of OLS assumptions\n(b) Endogeneity\n(c) Serial Correlation\n(d) Additive and Multiplicative Dummy\n(e) Table value of 't'\nSECTION-B\n(5 marks X 3 = 15) Answer any three questions\nQ-1 What do you mean by the prblem of multicolinearity? What are the causes and consequences of the problem in an OLS system?\nQ-2 What do you mean by the issue of heterosc(k)edasticity? How do you test heteroskedasticity in an OLS estimation process? What remedial measures you may take for a dataset affected with heteroskedasticity?\nQ-3 Briefly examine the basic assumptions of Classical Linear Regression Model?\nQ-4 What are the causes and consequences of auto-correlation in an OLS Estimation process? How do you detect autocorrelation and what steps you may take to overcome autocorrelation in estimating a model?\nQ-5 In a typical simple regression model y=a+b x +u (where, y is the dependent and x is the independent variable), find the value of regression coefficients through OLS. Clearly mention the assumptions you make."
+}

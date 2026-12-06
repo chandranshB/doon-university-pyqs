@@ -1,0 +1,129 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Second Semester, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Communication",
+  "program": "5-Years Integrated M.A. Communication",
+  "course_code": "COMM: 252",
+  "course_title": "International Communication",
+  "time_allowed": "2Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A (Short length answers)",
+      "subheading": null,
+      "instructions": "Attempt any three questions. Each question carries 2 marks. (Marks: 2X3=6)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Write a brief note on “flow of images”.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What role do communication networks play in shaping a global civil society?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Write a brief note on functions of media.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "What is the difference between regional, national and international in the context of media?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Communication satellites have redefined our world. Comment",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B (Medium length answers)",
+      "subheading": null,
+      "instructions": "(Attempt any two questions. Each question carries 6 marks. (Marks: 6X2=12)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What do you understand by media flow and contra flow? Give examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Write a note on role of media in the context of natural disasters.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "The concept of nation–state is getting blurred in the context of globalisation. Comment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C (Long Answer)",
+      "subheading": null,
+      "instructions": "Attempt only one question. The question carries 12 marks. (Marks: 12X1=12)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Write a detailed note on the phenomenon of globalisation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Do you think that ever increasing exposure to media is determining our cultural values?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "5/4/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "44ee5ae963bb",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 02/International Communication [comm-252].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T10:33:26",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Second Semester, 2016\n2016\nSchool of Communication\n5-Years Integrated M.A. Communication\nCOMM: 252\nInternational Communication\n2Hours\n30\nSECTION: A (Short length answers)\nAttempt any three questions. Each question carries 2 marks. (Marks: 2X3=6)\n1. Write a brief note on “flow of images”.\n2. What role do communication networks play in shaping a global civil society?\n3. Write a brief note on functions of media.\n4. What is the difference between regional, national and international in the context of media?\n5. Communication satellites have redefined our world. Comment\nSECTION: B (Medium length answers)\n(Attempt any two questions. Each question carries 6 marks. (Marks: 6X2=12)\n1. What do you understand by media flow and contra flow? Give examples.\n2. Write a note on role of media in the context of natural disasters.\n3. The concept of nation–state is getting blurred in the context of globalisation. Comment.\nSECTION: C (Long Answer)\nAttempt only one question. The question carries 12 marks. (Marks: 12X1=12)\n1. Write a detailed note on the phenomenon of globalisation.\n2. Do you think that ever increasing exposure to media is determining our cultural values?"
+}

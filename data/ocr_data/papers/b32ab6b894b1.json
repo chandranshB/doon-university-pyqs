@@ -1,0 +1,117 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Second Semester, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Communication",
+  "program": "M.A. (Communication)",
+  "course_code": "COMM- 580",
+  "course_title": "Print Design & Production",
+  "time_allowed": "3 Hours",
+  "max_marks": "50 (30Written+20Activity)",
+  "general_instructions": [
+    "Note: Attempt All Questions"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "(Marks:3x3=9)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Typography is all about fonts. Is that all or can we add some more to it.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What role do a dummy and a layout play while designing a newspaper?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Colors communicate! Explain it with the help of an example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(Marks: 3x7=21)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Does research and planning play any role in the execution of design. Explain with the help of example of a business card or greeting card and masthead.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What print medium would you design for a social awareness campaign and why.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What are the principles of design? Explain any two supporting with an example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "ACTIVITY",
+      "subheading": null,
+      "instructions": "(Marks: 2 x 10=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Illustrate the word ‘School’ telling about the two broad classifications of English fonts?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Think about a poster on any social or global issue and write a caption for it.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "1/6/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "b32ab6b894b1",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 02/Print Design and Production [comm-580].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T10:36:43",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Second Semester, 2016\n2016\nSchool of Communication\nM.A. (Communication)\nCOMM- 580\nPrint Design & Production\n3 Hours\n50 (30Written+20Activity)\nNote: Attempt All Questions\nSECTION A\n(Marks:3x3=9)\n1 Typography is all about fonts. Is that all or can we add some more to it.\n2 What role do a dummy and a layout play while designing a newspaper?\n3 Colors communicate! Explain it with the help of an example.\nSECTION: B\n(Marks: 3x7=21)\n1 Does research and planning play any role in the execution of design. Explain with the help of example of a business card or greeting card and masthead.\n2 What print medium would you design for a social awareness campaign and why.\n3 What are the principles of design? Explain any two supporting with an example.\nACTIVITY\n(Marks: 2 x 10=20)\n1 Illustrate the word ‘School’ telling about the two broad classifications of English fonts?\n2 Think about a poster on any social or global issue and write a caption for it."
+}

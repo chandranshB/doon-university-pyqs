@@ -1,0 +1,147 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examinations-Second Semester- 2013",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "M.A in Communication",
+  "course_code": "COMMM-502",
+  "course_title": "Mass Media and Society",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": "( Very Short Answer Type Questions to be answered in about 80-100 words )",
+      "instructions": "Write in brief about (Attempt any 5):",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Beware Surveillance",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "IPL",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Spiral of Silence",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "AAP",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Socialization",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Media Logic",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Mobile Parenting",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": "( Short Answer Type Questions to be answered in about 400-500 words. )",
+      "instructions": "Attempt any 2",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What are key points in the cultural approach of Frankfurt School about mass media studies?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "How do people use the mass media? What are thepublic needs satisfied by the media?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What do you mean by Media Effects? Describe the types of Media Effects in detail?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": "( Long Answer type Questions to be answered in 600-700 words)",
+      "instructions": "Attempt any one",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Write an essay on the cultural impact of TV on society with suitable examples?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Compare the content of entertainment programming presented in three main TV entertainment channels during the 7pm to 10pm time slot ? What conclusions are you able to draw?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "31-5-013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 7,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 7 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "ae09269303f1",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 02/Mass Media and Society [comm-502(2013)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T10:37:26",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examinations-Second Semester- 2013\nSchool of Communication\nM.A in Communication\nCOMMM-502\nMass Media and Society\n3 Hours\n50\nNote: Attempt All Questions from Sections A,B,C.\nSECTION A\n( Very Short Answer Type Questions to be answered in about 80-100 words )\nWrite in brief about (Attempt any 5):\n1. Beware Surveillance\n2. IPL\n3. Spiral of Silence\n4. AAP\n5. Socialization\n6. Media Logic\n7. Mobile Parenting\nSECTION B\n( Short Answer Type Questions to be answered in about 400-500 words. )\nAttempt any 2\n1. What are key points in the cultural approach of Frankfurt School about mass media studies?\n2. How do people use the mass media? What are thepublic needs satisfied by the media?\n3. What do you mean by Media Effects? Describe the types of Media Effects in detail?\nSECTION C\n( Long Answer type Questions to be answered in 600-700 words)\nAttempt any one\n1. Write an essay on the cultural impact of TV on society with suitable examples?\n2. Compare the content of entertainment programming presented in three main TV entertainment channels during the 7pm to 10pm time slot ? What conclusions are you able to draw?"
+}

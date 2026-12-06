@@ -1,0 +1,147 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Mid-Semester Examination, March 2017",
+  "academic_year": null,
+  "school_department": "Department of French and Francophone Studies, School of Languages",
+  "program": "B.A. (hons.) 1st year, II Semester",
+  "course_code": "SLF – 107",
+  "course_title": "Corrective Phonetics – II",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A (Compréhension orale)",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1)",
+          "text": "Écoutez et cochez le mot que vous entendez.",
+          "marks": "10 points",
+          "subquestions": [
+            {
+              "label": "1)",
+              "text": "ruse / russe / rose",
+              "marks": null
+            },
+            {
+              "label": "2)",
+              "text": "inonder / immonde / indigner",
+              "marks": null
+            },
+            {
+              "label": "3)",
+              "text": "sel / zèle / châle",
+              "marks": null
+            },
+            {
+              "label": "4)",
+              "text": "les sots / les eaux / les sons",
+              "marks": null
+            },
+            {
+              "label": "5)",
+              "text": "mois / moins / mon",
+              "marks": null
+            },
+            {
+              "label": "6)",
+              "text": "sèche / chaise / zains",
+              "marks": null
+            },
+            {
+              "label": "7)",
+              "text": "reins / rhum / rond",
+              "marks": null
+            },
+            {
+              "label": "8)",
+              "text": "cousin / cousin / cuisson",
+              "marks": null
+            },
+            {
+              "label": "9)",
+              "text": "veau / vœux / voix",
+              "marks": null
+            },
+            {
+              "label": "10)",
+              "text": "cage / case / casse",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2)",
+          "text": "Écoutez les intonations des phrases suivantes et dites s'il s'agit d'une déclaration ou d'une interrogation ?",
+          "marks": "5 points",
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Tu peux passer chez moi cet après-midi : ........................",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Robert ne croit pas en fantômes : ........................",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Vous savez conduire le camion : ........................",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Bernadette ne va pas en Suisse : ........................",
+              "marks": null
+            },
+            {
+              "label": "e)",
+              "text": "Pardon madame, je cherche la rue Rivoli : ........................",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B (Lecture)",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1)",
+          "text": "Lisez 2 textes ci-joints.",
+          "marks": "15 points",
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "22-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "fbed0f025b50",
+  "source_path": "01_Question_Papers (PYQs)/Department of French and Francophone Studies/Semester 02/Corrective Phonetics-II [SLF 107].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T11:05:53",
+  "plain_text": "Doon University\nMid-Semester Examination, March 2017\nDepartment of French and Francophone Studies, School of Languages\nB.A. (hons.) 1st year, II Semester\nSLF – 107\nCorrective Phonetics – II\n2 Hours\n30\nSection A (Compréhension orale)\n1) Écoutez et cochez le mot que vous entendez.\n1) ruse / russe / rose\n2) inonder / immonde / indigner\n3) sel / zèle / châle\n4) les sots / les eaux / les sons\n5) mois / moins / mon\n6) sèche / chaise / zains\n7) reins / rhum / rond\n8) cousin / cousin / cuisson\n9) veau / vœux / voix\n10) cage / case / casse\n2) Écoutez les intonations des phrases suivantes et dites s'il s'agit d'une déclaration ou d'une interrogation ?\na) Tu peux passer chez moi cet après-midi : ........................\nb) Robert ne croit pas en fantômes : ........................\nc) Vous savez conduire le camion : ........................\nd) Bernadette ne va pas en Suisse : ........................\ne) Pardon madame, je cherche la rue Rivoli : ........................\nSECTION B (Lecture)\n1) Lisez 2 textes ci-joints."
+}

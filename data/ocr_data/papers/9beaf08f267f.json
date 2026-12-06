@@ -1,0 +1,108 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Mid-Term Examination, Third Semester, 2014",
+  "academic_year": "2014",
+  "school_department": "SCHOOL OF LANGUAGES",
+  "program": "MA Integrated (Chinese)",
+  "course_code": "SLC – 205",
+  "course_title": "Socialist China",
+  "time_allowed": "2 hour",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt all Questions from Section A,B, and C"
+  ],
+  "sections": [
+    {
+      "heading": "Section – A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Explain, What was the main purpose of “Land Reform and Thought Reform” in communist China?",
+          "marks": "(300 words) (Marks: 6x1 = 6)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Discuss, Mao’s thesis of “Agrarian Socialism” Versus Liu Shaoqi’s thesis of Industrial Development”. Also, mention, why Liu stressed on heavy Industry?",
+          "marks": "(300 words) (Marks: 6x1 = 6)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Discuss, how the former “Soviet Union” led by, Khrshchov created sharp differences between Mao and Liu.",
+          "marks": "(350 words) (Marks: 8x1 = 8)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Write short notes on (75 words each)",
+          "marks": "(Marks: 2.5x4= 10)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "China’s First Five year plan (1953-57)",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "China’s First Constitution (1954)",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "The CPC’s 8th Party Congress (1956)",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Mao’s understanding of indigenous “Socialism”.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "9beaf08f267f",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 03/Socialist China [slc-205]_62.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T10:57:33",
+  "plain_text": "Doon University, Dehradun\nMid-Term Examination, Third Semester, 2014\n2014\nSCHOOL OF LANGUAGES\nMA Integrated (Chinese)\nSLC – 205\nSocialist China\n2 hour\n30\nAttempt all Questions from Section A,B, and C\nSection – A\nQ.1 Explain, What was the main purpose of “Land Reform and Thought Reform” in communist China?\nSection – B\nQ.1 Discuss, Mao’s thesis of “Agrarian Socialism” Versus Liu Shaoqi’s thesis of Industrial Development”. Also, mention, why Liu stressed on heavy Industry?\nSection – C\nQ.1 Discuss, how the former “Soviet Union” led by, Khrshchov created sharp differences between Mao and Liu.\nQ.2 Write short notes on (75 words each)\n1. China’s First Five year plan (1953-57)\n2. China’s First Constitution (1954)\n3. The CPC’s 8th Party Congress (1956)\n4. Mao’s understanding of indigenous “Socialism”."
+}

@@ -1,0 +1,112 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, First Semester, 2015",
+  "academic_year": "2015",
+  "school_department": "School of Communication",
+  "program": "2 Years M.A. in Communication, Semester III",
+  "course_code": "COMM 633",
+  "course_title": "Graphics and Animation",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Part A",
+      "subheading": null,
+      "instructions": "(10 Marks)",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Define any two of the following (Max. 80 words)",
+          "marks": "(Marks 1X2= 2 Marks)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Key Frame",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Tweening in animation",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Caricature",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.2",
+          "text": "Write short note on any two of the following (Max. 160 words)",
+          "marks": "(Marks 2X2= 4 Marks)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Credit roll",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Special effects in animation",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "2D animation Vs 3D animation",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.3",
+          "text": "What is Animation ? Discuss its importance with suitable examples. OR Write an essay on use of graphics in television news channels..",
+          "marks": "(4 Marks)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Part B",
+      "subheading": null,
+      "instructions": "(40 Marks)",
+      "questions": [
+        {
+          "num": "Part B",
+          "text": "Related Assignments/Production",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "17-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "53e5a45e6fdc",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 01/Graphics and Animation [comm-633].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T11:04:27",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, First Semester, 2015\n2015\nSchool of Communication\n2 Years M.A. in Communication, Semester III\nCOMM 633\nGraphics and Animation\n3 Hours\n50\nPart A\n(10 Marks)\nQ.1 Define any two of the following (Max. 80 words)\n(a) Key Frame\n(b) Tweening in animation\n(c) Caricature\nQ.2 Write short note on any two of the following (Max. 160 words)\n(a) Credit roll\n(b) Special effects in animation\n(c) 2D animation Vs 3D animation\nQ.3 What is Animation ? Discuss its importance with suitable examples. OR Write an essay on use of graphics in television news channels..\nPart B\n(40 Marks)\nPart B Related Assignments/Production"
+}

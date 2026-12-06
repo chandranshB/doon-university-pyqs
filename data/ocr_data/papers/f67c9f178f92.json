@@ -1,0 +1,125 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Mid semester Examination, 2017",
+  "academic_year": null,
+  "school_department": "School of Social Science",
+  "program": "M.Sc. Semester-IV (Economics)",
+  "course_code": "SSIEI-222 J",
+  "course_title": "International Economics-II",
+  "time_allowed": "2hrs",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section - A",
+      "subheading": null,
+      "instructions": "Attempt all questions Marks:2*4= 8",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Describe the following:-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Custom Union",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Ad valorem tariff",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Specific tariff",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "Economic Union",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section - B",
+      "subheading": null,
+      "instructions": "Attempt all questions. Marks:2*5=10",
+      "questions": [
+        {
+          "num": "Q.2",
+          "text": "Make an analysis of a tariff from partial and general equilibrium perspectives.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "Give an account of the dead-weight loss of a tariff and a quota.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - C",
+      "subheading": null,
+      "instructions": "Attempt any one question Marks:1*12=12",
+      "questions": [
+        {
+          "num": "Q.4",
+          "text": "What is the theory of the second best? In what way is the theory of custom union an example of the theory of the second best? Under what conditions is the formation of a custom union more likely to lead to trade creation and increased welfare?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.5",
+          "text": "What is dumping? What are the different types of dumping? What conditions are required to make dumping possible?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "location": "header",
+      "printed_text": "SSIEI-223",
+      "corrected_text": "SSIEI-222 J",
+      "kind": "handwritten_override",
+      "likely_intent": "genuine_correction"
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "20-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "minor_errata",
+    "score": 94,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [
+      "'SSIEI-223' corrected to 'SSIEI-222 J' in scan (header)"
+    ],
+    "warnings": []
+  },
+  "id": "f67c9f178f92",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 04/International Economics-II [SSEI 222].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T10:31:07",
+  "plain_text": "Doon University, Dehradun\nMid semester Examination, 2017\nSchool of Social Science\nM.Sc. Semester-IV (Economics)\nSSIEI-222 J\nInternational Economics-II\n2hrs\n30\nSection - A\nAttempt all questions Marks:2*4= 8\nQ.1 Describe the following:-\n(a) Custom Union\n(b) Ad valorem tariff\n(c) Specific tariff\n(d) Economic Union\nSection - B\nAttempt all questions. Marks:2*5=10\nQ.2 Make an analysis of a tariff from partial and general equilibrium perspectives.\nQ.3 Give an account of the dead-weight loss of a tariff and a quota.\nSection - C\nAttempt any one question Marks:1*12=12\nQ.4 What is the theory of the second best? In what way is the theory of custom union an example of the theory of the second best? Under what conditions is the formation of a custom union more likely to lead to trade creation and increased welfare?\nQ.5 What is dumping? What are the different types of dumping? What conditions are required to make dumping possible?"
+}

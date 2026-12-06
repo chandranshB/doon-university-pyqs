@@ -1,0 +1,147 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Semester Final Examination",
+  "academic_year": null,
+  "school_department": null,
+  "program": "M.A. Communication (3rd Semester)",
+  "course_code": "Comm 611",
+  "course_title": "Public Relations Management",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt ALL sections"
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Answer ONE of the following (15 Marks)",
+      "questions": [
+        {
+          "num": "1)",
+          "text": "Discuss Exhibitions as an extremely effective tool of Public Relations",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "Elaborate on the relationship between PR and Advertising , describing the differences and similarity between the two.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt any ONE of the following (10 Marks)",
+      "questions": [
+        {
+          "num": "1)",
+          "text": "Describe the structure and functions of a PR Agency.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "What do you understand by Public Opinion? Write about opinion leaders, nature of public and public opinion polls.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Write Notes on any FIVE of the following (5 Marks each).",
+      "questions": [
+        {
+          "num": "1)",
+          "text": "Difference between PR and propaganda",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "Importance of Planning in PR",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3)",
+          "text": "Six commandments for a PR campaign",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4)",
+          "text": "Write about Charisma , giving an example of a person of your choice",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5)",
+          "text": "Public Relations in an NGO",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6)",
+          "text": "Make a Gantt Chart on any project of your choice",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7)",
+          "text": "Strategy in PR",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8)",
+          "text": "Any five points from the A to Z of PR",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "14-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 30,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 30 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "637e2aa3d4bd",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 03/Public Relations Management [comm-611]_1233.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T10:26:55",
+  "plain_text": "Doon University\nSemester Final Examination\nM.A. Communication (3rd Semester)\nComm 611\nPublic Relations Management\n3 Hours\n50\nAttempt ALL sections\nSection A\nAnswer ONE of the following (15 Marks)\n1) Discuss Exhibitions as an extremely effective tool of Public Relations\n2) Elaborate on the relationship between PR and Advertising , describing the differences and similarity between the two.\nSection B\nAttempt any ONE of the following (10 Marks)\n1) Describe the structure and functions of a PR Agency.\n2) What do you understand by Public Opinion? Write about opinion leaders, nature of public and public opinion polls.\nSection C\nWrite Notes on any FIVE of the following (5 Marks each).\n1) Difference between PR and propaganda\n2) Importance of Planning in PR\n3) Six commandments for a PR campaign\n4) Write about Charisma , giving an example of a person of your choice\n5) Public Relations in an NGO\n6) Make a Gantt Chart on any project of your choice\n7) Strategy in PR\n8) Any five points from the A to Z of PR"
+}

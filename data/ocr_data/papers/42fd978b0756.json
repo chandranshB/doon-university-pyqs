@@ -1,0 +1,199 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2016",
+  "academic_year": null,
+  "school_department": "School of Environment & Natural Resources",
+  "program": "M.Tech 2nd Semester (Environmental Technology)",
+  "course_code": "ETC- 552",
+  "course_title": "Environmental Quality and Pollution Monitoring Techniques",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A, B, C.",
+    "Remember: A Notable point wise answer will earn you more marks."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Short Answer Type Questions) max 50 words",
+      "instructions": "Attempt all questions.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is the range of [H⁺] concentration for carbonated hard water?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Which filters are used for air sampling?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Define critical path and critical group?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is the use of EDTA?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Define sedimentation?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "What is Electrical Conductivity?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Define BOD?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Name the methods for carbon dioxide measurement?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "What is an aerobic decay?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "What is a representative sample?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Short Answer Type Questions to be answered in about 150 words).",
+      "instructions": "Attempt any FOUR questions.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Describe water sampling.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Discuss the ways of pH, acidity and alkalinity monitoring in water samples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain Winkler method.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Discuss air sampling.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Describe the method for CO monitoring.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Medium Answer Type Questions to be answered in about 250 words). (Marks: 5 x 2 =20)",
+      "instructions": "Attempt any two questions",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Give the use of following techniques in analysis of major water contaminants;",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "UV and Visible Spectrophotometry",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "Electrical Conductivity",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "text": "What is COD? Describe the methods to measure it?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "How the gases like CO, NOx are monitored in air?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "21/4/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "42fd978b0756",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/M.Tech/Semester 02/Environmental Quality and Pollution Monitoring Techniques [ETC-552].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T10:58:25",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2016\nSchool of Environment & Natural Resources\nM.Tech 2nd Semester (Environmental Technology)\nETC- 552\nEnvironmental Quality and Pollution Monitoring Techniques\n2 Hours\n30\nNote: Attempt All Questions from Sections A, B, C.\nRemember: A Notable point wise answer will earn you more marks.\nSECTION: A\n(Short Answer Type Questions) max 50 words\nAttempt all questions.\n1 What is the range of [H⁺] concentration for carbonated hard water?\n2 Which filters are used for air sampling?\n3 Define critical path and critical group?\n4 What is the use of EDTA?\n5 Define sedimentation?\n6 What is Electrical Conductivity?\n7 Define BOD?\n8 Name the methods for carbon dioxide measurement?\n9 What is an aerobic decay?\n10 What is a representative sample?\nSECTION: B\n(Short Answer Type Questions to be answered in about 150 words).\nAttempt any FOUR questions.\n1 Describe water sampling.\n2 Discuss the ways of pH, acidity and alkalinity monitoring in water samples.\n3 Explain Winkler method.\n4 Discuss air sampling.\n5 Describe the method for CO monitoring.\nSECTION: C\n(Medium Answer Type Questions to be answered in about 250 words). (Marks: 5 x 2 =20)\nAttempt any two questions\n1 Give the use of following techniques in analysis of major water contaminants;\na. UV and Visible Spectrophotometry\nb. Electrical Conductivity\n2 What is COD? Describe the methods to measure it?\n3 How the gases like CO, NOx are monitored in air?"
+}

@@ -1,0 +1,157 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Third Semester, 2014",
+  "academic_year": null,
+  "school_department": "School of Management",
+  "program": "IMBA (5 yrs. III Sem.)",
+  "course_code": "IMBA 305",
+  "course_title": "RESEARCH METHODOLOGY",
+  "time_allowed": "1.5 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Sections A, B, C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A Attempt any five questions",
+      "subheading": null,
+      "instructions": "Write short notes on the following: (Marks: 1*5)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Ex post facto research",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Fundamental Research",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Hypothesis",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Snowball Sampling",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Sample Design",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Scheduling",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Descriptive research.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B Attempt all questions",
+      "subheading": null,
+      "instructions": "(Marks: 2*5)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Explain the characteristics of a questionnaire.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Discuss the various methods for collecting primary data.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Explain.the various sources for secondary data.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "Differentiate between research method and research methodology.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q5.",
+          "text": "How does formulating a research design differ from developing an approach to a problem?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C Attempt all questions",
+      "subheading": null,
+      "instructions": "(Marks: 7.5*2)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "What do you understand by research process? Explain the various steps involved in research process.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Define research design. Discuss various types of research design.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "5cae50bf505e",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 01/RESEARCH METHODOLOGY [imba-305(2014)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T10:28:34",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Third Semester, 2014\nSchool of Management\nIMBA (5 yrs. III Sem.)\nIMBA 305\nRESEARCH METHODOLOGY\n1.5 Hours\n30\nNote: Attempt All Sections A, B, C.\nSECTION: A Attempt any five questions\nWrite short notes on the following: (Marks: 1*5)\n1. Ex post facto research\n2. Fundamental Research\n3. Hypothesis\n4. Snowball Sampling\n5. Sample Design\n6. Scheduling\n7. Descriptive research.\nSECTION: B Attempt all questions\n(Marks: 2*5)\nQ1. Explain the characteristics of a questionnaire.\nQ2. Discuss the various methods for collecting primary data.\nQ3. Explain.the various sources for secondary data.\nQ4. Differentiate between research method and research methodology.\nQ5. How does formulating a research design differ from developing an approach to a problem?\nSECTION: C Attempt all questions\n(Marks: 7.5*2)\nQ1. What do you understand by research process? Explain the various steps involved in research process.\nQ2. Define research design. Discuss various types of research design."
+}

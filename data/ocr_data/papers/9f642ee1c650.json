@@ -1,0 +1,159 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Second Semester-2013",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "MA Integrated Communication",
+  "course_code": "COMM: 151",
+  "course_title": "Mass communication: Concept and Process",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt Questions from All the Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": "( Short Answer Type Questions to be answered in about 50 words.)",
+      "instructions": "Write Short Notes on any Five (Marks 5 x2=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Media Literacy",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Intrapersonal Communication",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Parasocial Relationship",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Media Habits",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Media Reach",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Cultural Invasion",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Soviet Media Theory",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": "( Short Answer Type Questions to be answered in about 200 words",
+      "instructions": "Answer any three questions. (Marks: 3 x6=18)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain the uses and gratification theory of communication .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Write five negative effects of internet.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Discuss the need for participatory communication in the process of Development .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What do you understand by media trial ?Are the TV channels affecting the legal trial these days?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": "Long Answer type question.",
+      "instructions": "Q3. Answer any two. ( approx. 500 words ) (Marks: 11 x 2 =22)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Discuss the significance of Audience measurement . What is the importance of feedback in mass communication ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Write in detail the modern trends in Mass Communication .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Write an essay on Mass media and Politics.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "6-6-13"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "9f642ee1c650",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 02/Mass Communication _ Concept and Process [comm-151(2013)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T11:01:32",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Second Semester-2013\nSchool of Communication\nMA Integrated Communication\nCOMM: 151\nMass communication: Concept and Process\n3 Hours\n50\nNote: Attempt Questions from All the Sections A,B,C.\nSECTION : A\n( Short Answer Type Questions to be answered in about 50 words.)\nWrite Short Notes on any Five (Marks 5 x2=10)\n1 Media Literacy\n2 Intrapersonal Communication\n3 Parasocial Relationship\n4 Media Habits\n5 Media Reach\n6 Cultural Invasion\n7 Soviet Media Theory\nSECTION : B\n( Short Answer Type Questions to be answered in about 200 words\nAnswer any three questions. (Marks: 3 x6=18)\n1 Explain the uses and gratification theory of communication .\n2 Write five negative effects of internet.\n3 Discuss the need for participatory communication in the process of Development .\n4 What do you understand by media trial ?Are the TV channels affecting the legal trial these days?\nSECTION C\nLong Answer type question.\nQ3. Answer any two. ( approx. 500 words ) (Marks: 11 x 2 =22)\n1 Discuss the significance of Audience measurement . What is the importance of feedback in mass communication ?\n2 Write in detail the modern trends in Mass Communication .\n3 Write an essay on Mass media and Politics."
+}

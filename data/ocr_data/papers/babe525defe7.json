@@ -1,0 +1,117 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Examination, Fourth Semester, 2014",
+  "academic_year": null,
+  "school_department": "SCHOOL OF LANGUAGES",
+  "program": "MA Integrated (Chinese)",
+  "course_code": "LEL - 431",
+  "course_title": "Sino-Indian Relations through History - II",
+  "time_allowed": "3 hour",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt all Questions from Section A, B, and C"
+  ],
+  "sections": [
+    {
+      "heading": "Section-A",
+      "subheading": null,
+      "instructions": "(Attempt all Question) (in 400 words)",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Discuss, how Rajiv Gandhi's visit (Dec 1988) and A.B. Vajpayee's visit (Jun 2003) to China improved the Sino-Indian relations.",
+          "marks": "(Marks: 10 x 1= 10)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section- B",
+      "subheading": null,
+      "instructions": "(Attempt all Question) (in 400 words)",
+      "questions": [
+        {
+          "num": "Q. 1",
+          "text": "Explain, how during the Pokhran - II, China and Pakistan reacted against India?",
+          "marks": "(Marks: 10 x 1= 10)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q. 2",
+          "text": "Discuss, Cultural is a Subordinate factor to Politics, yet, culture is playing a cardinal role in improving India-China Relations.",
+          "marks": "(Marks: 10 x 1= 10)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section-C",
+      "subheading": null,
+      "instructions": "(Attempt all Question) (in 400 words)",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "In your view, China is a friend or foe or rival or competitor of India? Provide valid argument.",
+          "marks": "(Marks: 10 x 1= 10)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q. 2",
+          "text": "Write short notes on (100 words each).",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "India – China Economic Relations.",
+              "marks": "(Marks: 1x 2.5 = 2.5)"
+            },
+            {
+              "label": "2.",
+              "text": "Sino-Indian relations in the Cold War era.",
+              "marks": "(Marks: 1x 2.5 = 2.5)"
+            },
+            {
+              "label": "3.",
+              "text": "Sino-Indian relations in the Post-cold War period.",
+              "marks": "(Marks: 1x 2.5 = 2.5)"
+            },
+            {
+              "label": "4.",
+              "text": "The main reasons of disputes between India and China.",
+              "marks": "(Marks: 1x 2.5 = 2.5)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "29/5/2014"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 1200,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "babe525defe7",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 04/Sino-Indian Relations through History-II [LEL-431(2014)]_29.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T11:03:21",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Examination, Fourth Semester, 2014\nSCHOOL OF LANGUAGES\nMA Integrated (Chinese)\nLEL - 431\nSino-Indian Relations through History - II\n3 hour\n50\nAttempt all Questions from Section A, B, and C\nSection-A\n(Attempt all Question) (in 400 words)\nQ.1 Discuss, how Rajiv Gandhi's visit (Dec 1988) and A.B. Vajpayee's visit (Jun 2003) to China improved the Sino-Indian relations.\nSection- B\n(Attempt all Question) (in 400 words)\nQ. 1 Explain, how during the Pokhran - II, China and Pakistan reacted against India?\nQ. 2 Discuss, Cultural is a Subordinate factor to Politics, yet, culture is playing a cardinal role in improving India-China Relations.\nSection-C\n(Attempt all Question) (in 400 words)\nQ.1 In your view, China is a friend or foe or rival or competitor of India? Provide valid argument.\nQ. 2 Write short notes on (100 words each).\n1. India – China Economic Relations.\n2. Sino-Indian relations in the Cold War era.\n3. Sino-Indian relations in the Post-cold War period.\n4. The main reasons of disputes between India and China."
+}

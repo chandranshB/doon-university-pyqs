@@ -1,0 +1,117 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN (UTTARAKHAND)",
+  "exam_title": "END SEMESTER EXAMINATION- 2016",
+  "academic_year": null,
+  "school_department": null,
+  "program": "IMBA III SEMESTER",
+  "course_code": "IMBA-301",
+  "course_title": "FOUNDATION OF MARKETING MANAGEMENT",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt all questions"
+  ],
+  "sections": [
+    {
+      "heading": "Section-A",
+      "subheading": null,
+      "instructions": "4x5=20",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Discuss the nature and scope of marketing management?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What do you mean by segmentation? Discuss its criteria?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Define branding? Discuss the elements of a deep branding?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Describe Distribution channels in detail?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Discuss the contemporary issues of marketing?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section-B",
+      "subheading": null,
+      "instructions": "2x7.5=15",
+      "questions": [
+        {
+          "num": "6",
+          "text": "What do you mean by marketing environment? Explain the evolving role of marketing in changing business scenario?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Describe the elements of marketing mix in detail? If you were marketing manager of a FMCG Company how would you go for its marketing mix? Explain with example?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section-C",
+      "subheading": null,
+      "instructions": "15",
+      "questions": [
+        {
+          "num": "8",
+          "text": "What do you mean by promotion mix? If you were marketing manager of Maruti Udyog Co. Ltd (MUL) how would you design its promotional strategy?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "14/12/16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "ea6aaa1deb79",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 03/Foundation of Marketing Management [imba301].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T10:59:11",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN (UTTARAKHAND)\nEND SEMESTER EXAMINATION- 2016\nIMBA III SEMESTER\nIMBA-301\nFOUNDATION OF MARKETING MANAGEMENT\n3Hours\n50\nNote: Attempt all questions\nSection-A\n4x5=20\n1 Discuss the nature and scope of marketing management?\n2 What do you mean by segmentation? Discuss its criteria?\n3 Define branding? Discuss the elements of a deep branding?\n4 Describe Distribution channels in detail?\n5 Discuss the contemporary issues of marketing?\nSection-B\n2x7.5=15\n6 What do you mean by marketing environment? Explain the evolving role of marketing in changing business scenario?\n7 Describe the elements of marketing mix in detail? If you were marketing manager of a FMCG Company how would you go for its marketing mix? Explain with example?\nSection-C\n15\n8 What do you mean by promotion mix? If you were marketing manager of Maruti Udyog Co. Ltd (MUL) how would you design its promotional strategy?"
+}

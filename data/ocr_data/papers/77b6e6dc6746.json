@@ -1,0 +1,124 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2017",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated Spanish Semester II",
+  "course_code": "110",
+  "course_title": "Spanish History and Culture II",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A, B and C"
+  ],
+  "sections": [
+    {
+      "heading": "Section: A",
+      "subheading": null,
+      "instructions": "Marks- (6x1=6)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Match the following- Almendras- Plum. Arandano- Almonds Cereza- Raspberry Frambuesa-Cherry Ciruela- Almonds Granada- Pomegranate",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section- B",
+      "subheading": null,
+      "instructions": "Short answer type : (Marks-6x2=12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write about any TWO Spanish festivals.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "How is the family structure in Spain and what else you know about the culture?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Which are the four languages of Spain?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is Gazpacho? Write about other dishes of Spanish cuisine.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Name any two major rivers of Spain. Also list the names of its neighbourhood countries.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Name two famous tourist destinations of Spain. Why are they famous?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - C",
+      "subheading": null,
+      "instructions": "Long Answer Type: (Marks-2x6=12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Why did the Spanish American War take place? Explore also the events and the controversy about U.S.S Maine as well as the concluding aftermath?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Write in detail about 'La Guerra Civil' and also about Franco's regime?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "29-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "77b6e6dc6746",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 02/Spanish History and Culture II [SLS 110].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T10:27:26",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2017\nSchool of Languages\nM.A. Integrated Spanish Semester II\n110\nSpanish History and Culture II\n2 hours\n30\nNote: Attempt All Questions from Sections A, B and C\nSection: A\nMarks- (6x1=6)\n1 Match the following- Almendras- Plum. Arandano- Almonds Cereza- Raspberry Frambuesa-Cherry Ciruela- Almonds Granada- Pomegranate\nSection- B\nShort answer type : (Marks-6x2=12)\n1 Write about any TWO Spanish festivals.\n2 How is the family structure in Spain and what else you know about the culture?\n3 Which are the four languages of Spain?\n4 What is Gazpacho? Write about other dishes of Spanish cuisine.\n5 Name any two major rivers of Spain. Also list the names of its neighbourhood countries.\n6 Name two famous tourist destinations of Spain. Why are they famous?\nSection - C\nLong Answer Type: (Marks-2x6=12)\n1 Why did the Spanish American War take place? Explore also the events and the controversy about U.S.S Maine as well as the concluding aftermath?\n2 Write in detail about 'La Guerra Civil' and also about Franco's regime?"
+}

@@ -1,0 +1,155 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Term Examination, Second Semester, 2013",
+  "academic_year": "2013",
+  "school_department": "School of Communication",
+  "program": "M.A. Communication (Integrated)",
+  "course_code": "COMM 154",
+  "course_title": "Media Law & Ethics",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": "( Very Short Answer Type Questions to be answered in about 50-100 words )",
+      "instructions": "(10 marks ) Write in brief about (Attempt any 5):",
+      "questions": [
+        {
+          "num": "1",
+          "text": "PRB Act",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Payola",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Article 19(2)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "PIB",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Plagiarism",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Section 500 IPC",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Section 292",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Article 105 & Article 194",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": "( Short Answer Type Questions to be answered in about 200-250 words. )",
+      "instructions": "Attempt any 2 (10 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "In what circumstances a reporter may be under invasion of privacy suit ? What are the main defences available in privacy cases?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Press Council chairman Justice Katju has stirred a debate by saying journalists should be better qualified. Write your comments in light of role of PCI?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Describe the main provisions of the Contempt of Court Act,1971?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": "( Long Answer type Questions to be answered in 450-500 words)",
+      "instructions": "Attempt any one (10 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What do you mean by Defamation? Discuss the various types of Defamation in detail?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Describe the various norms of Journalistic Ethics with suitable examples?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "36.",
+    "3.4.2013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 22,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 22 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "1143ef735d95",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 02/Media Law and Ethics [comm-154(2014)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T10:32:08",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Term Examination, Second Semester, 2013\n2013\nSchool of Communication\nM.A. Communication (Integrated)\nCOMM 154\nMedia Law & Ethics\n2 Hours\n30\nNote: Attempt All Questions from Sections A,B,C.\nSECTION A\n( Very Short Answer Type Questions to be answered in about 50-100 words )\n(10 marks ) Write in brief about (Attempt any 5):\n1 PRB Act\n2 Payola\n3 Article 19(2)\n4 PIB\n5 Plagiarism\n6 Section 500 IPC\n7 Section 292\n8 Article 105 & Article 194\nSECTION B\n( Short Answer Type Questions to be answered in about 200-250 words. )\nAttempt any 2 (10 Marks)\n1 In what circumstances a reporter may be under invasion of privacy suit ? What are the main defences available in privacy cases?\n2 Press Council chairman Justice Katju has stirred a debate by saying journalists should be better qualified. Write your comments in light of role of PCI?\n3 Describe the main provisions of the Contempt of Court Act,1971?\nSECTION C\n( Long Answer type Questions to be answered in 450-500 words)\nAttempt any one (10 Marks)\n1 What do you mean by Defamation? Discuss the various types of Defamation in detail?\n2 Describe the various norms of Journalistic Ethics with suitable examples?"
+}

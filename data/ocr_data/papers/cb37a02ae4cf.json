@@ -1,0 +1,80 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Make –up Examination , First Semester,2014-2015",
+  "academic_year": "2014-2015",
+  "school_department": "School of Languages",
+  "program": "MA-Integrated (Spanish/German/Chinese/Japanese/French)",
+  "course_code": "EES-110",
+  "course_title": "Environmental Studies",
+  "time_allowed": "2:00 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt all Questions"
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Define ecosystem and its type . Give an account of the structure of an ecosystem.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Explain the following : ecological pyramids and productivity",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Define environment .What role the teachers and students can play for protection of environment?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "Define biogeochemical cycles. How does nitrogen circulation occur in nature ?.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q5.",
+          "text": "What are ecosystem energetic ? The flow of energy is one way and continuous in an ecosystem Justify.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "cb37a02ae4cf",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 01/Environmental Studies [ees-110].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T10:55:28",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMake –up Examination , First Semester,2014-2015\n2014-2015\nSchool of Languages\nMA-Integrated (Spanish/German/Chinese/Japanese/French)\nEES-110\nEnvironmental Studies\n2:00 hours\n30\nNote: Attempt all Questions\nQ1. Define ecosystem and its type . Give an account of the structure of an ecosystem.\nQ2. Explain the following : ecological pyramids and productivity\nQ3. Define environment .What role the teachers and students can play for protection of environment?\nQ4. Define biogeochemical cycles. How does nitrogen circulation occur in nature ?.\nQ5. What are ecosystem energetic ? The flow of energy is one way and continuous in an ecosystem Justify."
+}

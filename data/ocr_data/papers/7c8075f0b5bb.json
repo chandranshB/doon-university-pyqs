@@ -1,0 +1,89 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Make- Up Examination, 2014",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "5 years Integrated MA Communication 1st sem",
+  "course_code": "COMM-102",
+  "course_title": "Introduction to communication",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt any three-"
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Discuss the role of mass media in modern society. Also give suitable examples in support of your answer.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "What is the meaning of non verbal communication. Also explain how body language makes the interpersonal communication-effective?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "Explain the process, elements and the functions of the communication.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.4",
+          "text": "Write note on any two-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Mass Communication",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "Folk media",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "Intra personal communication",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "7c8075f0b5bb",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 01/Introduction to Communication [comm-102].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T11:09:50",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMake- Up Examination, 2014\nSchool of Communication\n5 years Integrated MA Communication 1st sem\nCOMM-102\nIntroduction to communication\n2 Hours\n30\nAttempt any three-\nQ.1 Discuss the role of mass media in modern society. Also give suitable examples in support of your answer.\nQ.2 What is the meaning of non verbal communication. Also explain how body language makes the interpersonal communication-effective?\nQ.3 Explain the process, elements and the functions of the communication.\nQ.4 Write note on any two-\na. Mass Communication\nb. Folk media\nc. Intra personal communication"
+}

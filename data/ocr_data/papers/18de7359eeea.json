@@ -1,0 +1,185 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, 2016 (Semester- V)",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": null,
+  "course_code": "SLC- 203",
+  "course_title": "Comprehension",
+  "time_allowed": "3hrs",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section – A",
+      "subheading": null,
+      "instructions": "(Any 3, 3*10=30)",
+      "questions": [
+        {
+          "num": "a)",
+          "text": "给你的最好朋友写一封信介绍一下你最近旅游的经验。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "b)",
+          "text": "根据自己的实际情况写一份奖学金申请书。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "c)",
+          "text": "你的朋友考不上期末考试，鼓励他写一封慰问信。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "d)",
+          "text": "你的弟弟在某项演讲比赛取得了全国冠军，请给他写一封信表示祝贺。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "e)",
+          "text": "为当中文老师，请给某家大学写自荐信。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – B",
+      "subheading": null,
+      "instructions": "(1*10= 10)",
+      "questions": [
+        {
+          "num": "a)",
+          "text": "你们家这月 25 号举行圣诞节晚会，请给你们亲友写一份请书介绍一下你怎么要庆祝这次晚会。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – C",
+      "subheading": null,
+      "instructions": "Make sentences with the following words and expressions (Any 10, 10*1=10)",
+      "questions": [
+        {
+          "num": "a)",
+          "text": "值得学习",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "b)",
+          "text": "特别表示衷心感谢",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "c)",
+          "text": "全心全意",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "d)",
+          "text": "惊悉",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "e)",
+          "text": "题耗",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "f)",
+          "text": "无情节哀",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "g)",
+          "text": "吊唁",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "h)",
+          "text": "并预祝",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "i)",
+          "text": "谨向。。致以。。祝贺",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "j)",
+          "text": "目前受雇于。。。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "k)",
+          "text": "实事求是地说",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "l)",
+          "text": "兹定于。。。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "8-12-16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "18de7359eeea",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 05/Comprehension [slc 203].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T11:08:43",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, 2016 (Semester- V)\nSchool of Languages\nSLC- 203\nComprehension\n3hrs\n50\nSection – A\n(Any 3, 3*10=30)\na) 给你的最好朋友写一封信介绍一下你最近旅游的经验。\nb) 根据自己的实际情况写一份奖学金申请书。\nc) 你的朋友考不上期末考试，鼓励他写一封慰问信。\nd) 你的弟弟在某项演讲比赛取得了全国冠军，请给他写一封信表示祝贺。\ne) 为当中文老师，请给某家大学写自荐信。\nSection – B\n(1*10= 10)\na) 你们家这月 25 号举行圣诞节晚会，请给你们亲友写一份请书介绍一下你怎么要庆祝这次晚会。\nSection – C\nMake sentences with the following words and expressions (Any 10, 10*1=10)\na) 值得学习\nb) 特别表示衷心感谢\nc) 全心全意\nd) 惊悉\ne) 题耗\nf) 无情节哀\ng) 吊唁\nh) 并预祝\ni) 谨向。。致以。。祝贺\nj) 目前受雇于。。。\nk) 实事求是地说\nl) 兹定于。。。"
+}

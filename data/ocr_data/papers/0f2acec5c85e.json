@@ -1,0 +1,139 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Examination, 2016, Semester V",
+  "academic_year": "2016",
+  "school_department": "School of Languages",
+  "program": "M.A Integrated (Chinese)",
+  "course_code": "SLC 304",
+  "course_title": "Composition III",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt all the questions"
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": "请写两个名片",
+      "instructions": "(Marks: 5X2=10)",
+      "questions": [
+        {
+          "num": "一.",
+          "text": "自己的名片。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "二.",
+          "text": "你是都按大学的教授，写你自己的名片。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": "写一遍履历",
+      "instructions": "(Marks: 10X1=10)",
+      "questions": [
+        {
+          "num": "一.",
+          "text": "个人履历。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SectionC",
+      "subheading": "写便条，选两个",
+      "instructions": "(Marks: 10X1=10)",
+      "questions": [
+        {
+          "num": "一.",
+          "text": "你去你老师的办公室，可是老师不再。留下一个便条。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "二.",
+          "text": "你们中文系将举行春节联欢会，而你们要向中国驻印度大使馆界有些东西。写一个便条提你们的要求。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "(Marks: 10X2=20)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "选择下列中一个题目而写一篇说明文。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "一.",
+              "text": "泰姬陵",
+              "marks": null
+            },
+            {
+              "label": "二.",
+              "text": "印度人的婚礼",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2.",
+          "text": "选择下列中一个题目而写一篇读后感",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "二.",
+              "text": "拔麦穗",
+              "marks": null
+            },
+            {
+              "label": "二.",
+              "text": "梁山泊与祝英台的故事",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "5/12/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "0f2acec5c85e",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 05/Composition-III [slc 304].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T10:25:01",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Examination, 2016, Semester V\n2016\nSchool of Languages\nM.A Integrated (Chinese)\nSLC 304\nComposition III\n3 Hours\n50\nNote: Attempt all the questions\nSection A\n请写两个名片\n(Marks: 5X2=10)\n一. 自己的名片。\n二. 你是都按大学的教授，写你自己的名片。\nSection B\n写一遍履历\n(Marks: 10X1=10)\n一. 个人履历。\nSectionC\n写便条，选两个\n(Marks: 10X1=10)\n一. 你去你老师的办公室，可是老师不再。留下一个便条。\n二. 你们中文系将举行春节联欢会，而你们要向中国驻印度大使馆界有些东西。写一个便条提你们的要求。\nSection C\n(Marks: 10X2=20)\n1. 选择下列中一个题目而写一篇说明文。\n一. 泰姬陵\n二. 印度人的婚礼\n2. 选择下列中一个题目而写一篇读后感\n二. 拔麦穗\n二. 梁山泊与祝英台的故事"
+}

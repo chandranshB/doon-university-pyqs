@@ -1,0 +1,157 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Mid Semester Examination",
+  "academic_year": null,
+  "school_department": "SCHOOL OF TECHNOLOGY",
+  "program": "Integrated MCA Semester IV",
+  "course_code": "STM 528",
+  "course_title": "Microprocessors And Applications",
+  "time_allowed": null,
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "1 x 6",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Define Instruction Queue.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is an assembler directive?Give any 2 examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Two methods of memory interfacing are ______ and ______",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Define clock cycle?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Name any 4 built-in functions in emu8086.inc",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Write about TEST instruction.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "3 x 4\nAttempt any four questions",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Give a brief description of generic memory interfacing with block diagram.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Differentiate between shift and rotate instructions with an example for each.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Discuss about the register set of 8086 in detail.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Write about Logical instructions.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Briefly explain about the timing diagrams with the help of any timing diagram(read/write cycle ).",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "6 x 2\nAttempt any two questions",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain about the architecture of 8086 with diagram.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain about 8255 PIO/PPI with its pin diagram.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Discuss about various addressing modes of 8086 in detail with examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "57724351ae82",
+  "source_path": "01_Question_Papers (PYQs)/School of Technology/MCA/Semester 04/Microprocessors and Applications [STM 528].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T11:05:31",
+  "plain_text": "Doon University\nMid Semester Examination\nSCHOOL OF TECHNOLOGY\nIntegrated MCA Semester IV\nSTM 528\nMicroprocessors And Applications\n30\nSection A\n1 x 6\n1 Define Instruction Queue.\n2 What is an assembler directive?Give any 2 examples.\n3 Two methods of memory interfacing are ______ and ______\n4 Define clock cycle?\n5 Name any 4 built-in functions in emu8086.inc\n6 Write about TEST instruction.\nSection B\n3 x 4\nAttempt any four questions\n1 Give a brief description of generic memory interfacing with block diagram.\n2 Differentiate between shift and rotate instructions with an example for each.\n3 Discuss about the register set of 8086 in detail.\n4 Write about Logical instructions.\n5 Briefly explain about the timing diagrams with the help of any timing diagram(read/write cycle ).\nSection C\n6 x 2\nAttempt any two questions\n1 Explain about the architecture of 8086 with diagram.\n2 Explain about 8255 PIO/PPI with its pin diagram.\n3 Discuss about various addressing modes of 8086 in detail with examples."
+}

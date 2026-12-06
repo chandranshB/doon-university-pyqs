@@ -1,0 +1,181 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid- Term Examination, Second Semester, 2016",
+  "academic_year": null,
+  "school_department": "School of Management",
+  "program": null,
+  "course_code": "511",
+  "course_title": "Business Environment",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "I",
+      "subheading": null,
+      "instructions": "Attempt all questions. All questions carry equal marks. (Marks: 8*2=16)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Define business environment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Mention two elements of social environment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Which environment describes characteristics of society in which organisation exists?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "State the factors of micro environment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What are business challenges? Name them.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "___________ is the process of analysing the environment for the identification of factors which have impact on or have implication for the business.( forecasting, assessment, scanning, none of these).",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Which of the following does not form part of a firm’s macro environment?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a",
+              "text": "Internal environment",
+              "marks": null
+            },
+            {
+              "label": "b",
+              "text": "Economic environment",
+              "marks": null
+            },
+            {
+              "label": "c",
+              "text": "Technological environment",
+              "marks": null
+            },
+            {
+              "label": "d",
+              "text": "Political environment",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "8",
+          "text": "Viewed as a system, the essential purpose of all business organisations is to:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a",
+              "text": "Make maximum level of profits",
+              "marks": null
+            },
+            {
+              "label": "b",
+              "text": "Make satisfactory level of profits",
+              "marks": null
+            },
+            {
+              "label": "c",
+              "text": "transform inputs to outputs",
+              "marks": null
+            },
+            {
+              "label": "d",
+              "text": "Be a good citizen",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "II",
+      "subheading": null,
+      "instructions": "Attempt any one question: ( Marks:1*14=14)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "How do political factors being external to the business organisation affect the performance of any organisation?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Describe the impact of changing technology on the functioning of organisation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What do you understand by socio-cultural environment? How does this affect the functioning of business?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "location": "header",
+      "printed_text": "Course: Business Environment",
+      "corrected_text": "511",
+      "kind": "handwritten_override",
+      "likely_intent": "genuine_correction"
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "31/03/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "minor_errata",
+    "score": 94,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [
+      "'Course: Business Environment' corrected to '511' in scan (header)"
+    ],
+    "warnings": []
+  },
+  "id": "0cebff99011a",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 02/Business Environment [511].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T10:52:51",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid- Term Examination, Second Semester, 2016\nSchool of Management\n511\nBusiness Environment\n2 Hours\n30\nI\nAttempt all questions. All questions carry equal marks. (Marks: 8*2=16)\n1 Define business environment.\n2 Mention two elements of social environment.\n3 Which environment describes characteristics of society in which organisation exists?\n4 State the factors of micro environment.\n5 What are business challenges? Name them.\n6 ___________ is the process of analysing the environment for the identification of factors which have impact on or have implication for the business.( forecasting, assessment, scanning, none of these).\n7 Which of the following does not form part of a firm’s macro environment?\na Internal environment\nb Economic environment\nc Technological environment\nd Political environment\n8 Viewed as a system, the essential purpose of all business organisations is to:\na Make maximum level of profits\nb Make satisfactory level of profits\nc transform inputs to outputs\nd Be a good citizen\nII\nAttempt any one question: ( Marks:1*14=14)\n1 How do political factors being external to the business organisation affect the performance of any organisation?\n2 Describe the impact of changing technology on the functioning of organisation.\n3 What do you understand by socio-cultural environment? How does this affect the functioning of business?"
+}

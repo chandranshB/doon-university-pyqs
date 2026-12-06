@@ -1,0 +1,152 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Second Semester- 2013",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "MA Integrated Communication",
+  "course_code": "COMM 154",
+  "course_title": "Media Law & Ethics",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": "( Short Answer Type Questions to be answered in about 100 words )",
+      "instructions": "Write in brief about (Attempt any 5): (20 marks )",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Email Spoofing and Email Bombing",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Payola and Plagiarism",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Libel and Slander",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Wage Board",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Article 19 1(A) and Art 19(2) of Constitution",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Section 65 and Sec 67 of IT Act 2000",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Section 153(A) and Section 153(B) of IPC",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Kinds of Leaves for Working Journalists",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": "( Long Answer Type Questions to be answered in about 400-500 words. )",
+      "instructions": "Attempt any 2 (15 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Describe the main provisions of Official Secrets Act, 1923?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Describe the main provisions of the Contempt of Court Act,1971?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Discuss the salient features of the Copyright Act 1957?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C:",
+      "subheading": "( Long Answer type Questions to be answered in 600-700 words)",
+      "instructions": "Attempt any one 15 marks",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain IT Act 2000 in detail ? Discuss the significant sections of the Act with special reference to Sec 66 A?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Right to information is a tool for transparency and accountability in governance. Comment with reference to the main provisions of the Act?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 22,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 22 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "12eff78a26b6",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 02/Media Laws and Ethics [comm-154(2013)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T10:34:33",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Second Semester- 2013\nSchool of Communication\nMA Integrated Communication\nCOMM 154\nMedia Law & Ethics\n3 Hours\n50\nNote: Attempt All Questions from Sections A,B,C.\nSECTION A\n( Short Answer Type Questions to be answered in about 100 words )\nWrite in brief about (Attempt any 5): (20 marks )\n1 Email Spoofing and Email Bombing\n2 Payola and Plagiarism\n3 Libel and Slander\n4 Wage Board\n5 Article 19 1(A) and Art 19(2) of Constitution\n6 Section 65 and Sec 67 of IT Act 2000\n7 Section 153(A) and Section 153(B) of IPC\n8 Kinds of Leaves for Working Journalists\nSECTION B\n( Long Answer Type Questions to be answered in about 400-500 words. )\nAttempt any 2 (15 Marks)\n1 Describe the main provisions of Official Secrets Act, 1923?\n2 Describe the main provisions of the Contempt of Court Act,1971?\n3 Discuss the salient features of the Copyright Act 1957?\nSECTION C:\n( Long Answer type Questions to be answered in 600-700 words)\nAttempt any one 15 marks\n1 Explain IT Act 2000 in detail ? Discuss the significant sections of the Act with special reference to Sec 66 A?\n2 Right to information is a tool for transparency and accountability in governance. Comment with reference to the main provisions of the Act?"
+}

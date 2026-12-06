@@ -1,0 +1,154 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Fourth Semester- 2013",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "M.A Integrated Communication",
+  "course_code": "COMM 252",
+  "course_title": "International Communication",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": "( Very Short Answer Type Questions to be answered in about 80-100 words )",
+      "instructions": "Write short notes on the following : ( any five)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "UNESCO",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Bombay Talkies",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Indo China Border Dispute",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Bangladesh Agitation",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Nawaz Sharif",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Boston Marathon",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "AP",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Google Play Music",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": "( Short Answer Type Questions to be answered in about 300-400 words. )",
+      "instructions": "Attempt any 2",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What were the main recommendations of the Macbride Commission?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What do you mean by Free flow of information? Explain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What are the main types of human flow of communication. What role does tourism play in this flow?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C:",
+      "subheading": "( Long Answer type Questions to be answered in 500-600 words)",
+      "instructions": "Attempt any one",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Discuss the coverage of Sarabjit Singh’s death in Indian media ? Did the media turn into jingoism and tried to create a war like situation?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Write an essay on the Influence of American cultural products on Indian mass society?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "7/6/13"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 2,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 2 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "fd7851188e82",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 04/International Communication [comm-252(2013)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T10:26:05",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Fourth Semester- 2013\nSchool of Communication\nM.A Integrated Communication\nCOMM 252\nInternational Communication\n3 Hours\n50\nNote: Attempt All Questions from Sections A,B,C.\nSECTION A\n( Very Short Answer Type Questions to be answered in about 80-100 words )\nWrite short notes on the following : ( any five)\n1 UNESCO\n2 Bombay Talkies\n3 Indo China Border Dispute\n4 Bangladesh Agitation\n5 Nawaz Sharif\n6 Boston Marathon\n7 AP\n8 Google Play Music\nSECTION B\n( Short Answer Type Questions to be answered in about 300-400 words. )\nAttempt any 2\n1 What were the main recommendations of the Macbride Commission?\n2 What do you mean by Free flow of information? Explain.\n3 What are the main types of human flow of communication. What role does tourism play in this flow?\nSECTION C:\n( Long Answer type Questions to be answered in 500-600 words)\nAttempt any one\n1 Discuss the coverage of Sarabjit Singh’s death in Indian media ? Did the media turn into jingoism and tried to create a war like situation?\n2 Write an essay on the Influence of American cultural products on Indian mass society?"
+}

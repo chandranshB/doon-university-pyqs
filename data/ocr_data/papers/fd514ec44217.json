@@ -1,0 +1,78 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, 2016",
+  "academic_year": "2016",
+  "school_department": "Department of Spanish Studies",
+  "program": "M.A. Integrated Spanish Semester V",
+  "course_code": "SLS-303",
+  "course_title": "Spanish for Specific Means",
+  "time_allowed": "3 hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Haz una presentación sobre uno de los temas introducidos, elaborados y discutidos en la clase. La presentación debe ser de duración de 15 o 20 minutos. La presentación se la evaluara a base de los cinco criterios siguientes:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "i.",
+              "text": "Comprensión del tema elegido.",
+              "marks": null
+            },
+            {
+              "label": "ii.",
+              "text": "Uso de gramática y vocabulario/terminología del campo especifico del tema.",
+              "marks": null
+            },
+            {
+              "label": "iii.",
+              "text": "Estructura del contenido",
+              "marks": null
+            },
+            {
+              "label": "iv.",
+              "text": "Habilidad de comunicar el tema y el contenido",
+              "marks": null
+            },
+            {
+              "label": "v.",
+              "text": "Habilidad de relacionar el tema con vida contemporánea o con algunos debates del contexto social del tema",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "14/12/16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "fd514ec44217",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 05/Spanish For Spacific Means [SLS 303].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T10:52:23",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, 2016\n2016\nDepartment of Spanish Studies\nM.A. Integrated Spanish Semester V\nSLS-303\nSpanish for Specific Means\n3 hours\n50\n1. Haz una presentación sobre uno de los temas introducidos, elaborados y discutidos en la clase. La presentación debe ser de duración de 15 o 20 minutos. La presentación se la evaluara a base de los cinco criterios siguientes:\ni. Comprensión del tema elegido.\nii. Uso de gramática y vocabulario/terminología del campo especifico del tema.\niii. Estructura del contenido\niv. Habilidad de comunicar el tema y el contenido\nv. Habilidad de relacionar el tema con vida contemporánea o con algunos debates del contexto social del tema"
+}

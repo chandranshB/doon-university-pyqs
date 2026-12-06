@@ -1,0 +1,94 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Mid-Term Examination, First Semester, 2014",
+  "academic_year": "2014",
+  "school_department": "SCHOOL OF LANGUAGES",
+  "program": "MA Integrated (Chinese)",
+  "course_code": "SLC – 105",
+  "course_title": "Introduction to China (Antiquity to 1840)",
+  "time_allowed": "2 hour",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt all Questions from Section A,B, and C"
+  ],
+  "sections": [
+    {
+      "heading": "Section – A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1.",
+          "text": "What do you know, about the land, Language, People and culture of China.",
+          "marks": "(200 words) (Marks: 6x1= 6)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1.",
+          "text": "Discuss, Confucius was a great philosopher and thinker of Imperial China.",
+          "marks": "(250 words) (Marks: 8x1= 8)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1.",
+          "text": "Explain, the positive and negative aspects of QinShi huangdi.",
+          "marks": "(250 words) (Marks: 8x1= 8)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2.",
+          "text": "What do you know about the Han Dynasty? Why is it described as “Golden Period” of China?",
+          "marks": "(250 words) (Marks: 8x1= 8)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Or",
+          "text": "Discuss, the Period of Three Kingdom was full of Bloodshed, war and disorder, Yet, created a background to produce a historical Novel Titled “Romance of Three Kingdom”",
+          "marks": "(250 words) (Marks: 8x1= 8)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 38,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "2a1dd9a395c5",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 01/Introducton to China (Antiquity to 1840) [slc-105]_196.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T10:55:12",
+  "plain_text": "Doon University, Dehradun\nMid-Term Examination, First Semester, 2014\n2014\nSCHOOL OF LANGUAGES\nMA Integrated (Chinese)\nSLC – 105\nIntroduction to China (Antiquity to 1840)\n2 hour\n30\nAttempt all Questions from Section A,B, and C\nSection – A\nQ.1. What do you know, about the land, Language, People and culture of China.\nSection – B\nQ.1. Discuss, Confucius was a great philosopher and thinker of Imperial China.\nSection – C\nQ.1. Explain, the positive and negative aspects of QinShi huangdi.\nQ.2. What do you know about the Han Dynasty? Why is it described as “Golden Period” of China?\nOr Discuss, the Period of Three Kingdom was full of Bloodshed, war and disorder, Yet, created a background to produce a historical Novel Titled “Romance of Three Kingdom”"
+}

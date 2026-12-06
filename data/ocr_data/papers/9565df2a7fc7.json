@@ -1,0 +1,91 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Make-up Examination",
+  "academic_year": "2014-2015",
+  "school_department": "School of Economics/Social Sciences",
+  "program": "MSc. Integrated Third Semester",
+  "course_code": "EES-110",
+  "course_title": "Environmental Studies",
+  "time_allowed": "2:00 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt all Questions :."
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain in detail about producers, consumers and decomposers categories of living organisms.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain them with suitable example:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Food web",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Ecological pyramids",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3",
+          "text": "How oxygen and nitrogen can circulate in the environment ? Explain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Define environment and its segments . How would environmental awareness help to protect our environment?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What is food chain ?.Give comparative account of grazing and detritus food chains with suitable examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "9565df2a7fc7",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 03/Environmental Studies [ees-110-3].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T10:36:22",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMake-up Examination\n2014-2015\nSchool of Economics/Social Sciences\nMSc. Integrated Third Semester\nEES-110\nEnvironmental Studies\n2:00 hours\n30\nNote: Attempt all Questions :.\n1 Explain in detail about producers, consumers and decomposers categories of living organisms.\n2 Explain them with suitable example:\na) Food web\nb) Ecological pyramids\n3 How oxygen and nitrogen can circulate in the environment ? Explain.\n4 Define environment and its segments . How would environmental awareness help to protect our environment?\n5 What is food chain ?.Give comparative account of grazing and detritus food chains with suitable examples."
+}
