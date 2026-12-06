@@ -8,6 +8,15 @@
       "notes": "### Paper Details\n- **Archive Path:** `01_Question_Papers (PYQs)/AECC and Value Added Courses/Semester 01 & 03/Sanskrit Bhasha -2 Prasanptra.pdf`\n- **Web Reader URL:** `/paper/419933487d/`\n- **Issue Type:** Text typo / missing question\n### Description vs Original PDF\nAutomated verification test - closing immediately",
       "status": "open",
       "reported_at": "2026-12-04T07:35:37"
+    },
+    {
+      "id": "ad37efa2b7",
+      "path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 04/Design and Analysis of Algorithms [B.Sc Computer Science Hons 4th Sem].pdf",
+      "title": "[OCR Bug] CSC-253 · Design and Analysis of Algorithms (Missing diagram or wrong figure crop)",
+      "category": "OCR bug report",
+      "notes": "### Paper Details\n- **Archive Path:** `01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 04/Design and Analysis of Algorithms [B.Sc Computer Science Hons 4th Sem].pdf`\n- **Web Reader URL:** `/paper/28c95f044f/`\n- **Issue Type:** Missing diagram or wrong figure crop\n### Description vs Original PDF\n_No extra description provided._",
+      "status": "open",
+      "reported_at": "2026-12-06T17:47:13"
     }
   ]
 }
