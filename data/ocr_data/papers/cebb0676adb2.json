@@ -1,0 +1,129 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Second Semester, 2016",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "2-Years M.A. Communication",
+  "course_code": "COMM: 502",
+  "course_title": "Mass Media and Society",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A (Short length answers)",
+      "subheading": null,
+      "instructions": "Attempt any three questions. Each question carries 2 marks. (Marks: 2X3=6)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What do you understand by ethnic diversity in India?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Caste is an institution which is unique to India. Comment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Can media play a role during natural disasters?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Explain the phenomenon of TRP.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Communication is an everyday experience that shapes our personality. Discuss",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B (Medium length answers)",
+      "subheading": null,
+      "instructions": "(Attempt any two questions. Each question carries 6 marks. (Marks: 6X2=12)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Write a note on Printing Press in terms of its historical contribution towards the formation of national consciousness.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Write a note on the growth of mass communication in India after 1990s with a special reference to social media and its impact on Indian society.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Write a detailed note on globalisation and its impact on media ownership patterns.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C (Long Answer)",
+      "subheading": null,
+      "instructions": "Attempt only one question. The question carries 12 marks. (Marks: 12X1=12)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "The global mass media has been successfully transporting the cultural values of the developed nations to third world countries. Comment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Explain the relationship between media and social world with the help of a diagram.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "31/03/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "cebb0676adb2",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 02/Mass Media and Society [comm-502].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T19:21:39",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Second Semester, 2016\nSchool of Communication\n2-Years M.A. Communication\nCOMM: 502\nMass Media and Society\n2 Hours\n30\nSECTION: A (Short length answers)\nAttempt any three questions. Each question carries 2 marks. (Marks: 2X3=6)\n1. What do you understand by ethnic diversity in India?\n2. Caste is an institution which is unique to India. Comment.\n3. Can media play a role during natural disasters?\n4. Explain the phenomenon of TRP.\n5. Communication is an everyday experience that shapes our personality. Discuss\nSECTION: B (Medium length answers)\n(Attempt any two questions. Each question carries 6 marks. (Marks: 6X2=12)\n1. Write a note on Printing Press in terms of its historical contribution towards the formation of national consciousness.\n2. Write a note on the growth of mass communication in India after 1990s with a special reference to social media and its impact on Indian society.\n3. Write a detailed note on globalisation and its impact on media ownership patterns.\nSECTION: C (Long Answer)\nAttempt only one question. The question carries 12 marks. (Marks: 12X1=12)\n1. The global mass media has been successfully transporting the cultural values of the developed nations to third world countries. Comment.\n2. Explain the relationship between media and social world with the help of a diagram."
+}

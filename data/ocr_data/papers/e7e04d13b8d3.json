@@ -1,0 +1,119 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Semester Examination, 2017",
+  "academic_year": null,
+  "school_department": "Department of English, School of Languages",
+  "program": "M.A. English, Second Semester",
+  "course_code": "SLE 507",
+  "course_title": "Literary Criticism II",
+  "time_allowed": "2 hrs",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q. 1",
+          "text": "Answer all of the following questions in about 25-50 words:",
+          "marks": "(06)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "i.",
+              "text": "Name any essay written by Matthew Arnold that deals with literary criticism?",
+              "marks": null
+            },
+            {
+              "label": "ii.",
+              "text": "How do the following define poetry:\n1. Shelley\n2. Wordsworth",
+              "marks": null
+            },
+            {
+              "label": "iii.",
+              "text": "For Shelley, a poet is the true visionary. State with reason whether true or False",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q. 2",
+          "text": "Write short notes in 150-250 words on all three of the following:",
+          "marks": "(12)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "i.",
+              "text": "Wordsworth's idea of poetic value.",
+              "marks": null
+            },
+            {
+              "label": "ii.",
+              "text": "Discuss Coleridge's views on Imagination and fancy.",
+              "marks": null
+            },
+            {
+              "label": "iii.",
+              "text": "Discuss the poet's characteristics as per Wordsworth.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q. 3",
+          "text": "Answer any two of the following questions in about 750 words:",
+          "marks": "(12)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "i.",
+              "text": "Discuss Wordsworth's theory of the poetic process.",
+              "marks": null
+            },
+            {
+              "label": "ii.",
+              "text": "Describe Coleridge's views on Wordsworth and his poetry and poetic theory.",
+              "marks": null
+            },
+            {
+              "label": "iii.",
+              "text": "What role does Shelley envisage for poets in an industrial and materialistic culture?",
+              "marks": null
+            },
+            {
+              "label": "iv.",
+              "text": "Briefly discuss The Function of Criticism in the Present Time by Matthew Arnold.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "22-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "e7e04d13b8d3",
+  "source_path": "01_Question_Papers (PYQs)/Department of English/M.A. English/Semester 02/Literary Criticism II [SLE 507].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T19:03:03",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Semester Examination, 2017\nDepartment of English, School of Languages\nM.A. English, Second Semester\nSLE 507\nLiterary Criticism II\n2 hrs\n30\nQ. 1 Answer all of the following questions in about 25-50 words:\ni. Name any essay written by Matthew Arnold that deals with literary criticism?\nii. How do the following define poetry:\n1. Shelley\n2. Wordsworth\niii. For Shelley, a poet is the true visionary. State with reason whether true or False\nQ. 2 Write short notes in 150-250 words on all three of the following:\ni. Wordsworth's idea of poetic value.\nii. Discuss Coleridge's views on Imagination and fancy.\niii. Discuss the poet's characteristics as per Wordsworth.\nQ. 3 Answer any two of the following questions in about 750 words:\ni. Discuss Wordsworth's theory of the poetic process.\nii. Describe Coleridge's views on Wordsworth and his poetry and poetic theory.\niii. What role does Shelley envisage for poets in an industrial and materialistic culture?\niv. Briefly discuss The Function of Criticism in the Present Time by Matthew Arnold."
+}

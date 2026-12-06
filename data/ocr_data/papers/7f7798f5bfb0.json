@@ -1,0 +1,106 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester-Examination, First Semester, 2015",
+  "academic_year": "2015",
+  "school_department": "School of Communication",
+  "program": "5 Years Integrated M.A. in Communication, Semester I",
+  "course_code": "COMM 103",
+  "course_title": "Basic Computer Application for Media",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Part A- (10 Marks)",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Define any two of the following (Max. 80 words)",
+          "marks": "(Marks 1X2= 2 Marks)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "WhatsApp",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Live Streaming",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Youtube",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.2",
+          "text": "Write short note on any two of the following (Max. 160 words)",
+          "marks": "(Marks 2X2= 4 Marks)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "QuarkXpress",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Video Editing",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "E-Paper",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.3",
+          "text": "“Mobile phone has changed the watching and listening habits of the people.” Give your Opinion with suitable examples. OR Discuss the functioning of a software of your choice being used in electronic media production with suitable diagram.",
+          "marks": "(4 Marks)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Part B (40 Marks)",
+      "subheading": null,
+      "instructions": "Related Assignments/Production",
+      "questions": []
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "19-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 10,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 10 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "7f7798f5bfb0",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 01/Basic Computer Application for Media [comm-103]_1223.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T19:17:47",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester-Examination, First Semester, 2015\n2015\nSchool of Communication\n5 Years Integrated M.A. in Communication, Semester I\nCOMM 103\nBasic Computer Application for Media\n3 Hours\n50\nPart A- (10 Marks)\nQ.1 Define any two of the following (Max. 80 words)\n(a) WhatsApp\n(b) Live Streaming\n(c) Youtube\nQ.2 Write short note on any two of the following (Max. 160 words)\n(a) QuarkXpress\n(b) Video Editing\n(c) E-Paper\nQ.3 “Mobile phone has changed the watching and listening habits of the people.” Give your Opinion with suitable examples. OR Discuss the functioning of a software of your choice being used in electronic media production with suitable diagram.\nPart B (40 Marks)\nRelated Assignments/Production"
+}

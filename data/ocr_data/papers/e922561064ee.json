@@ -1,0 +1,133 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Sessional -1st",
+  "academic_year": null,
+  "school_department": null,
+  "program": null,
+  "course_code": "MMS - 537",
+  "course_title": "FINANCIAL INSTITUTIONS & MARKETS",
+  "time_allowed": "02 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section -A",
+      "subheading": null,
+      "instructions": "(Attempt any four questions) 4*4=16",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Explain role of financial institutions in economic development of India.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Differentiate between",
+          "marks": "2*2=4",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Cash Reserve Ratio Vs Statutory Liquidity Ratio",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Liquidity Vs Profitability",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q3.",
+          "text": "Write Short notes on (any two)",
+          "marks": "2*2=4",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Monetary policy.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "EXIM Bank.",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "NABARD.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q4.",
+          "text": "Explain what you understand by call money market and treasury bills market. Discuss their significance in the Indian money markets.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q5.",
+          "text": "Discuss the factors which led the Indian Financial markets into Global Financial markets. Do you think financial markets are the subset of global markets, comment?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section-B",
+      "subheading": null,
+      "instructions": "(Attempt any two questions) 7*2=14",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Explain the meaning of 'capital market' and 'money market'. Compare and contrast these two markets.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Write an essay on development of financial institutions and its role in development of economy.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Discuss the structure of financial system in India. Highlight some recent developments relating to financial institutions in India.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "e922561064ee",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 04/Financial Institutions and Market [mms537].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T18:58:21",
+  "plain_text": "Doon University\nSessional -1st\nMMS - 537\nFINANCIAL INSTITUTIONS & MARKETS\n02 Hours\n30\nSection -A\n(Attempt any four questions) 4*4=16\nQ1. Explain role of financial institutions in economic development of India.\nQ2. Differentiate between\na) Cash Reserve Ratio Vs Statutory Liquidity Ratio\nb) Liquidity Vs Profitability\nQ3. Write Short notes on (any two)\na) Monetary policy.\nb) EXIM Bank.\nc) NABARD.\nQ4. Explain what you understand by call money market and treasury bills market. Discuss their significance in the Indian money markets.\nQ5. Discuss the factors which led the Indian Financial markets into Global Financial markets. Do you think financial markets are the subset of global markets, comment?\nSection-B\n(Attempt any two questions) 7*2=14\nQ1. Explain the meaning of 'capital market' and 'money market'. Compare and contrast these two markets.\nQ2. Write an essay on development of financial institutions and its role in development of economy.\nQ3. Discuss the structure of financial system in India. Highlight some recent developments relating to financial institutions in India."
+}

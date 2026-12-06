@@ -1,0 +1,129 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, May-June, 2016",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "2-Year M.A. Communication",
+  "course_code": "COMM - 502",
+  "course_title": "Mass Media and Society",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A (Short length answers)",
+      "subheading": null,
+      "instructions": "Attempt any three questions. Each question carries 5 marks. (Marks: 5X3=15)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write a brief note on US election system.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Indian society is a diverse, multi-lingual, multicultural society. Comment",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain the phenomenon of interlocalisation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What do you understand by digitality and hypertextuality.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Explain the concepts of media, mass media, communication and mass communication.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B (Medium length answers)",
+      "subheading": null,
+      "instructions": "(Attempt any two questions. Each question carries 10 marks. (Marks: 10X2=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write a note on the history and growth of mass communication globally.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "How do you understand the term ‘audience’ in the context of media industry.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Write a note on the growth of media ownership patterns in a global media system with a particular reference to India.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C (Long Answer)",
+      "subheading": null,
+      "instructions": "Attempt only one question. The question carries 15 marks. (Marks: 15X1=15)",
+      "questions": [
+        {
+          "num": "4",
+          "text": "Write a note on gender stereotyping -- representation of masculinity and femininity in mass media, particularly in the context of advertising.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Do you agree that the relationship between media and government is generally a relationship of mutual convenience and interdependence?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "27/5/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "1c9bf3346b62",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 02/Mass Media and Society [com-502].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T19:07:27",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, May-June, 2016\nSchool of Communication\n2-Year M.A. Communication\nCOMM - 502\nMass Media and Society\n3 Hours\n50\nSECTION: A (Short length answers)\nAttempt any three questions. Each question carries 5 marks. (Marks: 5X3=15)\n1 Write a brief note on US election system.\n2 Indian society is a diverse, multi-lingual, multicultural society. Comment\n3 Explain the phenomenon of interlocalisation.\n4 What do you understand by digitality and hypertextuality.\n5 Explain the concepts of media, mass media, communication and mass communication.\nSECTION: B (Medium length answers)\n(Attempt any two questions. Each question carries 10 marks. (Marks: 10X2=20)\n1 Write a note on the history and growth of mass communication globally.\n2 How do you understand the term ‘audience’ in the context of media industry.\n3 Write a note on the growth of media ownership patterns in a global media system with a particular reference to India.\nSECTION: C (Long Answer)\nAttempt only one question. The question carries 15 marks. (Marks: 15X1=15)\n4 Write a note on gender stereotyping -- representation of masculinity and femininity in mass media, particularly in the context of advertising.\n5 Do you agree that the relationship between media and government is generally a relationship of mutual convenience and interdependence?"
+}

@@ -1,0 +1,143 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester End EXAMINATION, Fifth Semester",
+  "academic_year": null,
+  "school_department": "Department of German Studies",
+  "program": "M.A. Integrated German",
+  "course_code": "German Linguistics-302",
+  "course_title": null,
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": "(2X5=10 Marks) (Sie sollen nur Fünf Antworten )",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Was ist der Unterschied zwischen Phonetik und Phonologie",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Welche Teilgebiete von Phonetik kennen Sie",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Was bedeutet artikulatorische Phonetik",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Was bedeutet Palatalisierung",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Was bedeutet akustische Phonetik",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Wie heisst die kleinste Element der Lautfolge",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "(5X4=20 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Was bedeutet Minimalpaaren. Geben Sie Beispiele aus Englisch und Deutsch",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Was bedeutet Allophone. Welche Typen Allophone kennen Sie",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Erklären Sie bitte Linguistik als Kognitiv Sprachwissenschaft",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Was bedeutet Morpheme. Was ist der Unterschied zwischen freie Morpheme une gebundene Morpheme",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "(10X2=20 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Was ist der Unterschied zwischen Kompetenz und Performanz",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Machen Sie eine Tabelle von Artikulationsarten und – orten und Diagramm von Artikulationskanal",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "0-12-16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "213475ae032d",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 05/German Linguistics [slg 302].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T18:55:49",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester End EXAMINATION, Fifth Semester\nDepartment of German Studies\nM.A. Integrated German\nGerman Linguistics-302\n3 Hours\n50\n(2X5=10 Marks) (Sie sollen nur Fünf Antworten )\n1 Was ist der Unterschied zwischen Phonetik und Phonologie\n2 Welche Teilgebiete von Phonetik kennen Sie\n3 Was bedeutet artikulatorische Phonetik\n4 Was bedeutet Palatalisierung\n5 Was bedeutet akustische Phonetik\n6 Wie heisst die kleinste Element der Lautfolge\nSection B\n(5X4=20 Marks)\n1 Was bedeutet Minimalpaaren. Geben Sie Beispiele aus Englisch und Deutsch\n2 Was bedeutet Allophone. Welche Typen Allophone kennen Sie\n3 Erklären Sie bitte Linguistik als Kognitiv Sprachwissenschaft\n4 Was bedeutet Morpheme. Was ist der Unterschied zwischen freie Morpheme une gebundene Morpheme\nSection C\n(10X2=20 Marks)\n1 Was ist der Unterschied zwischen Kompetenz und Performanz\n2 Machen Sie eine Tabelle von Artikulationsarten und – orten und Diagramm von Artikulationskanal"
+}

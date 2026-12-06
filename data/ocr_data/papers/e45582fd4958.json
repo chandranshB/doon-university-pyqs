@@ -1,0 +1,143 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Final Examination, Second Semester, May-June, 2016",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M. A. Integrated (Chinese)",
+  "course_code": "SLC – 110",
+  "course_title": "Modern China (1840 to 1949)",
+  "time_allowed": "3hour",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt all Questions from Section A, B, and C"
+  ],
+  "sections": [
+    {
+      "heading": "Section – A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Explain, Sun Yat-Sen's 1911 Revolution in detail.",
+          "marks": "(300 words) (10 Marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q. 2",
+          "text": "Discuss, the May Fourth Movement (1919). Also mention, who were the pioneers of the May Fourth Movement?",
+          "marks": "(300 words) (10 Marks)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1.",
+          "text": "Discuss, the history of Communist Revaluation in China (1921-1949)",
+          "marks": "(300 words) (10 Marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q. 2",
+          "text": "Write short notes on (150 words each)",
+          "marks": "(Marks: 2x5=10)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Liang Qichao",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Kang Yuwei",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section – C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1.",
+          "text": "Write correct Answer in your answer sheet",
+          "marks": "(Marks: 2x5=10)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "When Yuan Shihkai became president of China?",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Which year became the co-operation between GMD and CPC?",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Which year Sun Yat Sen's passed away?",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Which year was setup the Chinese communist party?",
+              "marks": null
+            },
+            {
+              "label": "e)",
+              "text": "Where Mao was born?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "location": "question",
+      "printed_text": "the",
+      "corrected_text": null,
+      "kind": "obscured",
+      "likely_intent": "possible_tampering"
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "25/5/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "suspicious_tampering",
+    "score": 45,
+    "accounted_marks": 920,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Possible tampering or obscured question: 'the' (obscured)."
+    ]
+  },
+  "id": "e45582fd4958",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 02/Modern China(1840 to 1949) [slc-110]_578.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T19:09:01",
+  "plain_text": "Doon University, Dehradun\nFinal Examination, Second Semester, May-June, 2016\nSchool of Languages\nM. A. Integrated (Chinese)\nSLC – 110\nModern China (1840 to 1949)\n3hour\n50\nAttempt all Questions from Section A, B, and C\nSection – A\nQ.1 Explain, Sun Yat-Sen's 1911 Revolution in detail.\nQ. 2 Discuss, the May Fourth Movement (1919). Also mention, who were the pioneers of the May Fourth Movement?\nSection – B\nQ.1. Discuss, the history of Communist Revaluation in China (1921-1949)\nQ. 2 Write short notes on (150 words each)\na) Liang Qichao\nb) Kang Yuwei\nSection – C\nQ.1. Write correct Answer in your answer sheet\na) When Yuan Shihkai became president of China?\nb) Which year became the co-operation between GMD and CPC?\nc) Which year Sun Yat Sen's passed away?\nd) Which year was setup the Chinese communist party?\ne) Where Mao was born?"
+}

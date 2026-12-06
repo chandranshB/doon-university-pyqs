@@ -1,0 +1,120 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Mid Term Examination, 2017",
+  "academic_year": null,
+  "school_department": "School of Social Sciences",
+  "program": "M.Phil (Economics); Semester-2nd",
+  "course_code": "SSR705",
+  "course_title": "Case Studies in Different Paradigms in Economics",
+  "time_allowed": "2hrs",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section - A",
+      "subheading": null,
+      "instructions": "Attempt all questions Marks:2*5=10",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Explain the following relations:-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A.",
+              "text": "Investment and rate of interest",
+              "marks": null
+            },
+            {
+              "label": "B.",
+              "text": "Division of labour and specialization",
+              "marks": null
+            },
+            {
+              "label": "C.",
+              "text": "Capitalist crisis and reserved army",
+              "marks": null
+            },
+            {
+              "label": "D.",
+              "text": "Organic composition of capital and rate of profit",
+              "marks": null
+            },
+            {
+              "label": "E.",
+              "text": "Effective demand and employment",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section - B",
+      "subheading": null,
+      "instructions": "Attempt all questions Marks: 2*5=10",
+      "questions": [
+        {
+          "num": "Q.2",
+          "text": "Define surplus value. What are the methods that can be used to increase surplus capital?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "Discuss in brief Adam Smith’s contribution towards economic theory.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - C",
+      "subheading": null,
+      "instructions": "Attempt any one question Marks:1*10 =10",
+      "questions": [
+        {
+          "num": "Q.4",
+          "text": "Narrate the achievements of Keynesian-economics. What are the Keynesian objections against the classical analysis?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.5",
+          "text": "State and derive the Walrasian general equilibrium condition.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "28/3/17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "10fb011ea519",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/M.Phil Economics/Semester 02/Case Studies in Different Paradigms in Economics [SSER 705].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T19:05:55",
+  "plain_text": "Doon University, Dehradun\nMid Term Examination, 2017\nSchool of Social Sciences\nM.Phil (Economics); Semester-2nd\nSSR705\nCase Studies in Different Paradigms in Economics\n2hrs\n30\nSection - A\nAttempt all questions Marks:2*5=10\nQ.1 Explain the following relations:-\nA. Investment and rate of interest\nB. Division of labour and specialization\nC. Capitalist crisis and reserved army\nD. Organic composition of capital and rate of profit\nE. Effective demand and employment\nSection - B\nAttempt all questions Marks: 2*5=10\nQ.2 Define surplus value. What are the methods that can be used to increase surplus capital?\nQ.3 Discuss in brief Adam Smith’s contribution towards economic theory.\nSection - C\nAttempt any one question Marks:1*10 =10\nQ.4 Narrate the achievements of Keynesian-economics. What are the Keynesian objections against the classical analysis?\nQ.5 State and derive the Walrasian general equilibrium condition."
+}

@@ -1,0 +1,143 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Final Semester Examination, Third Semester, 2015-2016",
+  "academic_year": "2015-2016",
+  "school_department": "Department of German Studies",
+  "program": "M.A. integrated German",
+  "course_code": "SLG-203",
+  "course_title": "Contemporary German Speaking Countries",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "(1X5= 5 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Wann findet Konferenz von Jalta statt?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Welche sind Nachbarländer von Deutschland?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Wie viele Bundesländer gibt es in Österreich? Bitte schreiben Sie ihren Namen.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Was ist NATO?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Wer war der erste Bundeskanzler von BRD nach dem zweiten Weltkrieg?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "(5X5=25 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Beschreiben Sie bitte die Aufgaben von Bundestag?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Was wissen Sie über Konferenz von Potsdam?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Was wissen Sie über Teilung von Deutschland?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Wer war Harry Truman? Was war sein Plan?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Beschreiben Sie Bitte Westintegrations Deutschlands?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "(10X2= 20 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Was wissen Sie über EGKS und NVA",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Schreiben Sie bitte über Ihr Thema , das Sie im Unterricht behandelt haben.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "21-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "f5f9688d582c",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 03/Contemporary German Speaking Countries [slg-203].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T19:15:06",
+  "plain_text": "Doon University, Dehradun\nFinal Semester Examination, Third Semester, 2015-2016\n2015-2016\nDepartment of German Studies\nM.A. integrated German\nSLG-203\nContemporary German Speaking Countries\n3 Hours\n50\nSection A\n(1X5= 5 Marks)\n1 Wann findet Konferenz von Jalta statt?\n2 Welche sind Nachbarländer von Deutschland?\n3 Wie viele Bundesländer gibt es in Österreich? Bitte schreiben Sie ihren Namen.\n4 Was ist NATO?\n5 Wer war der erste Bundeskanzler von BRD nach dem zweiten Weltkrieg?\nSection B\n(5X5=25 Marks)\n1 Beschreiben Sie bitte die Aufgaben von Bundestag?\n2 Was wissen Sie über Konferenz von Potsdam?\n3 Was wissen Sie über Teilung von Deutschland?\n4 Wer war Harry Truman? Was war sein Plan?\n5 Beschreiben Sie Bitte Westintegrations Deutschlands?\nSection C\n(10X2= 20 Marks)\n1 Was wissen Sie über EGKS und NVA\n2 Schreiben Sie bitte über Ihr Thema , das Sie im Unterricht behandelt haben."
+}

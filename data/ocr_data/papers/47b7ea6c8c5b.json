@@ -1,0 +1,80 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Make-up Examination, First Semester, 2014",
+  "academic_year": "2014",
+  "school_department": "SCHOOL OF LANGUAGES",
+  "program": "MA Integrated (Chinese)",
+  "course_code": "SLC – 105",
+  "course_title": "Introduction to China (Antiquity to 1840)",
+  "time_allowed": "2 hour",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt all Questions from Section A, B, and C"
+  ],
+  "sections": [
+    {
+      "heading": "Section-A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1.",
+          "text": "Explain the history of “Three Kingdoms’. Also, discuss the Novel “Romance of the Three Kingdoms”?",
+          "marks": "(Marks: 10 x 1=10)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section- B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1.",
+          "text": "Discuss the Han Dynasty; why is it described as “Golden Period” of China?",
+          "marks": "(Marks: 10 x 1= 10)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section-C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1.",
+          "text": "Write about the Sui Dynasty: What kind of contribution it made to the growth of Chinese Social System?",
+          "marks": "(Marks: 10 x 1= 10)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "47b7ea6c8c5b",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 01/Spanish History and Culture I [slc-105].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T19:06:39",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMake-up Examination, First Semester, 2014\n2014\nSCHOOL OF LANGUAGES\nMA Integrated (Chinese)\nSLC – 105\nIntroduction to China (Antiquity to 1840)\n2 hour\n30\nAttempt all Questions from Section A, B, and C\nSection-A\nQ.1. Explain the history of “Three Kingdoms’. Also, discuss the Novel “Romance of the Three Kingdoms”?\nSection- B\nQ.1. Discuss the Han Dynasty; why is it described as “Golden Period” of China?\nSection-C\nQ.1. Write about the Sui Dynasty: What kind of contribution it made to the growth of Chinese Social System?"
+}

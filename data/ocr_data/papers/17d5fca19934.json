@@ -1,0 +1,98 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Mid-Term Examination, 2017",
+  "academic_year": null,
+  "school_department": "School of Management",
+  "program": "IMBA-2nd Semester",
+  "course_code": "IMBA-204",
+  "course_title": "Business-Statistics",
+  "time_allowed": "2Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section-A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Calculate Karl Pearson's coefficient of correlation from following data:",
+          "marks": null,
+          "table_markdown": "| Y X | 200-300 | 300-400 | 400-500 | 500-600 | 600-700 |\n|---|---|---|---|---|---|\n| 10-15 | - | - | - | 3 | 7 |\n| 15-20 | - | 4 | 9 | 4 | 3 |\n| 20-25 | 7 | 6 | 12 | 5 | - |\n| 25-30 | 3 | 10 | 19 | 8 | - |",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section-B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "2",
+          "text": "What is “Correlation”? Explain the types of correlation with examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "Or",
+              "text": "What is business statistics? Discuss its importance in business.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3",
+          "text": "from the following data Calculate - Arithmetic mean and median:",
+          "marks": null,
+          "table_markdown": "| Profits (Rs.) | 0-10 | 10-20 | 20-30 | 30-40 | 40-50 | 50-60 |\n|---|---|---|---|---|---|---|\n| No. of Shops | 12 | 18 | 27 | 20 | 17 | 6 |",
+          "subquestions": [
+            {
+              "label": "Or",
+              "text": "What do you mean by measures of central tendency? Briefly explain the properties of mean, median and mode?",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "4",
+          "text": "Calculate standard deviation and mean deviation from the data given below:",
+          "marks": null,
+          "table_markdown": "| Class Interval | 0-5 | 5-10 | 10-15 | 15-20 | 20-25 | 25-30 | 30-35 |\n|---|---|---|---|---|---|---|---|\n| Frequency | 2 | 7 | 10 | 12 | 9 | 6 | 4 |",
+          "subquestions": [
+            {
+              "label": "Or",
+              "text": "What is dispersion? What is the purpose of dispersion? What are its types?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "27-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "17d5fca19934",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 02/Business Statistics [IMBA 204].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T19:19:44",
+  "plain_text": "Doon University\nMid-Term Examination, 2017\nSchool of Management\nIMBA-2nd Semester\nIMBA-204\nBusiness-Statistics\n2Hours\n30\nSection-A\n1 Calculate Karl Pearson's coefficient of correlation from following data:\n| Y X | 200-300 | 300-400 | 400-500 | 500-600 | 600-700 |\n|---|---|---|---|---|---|\n| 10-15 | - | - | - | 3 | 7 |\n| 15-20 | - | 4 | 9 | 4 | 3 |\n| 20-25 | 7 | 6 | 12 | 5 | - |\n| 25-30 | 3 | 10 | 19 | 8 | - |\nSection-B\n2 What is “Correlation”? Explain the types of correlation with examples.\nOr What is business statistics? Discuss its importance in business.\n3 from the following data Calculate - Arithmetic mean and median:\n| Profits (Rs.) | 0-10 | 10-20 | 20-30 | 30-40 | 40-50 | 50-60 |\n|---|---|---|---|---|---|---|\n| No. of Shops | 12 | 18 | 27 | 20 | 17 | 6 |\nOr What do you mean by measures of central tendency? Briefly explain the properties of mean, median and mode?\n4 Calculate standard deviation and mean deviation from the data given below:\n| Class Interval | 0-5 | 5-10 | 10-15 | 15-20 | 20-25 | 25-30 | 30-35 |\n|---|---|---|---|---|---|---|---|\n| Frequency | 2 | 7 | 10 | 12 | 9 | 6 | 4 |\nOr What is dispersion? What is the purpose of dispersion? What are its types?"
+}

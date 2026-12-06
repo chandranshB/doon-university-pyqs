@@ -1,0 +1,124 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, 2015",
+  "academic_year": null,
+  "school_department": "School of Management",
+  "program": "IMBA-5years I Semester",
+  "course_code": "IMBA 102",
+  "course_title": "Business Economics I",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "(Note: Attempt all sections.)"
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "(10)",
+      "questions": [
+        {
+          "num": "Q.",
+          "text": "Why is the knowledge of Managerial Economics necessary for Business Managers to discharge there managerial functions successfully. Explain with the help of example:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "(2*5)\nWrite short notes on the following:",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Demand & Supply",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Law of diminishing marginal return",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Cross elasticity of demand",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Scope of managerial economics",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Production Function",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "(10*3)\nAttempt all questions:",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What do you understand by demand forecasting? Elaborate various methods of demand forecasting.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Discuss Law of Supply & elasticity of supply. Write a note on cross elasticity of supply.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Illustrate & explain production function with one variable input.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "26-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "85f3901b683a",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 01/Business Economics I [imba-102].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T19:02:30",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, 2015\nSchool of Management\nIMBA-5years I Semester\nIMBA 102\nBusiness Economics I\n3 Hours\n50\n(Note: Attempt all sections.)\nSection A\n(10)\nQ. Why is the knowledge of Managerial Economics necessary for Business Managers to discharge there managerial functions successfully. Explain with the help of example:\nSection B\n(2*5)\nWrite short notes on the following:\n1 Demand & Supply\n2 Law of diminishing marginal return\n3 Cross elasticity of demand\n4 Scope of managerial economics\n5 Production Function\nSection C\n(10*3)\nAttempt all questions:\n1 What do you understand by demand forecasting? Elaborate various methods of demand forecasting.\n2 Discuss Law of Supply & elasticity of supply. Write a note on cross elasticity of supply.\n3 Illustrate & explain production function with one variable input."
+}

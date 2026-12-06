@@ -1,0 +1,123 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Semester Examination, First Semester, 2014",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated (German)",
+  "course_code": "SLG:105",
+  "course_title": "India and Germany Since 1947-1",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section: A",
+      "subheading": null,
+      "instructions": "(Marks:1X5=5)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Who is the Chancellor of Germany?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "How many federal states are there in Germany?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Which famous festival is celebrated in Munich in Germany?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is the Capital of Bavaria?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "When did reunification of Germany takes place?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section: B",
+      "subheading": null,
+      "instructions": "(Marks: 5X2=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What does one mean by social security? How does this function in German society?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What do you understand by the term Demography. What are the demographic trends of the present German society?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C:",
+      "subheading": null,
+      "instructions": "(Marks: 7.5X2=15)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain the Education System Of Germany.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What are the major events that took place in Germany after Second world War? Describe atleast three .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24/9/2014",
+    "2014"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "784f33145710",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 05/India and Germany since 1947 [slg-105(2014)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T19:00:03",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Semester Examination, First Semester, 2014\nSchool of Languages\nM.A. Integrated (German)\nSLG:105\nIndia and Germany Since 1947-1\n2 Hours\n30\nSection: A\n(Marks:1X5=5)\n1 Who is the Chancellor of Germany?\n2 How many federal states are there in Germany?\n3 Which famous festival is celebrated in Munich in Germany?\n4 What is the Capital of Bavaria?\n5 When did reunification of Germany takes place?\nSection: B\n(Marks: 5X2=10)\n1 What does one mean by social security? How does this function in German society?\n2 What do you understand by the term Demography. What are the demographic trends of the present German society?\nSection C:\n(Marks: 7.5X2=15)\n1 Explain the Education System Of Germany.\n2 What are the major events that took place in Germany after Second world War? Describe atleast three ."
+}

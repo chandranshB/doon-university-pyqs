@@ -1,0 +1,114 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, First Semester, 2015",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "2 Years M.A. in Communication, Semester III",
+  "course_code": "COMM 632",
+  "course_title": "Video Editing and Special Effects",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Part A",
+      "subheading": null,
+      "instructions": "(10 Marks)",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Define any two of the following (Max. 100 words)",
+          "marks": "(Marks 1X2= 2 Marks)",
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Echo",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Time code",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Slow motion",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.2",
+          "text": "Write short note on any two of the following (Max. 200 words)",
+          "marks": "(Marks 2X2= 4 Marks)",
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Non linear editing and linear editing",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Video effect",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Balancing of audio levels",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.3",
+          "text": "“A television program takes shape on an editing table” Give your opinion with suitable examples.",
+          "marks": "(4 Marks)",
+          "subquestions": [
+            {
+              "label": "OR",
+              "text": "Discuss different transitions used in video editing with suitable diagram.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Part B",
+      "subheading": null,
+      "instructions": "(40 Marks)",
+      "questions": [
+        {
+          "num": "Part B",
+          "text": "Related Assignments/Production",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "16 - 12 - 2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "85d59ee8e8c2",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 01/Video Editing and Special Effects [comm-632].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T18:59:47",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, First Semester, 2015\nSchool of Communication\n2 Years M.A. in Communication, Semester III\nCOMM 632\nVideo Editing and Special Effects\n3 Hours\n50\nPart A\n(10 Marks)\nQ.1 Define any two of the following (Max. 100 words)\n(a) Echo\n(b) Time code\n(c) Slow motion\nQ.2 Write short note on any two of the following (Max. 200 words)\n(a) Non linear editing and linear editing\n(b) Video effect\n(c) Balancing of audio levels\nQ.3 “A television program takes shape on an editing table” Give your opinion with suitable examples.\nOR Discuss different transitions used in video editing with suitable diagram.\nPart B\n(40 Marks)\nPart B Related Assignments/Production"
+}

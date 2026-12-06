@@ -1,0 +1,127 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Finals Term Exam, 2015",
+  "academic_year": null,
+  "school_department": "Department of Spanish, School of Languages",
+  "program": "M.A. Integrated Spanish Semester IIIrd",
+  "course_code": "SLS-205",
+  "course_title": "Latin America: History and Culture",
+  "time_allowed": "3 hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A and B"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "(Marks: 10x2=20)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "How was Mayan life shaped by religion? What were Mayan achievements in art, architecture and learning?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Discuss the social structure that existed in the Aztec civilization? Describe the Aztec system of writing?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": "(Marks: 10x2=20)",
+      "questions": [
+        {
+          "num": "3.",
+          "text": "Discuss the voyages that Christopher Columbus undertook to discover the Americas?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Explain in brief about the Spanish conquest of the Inca Empire?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": "(Marks: 5x2=10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Write short notes on the following: (Any 5)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": null,
+              "text": "Tenochtitlán",
+              "marks": null
+            },
+            {
+              "label": null,
+              "text": "Teotihuacan",
+              "marks": null
+            },
+            {
+              "label": null,
+              "text": "Machu Picchu",
+              "marks": null
+            },
+            {
+              "label": null,
+              "text": "Kingdom of Cusco",
+              "marks": null
+            },
+            {
+              "label": null,
+              "text": "Hernán Cortés",
+              "marks": null
+            },
+            {
+              "label": null,
+              "text": "Monte Albán",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "21-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "cff1b7328888",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 03/Latin American History and Culture [sls-205].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T19:11:03",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinals Term Exam, 2015\nDepartment of Spanish, School of Languages\nM.A. Integrated Spanish Semester IIIrd\nSLS-205\nLatin America: History and Culture\n3 hours\n50\nNote: Attempt All Questions from Sections A and B\nSECTION A\n(Marks: 10x2=20)\n1. How was Mayan life shaped by religion? What were Mayan achievements in art, architecture and learning?\n2. Discuss the social structure that existed in the Aztec civilization? Describe the Aztec system of writing?\nSECTION B\n(Marks: 10x2=20)\n3. Discuss the voyages that Christopher Columbus undertook to discover the Americas?\n4. Explain in brief about the Spanish conquest of the Inca Empire?\nSECTION C\n(Marks: 5x2=10)\n1. Write short notes on the following: (Any 5)\nNone Tenochtitlán\nNone Teotihuacan\nNone Machu Picchu\nNone Kingdom of Cusco\nNone Hernán Cortés\nNone Monte Albán"
+}

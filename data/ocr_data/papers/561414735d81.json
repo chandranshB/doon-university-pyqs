@@ -1,0 +1,87 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Make- up Examination",
+  "academic_year": "First Semester (2014- 16), July- December, 2014",
+  "school_department": "School of Communication",
+  "program": "M.A in Communication",
+  "course_code": "COMM-518",
+  "course_title": "Political Economy of India.",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Answer all questions"
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write a reflective essay upon linkages between society, economy and polity with special-reference-to-India.",
+          "marks": "10 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What do you understand by ‘base’ and ‘superstructure’ as discussed in Marxian theory? Discuss with relevant examples from our country.",
+          "marks": "08 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Write short notes (200 words each) on the following:",
+          "marks": "03x04=12 Marks",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "i)",
+              "text": "Defining development.",
+              "marks": null
+            },
+            {
+              "label": "ii)",
+              "text": "Social media in India.",
+              "marks": null
+            },
+            {
+              "label": "iii)",
+              "text": "‘Make in India’ initiative and its ramifications.",
+              "marks": null
+            },
+            {
+              "label": "iv)",
+              "text": "‘Digital India’ initiative of the govt.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "561414735d81",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 01/Political Economy of India [comm-518].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T19:11:56",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMake- up Examination\nFirst Semester (2014- 16), July- December, 2014\nSchool of Communication\nM.A in Communication\nCOMM-518\nPolitical Economy of India.\n2 Hours\n30\nAnswer all questions\n1 Write a reflective essay upon linkages between society, economy and polity with special-reference-to-India.\n2 What do you understand by ‘base’ and ‘superstructure’ as discussed in Marxian theory? Discuss with relevant examples from our country.\n3 Write short notes (200 words each) on the following:\ni) Defining development.\nii) Social media in India.\niii) ‘Make in India’ initiative and its ramifications.\niv) ‘Digital India’ initiative of the govt."
+}

@@ -1,0 +1,145 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2016 (Xth Semester)",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A Integrated (Chinese)",
+  "course_code": "SLC-511",
+  "course_title": "Selected Readings in Modern and Contemporary Chinese Literature-IV",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "Answer any five of the following questions. (Marks: 6X1=6)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "请把下列词语用汉语解释：",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "说长道短",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "稟性难移",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "知足者常乐",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "头晕眼花",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "春江放舟",
+              "marks": null
+            },
+            {
+              "label": "6.",
+              "text": "一粒耗子屎坏掉一锅粥",
+              "marks": null
+            },
+            {
+              "label": "7.",
+              "text": "心甘情愿",
+              "marks": null
+            },
+            {
+              "label": "8.",
+              "text": "百看不厌",
+              "marks": null
+            },
+            {
+              "label": "9.",
+              "text": "贼风入耳",
+              "marks": null
+            },
+            {
+              "label": "10.",
+              "text": "是非模糊",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": "Answer any four of the following questions. (Marks: 4X6=24)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "简析《爱，是不能忘记的》中的爱情情况。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "“珊珊，要是你吃不准自己究竟要的是什么，我看你就是独身生活下去，也比糊里糊涂地嫁出去要好得多！”这句话谁说？你对她说的这句话有什么意见？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "比较一下《班主任》中的典型人物，谢惠敏 和宋宝琦。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "简析《爱，是不能忘记的》中的母亲与女儿关系。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "请谈谈围绕《牛虻》这本小说出现的冲突。张老师怎么处理这种问题？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "30-3-2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "c02a198b33a7",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 10/Contemporary Chinese Literature-IV [slc-511(30.3.2016)]_381.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T19:00:54",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2016 (Xth Semester)\nSchool of Languages\nM.A Integrated (Chinese)\nSLC-511\nSelected Readings in Modern and Contemporary Chinese Literature-IV\n2 Hours\n30\nSECTION A\nAnswer any five of the following questions. (Marks: 6X1=6)\nQ1. 请把下列词语用汉语解释：\n1. 说长道短\n2. 稟性难移\n3. 知足者常乐\n4. 头晕眼花\n5. 春江放舟\n6. 一粒耗子屎坏掉一锅粥\n7. 心甘情愿\n8. 百看不厌\n9. 贼风入耳\n10. 是非模糊\nSECTION B\nAnswer any four of the following questions. (Marks: 4X6=24)\n1. 简析《爱，是不能忘记的》中的爱情情况。\n2. “珊珊，要是你吃不准自己究竟要的是什么，我看你就是独身生活下去，也比糊里糊涂地嫁出去要好得多！”这句话谁说？你对她说的这句话有什么意见？\n3. 比较一下《班主任》中的典型人物，谢惠敏 和宋宝琦。\n4. 简析《爱，是不能忘记的》中的母亲与女儿关系。\n5. 请谈谈围绕《牛虻》这本小说出现的冲突。张老师怎么处理这种问题？"
+}

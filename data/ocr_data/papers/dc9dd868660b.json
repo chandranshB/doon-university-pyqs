@@ -1,0 +1,133 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Second Semester, 2013",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "M.A. Communication",
+  "course_code": "COMM-501",
+  "course_title": "Theories and Models of Mass Communication",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": "( Very Short Answer Type Questions to be answered in about 50-60 words )",
+      "instructions": "(20 marks )",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Political Economy theory",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Long Tail theory",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Mobile Media",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Nirbhaya Case",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Sarabjit Singh",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Social Responsibility theory",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": "( Short Answer Type Questions to be answered in about 400-500 words.)",
+      "instructions": "Write in brief about (Attempt any 5): Attempt any 2 (15 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Discuss the Contemporary Models of Mass Communication as explained by Denis Mcquail? Give suitable examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What are the main functions of Mass Communication for society? Describe with examples?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": "( Long Answer type Questions to be answered in 600-700 words)",
+      "instructions": "Attempt any one 15 marks",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write an essay on the role of Social Media in today’s world?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What are the emerging trends that characterize modern mass media? Do you think these trends are positive or negative developments?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "27-5-013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 40,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 40 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "dc9dd868660b",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 02/Theories and Models of Mass Communication [comm-501(2013_].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T19:08:11",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Second Semester, 2013\nSchool of Communication\nM.A. Communication\nCOMM-501\nTheories and Models of Mass Communication\n3 Hours\n50\nNote: Attempt All Questions from Sections A,B,C.\nSECTION A\n( Very Short Answer Type Questions to be answered in about 50-60 words )\n(20 marks )\n1 Political Economy theory\n2 Long Tail theory\n3 Mobile Media\n4 Nirbhaya Case\n5 Sarabjit Singh\n6 Social Responsibility theory\nSECTION B\n( Short Answer Type Questions to be answered in about 400-500 words.)\nWrite in brief about (Attempt any 5): Attempt any 2 (15 Marks)\n1 Discuss the Contemporary Models of Mass Communication as explained by Denis Mcquail? Give suitable examples.\n2 What are the main functions of Mass Communication for society? Describe with examples?\nSECTION C\n( Long Answer type Questions to be answered in 600-700 words)\nAttempt any one 15 marks\n1 Write an essay on the role of Social Media in today’s world?\n2 What are the emerging trends that characterize modern mass media? Do you think these trends are positive or negative developments?"
+}

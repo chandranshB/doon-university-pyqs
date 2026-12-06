@@ -1,0 +1,150 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY DEHRADUN",
+  "exam_title": "Final Term Examination 2016",
+  "academic_year": null,
+  "school_department": "School of Social Science ( ECONOMICS )",
+  "program": "MSc. X Semester/MA.IV Semester",
+  "course_code": "SSEI 660 / SEI 660",
+  "course_title": "ECONOMICS OF DISCRIMINATION",
+  "time_allowed": ".3 Hrs.",
+  "max_marks": "=50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "Attempt all questions 2x5=10",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Explain in brief any two measures of Poverty eradication as taken by the government.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Explain what do you mean by ‘Creative Destruction’?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Give any two examples of ‘Exclusion’ in class discrimination.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "What do you understand by the term ‘LUMPEN’.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Give any two ways in which the ‘cost of losing job’ can be increased .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": "Attempt any four 5x4=20",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Discuss the Indicators of Poverty .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Explain ‘Labour theory of value.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Discuss any five factors affecting wages or customary wages.4",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Discuss the concept of ‘customary wages ‘ and ‘Family wages’. Why was there a decline in family wages ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Discuss any two situations which you have observed in the society and can be termed as discrimination.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": "Attempt any two 10x2=20",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "How do Political Economists view Discrimination? Discuss four ‘C’ sof Political Economy model.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Discuss the mechanism of UnEmployment explaining the methods of maintaining UnEmployment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Explain ‘Wage Differential’ as given by Neo-classicals and Political Economists and also give the matrix explaining Segmentation of Labour.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "25/5/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "99994cbb48da",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/M.A. Economics/Semester 04/ECONOMICS OF DISCRIMINATION [ssei-660].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T19:23:33",
+  "plain_text": "DOON UNIVERSITY DEHRADUN\nFinal Term Examination 2016\nSchool of Social Science ( ECONOMICS )\nMSc. X Semester/MA.IV Semester\nSSEI 660 / SEI 660\nECONOMICS OF DISCRIMINATION\n.3 Hrs.\n=50\nSECTION A\nAttempt all questions 2x5=10\n1. Explain in brief any two measures of Poverty eradication as taken by the government.\n2. Explain what do you mean by ‘Creative Destruction’?\n3. Give any two examples of ‘Exclusion’ in class discrimination.\n4. What do you understand by the term ‘LUMPEN’.\n5. Give any two ways in which the ‘cost of losing job’ can be increased .\nSECTION B\nAttempt any four 5x4=20\n1. Discuss the Indicators of Poverty .\n2. Explain ‘Labour theory of value.\n3. Discuss any five factors affecting wages or customary wages.4\n4. Discuss the concept of ‘customary wages ‘ and ‘Family wages’. Why was there a decline in family wages ?\n5. Discuss any two situations which you have observed in the society and can be termed as discrimination.\nSECTION C\nAttempt any two 10x2=20\n1. How do Political Economists view Discrimination? Discuss four ‘C’ sof Political Economy model.\n2. Discuss the mechanism of UnEmployment explaining the methods of maintaining UnEmployment.\n3. Explain ‘Wage Differential’ as given by Neo-classicals and Political Economists and also give the matrix explaining Segmentation of Labour."
+}

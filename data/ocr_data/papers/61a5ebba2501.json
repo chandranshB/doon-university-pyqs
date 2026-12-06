@@ -1,0 +1,152 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Mid Semester Examination, 2017",
+  "academic_year": null,
+  "school_department": "School of Social Science",
+  "program": "MSc Semester – 2nd (Economics)",
+  "course_code": "SSEI -151",
+  "course_title": "Macroeconomics-II",
+  "time_allowed": "2 hrs",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section – A",
+      "subheading": null,
+      "instructions": "Attempt all questions (5x2 = 10 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is natural rate of unemployment?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain the terms adverse selection and moral hazard in context of efficiency wage theory.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What do you understand by labour augmenting technological progress?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "How does public policy impact the frictional unemployment?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What criterion is used to evaluate whether an economy has more or less capital than at the Golden Rule steady state?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – B",
+      "subheading": null,
+      "instructions": "Attempt any Two questions (2x4=8 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain how “job search” and “wage rigidity” form the basic reasons for unemployment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "How saving affects the growth according to Solow Model?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "How does population growth alter Solow Model?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section-C",
+      "subheading": null,
+      "instructions": "Attempt any Two questions (2x6=12 marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain the steady state (in context of Solow Growth Model) with technological progress.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "State the effect of technological progress. Also explain how different key variables behave in the steady state with technological progress.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain the following terms:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Unemployment insurance",
+              "marks": null
+            },
+            {
+              "label": "(b).",
+              "text": "Structural Unemployment",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Golden Rule level of capital",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "20-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "61a5ebba2501",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 02/Macroeconomics-II [SSEI 151].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T18:58:04",
+  "plain_text": "Doon University, Dehradun\nMid Semester Examination, 2017\nSchool of Social Science\nMSc Semester – 2nd (Economics)\nSSEI -151\nMacroeconomics-II\n2 hrs\n30\nSection – A\nAttempt all questions (5x2 = 10 Marks)\n1 What is natural rate of unemployment?\n2 Explain the terms adverse selection and moral hazard in context of efficiency wage theory.\n3 What do you understand by labour augmenting technological progress?\n4 How does public policy impact the frictional unemployment?\n5 What criterion is used to evaluate whether an economy has more or less capital than at the Golden Rule steady state?\nSection – B\nAttempt any Two questions (2x4=8 Marks)\n1 Explain how “job search” and “wage rigidity” form the basic reasons for unemployment.\n2 How saving affects the growth according to Solow Model?\n3 How does population growth alter Solow Model?\nSection-C\nAttempt any Two questions (2x6=12 marks)\n1 Explain the steady state (in context of Solow Growth Model) with technological progress.\n2 State the effect of technological progress. Also explain how different key variables behave in the steady state with technological progress.\n3 Explain the following terms:\n(a) Unemployment insurance\n(b). Structural Unemployment\n(c) Golden Rule level of capital"
+}

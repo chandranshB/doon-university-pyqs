@@ -1,0 +1,164 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, 2016",
+  "academic_year": null,
+  "school_department": "Department of Spanish Studies, School of Languages",
+  "program": "M.A. Integrated Spanish Semester VII",
+  "course_code": "SLS-404",
+  "course_title": "Introduction to Linguistics",
+  "time_allowed": "3 hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Attempt all Questions. Escribe sobre los siguientes temas:(Marks: 2x10=20)",
+      "questions": [
+        {
+          "num": "(i)",
+          "text": "El signo lingüístico",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(ii)",
+          "text": "La sílaba",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(iii)",
+          "text": "El seseo y el yeísmo con ejemplos",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(iv)",
+          "text": "Bilingüismo y diglosia",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(v)",
+          "text": "El acento",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(vi)",
+          "text": "Lengua y lenguaje",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(vii)",
+          "text": "Fonemas y monemas",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(viii)",
+          "text": "Clasificación de las lenguas humanas",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(ix)",
+          "text": "Habla y dialecto",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(x)",
+          "text": "La entonación",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Attempt all Questions. Escribe sobrecinco de los siguientes temas: (Marks: 6x5=30)",
+      "questions": [
+        {
+          "num": "(i)",
+          "text": "Comunicación y Lenguaje",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(ii)",
+          "text": "Elespañolfuera de España",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(iii)",
+          "text": "NivelMorfosintáctico",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(iv)",
+          "text": "NivelFónico",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(v)",
+          "text": "NivelSemántico",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(vi)",
+          "text": "La situaciónlingüística de España",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "12/12/16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "20174938cd9f",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 07/Introduction to Linguistics [SLS 404].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T19:22:44",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, 2016\nDepartment of Spanish Studies, School of Languages\nM.A. Integrated Spanish Semester VII\nSLS-404\nIntroduction to Linguistics\n3 hours\n50\nSECTION: A\nAttempt all Questions. Escribe sobre los siguientes temas:(Marks: 2x10=20)\n(i) El signo lingüístico\n(ii) La sílaba\n(iii) El seseo y el yeísmo con ejemplos\n(iv) Bilingüismo y diglosia\n(v) El acento\n(vi) Lengua y lenguaje\n(vii) Fonemas y monemas\n(viii) Clasificación de las lenguas humanas\n(ix) Habla y dialecto\n(x) La entonación\nSECTION: B\nAttempt all Questions. Escribe sobrecinco de los siguientes temas: (Marks: 6x5=30)\n(i) Comunicación y Lenguaje\n(ii) Elespañolfuera de España\n(iii) NivelMorfosintáctico\n(iv) NivelFónico\n(v) NivelSemántico\n(vi) La situaciónlingüística de España"
+}

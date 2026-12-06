@@ -1,0 +1,180 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final-Semester Examination, Fourth Semester, 2013",
+  "academic_year": "2013",
+  "school_department": "School of Social Sciences",
+  "program": "M.Sc. (Economics)",
+  "course_code": "SSEI 221",
+  "course_title": "Public Economics-II",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION-A",
+      "subheading": null,
+      "instructions": "Explain the following concepts. (Please note that you are asked to explain the concept and not to give examples. Without a conceptual explanation, mere examples are meaningless) (2marks X 10 =20)",
+      "questions": [
+        {
+          "num": "(a)",
+          "text": "Deficit and Debt",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(b)",
+          "text": "Revenue and Capital Expenditure",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(c)",
+          "text": "Direct and indirect taxes",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(d)",
+          "text": "Buoyancy of tax",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(e)",
+          "text": "Tax base",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(f)",
+          "text": "Dalton's absolute incidence",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(g)",
+          "text": "Progressive, Regressive and Proportional taxation",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(h)",
+          "text": "General services in Indian Budgetary System",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(i)",
+          "text": "Marginal sacrifice in the context of taxation",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(j)",
+          "text": "Pure public goods",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION-B",
+      "subheading": null,
+      "instructions": "Answer any six questions (5Marks X 6 =30)",
+      "questions": [
+        {
+          "num": "Q-1",
+          "text": "Briefly examine the principle of maximum social advantage in the context of public finance.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q-2",
+          "text": "\"Taxes cause a drain in economic resources\". Examine the relevance of the statement in the context of older and newer economic thoughts.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q-3",
+          "text": "Critically examine Adam Smith’s views on canons of taxation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q-4",
+          "text": "Examine the relevance of short run and long run factors affecting absolute taxable capacity.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q-5",
+          "text": "Examine the aggregate regression approach suggested by 9th Finance Commission in India to assess relative taxable capacity.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q-6",
+          "text": "What do you mean by demand and supply theory of sharing the burden of taxation? Show with diagrams, different conditions in which sharing of the burden differ in an economy.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q-7",
+          "text": "What do you mean by effects of taxation in an economy? With the help of a diagram, examine the effect of taxation in a model economy.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q-8",
+          "text": "With the help of suitable examples, explain the functional classification of items in Indian budgetary system.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "29-5-2013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 7,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 7 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "3c197d36d1a1",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 04/Public Economics II [ssei-221(2013].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T19:24:32",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal-Semester Examination, Fourth Semester, 2013\n2013\nSchool of Social Sciences\nM.Sc. (Economics)\nSSEI 221\nPublic Economics-II\n3 Hours\n50\nSECTION-A\nExplain the following concepts. (Please note that you are asked to explain the concept and not to give examples. Without a conceptual explanation, mere examples are meaningless) (2marks X 10 =20)\n(a) Deficit and Debt\n(b) Revenue and Capital Expenditure\n(c) Direct and indirect taxes\n(d) Buoyancy of tax\n(e) Tax base\n(f) Dalton's absolute incidence\n(g) Progressive, Regressive and Proportional taxation\n(h) General services in Indian Budgetary System\n(i) Marginal sacrifice in the context of taxation\n(j) Pure public goods\nSECTION-B\nAnswer any six questions (5Marks X 6 =30)\nQ-1 Briefly examine the principle of maximum social advantage in the context of public finance.\nQ-2 \"Taxes cause a drain in economic resources\". Examine the relevance of the statement in the context of older and newer economic thoughts.\nQ-3 Critically examine Adam Smith’s views on canons of taxation.\nQ-4 Examine the relevance of short run and long run factors affecting absolute taxable capacity.\nQ-5 Examine the aggregate regression approach suggested by 9th Finance Commission in India to assess relative taxable capacity.\nQ-6 What do you mean by demand and supply theory of sharing the burden of taxation? Show with diagrams, different conditions in which sharing of the burden differ in an economy.\nQ-7 What do you mean by effects of taxation in an economy? With the help of a diagram, examine the effect of taxation in a model economy.\nQ-8 With the help of suitable examples, explain the functional classification of items in Indian budgetary system."
+}

@@ -1,0 +1,136 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, First Semester, 2015-16",
+  "academic_year": null,
+  "school_department": "School of Management",
+  "program": null,
+  "course_code": "IMBA-101",
+  "course_title": "Foundations of Management",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Attempt any five questions in brief. (Marks: 5*4=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What are the administrative skills used by managers?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Management is both art and science”. Discuss.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What are the advantages of decentralization?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Why do managers hesitate in delegating the authority?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What are managerial roles?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "What are the qualities of a good leader?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Briefly explain Theory X & Theory Y",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": null,
+      "instructions": "Attempt any three questions (Marks: 3*10=30)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Why is planning considered a necessary function of management? Enumerate the process of planning.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Define communication. Discuss the elements and process of communication.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Differentiate between delegation and decentralization. Why do managers hesitate in delegating the authority?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Write an explanatory note on Henry Fayol’s contribution to modern management.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Discuss Maslow’s theory of motivation in detail. What are the implications of this theory in motivating the employees in organizations.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "14-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "1d342ec5fee3",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 01/Foundations of Management [imba-101].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T19:15:30",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, First Semester, 2015-16\nSchool of Management\nIMBA-101\nFoundations of Management\n3 Hours\n50\nSECTION: A\nAttempt any five questions in brief. (Marks: 5*4=20)\n1 What are the administrative skills used by managers?\n2 Management is both art and science”. Discuss.\n3 What are the advantages of decentralization?\n4 Why do managers hesitate in delegating the authority?\n5 What are managerial roles?\n6 What are the qualities of a good leader?\n7 Briefly explain Theory X & Theory Y\nSECTION : B\nAttempt any three questions (Marks: 3*10=30)\n1 Why is planning considered a necessary function of management? Enumerate the process of planning.\n2 Define communication. Discuss the elements and process of communication.\n3 Differentiate between delegation and decentralization. Why do managers hesitate in delegating the authority?\n4 Write an explanatory note on Henry Fayol’s contribution to modern management.\n5 Discuss Maslow’s theory of motivation in detail. What are the implications of this theory in motivating the employees in organizations."
+}

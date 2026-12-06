@@ -1,0 +1,96 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Exam, Sixth Semester- 2014",
+  "academic_year": "2014",
+  "school_department": "School of Languages",
+  "program": "Ma Integrated (Chinese, Spanish, German)",
+  "course_code": "SLE-111",
+  "course_title": "ADVANCED ENGLISH",
+  "time_allowed": "3Hrs",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section-A",
+      "subheading": null,
+      "instructions": "Attempt all questions.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write the dialogues of a short skit on any topic and use the following figures of speech in them: 1. Hyperbole 2. Understatement 3.Simile 4.Pun 5. Metaphor (Underline where you have used the figure of speech and write its name within brackets) For example - “Your sister seems to be as frail as a lily”(simile).",
+          "marks": "10m",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section- B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write a letter to the HOD of your department requesting him to give you adequate practice in your chosen specialization by sending you to various workshops and seminars arranged at reputed Universities. Mention the names of the workshops or seminars you would like to attend.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Write the impact of the play ‘Chandalika’, on the mind of the audience, how do you think this would help in minimizing the feeling of social discrimination in society.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section-C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write the critical appreciation of a movie you have seen and appreciated. Mention the features which you have liked and enjoyed also mention the drawbacks or the improvements which could be made to strengthen the movie’s impact on the viewers.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Write the characteristics of an essay, which enhance the beauty of its expression, as mentioned by AC Benson.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "30/5/2014"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 10,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 10 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "b3853bc90505",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 06/Advance English [SLE-111(2014)]_32.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T19:14:46",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Exam, Sixth Semester- 2014\n2014\nSchool of Languages\nMa Integrated (Chinese, Spanish, German)\nSLE-111\nADVANCED ENGLISH\n3Hrs\n50\nSection-A\nAttempt all questions.\n1 Write the dialogues of a short skit on any topic and use the following figures of speech in them: 1. Hyperbole 2. Understatement 3.Simile 4.Pun 5. Metaphor (Underline where you have used the figure of speech and write its name within brackets) For example - “Your sister seems to be as frail as a lily”(simile).\nSection- B\n1 Write a letter to the HOD of your department requesting him to give you adequate practice in your chosen specialization by sending you to various workshops and seminars arranged at reputed Universities. Mention the names of the workshops or seminars you would like to attend.\n2 Write the impact of the play ‘Chandalika’, on the mind of the audience, how do you think this would help in minimizing the feeling of social discrimination in society.\nSection-C\n1 Write the critical appreciation of a movie you have seen and appreciated. Mention the features which you have liked and enjoyed also mention the drawbacks or the improvements which could be made to strengthen the movie’s impact on the viewers.\n2 Write the characteristics of an essay, which enhance the beauty of its expression, as mentioned by AC Benson."
+}

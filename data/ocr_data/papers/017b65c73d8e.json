@@ -1,0 +1,103 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Mid Term Examination-March 2017",
+  "academic_year": null,
+  "school_department": "DEPARTMENT OF FRENCH AND FRANCOPHONE STUDIES",
+  "program": "M.A Integrated (French) – VIth Semester",
+  "course_code": "SLF-309",
+  "course_title": "Major Literary Movements in France II",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt all the Questions from Section A , B & C"
+  ],
+  "sections": [
+    {
+      "heading": "Section-A",
+      "subheading": null,
+      "instructions": "Répondez ( Deux au choix ) 2 x 5 = 10",
+      "questions": [
+        {
+          "num": "1)",
+          "text": "Le théâtre du 18ème siècle est très riche. Présentez-en les dramaturges principaux et leurs œuvres.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "Élaborez les thèmes principaux du Romantisme.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3)",
+          "text": "Mme de Staël est considérée comme l’avant-garde du Romantisme . Expliquez.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section-B",
+      "subheading": null,
+      "instructions": "2 x 5 = 10",
+      "questions": [
+        {
+          "num": "4)",
+          "text": "Décrivez la personnalité de Chateaubriand à partir de son œuvre René.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5)",
+          "text": "Quelle est la doctrine développée dans les œuvres de Jean Jacques Rousseau “L’Emile” et “ Le contrat sociale” ? Expliquez.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section-C",
+      "subheading": null,
+      "instructions": "2 x 5 = 10",
+      "questions": [
+        {
+          "num": "6)",
+          "text": "Alphonse de Lamartine considère “ le lac” et le lieu comme le témoin du bonheur et le témoin du malheur à la fois. Commentez",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "28-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "017b65c73d8e",
+  "source_path": "01_Question_Papers (PYQs)/Department of French and Francophone Studies/Semester 06/Major Literary Movements in France-II [SLF 309].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T19:20:01",
+  "plain_text": "Doon University, Dehradun\nMid Term Examination-March 2017\nDEPARTMENT OF FRENCH AND FRANCOPHONE STUDIES\nM.A Integrated (French) – VIth Semester\nSLF-309\nMajor Literary Movements in France II\n2 Hours\n30\nAttempt all the Questions from Section A , B & C\nSection-A\nRépondez ( Deux au choix ) 2 x 5 = 10\n1) Le théâtre du 18ème siècle est très riche. Présentez-en les dramaturges principaux et leurs œuvres.\n2) Élaborez les thèmes principaux du Romantisme.\n3) Mme de Staël est considérée comme l’avant-garde du Romantisme . Expliquez.\nSection-B\n2 x 5 = 10\n4) Décrivez la personnalité de Chateaubriand à partir de son œuvre René.\n5) Quelle est la doctrine développée dans les œuvres de Jean Jacques Rousseau “L’Emile” et “ Le contrat sociale” ? Expliquez.\nSection-C\n2 x 5 = 10\n6) Alphonse de Lamartine considère “ le lac” et le lieu comme le témoin du bonheur et le témoin du malheur à la fois. Commentez"
+}

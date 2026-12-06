@@ -1,0 +1,117 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, Sixth Semester, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated Japanese Language",
+  "course_code": "SLJ 308",
+  "course_title": "Introduction of Japanese Literature",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A, B, C."
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Answer the following questions in 3 – 5 sentences. Marks: 1*5=5",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Explain the following terms in Japanese: Kotodama, Norito, Manyougana, Shinwa, Densetsu",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Answer the following questions in 500- 600 words. Marks: 4*6=24",
+      "questions": [
+        {
+          "num": "Q.2",
+          "text": "Write about the contents of Kojiki. Discuss about any one of the mythologies from Kojiki.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "What is Fudoki? What was the reason behind the compilation of such works?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.4",
+          "text": "Give a brief account of any one of the famous poets of Manyoushu.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.5",
+          "text": "Explain in detail about the general features of Heian Diaries. Give a brief introduction of the diary presented during the classroom presentations.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Answer the following questions in 800 – 1200 words. Marks: 3*7=21",
+      "questions": [
+        {
+          "num": "Q.6",
+          "text": "Write the five main characteristic features of Monogatari. Explain in detail about any one of the Monogatari which you liked the most.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.7",
+          "text": "What is Setsuwa? Write about the contents and volumes of Konjaku Monogatari Shuu .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.8",
+          "text": "Write in detail about the similarities and differences between Kojiki and Nihonshoki.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "29/5/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "d112cf95dd31",
+  "source_path": "01_Question_Papers (PYQs)/Department of Japanese Studies/Semester 06/Introduction of Japanese Literature [slj-308].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T19:04:49",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, Sixth Semester, 2016\n2016\nSchool of Languages\nM.A. Integrated Japanese Language\nSLJ 308\nIntroduction of Japanese Literature\n3 Hours\n50\nNote: Attempt All Questions from Sections A, B, C.\nSection A\nAnswer the following questions in 3 – 5 sentences. Marks: 1*5=5\nQ.1 Explain the following terms in Japanese: Kotodama, Norito, Manyougana, Shinwa, Densetsu\nSection B\nAnswer the following questions in 500- 600 words. Marks: 4*6=24\nQ.2 Write about the contents of Kojiki. Discuss about any one of the mythologies from Kojiki.\nQ.3 What is Fudoki? What was the reason behind the compilation of such works?\nQ.4 Give a brief account of any one of the famous poets of Manyoushu.\nQ.5 Explain in detail about the general features of Heian Diaries. Give a brief introduction of the diary presented during the classroom presentations.\nSection C\nAnswer the following questions in 800 – 1200 words. Marks: 3*7=21\nQ.6 Write the five main characteristic features of Monogatari. Explain in detail about any one of the Monogatari which you liked the most.\nQ.7 What is Setsuwa? Write about the contents and volumes of Konjaku Monogatari Shuu .\nQ.8 Write in detail about the similarities and differences between Kojiki and Nihonshoki."
+}

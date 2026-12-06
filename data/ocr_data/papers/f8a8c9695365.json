@@ -1,0 +1,152 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Term examination, Second Semester- 2013",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "MA Integrated (Communication)",
+  "course_code": "COMM-151",
+  "course_title": "Mass communication: Concept and Process",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt Questions from All the Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": "( Short Answer Type Questions to be answered in about 25 words.)",
+      "instructions": "Write Short Notes on any Five (Marks 1x10=10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Interactivity",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Civil Society",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Social Networking",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Group Communication",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Media Audience",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Social Responsibility Theory",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Agenda Setting",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": "( Short Answer Type Questions to be answered in about 250 words.",
+      "instructions": "Answer any two questions. (Marks: 2 x 4=8)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What is Mass Communication? What are its major characteristics?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Intrapersonal Communication is the base of Mass Communication. Comment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What is the role of mass communication in the development of a country ?Write with reference to India.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": "Long Answer type question.",
+      "instructions": "Q3. Answer any two. ( approx. 500 words ) (Marks: 2 x 6 =12)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "“In some contexts Mass Communication is communication from the few to the few.” Comment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What are the major tools of Mass Communication? Compare them.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Write an essay on the Global Mass Media Diffusion.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "5-4-2013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "f8a8c9695365",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 02/Mass Communication_Concept and Process [comm-151(2013)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T18:55:24",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Term examination, Second Semester- 2013\nSchool of Communication\nMA Integrated (Communication)\nCOMM-151\nMass communication: Concept and Process\n2 Hours\n30\nNote: Attempt Questions from All the Sections A,B,C.\nSECTION : A\n( Short Answer Type Questions to be answered in about 25 words.)\nWrite Short Notes on any Five (Marks 1x10=10)\n1. Interactivity\n2. Civil Society\n3. Social Networking\n4. Group Communication\n5. Media Audience\n6. Social Responsibility Theory\n7. Agenda Setting\nSECTION : B\n( Short Answer Type Questions to be answered in about 250 words.\nAnswer any two questions. (Marks: 2 x 4=8)\n1. What is Mass Communication? What are its major characteristics?\n2. Intrapersonal Communication is the base of Mass Communication. Comment.\n3. What is the role of mass communication in the development of a country ?Write with reference to India.\nSECTION C\nLong Answer type question.\nQ3. Answer any two. ( approx. 500 words ) (Marks: 2 x 6 =12)\n1. “In some contexts Mass Communication is communication from the few to the few.” Comment.\n2. What are the major tools of Mass Communication? Compare them.\n3. Write an essay on the Global Mass Media Diffusion."
+}

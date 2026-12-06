@@ -1,0 +1,133 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Mid Semester Examination (March 2017)",
+  "academic_year": null,
+  "school_department": null,
+  "program": "M.A. Communication (2nd Semester)",
+  "course_code": "Comm 521",
+  "course_title": "Mainstream Cinema and Society",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt All Sections"
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Attempt ONE of the following ( 10 Marks)",
+      "questions": [
+        {
+          "num": "1)",
+          "text": "Choose any one mainstream film that you feel is socially relevant and leaves a message that impacts our lives . Analyse it from this point of view..",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "Elaborate on the important aspects of mainstream Hindi cinema , explaining its significant themes , subjects and characters .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt ONE of the following : ( 10 Marks each)",
+      "questions": [
+        {
+          "num": "1)",
+          "text": "Elaborate on how Sholay went on to become a major blockbuster after having been a failure for some time.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "Discuss DDLJ as a cult film, explaining how it featured social/ family issues and relationships.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Write Notes on any TWO of the following(5 Marks Each):",
+      "questions": [
+        {
+          "num": "1)",
+          "text": "The Golden 60s",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "The first Superstar of Indian cinema",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3)",
+          "text": "Manoj Kumar and his cinema",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4)",
+          "text": "Any mainstream film from the 2000 - 2017 period",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5)",
+          "text": "Alam Ara",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6)",
+          "text": "Films of the 1950s",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "20-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 25,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 25 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "f8efba8c58b3",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 02/Mainstream Cinema and Society [COMM 521].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T19:00:18",
+  "plain_text": "Doon University, Dehradun\nMid Semester Examination (March 2017)\nM.A. Communication (2nd Semester)\nComm 521\nMainstream Cinema and Society\n2 Hours\n30\nAttempt All Sections\nSection A\nAttempt ONE of the following ( 10 Marks)\n1) Choose any one mainstream film that you feel is socially relevant and leaves a message that impacts our lives . Analyse it from this point of view..\n2) Elaborate on the important aspects of mainstream Hindi cinema , explaining its significant themes , subjects and characters .\nSection B\nAttempt ONE of the following : ( 10 Marks each)\n1) Elaborate on how Sholay went on to become a major blockbuster after having been a failure for some time.\n2) Discuss DDLJ as a cult film, explaining how it featured social/ family issues and relationships.\nSection C\nWrite Notes on any TWO of the following(5 Marks Each):\n1) The Golden 60s\n2) The first Superstar of Indian cinema\n3) Manoj Kumar and his cinema\n4) Any mainstream film from the 2000 - 2017 period\n5) Alam Ara\n6) Films of the 1950s"
+}

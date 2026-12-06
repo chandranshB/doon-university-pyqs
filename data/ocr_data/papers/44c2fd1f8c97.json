@@ -1,0 +1,94 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Third Semester, 2012",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "M.A. Communication",
+  "course_code": "COMM-624",
+  "course_title": "Politics and Communication",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": "Write short notes on any TWO. Each answer should consist of about 400 words. (Marks: 5 x 2 = 10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Neoliberalism.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Democracy.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Fascism.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": "Attempt any TWO questions. Each question is to be answered in about 1,500 words. Your answers should include examples wherever appropriate. (Marks: 20 x 2 = 40)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Discuss the manner in which media practices and routines affect their ability to present a nuanced view of politics.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Discuss the Indian media's coverage of the death of Bal Thackeray with reference to the requirements of democracy.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Write an essay on “The media and public opinion”.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "5/12/2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "44c2fd1f8c97",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 03/Politics and Communication [comm-624].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T19:10:22",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Third Semester, 2012\nSchool of Communication\nM.A. Communication\nCOMM-624\nPolitics and Communication\n3 Hours\n50\nWrite short notes on any TWO. Each answer should consist of about 400 words. (Marks: 5 x 2 = 10)\n1 Neoliberalism.\n2 Democracy.\n3 Fascism.\nAttempt any TWO questions. Each question is to be answered in about 1,500 words. Your answers should include examples wherever appropriate. (Marks: 20 x 2 = 40)\n1 Discuss the manner in which media practices and routines affect their ability to present a nuanced view of politics.\n2 Discuss the Indian media's coverage of the death of Bal Thackeray with reference to the requirements of democracy.\n3 Write an essay on “The media and public opinion”."
+}

@@ -1,0 +1,147 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Semester Final Examination",
+  "academic_year": null,
+  "school_department": null,
+  "program": "M.A.Communication (3rd Semester)",
+  "course_code": "Comm 612",
+  "course_title": "Corporate Communication",
+  "time_allowed": "3 hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt ALL sections"
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Answer any ONE of the following (15 marks):",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is crisis management ? Elaborate .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Event Management is crucial in Corporate Communication .Explain by writing about planning and organising an event.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Answer any ONE of the following: ( 10 marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Describe the importance of Broadcast /Telecast coverage for an organisation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Write about Annual Report as a Corporate Communication tool.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Write Notes on any FIVE of the following (5 marks each) :",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Sponsorship",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Role of PR in building corporate image",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Brochure",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "A case study of crisis management",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Newsletter",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Classification of events (Only diagram)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Corporate Image and Corporate Identity",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Conference planning (in brief)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "7-12-1"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 30,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 30 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "0857deeb3193",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 03/Corporate Communication [comm 612].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T19:02:07",
+  "plain_text": "Doon University\nSemester Final Examination\nM.A.Communication (3rd Semester)\nComm 612\nCorporate Communication\n3 hours\n50\nAttempt ALL sections\nSection A\nAnswer any ONE of the following (15 marks):\n1 What is crisis management ? Elaborate .\n2 Event Management is crucial in Corporate Communication .Explain by writing about planning and organising an event.\nSection B\nAnswer any ONE of the following: ( 10 marks)\n1 Describe the importance of Broadcast /Telecast coverage for an organisation.\n2 Write about Annual Report as a Corporate Communication tool.\nSection C\nWrite Notes on any FIVE of the following (5 marks each) :\n1 Sponsorship\n2 Role of PR in building corporate image\n3 Brochure\n4 A case study of crisis management\n5 Newsletter\n6 Classification of events (Only diagram)\n7 Corporate Image and Corporate Identity\n8 Conference planning (in brief)"
+}

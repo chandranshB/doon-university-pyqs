@@ -1,0 +1,159 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Mid Semester Examination, II Semester, 2016",
+  "academic_year": null,
+  "school_department": "School of Environment & Natural Resources",
+  "program": "M.Sc. (Environmental Science)",
+  "course_code": "EES – 513",
+  "course_title": "Aquatic Environment",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt Questions form All Sections A, B & C"
+  ],
+  "sections": [
+    {
+      "heading": "Section : A (Short Answer Type Questions)",
+      "subheading": null,
+      "instructions": "(Marks: 5x2= 10)",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "What is an average salinity of oceans . How does it affect density .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "What are Wetlands? How many wetlands in India come under Ramsar convention?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "Write short notes on any two of the following",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "Eutrophication",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "Coral bleaching",
+              "marks": null
+            },
+            {
+              "label": "(iii)",
+              "text": "Holomictic lake",
+              "marks": null
+            },
+            {
+              "label": "(iv)",
+              "text": "Stream order",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q4.",
+          "text": "Define aquatic biomes.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.5",
+          "text": "Differentiate between estuaries and salt marshes.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section : B (Attempt any three questions)",
+      "subheading": null,
+      "instructions": "(Marks:3 x 4=12)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Discuss in detail zonation in lotic system.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Enumerate the heat budget of water and the factors affecting it.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Discuss thermal stratification in lake?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "Why are wetland important ?Discuss in detail Ramsar Convention.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section : C (Long answer type question) Attempt any One",
+      "subheading": null,
+      "instructions": "(Marks:1x8=8)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Differentiate the physico-chemical properties of Fresh Water Ecosystem with emphasis on Lotic and Lentic Habitat.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Categories different types of Estuaries on the basis of origin & salinity",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "30-3-2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "83b8dfc78ba5",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 02/Aquatic Environment [ees-513].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T19:18:44",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Mid Semester Examination, II Semester, 2016\nSchool of Environment & Natural Resources\nM.Sc. (Environmental Science)\nEES – 513\nAquatic Environment\n2 Hours\n30\nNote: Attempt Questions form All Sections A, B & C\nSection : A (Short Answer Type Questions)\n(Marks: 5x2= 10)\nQ.1 What is an average salinity of oceans . How does it affect density .\nQ.2 What are Wetlands? How many wetlands in India come under Ramsar convention?\nQ.3 Write short notes on any two of the following\n(i) Eutrophication\n(ii) Coral bleaching\n(iii) Holomictic lake\n(iv) Stream order\nQ4. Define aquatic biomes.\nQ.5 Differentiate between estuaries and salt marshes.\nSection : B (Attempt any three questions)\n(Marks:3 x 4=12)\nQ1. Discuss in detail zonation in lotic system.\nQ2. Enumerate the heat budget of water and the factors affecting it.\nQ3. Discuss thermal stratification in lake?\nQ4. Why are wetland important ?Discuss in detail Ramsar Convention.\nSection : C (Long answer type question) Attempt any One\n(Marks:1x8=8)\nQ1. Differentiate the physico-chemical properties of Fresh Water Ecosystem with emphasis on Lotic and Lentic Habitat.\nQ2. Categories different types of Estuaries on the basis of origin & salinity"
+}

@@ -1,0 +1,132 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Finals Term Exam, 2015",
+  "academic_year": null,
+  "school_department": "Department of Spanish, School of Languages",
+  "program": "M.A. Integrated Spanish Semester I",
+  "course_code": "SLS-105",
+  "course_title": "Spanish History and Culture I",
+  "time_allowed": "3 hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A and B"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "(Marks: 10x2=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Describe the Arab influence over the Iberian Peninsula during the Moorish rule?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What were the causes that led to the Spanish Civil War and describe the regime of Francisco Franco?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": "(Marks: 10x2=20)",
+      "questions": [
+        {
+          "num": "3",
+          "text": "Discuss the role of literature, theater and painting during the Spanish Golden Age?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Explain how did Spain regain its lost territory from the Moors?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": "(Marks: 5x2=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write short notes on the following: (Any 5)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1",
+              "text": "Renaissance",
+              "marks": null
+            },
+            {
+              "label": "2",
+              "text": "Carlos V",
+              "marks": null
+            },
+            {
+              "label": "3",
+              "text": "PSOE",
+              "marks": null
+            },
+            {
+              "label": "4",
+              "text": "Falange",
+              "marks": null
+            },
+            {
+              "label": "5",
+              "text": "Antonio Primo de Rivera",
+              "marks": null
+            },
+            {
+              "label": "6",
+              "text": "Palace of Alhambra",
+              "marks": null
+            },
+            {
+              "label": "7",
+              "text": "Lope de Vega",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "19-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "70de2633c849",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 01/Spanish History and Culture I [sls-105].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T19:02:44",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinals Term Exam, 2015\nDepartment of Spanish, School of Languages\nM.A. Integrated Spanish Semester I\nSLS-105\nSpanish History and Culture I\n3 hours\n50\nNote: Attempt All Questions from Sections A and B\nSECTION A\n(Marks: 10x2=20)\n1 Describe the Arab influence over the Iberian Peninsula during the Moorish rule?\n2 What were the causes that led to the Spanish Civil War and describe the regime of Francisco Franco?\nSECTION B\n(Marks: 10x2=20)\n3 Discuss the role of literature, theater and painting during the Spanish Golden Age?\n4 Explain how did Spain regain its lost territory from the Moors?\nSECTION C\n(Marks: 5x2=10)\n1 Write short notes on the following: (Any 5)\n1 Renaissance\n2 Carlos V\n3 PSOE\n4 Falange\n5 Antonio Primo de Rivera\n6 Palace of Alhambra\n7 Lope de Vega"
+}

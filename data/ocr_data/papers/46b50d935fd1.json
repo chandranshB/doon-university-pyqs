@@ -1,0 +1,59 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADOON",
+  "exam_title": "Midterm Examination, Second Semester, 2015",
+  "academic_year": null,
+  "school_department": "School of Chinese Language",
+  "program": null,
+  "course_code": "SLC - 106",
+  "course_title": "INTONATION & CONVERSATION",
+  "time_allowed": "2Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION-A",
+      "subheading": null,
+      "instructions": "Write the paragraphs as per dictation 2*15=30",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "我对民歌有感兴趣。这不但是好听而且很流行。有些年轻人很喜欢民歌的歌词。我们在北京很有名的一家饭店去吃晚饭的时候第一次听到了民歌。我想中国的民歌跟印度的差不多一样。但是很糟糕！民歌的情况一天比一天变化呢。下个周末出去玩儿玩儿的时候我们全班的朋友们都要去听钢琴小提琴。一个同学也不要去听民歌。我听说了哈尔滨和海南岛的民歌是最有名的。但罗兰说深圳的是更好听。将来我想一想在我们的大学安排这样的一个活动。我希望大家都喜欢。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "我班的同学们有不同的想法。有的是很认真有不是。因为他们的想法是不同的所以他们要做不同的工作。我是个研究生。我的一些同学去在 MNC 工作。有的是导游。一个同学有了旅行社。他就是老板。有一个朋友为了帮助父母每天都打工。每个人有自己的经历休息天我们一起商量。我们每个人互相帮助。上星期中国大使馆过了春节。我们全班跟我们老师们一起去那儿了。他们安排了一个研讨会也安排了一个展览。我们一开学就很高兴。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "11/04/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "46b50d935fd1",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 02/Intonation and Conversation [slc-106(1.4.2016)]_368.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T19:20:56",
+  "plain_text": "DOON UNIVERSITY, DEHRADOON\nMidterm Examination, Second Semester, 2015\nSchool of Chinese Language\nSLC - 106\nINTONATION & CONVERSATION\n2Hours\n30\nSECTION-A\nWrite the paragraphs as per dictation 2*15=30\n1. 我对民歌有感兴趣。这不但是好听而且很流行。有些年轻人很喜欢民歌的歌词。我们在北京很有名的一家饭店去吃晚饭的时候第一次听到了民歌。我想中国的民歌跟印度的差不多一样。但是很糟糕！民歌的情况一天比一天变化呢。下个周末出去玩儿玩儿的时候我们全班的朋友们都要去听钢琴小提琴。一个同学也不要去听民歌。我听说了哈尔滨和海南岛的民歌是最有名的。但罗兰说深圳的是更好听。将来我想一想在我们的大学安排这样的一个活动。我希望大家都喜欢。\n2. 我班的同学们有不同的想法。有的是很认真有不是。因为他们的想法是不同的所以他们要做不同的工作。我是个研究生。我的一些同学去在 MNC 工作。有的是导游。一个同学有了旅行社。他就是老板。有一个朋友为了帮助父母每天都打工。每个人有自己的经历休息天我们一起商量。我们每个人互相帮助。上星期中国大使馆过了春节。我们全班跟我们老师们一起去那儿了。他们安排了一个研讨会也安排了一个展览。我们一开学就很高兴。"
+}

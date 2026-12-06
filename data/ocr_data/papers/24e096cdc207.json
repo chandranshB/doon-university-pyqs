@@ -1,0 +1,115 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Term Examination, 2013",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. (German), Semester VI",
+  "course_code": "SLG-305",
+  "course_title": "Themes in German Literature",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "(2 X 3 = 6)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Um welche drei Autoren geht es in dem Zeitungsartikel „Drei für die deutsche Literatur“ von Andreas Platthaus?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "2012 hat man das 200. Jubiläumsjahr eines wichtigen Werkes der deutschen Literatur gefeiert. Wie heißt dieses Werk?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Was für eine Funktion hat der Text der hessische Landbote?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "(7 X 2 = 14) Beantworten Sie beliebige zwei von den folgenden Fragen!",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Auf welche möglichen Paare, die aus zwei Hälften bestehen, deutet das Gedicht Hälfte des Lebens von Friedrich Hölderlin hin?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Wo, glauben Sie, beginnt das Verstehen? Nehmen Sie Bezug auf das Gedicht Griechischer Abschied, Eine Stele von Durs Grünbein?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Was bedeutet eine Elegie? Erörtern Sie die Bedeutung am Beispiel einer Elegie, die Sie neulich gelesen haben!",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "(10 X 1 = 10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Schreiben Sie einen kurzen Aufsatz über die Bedeutsamkeit der Grimmschen Märchen für die heutige Zeit in etwa 300 Worten.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Zeigen Sie am Beispiel von Büchners Der hessische Landbote, was Literatur machen kann! Schreiben Sie Ihre Antwort in etwa 300 Worten.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "2.4.2013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "24e096cdc207",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 04/Themes in German Literature [slg-305(2013)]_246.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T19:12:17",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Term Examination, 2013\nSchool of Languages\nM.A. (German), Semester VI\nSLG-305\nThemes in German Literature\n2 Hours\n30\nSection A\n(2 X 3 = 6)\n1 Um welche drei Autoren geht es in dem Zeitungsartikel „Drei für die deutsche Literatur“ von Andreas Platthaus?\n2 2012 hat man das 200. Jubiläumsjahr eines wichtigen Werkes der deutschen Literatur gefeiert. Wie heißt dieses Werk?\n3 Was für eine Funktion hat der Text der hessische Landbote?\nSection B\n(7 X 2 = 14) Beantworten Sie beliebige zwei von den folgenden Fragen!\n1 Auf welche möglichen Paare, die aus zwei Hälften bestehen, deutet das Gedicht Hälfte des Lebens von Friedrich Hölderlin hin?\n2 Wo, glauben Sie, beginnt das Verstehen? Nehmen Sie Bezug auf das Gedicht Griechischer Abschied, Eine Stele von Durs Grünbein?\n3 Was bedeutet eine Elegie? Erörtern Sie die Bedeutung am Beispiel einer Elegie, die Sie neulich gelesen haben!\nSection C\n(10 X 1 = 10)\n1 Schreiben Sie einen kurzen Aufsatz über die Bedeutsamkeit der Grimmschen Märchen für die heutige Zeit in etwa 300 Worten.\n2 Zeigen Sie am Beispiel von Büchners Der hessische Landbote, was Literatur machen kann! Schreiben Sie Ihre Antwort in etwa 300 Worten."
+}

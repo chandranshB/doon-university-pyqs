@@ -1,0 +1,101 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination-Fourth Semester-2013",
+  "academic_year": "2013",
+  "school_department": "School of Communication",
+  "program": "(M.A. Integrated Communication)",
+  "course_code": "COMM: 251",
+  "course_title": "Advertising",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "A",
+      "subheading": null,
+      "instructions": "Note: Attempt all the following questions:- (5*4)",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "What are the factors that are affecting the behaviour of a consumer?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "What do you know about an advertising copy?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "Why packaging is an important tool of marketing?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.4",
+          "text": "What do you know about branding. Discuss different strategies of branding?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "B",
+      "subheading": null,
+      "instructions": "Note: Attempt all the following questions:- (10*3)",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "What are the ethics in advertising? Discuss the role of ASCI in promoting ethical norms in advertising?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Draw organisational structure of an advertising agency (Big & small). Explain its functions?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "What is an advertising campaign? Explain steps involved in advertising campaign planning.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "29-5-013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "051e0b7626fe",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 04/Advertising [comm-251(2013)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T19:01:18",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination-Fourth Semester-2013\n2013\nSchool of Communication\n(M.A. Integrated Communication)\nCOMM: 251\nAdvertising\n3 Hours\n50\nA\nNote: Attempt all the following questions:- (5*4)\nQ.1 What are the factors that are affecting the behaviour of a consumer?\nQ.2 What do you know about an advertising copy?\nQ.3 Why packaging is an important tool of marketing?\nQ.4 What do you know about branding. Discuss different strategies of branding?\nB\nNote: Attempt all the following questions:- (10*3)\nQ.1 What are the ethics in advertising? Discuss the role of ASCI in promoting ethical norms in advertising?\nQ.2 Draw organisational structure of an advertising agency (Big & small). Explain its functions?\nQ.3 What is an advertising campaign? Explain steps involved in advertising campaign planning."
+}

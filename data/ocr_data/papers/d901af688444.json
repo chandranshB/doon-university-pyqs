@@ -1,0 +1,124 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "END SEMESTER EXAM., SCHOOL OF COMMUNICATION(Second Semester)",
+  "academic_year": null,
+  "school_department": "SCHOOL OF COMMUNICATION",
+  "program": "M.A INTEGRATED Communication",
+  "course_code": "149",
+  "course_title": "LANGUAGE SKILLS",
+  "time_allowed": "3hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt all questions."
+  ],
+  "sections": [
+    {
+      "heading": "Section-A",
+      "subheading": null,
+      "instructions": "(2x5=10) Define the following terms; using approximately 25 words:",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Direct Speech",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Indirect Speech or Reported Speech",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Active Voice",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Passive Voice",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Subject/Verb Agreement",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section-B",
+      "subheading": null,
+      "instructions": "15m",
+      "questions": [
+        {
+          "num": "6",
+          "text": "Write a formal letter to your Head of the Department requesting him/her to guide you to set up your own organization with your seniors and colleagues as a part of youth involvement in the Prime Minister’s project of ‘Make In India’, and generate jobs to reduce unemployment. (Combine your interests and knowledge to generate income-explain)",
+          "marks": "10m",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "What is the importance and use of Power Point Presentations in the professional world?",
+          "marks": "5m",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section-C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "8",
+          "text": "What are the points one needs to keep in mind while writing the critical appreciation of a film?",
+          "marks": "13m",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "What are the points you need to keep in mind while preparing a Power Point Presentation and presenting it?",
+          "marks": "12m",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "4/6/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "d901af688444",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 02/Language Skills [comm-149].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T19:25:50",
+  "plain_text": "DOON UNIVERSITY\nEND SEMESTER EXAM., SCHOOL OF COMMUNICATION(Second Semester)\nSCHOOL OF COMMUNICATION\nM.A INTEGRATED Communication\n149\nLANGUAGE SKILLS\n3hours\n50\nAttempt all questions.\nSection-A\n(2x5=10) Define the following terms; using approximately 25 words:\n1 Direct Speech\n2 Indirect Speech or Reported Speech\n3 Active Voice\n4 Passive Voice\n5 Subject/Verb Agreement\nSection-B\n15m\n6 Write a formal letter to your Head of the Department requesting him/her to guide you to set up your own organization with your seniors and colleagues as a part of youth involvement in the Prime Minister’s project of ‘Make In India’, and generate jobs to reduce unemployment. (Combine your interests and knowledge to generate income-explain)\n7 What is the importance and use of Power Point Presentations in the professional world?\nSection-C\n8 What are the points one needs to keep in mind while writing the critical appreciation of a film?\n9 What are the points you need to keep in mind while preparing a Power Point Presentation and presenting it?"
+}

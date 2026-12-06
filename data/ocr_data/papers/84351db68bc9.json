@@ -1,0 +1,152 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "MID-TERM EXAMS, MARCH 2016, SCHOOL OF MASS COMMUNICATION",
+  "academic_year": "2016",
+  "school_department": "SCHOOL OF MASS COMMUNICATION",
+  "program": "MA INTEGRATED",
+  "course_code": "COMM-149",
+  "course_title": "LANGUAGE SKILLS",
+  "time_allowed": "2hrs",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section - A",
+      "subheading": null,
+      "instructions": "Do not use more than 25 words in any answer belonging to this section.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Why do we need to learn phonetic transcription? Explain by giving examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Define the terms phoneme and syllable?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Write the phonetic transcription of the following words:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a",
+              "text": "enable",
+              "marks": null
+            },
+            {
+              "label": "b",
+              "text": "destroy",
+              "marks": null
+            },
+            {
+              "label": "c",
+              "text": "forest",
+              "marks": null
+            },
+            {
+              "label": "d",
+              "text": "company",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "4",
+          "text": "Explain how pause, stress, tone and modulation improve communication.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - B",
+      "subheading": null,
+      "instructions": "Do not use more than 100 words in any of the following: (5x2=10)",
+      "questions": [
+        {
+          "num": "5",
+          "text": "Write a letter to the editor of a reputed Newspaper to enquire about internship opportunities with them.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Improving our behaviour is vital to achieve our goals; explain with reference to the play, ‘A Marriage Proposal’.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – C",
+      "subheading": null,
+      "instructions": "Use not more than 200 words in each of the following answers. (6x2=12)",
+      "questions": [
+        {
+          "num": "7",
+          "text": "Write a report on ONE any of the following:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "i",
+              "text": "Your School Annual Day or Sports Day",
+              "marks": null
+            },
+            {
+              "label": "ii",
+              "text": "Some natural calamity",
+              "marks": null
+            },
+            {
+              "label": "iii",
+              "text": "A rally or an accident or a riot scene.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "8",
+          "text": "Write an essay about the beauty of inner transformation i.e. how you appreciate the changes which occur at your mental level which help you to cope with day to day circumstances.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "1-4-2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 47,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "84351db68bc9",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 02/Language Skills [comm-149].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T19:28:55",
+  "plain_text": "DOON UNIVERSITY\nMID-TERM EXAMS, MARCH 2016, SCHOOL OF MASS COMMUNICATION\n2016\nSCHOOL OF MASS COMMUNICATION\nMA INTEGRATED\nCOMM-149\nLANGUAGE SKILLS\n2hrs\n30\nSection - A\nDo not use more than 25 words in any answer belonging to this section.\n1 Why do we need to learn phonetic transcription? Explain by giving examples.\n2 Define the terms phoneme and syllable?\n3 Write the phonetic transcription of the following words:\na enable\nb destroy\nc forest\nd company\n4 Explain how pause, stress, tone and modulation improve communication.\nSection - B\nDo not use more than 100 words in any of the following: (5x2=10)\n5 Write a letter to the editor of a reputed Newspaper to enquire about internship opportunities with them.\n6 Improving our behaviour is vital to achieve our goals; explain with reference to the play, ‘A Marriage Proposal’.\nSection – C\nUse not more than 200 words in each of the following answers. (6x2=12)\n7 Write a report on ONE any of the following:\ni Your School Annual Day or Sports Day\nii Some natural calamity\niii A rally or an accident or a riot scene.\n8 Write an essay about the beauty of inner transformation i.e. how you appreciate the changes which occur at your mental level which help you to cope with day to day circumstances."
+}

@@ -1,0 +1,129 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Term Examination, Second Semester- 2013",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "MA Communication",
+  "course_code": "Comm. 505",
+  "course_title": "Introduction to Strategic Communications",
+  "time_allowed": "2Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt all the questions from Section A, B & C."
+  ],
+  "sections": [
+    {
+      "heading": "Section- A (Development Communication)",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Development has moved from economic approaches to sociological approaches. While discussing this statement, elaborate upon different indicators of development.",
+          "marks": "(04 Marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "While defining Development Communication, discuss the main postulates of communication for development and social change. What is the modernization paradigm of communication for development? Discuss with examples.",
+          "marks": "(06 Marks)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section- B (Public Relations)",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.3",
+          "text": "Describe ten activities/ functions/skills of a Public Relations Professional.",
+          "marks": "(06 marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.4",
+          "text": "Write notes on ONE of the following:",
+          "marks": "(04 marks)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Five stages of communication",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "4 A's of Public Relations",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "Definitions of PR",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "Strategic Communication",
+              "marks": null
+            },
+            {
+              "label": "e.",
+              "text": "Aristotle's Rhetoric",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section- C (Advertising)",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.5",
+          "text": "What do know about advertising? Briefly discuss different functions of advertising.",
+          "marks": "(05Marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.6",
+          "text": "Identify different types of advertising and elaborate it with proper example.",
+          "marks": "(05marks)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "4-4-2013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "ebb24d2e196f",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 02/Introduction to Strategic Communication [comm-505(2013)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T19:16:26",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Term Examination, Second Semester- 2013\nSchool of Communication\nMA Communication\nComm. 505\nIntroduction to Strategic Communications\n2Hours\n30\nNote: Attempt all the questions from Section A, B & C.\nSection- A (Development Communication)\nQ.1 Development has moved from economic approaches to sociological approaches. While discussing this statement, elaborate upon different indicators of development.\nQ.2 While defining Development Communication, discuss the main postulates of communication for development and social change. What is the modernization paradigm of communication for development? Discuss with examples.\nSection- B (Public Relations)\nQ.3 Describe ten activities/ functions/skills of a Public Relations Professional.\nQ.4 Write notes on ONE of the following:\na. Five stages of communication\nb. 4 A's of Public Relations\nc. Definitions of PR\nd. Strategic Communication\ne. Aristotle's Rhetoric\nSection- C (Advertising)\nQ.5 What do know about advertising? Briefly discuss different functions of advertising.\nQ.6 Identify different types of advertising and elaborate it with proper example."
+}

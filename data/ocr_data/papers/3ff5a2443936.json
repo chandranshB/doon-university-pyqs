@@ -1,0 +1,110 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, odd Semester, 2015",
+  "academic_year": "2015",
+  "school_department": "School of social science",
+  "program": "M.sc. (Economics) 1<sup>nd</sup> Sem",
+  "course_code": "SSEI 112-mathematics1st",
+  "course_title": null,
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note :- each carry equal marks i.e. 5 marks"
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "attempt any three",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "\\lim_{x\\to 1}(x^2 - 1)/(x - 1)^0 = \\lim_{x\\to k}(x^3 - k^3)/(x^2 - k^2)^0 find the value of k.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q. 2",
+          "text": "the function f is defined by\nf(x) = \\begin{cases} x^2 - 4, & for x < 0 \\\\ ax + b, & for 0 \\le x \\le 0 \\\\ -x^2 + 16, & for x > 2 \\end{cases}\nWhat must a & b for f to be continuous every where ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "Find dy/dx if Y = [x + \\sqrt{a^2 + x^2}]^n",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q. 4",
+          "text": "find dy/dx if Y = tan[2x/(1-x^2)]",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "attempt any three.",
+      "questions": [
+        {
+          "num": "Q.5",
+          "text": "what you understand by optimization of any function explain it with its necessity and sufficient condition.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.6",
+          "text": "A monopolistic has a demand curve x= 106 -2p and average cost curve AC= 5+ (x/50) where p is the price per unit output and x is the number of units of output. If the total revenue is R = x.p, determine the most profitable output and the maximum output.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.7",
+          "text": "Find the coordinates of the circumcentre of a triangle whose coordinates are (3,-2) (4,3) and (-6, 5).\nHence find the circum radius.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.8",
+          "text": "find the coordinates of the point which divides externally the join of the points",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "19-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "3ff5a2443936",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 01/Mathematics-I [ssei-112]_1274.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T19:43:48",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, odd Semester, 2015\n2015\nSchool of social science\nM.sc. (Economics) 1<sup>nd</sup> Sem\nSSEI 112-mathematics1st\n3Hours\n50\nNote :- each carry equal marks i.e. 5 marks\nSection A\nattempt any three\nQ.1 \\lim_{x\\to 1}(x^2 - 1)/(x - 1)^0 = \\lim_{x\\to k}(x^3 - k^3)/(x^2 - k^2)^0 find the value of k.\nQ. 2 the function f is defined by\nf(x) = \\begin{cases} x^2 - 4, & for x < 0 \\\\ ax + b, & for 0 \\le x \\le 0 \\\\ -x^2 + 16, & for x > 2 \\end{cases}\nWhat must a & b for f to be continuous every where ?\nQ.3 Find dy/dx if Y = [x + \\sqrt{a^2 + x^2}]^n\nQ. 4 find dy/dx if Y = tan[2x/(1-x^2)]\nSection B\nattempt any three.\nQ.5 what you understand by optimization of any function explain it with its necessity and sufficient condition.\nQ.6 A monopolistic has a demand curve x= 106 -2p and average cost curve AC= 5+ (x/50) where p is the price per unit output and x is the number of units of output. If the total revenue is R = x.p, determine the most profitable output and the maximum output.\nQ.7 Find the coordinates of the circumcentre of a triangle whose coordinates are (3,-2) (4,3) and (-6, 5).\nHence find the circum radius.\nQ.8 find the coordinates of the point which divides externally the join of the points"
+}

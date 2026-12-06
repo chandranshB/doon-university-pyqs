@@ -1,0 +1,138 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, M. A. Second Semester 2017",
+  "academic_year": null,
+  "school_department": "School of Social Sciences",
+  "program": null,
+  "course_code": "SSEI 513",
+  "course_title": "DEVELOPMENT ECONOMICS",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A and B and one from Section C."
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Attempt all Questions. (5x2=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What do you mean by Economic Growth? How is it measured",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain the meaning of economic development in a wider perspective",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is meant by take-off stage",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What do you understand by warranted growth rate in Harrod Domar Model",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What is the role of Savings in economic growth according to Harrod Domar Model",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt all Questions. (4x3=12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What are the features of the traditional society of Rostow stages",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain the factors that affect the economic growth of a country?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Differentiate between economic growth and economic development",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Write a note on the difference between the two stages drive to maturity and high mass consumption of Rostow stages",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Attempt any one question. (8x1=8)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain the Marxian stages of growth",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain Harrod Domar Model. Explain the three types of growth in the model",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "20-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "5fb553acf4f0",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/M.A. Economics/Semester 02/Development Economics [SSEI 513].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T19:11:36",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, M. A. Second Semester 2017\nSchool of Social Sciences\nSSEI 513\nDEVELOPMENT ECONOMICS\n2 Hours\n30\nNote: Attempt All Questions from Sections A and B and one from Section C.\nSection A\nAttempt all Questions. (5x2=10)\n1 What do you mean by Economic Growth? How is it measured\n2 Explain the meaning of economic development in a wider perspective\n3 What is meant by take-off stage\n4 What do you understand by warranted growth rate in Harrod Domar Model\n5 What is the role of Savings in economic growth according to Harrod Domar Model\nSection B\nAttempt all Questions. (4x3=12)\n1 What are the features of the traditional society of Rostow stages\n2 Explain the factors that affect the economic growth of a country?\n3 Differentiate between economic growth and economic development\n4 Write a note on the difference between the two stages drive to maturity and high mass consumption of Rostow stages\nSection C\nAttempt any one question. (8x1=8)\n1 Explain the Marxian stages of growth\n2 Explain Harrod Domar Model. Explain the three types of growth in the model"
+}

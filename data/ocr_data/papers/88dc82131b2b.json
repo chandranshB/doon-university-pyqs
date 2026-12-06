@@ -1,0 +1,187 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2016 (VIIIth Semester)",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A Integrated (Chinese)",
+  "course_code": "SLC 410",
+  "course_title": "History of Contemporary Chinese Literature",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt all questions from Sections A, B and C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "Attempt all questions. (Marks: 6X1=6)",
+      "questions": [
+        {
+          "num": "一)",
+          "text": "伤痕文学得以命名的短篇小说是----------，是----------写的。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "二)",
+          "text": "----------是“伤痕文学”的开山之作。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "三)",
+          "text": "第一次文代会----------年在----------召开。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "四)",
+          "text": "----------是受到西方现代主义文学思潮影响的中国诗派。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "五)",
+          "text": "韩少功在----------一文中，第一次明确阐述了“寻根文学”的立场。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "六)",
+          "text": "《棋王》是----------写的。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": "Attempt any three questions. (Marks: 3X3=9)",
+      "questions": [
+        {
+          "num": "一)",
+          "text": "当代文学可以分为几段？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "二)",
+          "text": "“样板戏”指的是什么？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "三)",
+          "text": "什么是“双百方针”？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "四)",
+          "text": "介绍一下“朦胧诗派”。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "五)",
+          "text": "请解释“两结合”的创作方法。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "六)",
+          "text": "《伤痕文学》与《反思文学》哪些方面不同？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": "Attempt any three questions. (Marks: 3X5=15) 请简单地介绍下列文学思潮特点与它代表作家与作品。",
+      "questions": [
+        {
+          "num": "一)",
+          "text": "反思文学。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "二)",
+          "text": "伤痕文学",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "三)",
+          "text": "改革文学",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "四)",
+          "text": "寻根文学",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "五)",
+          "text": "现代主义文学",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "六)",
+          "text": "文革时期文学",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "4.4.2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "88dc82131b2b",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 08/History of Contemporary Chinese Literature [slc-410(4.4.2016)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T19:06:17",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2016 (VIIIth Semester)\nSchool of Languages\nM.A Integrated (Chinese)\nSLC 410\nHistory of Contemporary Chinese Literature\n2 Hours\n30\nNote: Attempt all questions from Sections A, B and C.\nSECTION A\nAttempt all questions. (Marks: 6X1=6)\n一) 伤痕文学得以命名的短篇小说是----------，是----------写的。\n二) ----------是“伤痕文学”的开山之作。\n三) 第一次文代会----------年在----------召开。\n四) ----------是受到西方现代主义文学思潮影响的中国诗派。\n五) 韩少功在----------一文中，第一次明确阐述了“寻根文学”的立场。\n六) 《棋王》是----------写的。\nSECTION B\nAttempt any three questions. (Marks: 3X3=9)\n一) 当代文学可以分为几段？\n二) “样板戏”指的是什么？\n三) 什么是“双百方针”？\n四) 介绍一下“朦胧诗派”。\n五) 请解释“两结合”的创作方法。\n六) 《伤痕文学》与《反思文学》哪些方面不同？\nSECTION C\nAttempt any three questions. (Marks: 3X5=15) 请简单地介绍下列文学思潮特点与它代表作家与作品。\n一) 反思文学。\n二) 伤痕文学\n三) 改革文学\n四) 寻根文学\n五) 现代主义文学\n六) 文革时期文学"
+}

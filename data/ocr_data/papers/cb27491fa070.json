@@ -1,0 +1,145 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, First Semester, 2015",
+  "academic_year": "2015",
+  "school_department": "School of Environment & Natural Resources",
+  "program": "M. Tech. (Environment Technology) 2'Years",
+  "course_code": "ETC- 560",
+  "course_title": "Sustainable Urban Habitats and Green City",
+  "time_allowed": "2Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Explain the following terms in 50-75 words. Attempt All Questions. (Marks:6X1=6)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Pillars of Sustainability",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Resilience",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Consumption",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Urban Ecological Security",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Terrestrial Urban Eco-Systems",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "GRIHA",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Answer the following questions briefly, not exceeding 200 words. Attempt All Questions. (Marks: 4X3=12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "How can Sustainability be measured?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What are the scales of effect of urbanisation?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain the hydrology of a typical urbanised centre.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What are the 6 sections across which impact of construction is measured under GRIHA?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "Attempt Any 1 Question in not more than 750 words. (Marks: 12X1=12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "How is Sustainable Development defined? Why is the definition beset by ambiguity and confusion? Explain the same giving relevant examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What are the different kinds of possible urban spatial morphology? Illustrate your answer with relevant diagrams and examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "11/04/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "cb27491fa070",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 01/Sustainable Urban Habitats and Green City [ETC-560].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T19:12:53",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, First Semester, 2015\n2015\nSchool of Environment & Natural Resources\nM. Tech. (Environment Technology) 2'Years\nETC- 560\nSustainable Urban Habitats and Green City\n2Hours\n30\nNote: Attempt All Questions from Sections A,B,C.\nSECTION: A\nExplain the following terms in 50-75 words. Attempt All Questions. (Marks:6X1=6)\n1 Pillars of Sustainability\n2 Resilience\n3 Consumption\n4 Urban Ecological Security\n5 Terrestrial Urban Eco-Systems\n6 GRIHA\nSECTION: B\nAnswer the following questions briefly, not exceeding 200 words. Attempt All Questions. (Marks: 4X3=12)\n1 How can Sustainability be measured?\n2 What are the scales of effect of urbanisation?\n3 Explain the hydrology of a typical urbanised centre.\n4 What are the 6 sections across which impact of construction is measured under GRIHA?\nSECTION: C\nAttempt Any 1 Question in not more than 750 words. (Marks: 12X1=12)\n1 How is Sustainable Development defined? Why is the definition beset by ambiguity and confusion? Explain the same giving relevant examples.\n2 What are the different kinds of possible urban spatial morphology? Illustrate your answer with relevant diagrams and examples."
+}

@@ -1,0 +1,180 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, First Semester, 2016",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated-Japanese",
+  "course_code": "SLJ-205",
+  "course_title": "History of Japan",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions."
+  ],
+  "sections": [
+    {
+      "heading": "I.",
+      "subheading": null,
+      "instructions": "Write short notes on any seven of the following:",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Yoshida Shoin",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Boshin no ran",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Charter oath of 1868",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Sino-Japanese war",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Sonnojoi",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Saigo Takamori",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Yamatotamashii",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "Iwakura mission",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9.",
+          "text": "Fukuzawa Yukichi",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10.",
+          "text": "General Douglas MacArthur",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "II.",
+      "subheading": null,
+      "instructions": "Answer any five:",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What were the main triggers of Meiji restoration? How did it change Japan?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "How did Japan industrialize itself? What were the main objectives behind industrialization?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Discuss the educational reforms in Meiji period. What was the role of Fukuzawa Yukichi and other scholars?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Discuss the factors which led to militarization of Japan and the consequences.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Discuss the social and political reforms introduced by the Allied Powers during the occupation period.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Discuss the rapid economic transformation in Japan during the occupation period.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "III.",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Write an essay on Japan's relation with other nations during the WWI and WWII.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "6/12/16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "a3225f436034",
+  "source_path": "01_Question_Papers (PYQs)/Department of Japanese Studies/Semester 01/History of Japan [SLJ 205].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T19:15:47",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, First Semester, 2016\nSchool of Languages\nM.A. Integrated-Japanese\nSLJ-205\nHistory of Japan\n3Hours\n50\nNote: Attempt All Questions.\nI.\nWrite short notes on any seven of the following:\n1. Yoshida Shoin\n2. Boshin no ran\n3. Charter oath of 1868\n4. Sino-Japanese war\n5. Sonnojoi\n6. Saigo Takamori\n7. Yamatotamashii\n8. Iwakura mission\n9. Fukuzawa Yukichi\n10. General Douglas MacArthur\nII.\nAnswer any five:\n1. What were the main triggers of Meiji restoration? How did it change Japan?\n2. How did Japan industrialize itself? What were the main objectives behind industrialization?\n3. Discuss the educational reforms in Meiji period. What was the role of Fukuzawa Yukichi and other scholars?\n4. Discuss the factors which led to militarization of Japan and the consequences.\n5. Discuss the social and political reforms introduced by the Allied Powers during the occupation period.\n6. Discuss the rapid economic transformation in Japan during the occupation period.\nIII.\n1. Write an essay on Japan's relation with other nations during the WWI and WWII."
+}

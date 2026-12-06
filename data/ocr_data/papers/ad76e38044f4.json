@@ -1,0 +1,111 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "END TERM EXAMINATION, DECEMBER-2016",
+  "academic_year": "DECEMBER-2016",
+  "school_department": "SCHOOL OF MASS COMMUNICATION",
+  "program": "5 YEAR INTEGRATED MA , Ist SEMESTER",
+  "course_code": "COMM 100",
+  "course_title": "LANGUAGE SKILLS",
+  "time_allowed": "3hrs",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section-A",
+      "subheading": null,
+      "instructions": "Explain the following briefly (25words) using suitable examples: (4x3=12m)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is subject/verb agreement?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Is there any difference when nouns and pronouns are used? Explain briefly.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Which auxiliary verbs are used with 1st person pronouns and which are used with the 3rd person pronouns?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Is there any relation between tenses (denoting time) and subject/verb agreement?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section-B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "5",
+          "text": "Write a letter to the editor of a reputed newspaper high lighting the noise pollution caused by motor bikes who remove their silencers causing a lot of inconvenience to people who need to concentrate on their jobs, request strict action against the drivers; especially near hospitals and educational institutions.",
+          "marks": "7m",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "What are the various kinds of media interviews involving the common masses, politicians, famous sports or film personalities; and experts in any field? Explain by giving suitable answers.",
+          "marks": "6m",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section- C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "8",
+          "text": "Which questions would you ask a candidate you need to hire in your organization? Mention why you need to ask these questions or which aspect of his worth are you trying to asses and also explain the answers which you feel the candidate should give.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "5/12/16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 55,
+    "accounted_marks": 25,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 25 of 50 marks (a section or page may be missing or cropped).",
+      "Non-contiguous question sequence: skipped Q7."
+    ]
+  },
+  "id": "ad76e38044f4",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 01/Language Skills [comm 100].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T19:16:09",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEND TERM EXAMINATION, DECEMBER-2016\nDECEMBER-2016\nSCHOOL OF MASS COMMUNICATION\n5 YEAR INTEGRATED MA , Ist SEMESTER\nCOMM 100\nLANGUAGE SKILLS\n3hrs\n50\nSection-A\nExplain the following briefly (25words) using suitable examples: (4x3=12m)\n1 What is subject/verb agreement?\n2 Is there any difference when nouns and pronouns are used? Explain briefly.\n3 Which auxiliary verbs are used with 1st person pronouns and which are used with the 3rd person pronouns?\n4 Is there any relation between tenses (denoting time) and subject/verb agreement?\nSection-B\n5 Write a letter to the editor of a reputed newspaper high lighting the noise pollution caused by motor bikes who remove their silencers causing a lot of inconvenience to people who need to concentrate on their jobs, request strict action against the drivers; especially near hospitals and educational institutions.\n6 What are the various kinds of media interviews involving the common masses, politicians, famous sports or film personalities; and experts in any field? Explain by giving suitable answers.\nSection- C\n8 Which questions would you ask a candidate you need to hire in your organization? Mention why you need to ask these questions or which aspect of his worth are you trying to asses and also explain the answers which you feel the candidate should give."
+}

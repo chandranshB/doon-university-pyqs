@@ -1,0 +1,96 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "END SEMESTER EXAMINATION",
+  "academic_year": "Third Semester -2016",
+  "school_department": "School of Languages",
+  "program": null,
+  "course_code": "LEL 434",
+  "course_title": "STRUCTURE AND FUNCTIONING OF EUROPEAN UNION – I",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "ALL QUESTIONS ARE COMPULSORY"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "(500 words)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Explain the formation of ECSC, EEC, and EU. Also mention and explain all the important milestones achieved from 1952 up till 2009.",
+          "marks": "(10 marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Give a detailed explanation of the book The Idea of Europe by Anthony Pagden.",
+          "marks": "(10 marks)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": "( 6 marks)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "What is EU enlargement? Illustrate all the rounds of EU enlargement with the names of the countries.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": "( 600 words)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "“Each previous round of EU enlargement has gone through a parallel and predictable negotiation process”. Explain with reference to enlargement and negotiations between a candidate country and EU? Give examples also.",
+          "marks": "(12 marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Discuss the effects of enlargement experienced by EU. What is your take on EU enlargement? Briefly explain.",
+          "marks": "(12 marks)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "16-12-16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 1106,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "c464b9bd87af",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 03/Structure and Functioning of European Union-I [LEL 434].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T18:56:52",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEND SEMESTER EXAMINATION\nThird Semester -2016\nSchool of Languages\nLEL 434\nSTRUCTURE AND FUNCTIONING OF EUROPEAN UNION – I\n3 Hours\n50\nALL QUESTIONS ARE COMPULSORY\nSECTION A\n(500 words)\nQ1. Explain the formation of ECSC, EEC, and EU. Also mention and explain all the important milestones achieved from 1952 up till 2009.\nQ2. Give a detailed explanation of the book The Idea of Europe by Anthony Pagden.\nSECTION B\n( 6 marks)\nQ1. What is EU enlargement? Illustrate all the rounds of EU enlargement with the names of the countries.\nSECTION C\n( 600 words)\nQ1. “Each previous round of EU enlargement has gone through a parallel and predictable negotiation process”. Explain with reference to enlargement and negotiations between a candidate country and EU? Give examples also.\nQ2. Discuss the effects of enlargement experienced by EU. What is your take on EU enlargement? Briefly explain."
+}

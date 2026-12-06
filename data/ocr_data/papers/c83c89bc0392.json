@@ -1,0 +1,138 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, M. Sc Fourth Semester 2017",
+  "academic_year": null,
+  "school_department": "School of Social Sciences",
+  "program": null,
+  "course_code": "SSEI 213",
+  "course_title": "HISTORY OF ECONOMIC THOUGHT",
+  "time_allowed": "2Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A and B and one from Section C."
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Attempt all Questions. (5x2=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What do you understand by Mercantilism?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Define Feudalism.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What do you understand by the concept of ‘Net Product’ given by Physiocrats",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is Classicism",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Compare the doctrines of Mercantilism and Physiocracy",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt all Questions. (4x3=12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What were the chief characteristics of feudalistic society?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Briefly explain the reasons for decline of Mercantilism",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What were the main ideas of Physiocrats",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What were the main features of Malthusian theory",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Attempt any one question. (8x1=8)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Briefly explain the factors responsible for the development of Mercantilist thought. Explain the main ideas/elements of Mercantilism",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Write features of classical school of thought. Briefly explain the contribution of Adam Smith to Economic science",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "25-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "c83c89bc0392",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 04/History of Economic Thought [SSEI 213].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T19:24:04",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, M. Sc Fourth Semester 2017\nSchool of Social Sciences\nSSEI 213\nHISTORY OF ECONOMIC THOUGHT\n2Hours\n30\nNote: Attempt All Questions from Sections A and B and one from Section C.\nSection A\nAttempt all Questions. (5x2=10)\n1 What do you understand by Mercantilism?\n2 Define Feudalism.\n3 What do you understand by the concept of ‘Net Product’ given by Physiocrats\n4 What is Classicism\n5 Compare the doctrines of Mercantilism and Physiocracy\nSection B\nAttempt all Questions. (4x3=12)\n1 What were the chief characteristics of feudalistic society?\n2 Briefly explain the reasons for decline of Mercantilism\n3 What were the main ideas of Physiocrats\n4 What were the main features of Malthusian theory\nSection C\nAttempt any one question. (8x1=8)\n1 Briefly explain the factors responsible for the development of Mercantilist thought. Explain the main ideas/elements of Mercantilism\n2 Write features of classical school of thought. Briefly explain the contribution of Adam Smith to Economic science"
+}

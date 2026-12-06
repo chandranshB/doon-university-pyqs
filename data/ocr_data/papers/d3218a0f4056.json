@@ -1,0 +1,161 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Semester Final Examination",
+  "academic_year": null,
+  "school_department": null,
+  "program": "M.A.Communication (2nd Semester)",
+  "course_code": "Comm 521",
+  "course_title": "Mainstream Cinema and Society",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt : All Sections"
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Attempt ONE of the following ( 15 Marks):",
+      "questions": [
+        {
+          "num": "1)",
+          "text": "Choose any one mainstream director from recent times and discuss his one film that you feel is socially relevant and leaves a message that impacts our lives .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "Take up any one mainstream film from any period that has affected you by the manner in which it deals with social or political issues, or with history and discuss it in detail .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt ONE of the following : ( 10 Marks each)",
+      "questions": [
+        {
+          "num": "1)",
+          "text": "Elaborate on how Sholay went on to become a major blockbuster after having been a failure for some time.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "Discuss DDLJ as a cult film, explaining how it featured social/ family issues and relationships.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Write Notes on any FIVE of the following(5 Marks Each):",
+      "questions": [
+        {
+          "num": "1)",
+          "text": "The Golden 60s",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "The angry young man of Hindi cinema.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3)",
+          "text": "The first Superstar of Indian cinema",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4)",
+          "text": "The contribution of Gulzar to cinema",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5)",
+          "text": "Manoj Kumar and his patriotic films",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6)",
+          "text": "Any socially effective film from the 2000 - 2016 period",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7)",
+          "text": "Navketan Films (Chetan Anand, Vijay Anand)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8)",
+          "text": "Some important points/aspects of mainstream cinema",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9)",
+          "text": "The success of KKKG",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10)",
+          "text": "Guru Dutt and his films",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "4/6/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 30,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 30 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "d3218a0f4056",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 02/Mainstream Cinema and Society [comm-521]_607.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T19:23:50",
+  "plain_text": "Doon University, Dehradun\nSemester Final Examination\nM.A.Communication (2nd Semester)\nComm 521\nMainstream Cinema and Society\n3 Hours\n50\nAttempt : All Sections\nSection A\nAttempt ONE of the following ( 15 Marks):\n1) Choose any one mainstream director from recent times and discuss his one film that you feel is socially relevant and leaves a message that impacts our lives .\n2) Take up any one mainstream film from any period that has affected you by the manner in which it deals with social or political issues, or with history and discuss it in detail .\nSection B\nAttempt ONE of the following : ( 10 Marks each)\n1) Elaborate on how Sholay went on to become a major blockbuster after having been a failure for some time.\n2) Discuss DDLJ as a cult film, explaining how it featured social/ family issues and relationships.\nSection C\nWrite Notes on any FIVE of the following(5 Marks Each):\n1) The Golden 60s\n2) The angry young man of Hindi cinema.\n3) The first Superstar of Indian cinema\n4) The contribution of Gulzar to cinema\n5) Manoj Kumar and his patriotic films\n6) Any socially effective film from the 2000 - 2016 period\n7) Navketan Films (Chetan Anand, Vijay Anand)\n8) Some important points/aspects of mainstream cinema\n9) The success of KKKG\n10) Guru Dutt and his films"
+}

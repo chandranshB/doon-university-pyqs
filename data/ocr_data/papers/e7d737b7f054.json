@@ -1,0 +1,161 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Term Examination, Second Semester- 2013",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "MA Integrated ( Communication)",
+  "course_code": "COMM -150",
+  "course_title": "Indian Polity",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt Questions from All the Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": "( Short Answer Type Questions to be answered in about 25 words.)",
+      "instructions": "(Marks 1x10=10)",
+      "questions": [
+        {
+          "num": "",
+          "text": "Why were they in News recently ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Telengana",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Meghalaya",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Irfan Khan",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Beni Prasad Verma",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "Afzal Guru",
+              "marks": null
+            },
+            {
+              "label": "6.",
+              "text": "Ila Bhatt",
+              "marks": null
+            },
+            {
+              "label": "7.",
+              "text": "Manik Sarkar",
+              "marks": null
+            },
+            {
+              "label": "8.",
+              "text": "Irom Sharmila",
+              "marks": null
+            },
+            {
+              "label": "9.",
+              "text": "Amritsar",
+              "marks": null
+            },
+            {
+              "label": "10.",
+              "text": "Kamal Hasan",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": "( Short Answer Type Questions to be answered in about 250 words.",
+      "instructions": "Answer any two questions. (Marks: 2 x 4=8)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Differentiate between Fundamental Rights and Directive Principles.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What are the fundamental Duties of Indian Citizens?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What do you understand by the terms Secular and Sovereign ?Write their significance also.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": "Long Answer type question.",
+      "instructions": "Q3. Answer any two. ( approx. 500 words ) (Marks: 2 x6 =12)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Discuss the aims and objectives of the constitution of India with reference to the Preamble.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "The directive Principles are the Guidelines for the State.Comment with reference to the principles implemented by the state.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Mention any 10 states with their capitals. Do you think the creation of smaller states is necessary ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "1.4.2013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "e7d737b7f054",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 02/Indian Polity [comm-150(2013)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T19:04:13",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Term Examination, Second Semester- 2013\nSchool of Communication\nMA Integrated ( Communication)\nCOMM -150\nIndian Polity\n2 Hours\n30\nNote: Attempt Questions from All the Sections A,B,C.\nSECTION : A\n( Short Answer Type Questions to be answered in about 25 words.)\n(Marks 1x10=10)\nWhy were they in News recently ?\n1. Telengana\n2. Meghalaya\n3. Irfan Khan\n4. Beni Prasad Verma\n5. Afzal Guru\n6. Ila Bhatt\n7. Manik Sarkar\n8. Irom Sharmila\n9. Amritsar\n10. Kamal Hasan\nSECTION : B\n( Short Answer Type Questions to be answered in about 250 words.\nAnswer any two questions. (Marks: 2 x 4=8)\n1. Differentiate between Fundamental Rights and Directive Principles.\n2. What are the fundamental Duties of Indian Citizens?\n3. What do you understand by the terms Secular and Sovereign ?Write their significance also.\nSECTION C\nLong Answer type question.\nQ3. Answer any two. ( approx. 500 words ) (Marks: 2 x6 =12)\n1. Discuss the aims and objectives of the constitution of India with reference to the Preamble.\n2. The directive Principles are the Guidelines for the State.Comment with reference to the principles implemented by the state.\n3. Mention any 10 states with their capitals. Do you think the creation of smaller states is necessary ?"
+}
