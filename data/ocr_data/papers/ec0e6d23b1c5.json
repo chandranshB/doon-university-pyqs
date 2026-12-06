@@ -1,0 +1,180 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADOON",
+  "exam_title": "Semester Examination, Fifth Semester, 2015",
+  "academic_year": "2015",
+  "school_department": "School of Languages",
+  "program": "School of Chinese Language",
+  "course_code": "SLC - 304",
+  "course_title": "COMPOSITION WRITING",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt questions from all 3 sections"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION-A",
+      "subheading": "整理句子 (任选六句)",
+      "instructions": "整理句子 (任选六句)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "的 你们 不 行 为 是的 道德",
+          "marks": "1",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "喜欢 特别 西部 她 民歌 首 这",
+          "marks": "1",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "吧 可以 提 你 问题 随时 出来",
+          "marks": "1",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "写了 出 歌词 他 重新 又",
+          "marks": "1",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "被 从来 注意 人 过 他 没",
+          "marks": "1",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "某些 决不 在。上 问题 发表 轻易 意见 老李",
+          "marks": "1",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "意识 错 他 到 已经 了 自己",
+          "marks": "1",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION-B",
+      "subheading": "造句子 (任选四个)",
+      "instructions": "造句子 (任选四个)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "人物",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "节日",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "旅游",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "恐怖主义",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "都安大学",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION-C",
+      "subheading": "写下来短长文章 (任选三篇)",
+      "instructions": "写下来短长文章 (任选三篇)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "中印关系",
+          "marks": "12",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "现代化和我",
+          "marks": "12",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "卡通",
+          "marks": "12",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "放假的意义",
+          "marks": "12",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "中国文化",
+          "marks": "12",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "17 - 12 - 2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 77,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "ec0e6d23b1c5",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 05/Composition Writing [slc-304].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T02:38:55",
+  "plain_text": "DOON UNIVERSITY, DEHRADOON\nSemester Examination, Fifth Semester, 2015\n2015\nSchool of Languages\nSchool of Chinese Language\nSLC - 304\nCOMPOSITION WRITING\n3Hours\n50\nNote: Attempt questions from all 3 sections\nSECTION-A\n整理句子 (任选六句)\n整理句子 (任选六句)\n1. 的 你们 不 行 为 是的 道德\n2. 喜欢 特别 西部 她 民歌 首 这\n3. 吧 可以 提 你 问题 随时 出来\n4. 写了 出 歌词 他 重新 又\n5. 被 从来 注意 人 过 他 没\n6. 某些 决不 在。上 问题 发表 轻易 意见 老李\n7. 意识 错 他 到 已经 了 自己\nSECTION-B\n造句子 (任选四个)\n造句子 (任选四个)\n1. 人物\n2. 节日\n3. 旅游\n4. 恐怖主义\n5. 都安大学\nSECTION-C\n写下来短长文章 (任选三篇)\n写下来短长文章 (任选三篇)\n1. 中印关系\n2. 现代化和我\n3. 卡通\n4. 放假的意义\n5. 中国文化"
+}

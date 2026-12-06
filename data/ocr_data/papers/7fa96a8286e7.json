@@ -1,0 +1,92 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Term Examination, 2015",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. integrated Semester III",
+  "course_code": "SLS 203",
+  "course_title": "Communicative Spanish I",
+  "time_allowed": "3 hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A Audio",
+      "subheading": null,
+      "instructions": "(15 marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "¿Qué es lo que ella pide de Patricia?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "¿Cuándo es la boda?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "¿De quién es la boda?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "¿Qué es lo que falta en su vestido?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Escucha-la-conversación-y-escribir",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "Reading of a Spanish text",
+      "instructions": "(5 marks)",
+      "questions": []
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "Conversation in Spanish based on the themes covered in the class.",
+      "instructions": "(30 marks)",
+      "questions": []
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "16/12/2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "7fa96a8286e7",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 03/Communicative Spanish I [sls-203]_1296.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T02:03:33",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Term Examination, 2015\nSchool of Languages\nM.A. integrated Semester III\nSLS 203\nCommunicative Spanish I\n3 hours\n50\nSECTION: A Audio\n(15 marks)\n1 ¿Qué es lo que ella pide de Patricia?\n2 ¿Cuándo es la boda?\n3 ¿De quién es la boda?\n4 ¿Qué es lo que falta en su vestido?\n5 Escucha-la-conversación-y-escribir\nSECTION: B\nReading of a Spanish text\n(5 marks)\nSECTION: C\nConversation in Spanish based on the themes covered in the class.\n(30 marks)"
+}

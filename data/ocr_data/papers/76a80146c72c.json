@@ -1,0 +1,151 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Financial Theory and Markets",
+  "academic_year": "2016",
+  "school_department": "School of Social Sciences",
+  "program": "MSc Integrated and MA Economics",
+  "course_code": "SSE1620; SCE1620, SSE1620",
+  "course_title": "Financial Theory and Markets",
+  "time_allowed": "3 hrs",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": "Small Answer Type (Write short notes on:)",
+      "instructions": "(3 Marks each)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Risk Return Trade-off",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Credit Creation",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Near Money",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Call Money Market",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Floating Exchange Rate",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Commercial Bills",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": null,
+      "subheading": "Medium Answer Type (Do any two)",
+      "instructions": "(6 Marks each)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Discuss theories of interest rate determination",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Discuss profitability and efficiency of banks",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Discuss role of IDA and IFC",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": null,
+      "subheading": "Long Answer Type (Do any one)",
+      "instructions": "(10 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Discuss exchange rate during and post Brettonwoods.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Discuss role of SEBI and IRDA in present economic scenario.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "location": "header",
+      "printed_text": "SSE1620",
+      "corrected_text": null,
+      "kind": "struck_through",
+      "likely_intent": "genuine_correction"
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "Doon University 2016",
+    "IVth Sem, III Sem, IXth Sem",
+    "SSE1620; SCE1620, SSE1620",
+    "9/12/16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 19,
+    "declared_max_marks": 50,
+    "header_errata": [
+      "'SSE1620' struck out in scan (header)"
+    ],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 19 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "76a80146c72c",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 05/Financial Theory and Markets [SSEI 620, SSE 620, SSER 620].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T02:22:26",
+  "plain_text": "Doon University\nFinancial Theory and Markets\n2016\nSchool of Social Sciences\nMSc Integrated and MA Economics\nSSE1620; SCE1620, SSE1620\nFinancial Theory and Markets\n3 hrs\n50\nSmall Answer Type (Write short notes on:)\n(3 Marks each)\n1 Risk Return Trade-off\n2 Credit Creation\n3 Near Money\n4 Call Money Market\n5 Floating Exchange Rate\n6 Commercial Bills\nMedium Answer Type (Do any two)\n(6 Marks each)\n1 Discuss theories of interest rate determination\n2 Discuss profitability and efficiency of banks\n3 Discuss role of IDA and IFC\nLong Answer Type (Do any one)\n(10 Marks)\n1 Discuss exchange rate during and post Brettonwoods.\n2 Discuss role of SEBI and IRDA in present economic scenario."
+}

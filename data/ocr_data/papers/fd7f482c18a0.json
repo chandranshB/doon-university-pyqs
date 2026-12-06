@@ -1,0 +1,103 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Forth Semester, 2013",
+  "academic_year": "2013",
+  "school_department": "School of Social Sciences",
+  "program": "M.Sc. (Integrated) Economics",
+  "course_code": "SSEI 222",
+  "course_title": "Econometrics II",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt Questions from Sections A, B, C."
+  ],
+  "sections": [
+    {
+      "heading": "Section A: Comment on the following in an OLS framework using examples",
+      "subheading": null,
+      "instructions": "[2X2.5=10marks]",
+      "questions": [
+        {
+          "num": "1",
+          "text": "When and where do we use the t test?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "How can ANOVA be one of the useful tools in econometric analysis",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B: Answer any two questions:",
+      "subheading": null,
+      "instructions": "[5X2=10 marks]",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Difference between the Park Test and Glejser test for detection of heteroscedasticity.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain the consequences of multicollinearity on OLS estimators. Use a suitable model.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Discuss how you will find a solution to the problem of heteroscedasticity using a suitable example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C. Answer the following question",
+      "subheading": null,
+      "instructions": "[10X1=10 marks]",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain the Durbin Watson Test for Autocorrelation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "8/1-5-0/13"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "fd7f482c18a0",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 04/Econometrics II [ssei-222(2013)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T02:15:40",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Forth Semester, 2013\n2013\nSchool of Social Sciences\nM.Sc. (Integrated) Economics\nSSEI 222\nEconometrics II\n2 hours\n30\nNote: Attempt Questions from Sections A, B, C.\nSection A: Comment on the following in an OLS framework using examples\n[2X2.5=10marks]\n1 When and where do we use the t test?\n2 How can ANOVA be one of the useful tools in econometric analysis\nSection B: Answer any two questions:\n[5X2=10 marks]\n1 Difference between the Park Test and Glejser test for detection of heteroscedasticity.\n2 Explain the consequences of multicollinearity on OLS estimators. Use a suitable model.\n3 Discuss how you will find a solution to the problem of heteroscedasticity using a suitable example.\nSection C. Answer the following question\n[10X1=10 marks]\n1 Explain the Durbin Watson Test for Autocorrelation."
+}

@@ -1,0 +1,136 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY DEHRADUN",
+  "exam_title": "MID SEMESTER EXAMINATION",
+  "academic_year": "MSC.INTEGRATED TENTH SEMESTER-2016",
+  "school_department": "SCHOOL OF SOCIAL SCIENCE",
+  "program": "MA FOURTH SEMESTER",
+  "course_code": "SSE-660",
+  "course_title": "ECONOMICS OF DISCRIMINATION",
+  "time_allowed": "2 hrs",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Short answer-type(all compulsory) (1*5=5)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Differentiate between Prejudice and Discrimination .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "How can Government Provision be taken as indicator of Poverty?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is equilibrium Point?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Differentiate betweenAbsolute poverty and Relative poverty .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": ".What is Global Economic Discrimination ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Medium type questions (Do any three) (5*3=15)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What are the Lenses as given in Political economy model? Also give the matrix of Opression.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Discuss the causes and forms of Discrimination as given bypresent day Economists .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is Poverty line ?Discuss any four causes of Poverty .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Discuss the differences between Neo-classical and Political Economy model and explain why is Neo-classical model not workable ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Long answer type ( Do any One) (10*1=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Discuss four C s as given in the Political Economy model and discuss how do they affect the specific cases of Class, Race/ Cast , and Gende r discrimination ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain Vicious Cycle of Poverty and discuss the theories of Poverty.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "5/4/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "85a6d3c411ca",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/M.A. Economics/Semester 04/Economics of Discrimination [sse-660].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T02:30:21",
+  "plain_text": "DOON UNIVERSITY DEHRADUN\nMID SEMESTER EXAMINATION\nMSC.INTEGRATED TENTH SEMESTER-2016\nSCHOOL OF SOCIAL SCIENCE\nMA FOURTH SEMESTER\nSSE-660\nECONOMICS OF DISCRIMINATION\n2 hrs\n30\nSection A\nShort answer-type(all compulsory) (1*5=5)\n1 Differentiate between Prejudice and Discrimination .\n2 How can Government Provision be taken as indicator of Poverty?\n3 What is equilibrium Point?\n4 Differentiate betweenAbsolute poverty and Relative poverty .\n5 .What is Global Economic Discrimination ?\nSection B\nMedium type questions (Do any three) (5*3=15)\n1 What are the Lenses as given in Political economy model? Also give the matrix of Opression.\n2 Discuss the causes and forms of Discrimination as given bypresent day Economists .\n3 What is Poverty line ?Discuss any four causes of Poverty .\n4 Discuss the differences between Neo-classical and Political Economy model and explain why is Neo-classical model not workable ?\nSection C\nLong answer type ( Do any One) (10*1=10)\n1 Discuss four C s as given in the Political Economy model and discuss how do they affect the specific cases of Class, Race/ Cast , and Gende r discrimination ?\n2 Explain Vicious Cycle of Poverty and discuss the theories of Poverty."
+}

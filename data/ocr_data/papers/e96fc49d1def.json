@@ -1,0 +1,93 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Practical Examination , First Semester,2015-2016",
+  "academic_year": "2015-2016",
+  "school_department": "School of Environment and Natural Resource",
+  "program": "M.Sc. Environmental Sciences",
+  "course_code": "EES-511",
+  "course_title": "Ecology and Environment",
+  "time_allowed": "3:00 hours",
+  "max_marks": "20",
+  "general_instructions": [
+    "Note : Question number one is compulsory."
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "To determine the frequency, density, and abundance of different species in a given ecosystem.",
+          "marks": "(5)",
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "To determine the minimum size of the quadrate by species area curve method.",
+          "marks": "(4)",
+          "subquestions": [
+            {
+              "label": "OR",
+              "text": "To determine the minimum number of quadrates to be laid down in the field .",
+              "marks": null
+            },
+            {
+              "label": "OR",
+              "text": "To estimate chlorophyll a and b in plants collected from different habitats.",
+              "marks": null
+            },
+            {
+              "label": "OR",
+              "text": "To determinethe organic carbon content in given soil sample.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q3.",
+          "text": "Spotting : Spot 1 Spot 2",
+          "marks": "(3)",
+          "subquestions": []
+        },
+        {
+          "num": "Q4 .",
+          "text": "Lab Record.",
+          "marks": "(3)",
+          "subquestions": []
+        },
+        {
+          "num": "Q5.",
+          "text": "Viva",
+          "marks": "(5)",
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 20,
+    "declared_max_marks": 20,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "e96fc49d1def",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 01/Ecology and Environment [ees-511].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T02:31:24",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Practical Examination , First Semester,2015-2016\n2015-2016\nSchool of Environment and Natural Resource\nM.Sc. Environmental Sciences\nEES-511\nEcology and Environment\n3:00 hours\n20\nNote : Question number one is compulsory.\nQ1. To determine the frequency, density, and abundance of different species in a given ecosystem.\nQ2. To determine the minimum size of the quadrate by species area curve method.\nOR To determine the minimum number of quadrates to be laid down in the field .\nOR To estimate chlorophyll a and b in plants collected from different habitats.\nOR To determinethe organic carbon content in given soil sample.\nQ3. Spotting : Spot 1 Spot 2\nQ4 . Lab Record.\nQ5. Viva"
+}

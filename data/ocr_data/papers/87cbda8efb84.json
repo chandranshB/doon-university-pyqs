@@ -1,0 +1,115 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2016",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "M.A. (Mass Communication)-5 Year Integrated",
+  "course_code": "COMM – 251",
+  "course_title": "Advertising",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "(Short Answer Type Questions/ to be answered in about 25 words. Attempt all FIVE Questions. (Marks:2*5=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Differentiate between Customers and Consumers.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Lifestyle advertising.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Name any two Advertising Agencies.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Expand iMC.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Give 2 differences between Advertising and PR",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(Short Answer Type Questions to be answered in about 75 words. Attempt all FOUR Questions. (Marks:4*5=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "On the basis of the class discussion on USP, analyse any advertisement of your choice and highlight the communication of USP in that advertisement.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Give one definition of Advertisement and elaborate on the key words.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Write a note on ‘Classification of Advertising’",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What do you mean by Hierarchy of needs?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "4-4-2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "87cbda8efb84",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 02/Advertising [comm-251].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T02:13:02",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2016\nSchool of Communication\nM.A. (Mass Communication)-5 Year Integrated\nCOMM – 251\nAdvertising\n2 Hours\n30\nSECTION: A\n(Short Answer Type Questions/ to be answered in about 25 words. Attempt all FIVE Questions. (Marks:2*5=10)\n1 Differentiate between Customers and Consumers.\n2 Lifestyle advertising.\n3 Name any two Advertising Agencies.\n4 Expand iMC.\n5 Give 2 differences between Advertising and PR\nSECTION: B\n(Short Answer Type Questions to be answered in about 75 words. Attempt all FOUR Questions. (Marks:4*5=20)\n1 On the basis of the class discussion on USP, analyse any advertisement of your choice and highlight the communication of USP in that advertisement.\n2 Give one definition of Advertisement and elaborate on the key words.\n3 Write a note on ‘Classification of Advertising’\n4 What do you mean by Hierarchy of needs?"
+}

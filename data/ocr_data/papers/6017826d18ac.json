@@ -1,0 +1,142 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Fourth Semester, 2014",
+  "academic_year": "2014",
+  "school_department": "School of Management 2yrs.",
+  "program": "MBA",
+  "course_code": "MMS-537",
+  "course_title": "Financial Institutions and Markets",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Sections A and B are compulsory and attempt any3questions from Section C."
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "(Marks 16x1=16)",
+      "questions": [
+        {
+          "num": "1",
+          "text": null,
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A",
+              "text": "What do you understand by ‘new issue market’. Describe its instruments.",
+              "marks": null
+            },
+            {
+              "label": "B",
+              "text": "Write a short note on NSE",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B ( Short Answer Type Questions )",
+      "subheading": null,
+      "instructions": "(Marks: 2x5=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "State the two acid test functions of a commercial bank",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "GIC",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Open-ended scheme",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "OTCEI",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Mutual Fund",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C ( Long Answer Type Questions. Attempt any Three Questions).",
+      "subheading": null,
+      "instructions": "(Marks: 8 x 3=24)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What do you mean by a Stock Exchange? Discuss the various functions of a Stock Exchange.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What do you understand by a non- banking financial company? What are the various types of NBFCs regulated by RBI?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Write a detailed note on the operations of either IDBI or NABARD.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What do you understand by financial system? Discuss various components of a developed financial system.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "22/5/2014"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "6017826d18ac",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 04/Financial Institutions and Markets [MMS-537(2014)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T02:26:40",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Fourth Semester, 2014\n2014\nSchool of Management 2yrs.\nMBA\nMMS-537\nFinancial Institutions and Markets\n3 Hours\n50\nNote: Sections A and B are compulsory and attempt any3questions from Section C.\nSection A\n(Marks 16x1=16)\n1 None\nA What do you understand by ‘new issue market’. Describe its instruments.\nB Write a short note on NSE\nSECTION : B ( Short Answer Type Questions )\n(Marks: 2x5=10)\n1 State the two acid test functions of a commercial bank\n2 GIC\n3 Open-ended scheme\n4 OTCEI\n5 Mutual Fund\nSECTION : C ( Long Answer Type Questions. Attempt any Three Questions).\n(Marks: 8 x 3=24)\n1 What do you mean by a Stock Exchange? Discuss the various functions of a Stock Exchange.\n2 What do you understand by a non- banking financial company? What are the various types of NBFCs regulated by RBI?\n3 Write a detailed note on the operations of either IDBI or NABARD.\n4 What do you understand by financial system? Discuss various components of a developed financial system."
+}

@@ -1,0 +1,96 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Semester Examination, 2017, Semester VI",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A Integrated (Chinese)",
+  "course_code": "SLC 308",
+  "course_title": "Composition IV",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt all the questions"
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "(Marks: 6X1=6)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "写你个人履历",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "(Marks: 7X2=14)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "‘懂艺术的还是少数’ — 写一篇文章。300-400 字",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "你离家很远工作，难得回家，而且这个假期不能要加班，不能回家过春节。写一封信告诉父母你因为能回去而很难过。再安慰他们，你们下个假期一定回去。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section D",
+      "subheading": null,
+      "instructions": "从下面的主题选择一个而写左右 600 字的议论文。 (Marks: 10X1=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "什么叫‘幸福’",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "成功与失败",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "20-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "5a813d98418d",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 06/Composition IV [SLC 308]_1383.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T02:12:46",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Semester Examination, 2017, Semester VI\nSchool of Languages\nM.A Integrated (Chinese)\nSLC 308\nComposition IV\n2 Hours\n30\nNote: Attempt all the questions\nSection A\n(Marks: 6X1=6)\n1 写你个人履历\nSection B\n(Marks: 7X2=14)\n1 ‘懂艺术的还是少数’ — 写一篇文章。300-400 字\n2 你离家很远工作，难得回家，而且这个假期不能要加班，不能回家过春节。写一封信告诉父母你因为能回去而很难过。再安慰他们，你们下个假期一定回去。\nSection D\n从下面的主题选择一个而写左右 600 字的议论文。 (Marks: 10X1=10)\n1 什么叫‘幸福’\n2 成功与失败"
+}

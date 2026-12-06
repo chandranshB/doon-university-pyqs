@@ -1,0 +1,91 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Exam, 2016, M.A ( German), Semester: IXth",
+  "academic_year": "2016",
+  "school_department": null,
+  "program": "M.A ( German)",
+  "course_code": "SLG- 503",
+  "course_title": "Texts of German Literature- 1",
+  "time_allowed": "3 Hrs",
+  "max_marks": "50",
+  "general_instructions": [
+    "Alle fragen sind obligatorisch."
+  ],
+  "sections": [
+    {
+      "heading": "Bereich A:",
+      "subheading": null,
+      "instructions": "Punkt: 15+5",
+      "questions": [
+        {
+          "num": "A",
+          "text": "Warum kommt Faust auf den Gedanken Selbstmord zu begehen? Zwei Seelen wohnen, ach! in meine Brust. Warum ist diese berühmte Worte ein Synonym für Faust geworden?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "B",
+          "text": "Welchen Pakt schließt Faust mit dem Teufel?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Bereich B:",
+      "subheading": null,
+      "instructions": "Punkt: 10",
+      "questions": [
+        {
+          "num": "A",
+          "text": "Mit welcher Frage hat Goethes Gretchen ihren besten Mann gequält? Wie reagierte ihr bester Mann auf diese Frage? Warum wird Gretchen von ihrem Bruder beschimpft?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Bereich C:",
+      "subheading": null,
+      "instructions": "Punkt: 20",
+      "questions": [
+        {
+          "num": "A",
+          "text": "Faust möchte Margarete aus dem Gefängnis retten. Wie wäre das möglich? Dein bin ich, Vater! Rette mich! Ihr Engel! Ihr heiligen Scharen, lagert euch umher, mich zu bewahren! Heinrich! Mir graut's vor dir. Worauf beziehen sich diese Worte? Was passiert mit Gretchen am Ende?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "27-12-16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 45,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 45 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "5331b0e37fa4",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 09/Texts of German Literature-I [slg 503].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T02:03:55",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Exam, 2016, M.A ( German), Semester: IXth\n2016\nM.A ( German)\nSLG- 503\nTexts of German Literature- 1\n3 Hrs\n50\nAlle fragen sind obligatorisch.\nBereich A:\nPunkt: 15+5\nA Warum kommt Faust auf den Gedanken Selbstmord zu begehen? Zwei Seelen wohnen, ach! in meine Brust. Warum ist diese berühmte Worte ein Synonym für Faust geworden?\nB Welchen Pakt schließt Faust mit dem Teufel?\nBereich B:\nPunkt: 10\nA Mit welcher Frage hat Goethes Gretchen ihren besten Mann gequält? Wie reagierte ihr bester Mann auf diese Frage? Warum wird Gretchen von ihrem Bruder beschimpft?\nBereich C:\nPunkt: 20\nA Faust möchte Margarete aus dem Gefängnis retten. Wie wäre das möglich? Dein bin ich, Vater! Rette mich! Ihr Engel! Ihr heiligen Scharen, lagert euch umher, mich zu bewahren! Heinrich! Mir graut's vor dir. Worauf beziehen sich diese Worte? Was passiert mit Gretchen am Ende?"
+}

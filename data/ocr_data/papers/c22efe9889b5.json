@@ -1,0 +1,158 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY,DEHRADUN",
+  "exam_title": "End Semester Examination",
+  "academic_year": null,
+  "school_department": "SCHOOL OF TECHNOLOGY",
+  "program": null,
+  "course_code": "TMC 101",
+  "course_title": "Computer Fundamentals And PC Tools",
+  "time_allowed": null,
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "1 x 6",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Define refreshrate .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is a hub?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Name any 2 video standards",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is cache memory?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Expand a)OMR b)XVGA",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Hard disk surface is divided into _______ and _______",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "3 x 4 Attempt_any_four.questions",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Give a brief description on Data Mining and IoT.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Discuss about types of memory in detail.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is System software? Discuss about different types of system softwares.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Explain about Communication as a process .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Convert a)(1100010110110010)₂ - ?₁₀ b) (6012)₁₆ - ?₁₀ c) (2679)₁₀ - ?₈",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "6 x 2 Attempt any two questions",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain about a)Hard disks b)Database Management Systems c)Keyboard d)Types of networks.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain about Network topology and its types in detail .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Discuss about the generation of computers with characteristics of each.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "9/12/16",
+    "10/12/16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "c22efe9889b5",
+  "source_path": "01_Question_Papers (PYQs)/School of Technology/MCA/Semester 01/Computer Fundamental and PC Tools [tmc101].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T02:24:12",
+  "plain_text": "DOON UNIVERSITY,DEHRADUN\nEnd Semester Examination\nSCHOOL OF TECHNOLOGY\nTMC 101\nComputer Fundamentals And PC Tools\n30\nSection A\n1 x 6\n1 Define refreshrate .\n2 What is a hub?\n3 Name any 2 video standards\n4 What is cache memory?\n5 Expand a)OMR b)XVGA\n6 Hard disk surface is divided into _______ and _______\nSection B\n3 x 4 Attempt_any_four.questions\n1 Give a brief description on Data Mining and IoT.\n2 Discuss about types of memory in detail.\n3 What is System software? Discuss about different types of system softwares.\n4 Explain about Communication as a process .\n5 Convert a)(1100010110110010)₂ - ?₁₀ b) (6012)₁₆ - ?₁₀ c) (2679)₁₀ - ?₈\nSection C\n6 x 2 Attempt any two questions\n1 Explain about a)Hard disks b)Database Management Systems c)Keyboard d)Types of networks.\n2 Explain about Network topology and its types in detail .\n3 Discuss about the generation of computers with characteristics of each."
+}

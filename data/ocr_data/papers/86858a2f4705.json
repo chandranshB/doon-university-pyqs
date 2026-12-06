@@ -1,0 +1,145 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid – Term Examination , First Semester,2014-2015",
+  "academic_year": "2014-2015",
+  "school_department": "School of Languages",
+  "program": "MA Integrated (Spanish/German/Chinese/Japanese/French)",
+  "course_code": "EES-110",
+  "course_title": "Environmental Studies",
+  "time_allowed": "2:00 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt Questions from all sections :A,B,C"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": null,
+      "instructions": "(Very short answer type ) Attempt all (Marks : 5x2=10)",
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "Define them with suitable examples:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Ecosystem",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Food chain",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Laws of thermodynamics",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Food web",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "Pyramid of number",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": null,
+      "instructions": "(Short Answer Type Questions ) Attempt any three(Marks : 3x4=12)",
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "Explain in detail about producers, consumers and decomposers categories of living organisms.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2",
+          "text": "Explain the concept of an ecosystem. Discuss the types and main components of an ecosystem.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3",
+          "text": "Write short note on:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Productivity of an ecosystem",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Ecological pyramids",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q4",
+          "text": "How energy can flow in an ecosystem ? Explain it .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C",
+      "subheading": null,
+      "instructions": "(Long Answer Type Questions ) Attempt any one(Marks : 1x8=8)",
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "Define environment and its segments . What is the scope of environmental education ? How would environmental awareness help to protect our environment?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2",
+          "text": "What is food chain ? Discuss the main characteristics of food chain .Give comparative account of grazing and detritus food chains with suitable examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "86858a2f4705",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 01/Environmental Studies [ees-110(2014)]_576.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T02:13:51",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid – Term Examination , First Semester,2014-2015\n2014-2015\nSchool of Languages\nMA Integrated (Spanish/German/Chinese/Japanese/French)\nEES-110\nEnvironmental Studies\n2:00 hours\n30\nNote: Attempt Questions from all sections :A,B,C\nSECTION : A\n(Very short answer type ) Attempt all (Marks : 5x2=10)\nQ1 Define them with suitable examples:\n1. Ecosystem\n2. Food chain\n3. Laws of thermodynamics\n4. Food web\n5. Pyramid of number\nSECTION : B\n(Short Answer Type Questions ) Attempt any three(Marks : 3x4=12)\nQ1 Explain in detail about producers, consumers and decomposers categories of living organisms.\nQ2 Explain the concept of an ecosystem. Discuss the types and main components of an ecosystem.\nQ3 Write short note on:\na) Productivity of an ecosystem\nb) Ecological pyramids\nQ4 How energy can flow in an ecosystem ? Explain it .\nSECTION : C\n(Long Answer Type Questions ) Attempt any one(Marks : 1x8=8)\nQ1 Define environment and its segments . What is the scope of environmental education ? How would environmental awareness help to protect our environment?\nQ2 What is food chain ? Discuss the main characteristics of food chain .Give comparative account of grazing and detritus food chains with suitable examples."
+}

@@ -1,0 +1,112 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination, 2016",
+  "academic_year": null,
+  "school_department": "School of Management",
+  "program": "(MBA-2 yrs 2nd Sem)",
+  "course_code": "(MMS-512)",
+  "course_title": "Accounting for Managerial Decisions",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt any three of the following. Each question carries 10 marks"
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Assuming that the cost structure and selling price remain the same in both the periods. Calculate:",
+          "marks": null,
+          "table_markdown": "| Periods | Sales ($) | Profit ($) |\n|---|---|---|\n| I | 120,000 | 9,000 |\n| II | 140,000 | 13,000 |",
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "P/V Ratio.",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "BEP for Sales.",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Profit when sales are $100,000.",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "Sales required earning a profit of $20,000.",
+              "marks": null
+            },
+            {
+              "label": "(e)",
+              "text": "Safety margin in both the periods.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2.",
+          "text": null,
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Define Profit-Volume Ratio ?",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Explain how Break-Even point is useful for decision making process at different stages of business.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3.",
+          "text": "From the following data calculate break-even point expressed in terms of units and also the new BEP if selling price is reduced by 10%.\nFixed Expense\nDepreciation ($) 200,000\nSalaries ($) 200,000\nVariable Expenses\nMaterials $6 per unit\nLabor $4 per unit\nSelling Price $20 per unit",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Differentiate between Management Accounting and Cost Accounting.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "1/04/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "72001888e64e",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 02/Accounting and Managerial science [mms-512].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T02:12:00",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination, 2016\nSchool of Management\n(MBA-2 yrs 2nd Sem)\n(MMS-512)\nAccounting for Managerial Decisions\n2 Hours\n30\nAttempt any three of the following. Each question carries 10 marks\n1. Assuming that the cost structure and selling price remain the same in both the periods. Calculate:\n| Periods | Sales ($) | Profit ($) |\n|---|---|---|\n| I | 120,000 | 9,000 |\n| II | 140,000 | 13,000 |\n(a) P/V Ratio.\n(b) BEP for Sales.\n(c) Profit when sales are $100,000.\n(d) Sales required earning a profit of $20,000.\n(e) Safety margin in both the periods.\n2. None\n(a) Define Profit-Volume Ratio ?\n(b) Explain how Break-Even point is useful for decision making process at different stages of business.\n3. From the following data calculate break-even point expressed in terms of units and also the new BEP if selling price is reduced by 10%.\nFixed Expense\nDepreciation ($) 200,000\nSalaries ($) 200,000\nVariable Expenses\nMaterials $6 per unit\nLabor $4 per unit\nSelling Price $20 per unit\n4. Differentiate between Management Accounting and Cost Accounting."
+}

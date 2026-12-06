@@ -1,0 +1,178 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Fourth semester",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated Japanese",
+  "course_code": "SLJ 207",
+  "course_title": "Intermediate Japanese II",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Section A, B and C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "(Total Marks 10)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "次の訓読みと音読みと例を一つ書きなさい。\n世、地、洗、化、直、発、程、満",
+          "marks": "(Marks 0.75*8=6)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "次の言葉の漢字を書きなさい。\nけいけん、きせつ、じき、ぼうえき、いろい、ゆたか、えらぶ、しゅるい",
+          "marks": "(Marks 0.5*8=4)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": "(Total Marks 12)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "文を作りなさい。",
+          "marks": "(Marks 1*12=12)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "～にくい",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "～ば～ほど",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "～にとって",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "～とともに",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "～に対して",
+              "marks": null
+            },
+            {
+              "label": "6.",
+              "text": "～わけにはいかない",
+              "marks": null
+            },
+            {
+              "label": "7.",
+              "text": "～と比べると",
+              "marks": null
+            },
+            {
+              "label": "8.",
+              "text": "～うちに",
+              "marks": null
+            },
+            {
+              "label": "9.",
+              "text": "～と同様",
+              "marks": null
+            },
+            {
+              "label": "10.",
+              "text": "～をはじめ",
+              "marks": null
+            },
+            {
+              "label": "11.",
+              "text": "～といっても",
+              "marks": null
+            },
+            {
+              "label": "12.",
+              "text": "～おそれがある",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": "(Total Marks 8)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "次の質問に答えなさい。(2〜3 行で)",
+          "marks": "(Marks 1*4=4)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "Q1.",
+              "text": "スーパーの不便な点を二つ書きなさい。",
+              "marks": null
+            },
+            {
+              "label": "Q2.",
+              "text": "日本人にとって桜はどんな花ですか。",
+              "marks": null
+            },
+            {
+              "label": "Q3.",
+              "text": "あなたの国の主食は何ですか。",
+              "marks": null
+            },
+            {
+              "label": "Q4.",
+              "text": "あなたの国の人々は、知らない外国人に会った時、どんな態度をとることが多いですか。",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q2.",
+          "text": "簡単な日本語で説明してください。\n握手、気温、日本列島、家賃、副食、短所、交換、開花時間",
+          "marks": "(Marks 0.5*8=4)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "30-3-2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "b87cf1f6a7ba",
+  "source_path": "01_Question_Papers (PYQs)/Department of Japanese Studies/Semester 01/Intermediate Japanese-II [slj-207].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T02:24:37",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Fourth semester\nSchool of Languages\nM.A. Integrated Japanese\nSLJ 207\nIntermediate Japanese II\n2 Hours\n30\nNote: Attempt All Questions from Section A, B and C.\nSECTION A\n(Total Marks 10)\nQ1. 次の訓読みと音読みと例を一つ書きなさい。\n世、地、洗、化、直、発、程、満\nQ2. 次の言葉の漢字を書きなさい。\nけいけん、きせつ、じき、ぼうえき、いろい、ゆたか、えらぶ、しゅるい\nSECTION B\n(Total Marks 12)\nQ1. 文を作りなさい。\n1. ～にくい\n2. ～ば～ほど\n3. ～にとって\n4. ～とともに\n5. ～に対して\n6. ～わけにはいかない\n7. ～と比べると\n8. ～うちに\n9. ～と同様\n10. ～をはじめ\n11. ～といっても\n12. ～おそれがある\nSECTION C\n(Total Marks 8)\nQ1. 次の質問に答えなさい。(2〜3 行で)\nQ1. スーパーの不便な点を二つ書きなさい。\nQ2. 日本人にとって桜はどんな花ですか。\nQ3. あなたの国の主食は何ですか。\nQ4. あなたの国の人々は、知らない外国人に会った時、どんな態度をとることが多いですか。\nQ2. 簡単な日本語で説明してください。\n握手、気温、日本列島、家賃、副食、短所、交換、開花時間"
+}

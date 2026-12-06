@@ -1,0 +1,152 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Second Semester, 2015-16",
+  "academic_year": "2015-16",
+  "school_department": "School of Technology",
+  "program": "M.C.A. II Year",
+  "course_code": "STM-521",
+  "course_title": "Microprocessor and Applications",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A, B, C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "(Marks: 6X1=6)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Describe the following in short.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A.",
+              "text": "Micro computer.",
+              "marks": null
+            },
+            {
+              "label": "B.",
+              "text": "Carry Flag",
+              "marks": null
+            },
+            {
+              "label": "C.",
+              "text": "Register Addressing Mode",
+              "marks": null
+            },
+            {
+              "label": "D.",
+              "text": "ALU",
+              "marks": null
+            },
+            {
+              "label": "E.",
+              "text": "LSI",
+              "marks": null
+            },
+            {
+              "label": "F.",
+              "text": "Two Shortcoming of assembly language",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(Marks: 3X4=12)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Write in detail about the architecture of 8086 microprocessor.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Describe the various types of addressing modes in 8086 microprocessor.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "How an assembly language programming is different from high level programming. Write two uses of the assembly language. Write a program to add two 8 bit numbers stored in same segment,",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "(Marks: 2X6=12)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Register set of 8086 microprocessor consist of 14 registers. Draw a block diagram of these registers. Write in detail about the index and pointer register. What are the roles of segment registers?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Write down the types of instructions in Instruction set of 8086. How physical address is generated in 8086.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "location": "header",
+      "printed_text": "Fourth",
+      "corrected_text": "Second",
+      "kind": "struck_through",
+      "likely_intent": "genuine_correction"
+    },
+    {
+      "location": "header",
+      "printed_text": "(Integrated)",
+      "corrected_text": "II Year",
+      "kind": "handwritten_override",
+      "likely_intent": "genuine_correction"
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "6/4/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "minor_errata",
+    "score": 94,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [
+      "'Fourth' corrected to 'Second' in scan (header)",
+      "'(Integrated)' corrected to 'II Year' in scan (header)"
+    ],
+    "warnings": []
+  },
+  "id": "ef4a2530d169",
+  "source_path": "01_Question_Papers (PYQs)/School of Technology/MCA/Semester 04/Microprocessor and Applications [STM-521].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T02:36:17",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Second Semester, 2015-16\n2015-16\nSchool of Technology\nM.C.A. II Year\nSTM-521\nMicroprocessor and Applications\n2 Hours\n30\nNote: Attempt All Questions from Sections A, B, C.\nSECTION: A\n(Marks: 6X1=6)\n1. Describe the following in short.\nA. Micro computer.\nB. Carry Flag\nC. Register Addressing Mode\nD. ALU\nE. LSI\nF. Two Shortcoming of assembly language\nSECTION: B\n(Marks: 3X4=12)\n1. Write in detail about the architecture of 8086 microprocessor.\n2. Describe the various types of addressing modes in 8086 microprocessor.\n3. How an assembly language programming is different from high level programming. Write two uses of the assembly language. Write a program to add two 8 bit numbers stored in same segment,\nSECTION: C\n(Marks: 2X6=12)\n1. Register set of 8086 microprocessor consist of 14 registers. Draw a block diagram of these registers. Write in detail about the index and pointer register. What are the roles of segment registers?\n2. Write down the types of instructions in Instruction set of 8086. How physical address is generated in 8086."
+}

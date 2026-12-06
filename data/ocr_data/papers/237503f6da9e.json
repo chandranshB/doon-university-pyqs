@@ -1,0 +1,118 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Second Semester, 2013",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "MA in Communication (5yrs Integrated)",
+  "course_code": "COMM -153",
+  "course_title": "Photography",
+  "time_allowed": "1 1/2 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Part A",
+      "subheading": "Written Examination",
+      "instructions": "Time Allowed: 1 1/2 Hours\nMaximum Marks: 10\nNote: Attempt all Questions",
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "Describe basic principles of composition for a photograph with suitable examples. Or What is need of lighting for a photograph? Describe three point lighting.",
+          "marks": "(4Marks)",
+          "subquestions": []
+        },
+        {
+          "num": "Q2",
+          "text": "Write short notes on any one of the following :",
+          "marks": "(2 Marks)",
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Silhouette",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Use of Reflectors",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q3",
+          "text": "Explain in very brief (any four)",
+          "marks": "(1+1+1+1Marks)",
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Need of Make-up",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Bird eye angle",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Any four formats of photograph",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "Use of CCD/CMOS",
+              "marks": null
+            },
+            {
+              "label": "(e)",
+              "text": "Fish eye Lens",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Part B",
+      "subheading": "Viva",
+      "instructions": "(Maximum Marks: 5)",
+      "questions": []
+    },
+    {
+      "heading": "Part C",
+      "subheading": "PPT Presentation and/or Report on any topic related photography",
+      "instructions": "(Maximum Marks: 10)",
+      "questions": []
+    },
+    {
+      "heading": "Part D",
+      "subheading": "Photography related practical assignments",
+      "instructions": "(Maximum Marks: 25)",
+      "questions": []
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 41,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 41 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "237503f6da9e",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 02/Photography [comm-153(2013)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T02:17:32",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Second Semester, 2013\nSchool of Communication\nMA in Communication (5yrs Integrated)\nCOMM -153\nPhotography\n1 1/2 Hours\n50\nPart A\nWritten Examination\nTime Allowed: 1 1/2 Hours\nMaximum Marks: 10\nNote: Attempt all Questions\nQ1 Describe basic principles of composition for a photograph with suitable examples. Or What is need of lighting for a photograph? Describe three point lighting.\nQ2 Write short notes on any one of the following :\n(a) Silhouette\n(b) Use of Reflectors\nQ3 Explain in very brief (any four)\n(a) Need of Make-up\n(b) Bird eye angle\n(c) Any four formats of photograph\n(d) Use of CCD/CMOS\n(e) Fish eye Lens\nPart B\nViva\n(Maximum Marks: 5)\nPart C\nPPT Presentation and/or Report on any topic related photography\n(Maximum Marks: 10)\nPart D\nPhotography related practical assignments\n(Maximum Marks: 25)"
+}

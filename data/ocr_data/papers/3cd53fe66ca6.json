@@ -1,0 +1,150 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Exams March -2017, 6th Semester",
+  "academic_year": null,
+  "school_department": "School of Social sciences ( Economics)",
+  "program": null,
+  "course_code": "SSEI- 322",
+  "course_title": "Indian Economy II",
+  "time_allowed": "2 hrs",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION A : Very short answers",
+      "subheading": null,
+      "instructions": "Attempt all questions",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "What is Balance of Trade ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "What are the main objectives of Monetary Policy in India ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Name any two Financial Intermediaries of Capital market in India .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "Give any two examples of Bulk Imports to India .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q5.",
+          "text": "How is Money market different from Capital market .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B : Medium Answers",
+      "subheading": null,
+      "instructions": "Attempt any five questions",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "What is Bank Rate ? How is it different from Repo-Rate ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "What is WTO ? What are its functions ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Write short note on SDRs .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "Discuss Current account components of Balance of Payment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q5.",
+          "text": "Discuss three main functions of RBI.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q6.",
+          "text": "Explain three main objectives of IMF.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION :Long answers",
+      "subheading": null,
+      "instructions": "Attempt any one question",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Discuss IBRD on the basis of its formation , Organisation and management, Functions and its role with India.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Discuss the reforms in Money market and Capital market in India.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "18/3/17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "3cd53fe66ca6",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 06/Indian Economy II [SSEI 322].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T02:00:57",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Exams March -2017, 6th Semester\nSchool of Social sciences ( Economics)\nSSEI- 322\nIndian Economy II\n2 hrs\n30\nSECTION A : Very short answers\nAttempt all questions\nQ1. What is Balance of Trade ?\nQ2. What are the main objectives of Monetary Policy in India ?\nQ3. Name any two Financial Intermediaries of Capital market in India .\nQ4. Give any two examples of Bulk Imports to India .\nQ5. How is Money market different from Capital market .\nSECTION B : Medium Answers\nAttempt any five questions\nQ1. What is Bank Rate ? How is it different from Repo-Rate ?\nQ2. What is WTO ? What are its functions ?\nQ3. Write short note on SDRs .\nQ4. Discuss Current account components of Balance of Payment.\nQ5. Discuss three main functions of RBI.\nQ6. Explain three main objectives of IMF.\nSECTION :Long answers\nAttempt any one question\nQ1. Discuss IBRD on the basis of its formation , Organisation and management, Functions and its role with India.\nQ2. Discuss the reforms in Money market and Capital market in India."
+}

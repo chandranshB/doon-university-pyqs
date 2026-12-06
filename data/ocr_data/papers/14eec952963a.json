@@ -1,0 +1,114 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "Mid Semester Examination, Second Semester 2014",
+  "academic_year": "2014",
+  "school_department": "School of Management",
+  "program": "MBA 2 year (3rd Semester)",
+  "course_code": "MMS – 523",
+  "course_title": "Security Analysis & Portfolio Management",
+  "time_allowed": "I 1/2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt All the Sections A,B&C. Read instruction carefully."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A)",
+      "subheading": null,
+      "instructions": "(Marks:10×1=10)",
+      "questions": [
+        {
+          "num": "A",
+          "text": "Return from two different Assets is given in the following tables: Calculate expected return and standard deviation from both the securities.",
+          "marks": "10",
+          "table_markdown": "| Market Condition | Return | Probability |\n|------------------|--------|-------------|\n| Good | 16 | 1/4 |\n| Average | 12 | 1/2 |\n| Poor | 8 | 1/4 |\n| Market Condition | Return | Probability |\n| Good | 20 | 1/4 |\n| Average | 14 | 1/2 |\n| Poor | 8 | 1/4 |",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B)",
+      "subheading": "Define the following.",
+      "instructions": "(Marks: 1×5=5)",
+      "questions": [
+        {
+          "num": "a",
+          "text": "Primary Market.",
+          "marks": "1",
+          "subquestions": []
+        },
+        {
+          "num": "b",
+          "text": "Speculation.",
+          "marks": "1",
+          "subquestions": []
+        },
+        {
+          "num": "c",
+          "text": "Short Selling.",
+          "marks": "1",
+          "subquestions": []
+        },
+        {
+          "num": "d",
+          "text": "Economic Analysis.",
+          "marks": "1",
+          "subquestions": []
+        },
+        {
+          "num": "e",
+          "text": "Return.",
+          "marks": "1",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C)",
+      "subheading": "Attempt any two questions. All questions carry the equal marks.",
+      "instructions": "(Marks: 7.5 x 2=15)",
+      "questions": [
+        {
+          "num": "A",
+          "text": "Explain Systematic and Unsystematic Risk.",
+          "marks": "7.5",
+          "subquestions": []
+        },
+        {
+          "num": "B",
+          "text": "Explain CAPM model with its assumptions.",
+          "marks": "7.5",
+          "subquestions": []
+        },
+        {
+          "num": "C",
+          "text": "Explain Industry analysis.",
+          "marks": "7.5",
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "14eec952963a",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 02/Security Analysis and Portfolio Management [mms-523(2014)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T02:34:49",
+  "plain_text": "DOON UNIVERSITY\nMid Semester Examination, Second Semester 2014\n2014\nSchool of Management\nMBA 2 year (3rd Semester)\nMMS – 523\nSecurity Analysis & Portfolio Management\nI 1/2 Hours\n30\nAttempt All the Sections A,B&C. Read instruction carefully.\nSECTION: A)\n(Marks:10×1=10)\nA Return from two different Assets is given in the following tables: Calculate expected return and standard deviation from both the securities.\n| Market Condition | Return | Probability |\n|------------------|--------|-------------|\n| Good | 16 | 1/4 |\n| Average | 12 | 1/2 |\n| Poor | 8 | 1/4 |\n| Market Condition | Return | Probability |\n| Good | 20 | 1/4 |\n| Average | 14 | 1/2 |\n| Poor | 8 | 1/4 |\nSECTION: B)\nDefine the following.\n(Marks: 1×5=5)\na Primary Market.\nb Speculation.\nc Short Selling.\nd Economic Analysis.\ne Return.\nSECTION: C)\nAttempt any two questions. All questions carry the equal marks.\n(Marks: 7.5 x 2=15)\nA Explain Systematic and Unsystematic Risk.\nB Explain CAPM model with its assumptions.\nC Explain Industry analysis."
+}

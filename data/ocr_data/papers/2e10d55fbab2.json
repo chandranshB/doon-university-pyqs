@@ -1,0 +1,101 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2017",
+  "academic_year": null,
+  "school_department": "School of Management",
+  "program": "IMBA Eight Semester",
+  "course_code": "IMBA: 806",
+  "course_title": "Security Analysis & Portfolio Management",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Short Answer Type Questions to be answered in about 50 words).",
+      "instructions": "Attempt all questions. (Marks: 2 x3=6)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Define return.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What are different investment categories?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What do you understand by Investment process?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Short Answer Type Questions to be answered in about 150 words).",
+      "instructions": "Attempt all questions. (Marks: 7 x2=14)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is Treynor Index?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain Arbitrage Pricing Theory.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Medium Answer Type Questions to be answered in about 300 words).",
+      "instructions": "Attempt any ONE questions. (Marks: 10 x1=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write in detail about CAPM Model. Calculate cost of equity capital using CAPM approach, following information is available:\nRisk free rate of return: 20%\nBeta: 2.5\nReturn on market portfolio: 25.5%\nOR\nWhat do you understand by risk? Explain systematic and unsystematic risk.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "2e10d55fbab2",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 08/Security Analysis and Portfolio Management [IMBA 806].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T02:16:03",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2017\nSchool of Management\nIMBA Eight Semester\nIMBA: 806\nSecurity Analysis & Portfolio Management\n2 Hours\n30\nSECTION: A\n(Short Answer Type Questions to be answered in about 50 words).\nAttempt all questions. (Marks: 2 x3=6)\n1 Define return.\n2 What are different investment categories?\n3 What do you understand by Investment process?\nSECTION: B\n(Short Answer Type Questions to be answered in about 150 words).\nAttempt all questions. (Marks: 7 x2=14)\n1 What is Treynor Index?\n2 Explain Arbitrage Pricing Theory.\nSECTION: C\n(Medium Answer Type Questions to be answered in about 300 words).\nAttempt any ONE questions. (Marks: 10 x1=10)\n1 Write in detail about CAPM Model. Calculate cost of equity capital using CAPM approach, following information is available:\nRisk free rate of return: 20%\nBeta: 2.5\nReturn on market portfolio: 25.5%\nOR\nWhat do you understand by risk? Explain systematic and unsystematic risk."
+}

@@ -1,0 +1,102 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Term Examination, Second Semester, 2012-13",
+  "academic_year": "2012-13",
+  "school_department": "School of Communication",
+  "program": "M.A. Communication",
+  "course_code": "COMMM-502",
+  "course_title": "Mass Media and Society",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt questions from both sections, A and B."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "Attempt any FOUR questions. Each question is to be answered in about 300 words. (Marks: 5 x 4 = 20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write short notes on the following. Explain with examples wherever appropriate.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1",
+              "text": "The work of media: representation vs reflection.",
+              "marks": null
+            },
+            {
+              "label": "2",
+              "text": "High culture and ordinary culture.",
+              "marks": null
+            },
+            {
+              "label": "3",
+              "text": "Technological or media determinism as reductionism.",
+              "marks": null
+            },
+            {
+              "label": "4",
+              "text": "Walter Benjamin's observation about ritual and politics as the functions of art in different historical eras.",
+              "marks": null
+            },
+            {
+              "label": "5",
+              "text": "“The ruling class and the ruling ideas.”",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": "Attempt any ONE Question. To be answered in about 700 words. (Marks: 10 x 1 = 10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write an essay on the cultural approach to communication, contrasting it with the transmission approach.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Relate the main ideas expressed by Adorno and Horkheimer in the essay ‘The culture industry: Enlightenment as mass deception’ to Gramsci’s ideas about hegemony.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "8.",
+    "3.4.2013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "f69fcc45b31e",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 02/Mass Media and Society [comm-501(2013)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T02:41:13",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Term Examination, Second Semester, 2012-13\n2012-13\nSchool of Communication\nM.A. Communication\nCOMMM-502\nMass Media and Society\n2 Hours\n30\nNote: Attempt questions from both sections, A and B.\nSECTION A\nAttempt any FOUR questions. Each question is to be answered in about 300 words. (Marks: 5 x 4 = 20)\n1 Write short notes on the following. Explain with examples wherever appropriate.\n1 The work of media: representation vs reflection.\n2 High culture and ordinary culture.\n3 Technological or media determinism as reductionism.\n4 Walter Benjamin's observation about ritual and politics as the functions of art in different historical eras.\n5 “The ruling class and the ruling ideas.”\nSECTION C\nAttempt any ONE Question. To be answered in about 700 words. (Marks: 10 x 1 = 10)\n1 Write an essay on the cultural approach to communication, contrasting it with the transmission approach.\n2 Relate the main ideas expressed by Adorno and Horkheimer in the essay ‘The culture industry: Enlightenment as mass deception’ to Gramsci’s ideas about hegemony."
+}

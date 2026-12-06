@@ -1,0 +1,152 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid –Term Examination , Second Semester,2015-2016",
+  "academic_year": "2015-2016",
+  "school_department": "School of Languages",
+  "program": "MAIntegrated (Chinese/Japanese/German/French/Spanish",
+  "course_code": "EES-110",
+  "course_title": "Environmental Studies",
+  "time_allowed": "2:00 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt Questions from all sections :A.B.C"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": null,
+      "instructions": "Define them :(Attempt all (Marks :8x1=8))",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Food chain",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Productivity",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Environment",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Genetic diversity",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Biogeochemical cycle",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Ecology",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Autotrophic component",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "Ethical value of biodiversity",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": null,
+      "instructions": "(Short Answer Type Questions ) Attempt all(Marks : 3x5=15)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "What are ecological pyramids ? Explain why some of these pyramids are upright while others are inverted in different ecoeyetems .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Define food web?Why is the concept of a food web more real ecologically than the concept of a simple food chain",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3 .",
+          "text": "Why environmental science is called as multidisciplinary science? What is the need for studying environmental issues ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C",
+      "subheading": null,
+      "instructions": "(Long Answer Type Questions ) Attempt any one(Marks : 1x7=7)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Define biodiversity and its types .What are the major threats to biodiversity?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Briefly describe the ecosystem ,its types and various components of any ecosytem.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "6/4/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "fa11197ace21",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 02/Environmental Studies [ees-110]_590.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T02:21:21",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid –Term Examination , Second Semester,2015-2016\n2015-2016\nSchool of Languages\nMAIntegrated (Chinese/Japanese/German/French/Spanish\nEES-110\nEnvironmental Studies\n2:00 hours\n30\nNote: Attempt Questions from all sections :A.B.C\nSECTION : A\nDefine them :(Attempt all (Marks :8x1=8))\n1. Food chain\n2. Productivity\n3. Environment\n4. Genetic diversity\n5. Biogeochemical cycle\n6. Ecology\n7. Autotrophic component\n8. Ethical value of biodiversity\nSECTION : B\n(Short Answer Type Questions ) Attempt all(Marks : 3x5=15)\nQ1. What are ecological pyramids ? Explain why some of these pyramids are upright while others are inverted in different ecoeyetems .\nQ2. Define food web?Why is the concept of a food web more real ecologically than the concept of a simple food chain\nQ3 . Why environmental science is called as multidisciplinary science? What is the need for studying environmental issues ?\nSECTION : C\n(Long Answer Type Questions ) Attempt any one(Marks : 1x7=7)\nQ1. Define biodiversity and its types .What are the major threats to biodiversity?\nQ2. Briefly describe the ecosystem ,its types and various components of any ecosytem."
+}

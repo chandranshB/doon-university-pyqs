@@ -1,0 +1,141 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Ninth Semester, 2014",
+  "academic_year": "2014",
+  "school_department": "School of Languages",
+  "program": "M.A. (5 years integrated) in German",
+  "course_code": "SLG – 501",
+  "course_title": "Introduction to Philosophy – I",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Beantworten Sie die folgenden Fragen in einem Satz. (5 X 1 = 5)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Wie heißt das Hauptwerk von René Descartes?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Wer hat Theologisch-Politische Traktat geschrieben?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Wer gilt als der Begründer des modernen Völkerrechts?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Wem hat man die Rede- und Gedankenfreiheit im modernen Staat zu verdanken?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Welche drei Erfindungen haben eine wichtige Rolle bei der Wende vom Mittelalter zur Neuzeit gespielt?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Beschreiben Sie beliebige 3 der folgenden philosophischen Begriffe in etwa 250 Wörtern. (3 X 5 = 15)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "natura naturans und natura naturata",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Empirismus",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Rationalismus",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Substanz",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Monade",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "Beantworten Sie eine der folgenden Fragen in etwa 500 Wörtern. (1 X 10 = 10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Was sind Ihrer Meinung nach Philosophie und ihr Gegenstand?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Erläutern Sie den Beitrag der drei wichtigen Vertreter des Rationalismus zur modernen Philosophie.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "09d29ee9cdbf",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 09/Introduction to Philosopy- I [slg-501].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T02:35:06",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Ninth Semester, 2014\n2014\nSchool of Languages\nM.A. (5 years integrated) in German\nSLG – 501\nIntroduction to Philosophy – I\n2 Hours\n30\nSECTION: A\nBeantworten Sie die folgenden Fragen in einem Satz. (5 X 1 = 5)\n1. Wie heißt das Hauptwerk von René Descartes?\n2. Wer hat Theologisch-Politische Traktat geschrieben?\n3. Wer gilt als der Begründer des modernen Völkerrechts?\n4. Wem hat man die Rede- und Gedankenfreiheit im modernen Staat zu verdanken?\n5. Welche drei Erfindungen haben eine wichtige Rolle bei der Wende vom Mittelalter zur Neuzeit gespielt?\nSECTION: B\nBeschreiben Sie beliebige 3 der folgenden philosophischen Begriffe in etwa 250 Wörtern. (3 X 5 = 15)\n1. natura naturans und natura naturata\n2. Empirismus\n3. Rationalismus\n4. Substanz\n5. Monade\nSECTION: C\nBeantworten Sie eine der folgenden Fragen in etwa 500 Wörtern. (1 X 10 = 10)\n1. Was sind Ihrer Meinung nach Philosophie und ihr Gegenstand?\n2. Erläutern Sie den Beitrag der drei wichtigen Vertreter des Rationalismus zur modernen Philosophie."
+}

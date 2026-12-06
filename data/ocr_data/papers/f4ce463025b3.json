@@ -1,0 +1,103 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination 2017",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated Japanese (6th semester)",
+  "course_code": "SLJ- 308",
+  "course_title": "Introduction of Japanese Literature",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Section A, B and C."
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Answer the following questions into 100- 150 words. Marks: 4*3=12",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Write the names of Rikkokushi works of Nara Period.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "what is the difference between Shingon sect and Tendai sect?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "how the poems of Manyoushuu are categorized?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.4",
+          "text": "Discuss any one mythology from Kojiki, which you liked the most.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Answer the following questions into 200- 250 words. Marks: 3*4=12",
+      "questions": [
+        {
+          "num": "Q.5",
+          "text": "Write a short note on any three (200 to 250 words). Kaifuusou, Kukai, Nara Buddhism, Fudoki, Kakimoto no Hitomaro",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Answer the following question into 400- 450 words. Marks: 6",
+      "questions": [
+        {
+          "num": "Q.6",
+          "text": "what are the characteristic features of Japanese Literature? Explain in detail while giving examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "-24-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 424,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "f4ce463025b3",
+  "source_path": "01_Question_Papers (PYQs)/Department of Japanese Studies/Semester 06/Introduction of Japanese Literature [SLJ 308].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T02:15:18",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination 2017\nSchool of Languages\nM.A. Integrated Japanese (6th semester)\nSLJ- 308\nIntroduction of Japanese Literature\n2 Hours\n30\nNote: Attempt All Questions from Section A, B and C.\nSection A\nAnswer the following questions into 100- 150 words. Marks: 4*3=12\nQ.1 Write the names of Rikkokushi works of Nara Period.\nQ.2 what is the difference between Shingon sect and Tendai sect?\nQ.3 how the poems of Manyoushuu are categorized?\nQ.4 Discuss any one mythology from Kojiki, which you liked the most.\nSection B\nAnswer the following questions into 200- 250 words. Marks: 3*4=12\nQ.5 Write a short note on any three (200 to 250 words). Kaifuusou, Kukai, Nara Buddhism, Fudoki, Kakimoto no Hitomaro\nSection C\nAnswer the following question into 400- 450 words. Marks: 6\nQ.6 what are the characteristic features of Japanese Literature? Explain in detail while giving examples."
+}

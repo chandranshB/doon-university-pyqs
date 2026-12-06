@@ -1,0 +1,103 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination, Fourth Semester, 2013",
+  "academic_year": null,
+  "school_department": "School of Management",
+  "program": "MBA",
+  "course_code": "MMS-536",
+  "course_title": "International Financial Management",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section: A",
+      "subheading": null,
+      "instructions": "Attempt any FOUR questions. Question No. 1 is compulsory.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write Short notes on any three",
+          "marks": "(Marks: 2x3=6)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Bid rate, offer rate, bid-offer spread, transaction cost",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Brettonwood system",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Direct quote, indirect quote, swift quote",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Purchasing power parity Theorem",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "text": "What is the nature and scope of international financial management?",
+          "marks": "(Marks: 8)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Is floating rate regime better than fixed exchange rate regime? You agree or disagree explain?",
+          "marks": "(Marks: 8)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Distinguish between Capital account, Official reserve and current account ?",
+          "marks": "(Marks: 8)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "You are a manager with an importer and you have to make a payment of 1 million Dollars after 3 months The following quotes are available Rs/$ spot: 56.2000/80 Rs/$ 3 months forward 20/80 Rs 3-month interest rates : 12.40/12.80 $ 3-month interest rates : 6.00/6.40 What strategy you will adopt if you have to make arrangements today itself?",
+          "marks": "(Marks: 8)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "1/4/2013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 1,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 1 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "f6c6fd5eac4d",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 04/International Financial Management [mms-536(2013)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T02:29:11",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination, Fourth Semester, 2013\nSchool of Management\nMBA\nMMS-536\nInternational Financial Management\n2 hours\n30\nSection: A\nAttempt any FOUR questions. Question No. 1 is compulsory.\n1 Write Short notes on any three\na) Bid rate, offer rate, bid-offer spread, transaction cost\nb) Brettonwood system\nc) Direct quote, indirect quote, swift quote\nd) Purchasing power parity Theorem\n2 What is the nature and scope of international financial management?\n3 Is floating rate regime better than fixed exchange rate regime? You agree or disagree explain?\n4 Distinguish between Capital account, Official reserve and current account ?\n5 You are a manager with an importer and you have to make a payment of 1 million Dollars after 3 months The following quotes are available Rs/$ spot: 56.2000/80 Rs/$ 3 months forward 20/80 Rs 3-month interest rates : 12.40/12.80 $ 3-month interest rates : 6.00/6.40 What strategy you will adopt if you have to make arrangements today itself?"
+}

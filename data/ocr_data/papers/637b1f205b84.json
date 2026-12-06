@@ -1,0 +1,140 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, Third-Semester, 2015",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "2 years MA Programme",
+  "course_code": "COMM-625",
+  "course_title": "Communication and Social Theory",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: The question paper is divided into two sections. Please read the instructions carefully for each section."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "(Very Short Answer Type Questions to be answered in about 25-50 words) (Marks: 1x10=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Why were the following places or people in news?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1",
+              "text": "Arvind Kejriwal",
+              "marks": null
+            },
+            {
+              "label": "2",
+              "text": "Donald Trump",
+              "marks": null
+            },
+            {
+              "label": "3",
+              "text": "Angela Merkel",
+              "marks": null
+            },
+            {
+              "label": "4",
+              "text": "Dehradun Tea Estate",
+              "marks": null
+            },
+            {
+              "label": "5",
+              "text": "COP21",
+              "marks": null
+            },
+            {
+              "label": "6",
+              "text": "Real Estate Bill",
+              "marks": null
+            },
+            {
+              "label": "7",
+              "text": "Bataclan Hall",
+              "marks": null
+            },
+            {
+              "label": "8",
+              "text": "Carolina Marin",
+              "marks": null
+            },
+            {
+              "label": "9",
+              "text": "Tejaswi Yadav",
+              "marks": null
+            },
+            {
+              "label": "10",
+              "text": "Facebook",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": "(Short Answer Type Questions to be answered in about 200-400 words) (Marks: 10x4=40)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Trace the evolution of a particular news item depending on the beat allotted to you.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is the empire thesis? On what grounds has it been critiqued?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Outline the functionalist and dramaturgical approaches to culture.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Briefly discuss the ideas of Michael Foucault and Emile Durkheim.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "22.12.2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "637b1f205b84",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 03/Communication and Social Theory [comm-625]_1241.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T02:25:16",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, Third-Semester, 2015\nSchool of Communication\n2 years MA Programme\nCOMM-625\nCommunication and Social Theory\n3 Hours\n50\nNote: The question paper is divided into two sections. Please read the instructions carefully for each section.\nSECTION A\n(Very Short Answer Type Questions to be answered in about 25-50 words) (Marks: 1x10=10)\n1 Why were the following places or people in news?\n1 Arvind Kejriwal\n2 Donald Trump\n3 Angela Merkel\n4 Dehradun Tea Estate\n5 COP21\n6 Real Estate Bill\n7 Bataclan Hall\n8 Carolina Marin\n9 Tejaswi Yadav\n10 Facebook\nSECTION B\n(Short Answer Type Questions to be answered in about 200-400 words) (Marks: 10x4=40)\n1 Trace the evolution of a particular news item depending on the beat allotted to you.\n2 What is the empire thesis? On what grounds has it been critiqued?\n3 Outline the functionalist and dramaturgical approaches to culture.\n4 Briefly discuss the ideas of Michael Foucault and Emile Durkheim."
+}

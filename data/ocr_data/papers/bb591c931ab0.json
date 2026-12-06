@@ -1,0 +1,131 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Mid Semester Examination",
+  "academic_year": null,
+  "school_department": null,
+  "program": "Integrated (Five Years) Course ( 3rd Semester)",
+  "course_code": "Comm 203",
+  "course_title": "PublicRelations",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt ALL Sections"
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Attempt ONE of the following (-10 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write about any .five publics of an organisation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Draw the PR Window ,explaining the functions (FourAs) of PR and the PR process (RPCE) .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Write notes on any TWO of the following ( 5 marks each):",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Propaganda vs PR",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Media Relations",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Press Conference",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Aristotle's pathos and logos (with examples)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Write notes on any TWO of the following (5 Marks each)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Differences between PR and Advertising",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "5 Stages of Persuasion",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Ways to create news",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Definitions of PR",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 20,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 20 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "bb591c931ab0",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 03/Public Relations [comm-203].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T02:27:32",
+  "plain_text": "Doon University\nMid Semester Examination\nIntegrated (Five Years) Course ( 3rd Semester)\nComm 203\nPublicRelations\n2 Hours\n30\nAttempt ALL Sections\nSection A\nAttempt ONE of the following (-10 Marks)\n1 Write about any .five publics of an organisation.\n2 Draw the PR Window ,explaining the functions (FourAs) of PR and the PR process (RPCE) .\nSection B\nWrite notes on any TWO of the following ( 5 marks each):\n1 Propaganda vs PR\n2 Media Relations\n3 Press Conference\n4 Aristotle's pathos and logos (with examples)\nSection C\nWrite notes on any TWO of the following (5 Marks each)\n1 Differences between PR and Advertising\n2 5 Stages of Persuasion\n3 Ways to create news\n4 Definitions of PR"
+}

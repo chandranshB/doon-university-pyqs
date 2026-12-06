@@ -1,0 +1,143 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination",
+  "academic_year": "Second Semester, 2013",
+  "school_department": "School of Languages",
+  "program": "MA Integrated Chinese/German/Spanish",
+  "course_code": "EES-110",
+  "course_title": "Environmental Studies",
+  "time_allowed": "2:00 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt Questions from all sections :A,B,C"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": "(Objective Type Questions )",
+      "instructions": "Attempt all (Marks : 5x1 =5)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "What is biodiversity?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Define pollution.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Why India is known as megadiverse nation ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "How many biogeographical zones are present in India?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q5.",
+          "text": "How many hot spots are present in India ? Name them.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": "(Short Answer Type Questions )",
+      "instructions": "Attempt any three(Marks : 3x4=12)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Explain the types of biodiversity .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "What are the main causes of biodiversity degradation ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Define pollutant and their types.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "What are the main causes of water pollution?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C",
+      "subheading": "(Long Answer Type Questions )",
+      "instructions": "Attempt any two(Marks : 2x6.5=13)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Discuss the conservation of biodiversity.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Explain the sources and effects of water pollution.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "What is air pollution ? Explain the adverse affects and control measures of air pollution .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "b7487ff2aa16",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 02/Environmental Studies [ees-110(2013)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T02:23:17",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination\nSecond Semester, 2013\nSchool of Languages\nMA Integrated Chinese/German/Spanish\nEES-110\nEnvironmental Studies\n2:00 hours\n30\nAttempt Questions from all sections :A,B,C\nSECTION : A\n(Objective Type Questions )\nAttempt all (Marks : 5x1 =5)\nQ1. What is biodiversity?\nQ2. Define pollution.\nQ3. Why India is known as megadiverse nation ?\nQ4. How many biogeographical zones are present in India?\nQ5. How many hot spots are present in India ? Name them.\nSECTION : B\n(Short Answer Type Questions )\nAttempt any three(Marks : 3x4=12)\nQ1. Explain the types of biodiversity .\nQ2. What are the main causes of biodiversity degradation ?\nQ3. Define pollutant and their types.\nQ4. What are the main causes of water pollution?\nSECTION : C\n(Long Answer Type Questions )\nAttempt any two(Marks : 2x6.5=13)\nQ1. Discuss the conservation of biodiversity.\nQ2. Explain the sources and effects of water pollution.\nQ3. What is air pollution ? Explain the adverse affects and control measures of air pollution ."
+}

@@ -1,0 +1,136 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Mid Semester Examination, 2016",
+  "academic_year": null,
+  "school_department": "School of Social Science",
+  "program": "MSc Semester – IV (Economics)",
+  "course_code": "SSEI -213",
+  "course_title": "History of Economic Thought",
+  "time_allowed": "2hrs",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section - A",
+      "subheading": null,
+      "instructions": "Attempt all questions (4x2 = 8 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Why did the mercantilists apprehensive about paying gold for trade?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Briefly explain Water-Diamond Paradox.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Who gave the theory of invisible hand? What is the theory about?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Briefly explain Ricardian Equivalence.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - B",
+      "subheading": null,
+      "instructions": "Attempt all questions (4x3=12 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is the main reason of worry of Thomas Malthus regarding food security?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Why is the division of labour theory important for efficiency?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "How are Intensive and Extensive margin rent different from each other?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is iron law of wages?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - C",
+      "subheading": null,
+      "instructions": "Attempt any two of the following questions. (2x5=10 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "\"If out of two countries which produce two goods each, one country is able to produce both the goods at a low cost, still there is a possibility of trade\". Explain the theory with examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain the theories of Wages, Rent and Profit as Given by David Ricardo.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain the theory of value given by Adam Smith.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "5/4/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "04d00f391568",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 04/History of Economic Thought [ssei-213].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T02:08:54",
+  "plain_text": "Doon University\nMid Semester Examination, 2016\nSchool of Social Science\nMSc Semester – IV (Economics)\nSSEI -213\nHistory of Economic Thought\n2hrs\n30\nSection - A\nAttempt all questions (4x2 = 8 Marks)\n1 Why did the mercantilists apprehensive about paying gold for trade?\n2 Briefly explain Water-Diamond Paradox.\n3 Who gave the theory of invisible hand? What is the theory about?\n4 Briefly explain Ricardian Equivalence.\nSection - B\nAttempt all questions (4x3=12 Marks)\n1 What is the main reason of worry of Thomas Malthus regarding food security?\n2 Why is the division of labour theory important for efficiency?\n3 How are Intensive and Extensive margin rent different from each other?\n4 What is iron law of wages?\nSection - C\nAttempt any two of the following questions. (2x5=10 Marks)\n1 \"If out of two countries which produce two goods each, one country is able to produce both the goods at a low cost, still there is a possibility of trade\". Explain the theory with examples.\n2 Explain the theories of Wages, Rent and Profit as Given by David Ricardo.\n3 Explain the theory of value given by Adam Smith."
+}

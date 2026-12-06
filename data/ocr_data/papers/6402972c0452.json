@@ -1,0 +1,115 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Term Examination, Sixth Semester-2013",
+  "academic_year": "2013",
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated (German)",
+  "course_code": "SLG-306",
+  "course_title": "German Linguistics",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION-A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Ergänzen Sie die Lücken aus:",
+          "marks": "(Marks:6)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "_______________ ist Art der Verknüpfung zweier oder mehrerer Ausdrücke, die in einem gegebenen Kontext die gleiche syntaktische Rolle spielen.",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "_______________ ist Art der Verknüpfung zweier Sätze, wobei der eine syntaktisch in den anderen integriert ist.",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Semantik, auch Bedeutungslehre, nennt man die Theorie oder Wissenschaft von der Bedeutung der _______________.",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Aussagesatz, Fragesatz, Aufforderungssatz, Wunschsatz sind die _______________.",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "Satz werden zergliedert in _______________, _______________, _______________ und _______________.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.2",
+          "text": "Erläutern Sie irgendwelche zwei vom folgenden mit hilfe des Beispiel:",
+          "marks": "(Marks:5x2=10)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Valenz",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Dependenz Grammatik",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Generativ Notation",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.3",
+          "text": "Was verstehen Sie unter dem Begriff Syntax. In welcher Weise kann man einen Satz besser erklären?",
+          "marks": "(Marks:7)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.4",
+          "text": "Erläutern Sie den Begriff Semantik. Was sind die verschiedenen Formen der Semantik?",
+          "marks": "(Marks:7)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "4.4.2013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "6402972c0452",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 06/German Linguistics [slg-306(2013)]_247.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T02:22:43",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Term Examination, Sixth Semester-2013\n2013\nSchool of Languages\nM.A. Integrated (German)\nSLG-306\nGerman Linguistics\n2 Hours\n30\nSECTION-A\nQ.1 Ergänzen Sie die Lücken aus:\n1. _______________ ist Art der Verknüpfung zweier oder mehrerer Ausdrücke, die in einem gegebenen Kontext die gleiche syntaktische Rolle spielen.\n2. _______________ ist Art der Verknüpfung zweier Sätze, wobei der eine syntaktisch in den anderen integriert ist.\n3. Semantik, auch Bedeutungslehre, nennt man die Theorie oder Wissenschaft von der Bedeutung der _______________.\n4. Aussagesatz, Fragesatz, Aufforderungssatz, Wunschsatz sind die _______________.\n5. Satz werden zergliedert in _______________, _______________, _______________ und _______________.\nQ.2 Erläutern Sie irgendwelche zwei vom folgenden mit hilfe des Beispiel:\n1. Valenz\n2. Dependenz Grammatik\n3. Generativ Notation\nQ.3 Was verstehen Sie unter dem Begriff Syntax. In welcher Weise kann man einen Satz besser erklären?\nQ.4 Erläutern Sie den Begriff Semantik. Was sind die verschiedenen Formen der Semantik?"
+}

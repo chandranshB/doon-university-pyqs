@@ -1,0 +1,146 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Fourth Semester, 2015",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated Japanese",
+  "course_code": "LEL-442",
+  "course_title": "Indo-Japan Relations II",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "(Marks: 1/2X6=3)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Give the year these treaties or events came to fore:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "IJPT",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "US-Japan security pact",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "IMTFE",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "San Francisco peace treaty",
+              "marks": null
+            },
+            {
+              "label": "e)",
+              "text": "Prime Minister Nobusuke Kishi's visit to India",
+              "marks": null
+            },
+            {
+              "label": "f)",
+              "text": "Japan-India Association",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": "(Marks: 3X5=15)",
+      "questions": [
+        {
+          "num": "2",
+          "text": "Write short notes on following:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "General Douglas MacArthur",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "India-Japan trade relation before and during the WWII",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "India-Japan Peace Treaty",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Triple Intervention (三国干渉)",
+              "marks": null
+            },
+            {
+              "label": "e)",
+              "text": "Anglo-Japan Treaty of Alliance and its impact in the pacific region",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": "(Marks: 6X2=12)",
+      "questions": [
+        {
+          "num": "3",
+          "text": "Discuss the trajectory of Indo-Japan relation vis-à-vis pre-independence India and Japan before 1945.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Discuss the factors which led to economic recovery and subsequent rise of Japan after 1945.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "8/4/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "d2034753dbd7",
+  "source_path": "01_Question_Papers (PYQs)/Department of Japanese Studies/Semester 04/Indo-Japan Relations II [lel-442].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T02:23:00",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Fourth Semester, 2015\nSchool of Languages\nM.A. Integrated Japanese\nLEL-442\nIndo-Japan Relations II\n2 Hours\n30\nNote: Attempt All Questions.\nSECTION A\n(Marks: 1/2X6=3)\n1 Give the year these treaties or events came to fore:\na) IJPT\nb) US-Japan security pact\nc) IMTFE\nd) San Francisco peace treaty\ne) Prime Minister Nobusuke Kishi's visit to India\nf) Japan-India Association\nSECTION B\n(Marks: 3X5=15)\n2 Write short notes on following:\na) General Douglas MacArthur\nb) India-Japan trade relation before and during the WWII\nc) India-Japan Peace Treaty\nd) Triple Intervention (三国干渉)\ne) Anglo-Japan Treaty of Alliance and its impact in the pacific region\nSECTION C\n(Marks: 6X2=12)\n3 Discuss the trajectory of Indo-Japan relation vis-à-vis pre-independence India and Japan before 1945.\n4 Discuss the factors which led to economic recovery and subsequent rise of Japan after 1945."
+}

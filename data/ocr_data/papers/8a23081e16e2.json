@@ -1,0 +1,109 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination 2017",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated Japanese (8th semester)",
+  "course_code": "SLJ 407",
+  "course_title": "Folk Traditions and Folklore of Japan",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Section A, B and C."
+  ],
+  "sections": [
+    {
+      "heading": "Section A:",
+      "subheading": null,
+      "instructions": "質問に答えなさい。 (150-200 字) 点 : 5 * 3 = 1 5",
+      "questions": [
+        {
+          "num": "Q. 1",
+          "text": "日本の代表的な昔話の名前を書きなさい。その中から一つを選んで、昔話にある特徴を書きなさい。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "日本の民話とインドの民話はどうやって違うか。例を挙げながら説明しなさい。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q:3",
+          "text": "自分が好きな民話や神話の話を書きなさい。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B:",
+      "subheading": null,
+      "instructions": "質問に答えなさい。 (2 5 0 - 3 0 0 字) 点 : 5 * 2 = 1 0",
+      "questions": [
+        {
+          "num": "Q.4",
+          "text": "感想文を書きなさい。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "•",
+              "text": "取り戻そう、お日様の明るい心を",
+              "marks": null
+            },
+            {
+              "label": "•",
+              "text": "森讃歌",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section C:",
+      "subheading": null,
+      "instructions": "質問に答えなさい。 (2 5 0 - 3 0 0 字) 点 : 5",
+      "questions": [
+        {
+          "num": "Q. 5",
+          "text": "教室で発表したテーマについて一言書きなさい。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "20-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 4,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 4 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "8a23081e16e2",
+  "source_path": "01_Question_Papers (PYQs)/Department of Japanese Studies/Semester 08/Folk Traditional and Folklore of Japan [SLJ 407].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T01:59:39",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination 2017\nSchool of Languages\nM.A. Integrated Japanese (8th semester)\nSLJ 407\nFolk Traditions and Folklore of Japan\n2 Hours\n30\nNote: Attempt All Questions from Section A, B and C.\nSection A:\n質問に答えなさい。 (150-200 字) 点 : 5 * 3 = 1 5\nQ. 1 日本の代表的な昔話の名前を書きなさい。その中から一つを選んで、昔話にある特徴を書きなさい。\nQ.2 日本の民話とインドの民話はどうやって違うか。例を挙げながら説明しなさい。\nQ:3 自分が好きな民話や神話の話を書きなさい。\nSection B:\n質問に答えなさい。 (2 5 0 - 3 0 0 字) 点 : 5 * 2 = 1 0\nQ.4 感想文を書きなさい。\n• 取り戻そう、お日様の明るい心を\n• 森讃歌\nSection C:\n質問に答えなさい。 (2 5 0 - 3 0 0 字) 点 : 5\nQ. 5 教室で発表したテーマについて一言書きなさい。"
+}

@@ -1,0 +1,114 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Sixth Semester (2017)",
+  "academic_year": null,
+  "school_department": null,
+  "program": "M.A Integrated (German)",
+  "course_code": "SLG 308",
+  "course_title": "SOCIAL AND CULTURAL HISTORY OF GERMAN SPEAKING COUNTRIES",
+  "time_allowed": "2 HOURS",
+  "max_marks": "30",
+  "general_instructions": [
+    "( Section A - 8. Marks, 150 words)",
+    "( Section B - 14 Marks, 600 words)",
+    "( Section C - 8 Marks 400 words)"
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Beschreiben Sie die wichtigsten Inhalte, die auf der Konferenz von Potsdam festgelegt wurden.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Erklären Sie den Begriff Soziale Marktwirtschaft.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Staatsziel der DDR war der Aufbau des Sozialismus. Diskutieren Sie, wie die Wirtschaft in diesem System funktionierte. Skizzieren Sie auch, wie es zum Zusammenbruch des politischen Systems in der DDR 1989 kam.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Erläutern Sie sozialpolitische Errungenschaften der BRD.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Stellen Sie die Industrielle Revolution und ihre Wirkung auf die Gesellschaft dar.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION - C",
+      "subheading": null,
+      "instructions": "( 650 words)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Warum scheiterte die Weimarer Republik? Welche Maßnahmen und Gesetze leitete die Regierung der neuen Republik ein.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 650,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Non-contiguous question sequence: skipped Q2."
+    ]
+  },
+  "id": "98612efb498d",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 06/Social and Cultural History of German Speaking Countries [SLG 308].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T02:40:03",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Sixth Semester (2017)\nM.A Integrated (German)\nSLG 308\nSOCIAL AND CULTURAL HISTORY OF GERMAN SPEAKING COUNTRIES\n2 HOURS\n30\n( Section A - 8. Marks, 150 words)\n( Section B - 14 Marks, 600 words)\n( Section C - 8 Marks 400 words)\nSection A\nQ1. Beschreiben Sie die wichtigsten Inhalte, die auf der Konferenz von Potsdam festgelegt wurden.\nQ2. Erklären Sie den Begriff Soziale Marktwirtschaft.\nSection B\nQ1. Staatsziel der DDR war der Aufbau des Sozialismus. Diskutieren Sie, wie die Wirtschaft in diesem System funktionierte. Skizzieren Sie auch, wie es zum Zusammenbruch des politischen Systems in der DDR 1989 kam.\nSection C\nQ1. Erläutern Sie sozialpolitische Errungenschaften der BRD.\nQ3. Stellen Sie die Industrielle Revolution und ihre Wirkung auf die Gesellschaft dar.\nSECTION - C\n( 650 words)\nQ1. Warum scheiterte die Weimarer Republik? Welche Maßnahmen und Gesetze leitete die Regierung der neuen Republik ein."
+}

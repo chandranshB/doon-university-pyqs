@@ -1,0 +1,157 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Mid Semester Examination",
+  "academic_year": null,
+  "school_department": "SCHOOL OF TECHNOLOGY",
+  "program": null,
+  "course_code": "STM-513",
+  "course_title": "Object Oriented Programming (C++)",
+  "time_allowed": null,
+  "max_marks": null,
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "1 x 6",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Polymorphism is implemented in ______ and ______ concepts of C++.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Define the scope of a variable?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What do you mean by i) abstract class ii) static class member .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is the use of :: operator?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Which are the types of inheritance?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "The ______ and ______ operators are used for memory allocation and deallocation in C++.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt any four questions 3 x 4",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is a destructor ?Write any five characteristics of destructors.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Write about the role of access modifiers/specifiers in Inheritance.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Discuss about object as parameters to functions with an example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Write a program to illustrate multilevel inheritance and explain its working .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What is a friend function?Explain about it with an example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Attempt any two questions 6 x 2",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain about classes in detail (definition and declaration ,members,objects )with an example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Write about constructor overloading .Give an example program.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain the basic concepts of OOP in detail.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "28-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 0,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "47343bea0e46",
+  "source_path": "01_Question_Papers (PYQs)/School of Technology/MCA/Semester 04/Object Oriented Programming (C++) [STM 513].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T02:30:48",
+  "plain_text": "Doon University\nMid Semester Examination\nSCHOOL OF TECHNOLOGY\nSTM-513\nObject Oriented Programming (C++)\nSection A\n1 x 6\n1 Polymorphism is implemented in ______ and ______ concepts of C++.\n2 Define the scope of a variable?\n3 What do you mean by i) abstract class ii) static class member .\n4 What is the use of :: operator?\n5 Which are the types of inheritance?\n6 The ______ and ______ operators are used for memory allocation and deallocation in C++.\nSection B\nAttempt any four questions 3 x 4\n1 What is a destructor ?Write any five characteristics of destructors.\n2 Write about the role of access modifiers/specifiers in Inheritance.\n3 Discuss about object as parameters to functions with an example.\n4 Write a program to illustrate multilevel inheritance and explain its working .\n5 What is a friend function?Explain about it with an example.\nSection C\nAttempt any two questions 6 x 2\n1 Explain about classes in detail (definition and declaration ,members,objects )with an example.\n2 Write about constructor overloading .Give an example program.\n3 Explain the basic concepts of OOP in detail."
+}

@@ -1,0 +1,117 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN (UTTARAKHAND)",
+  "exam_title": "END SEMESTER EXAMINATION- 2016",
+  "academic_year": null,
+  "school_department": null,
+  "program": "MBA III SEMESTER",
+  "course_code": "MMS-525",
+  "course_title": "CONSUMER BEHAVIOR (MARKETING ELECTIVE)",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt all questions"
+  ],
+  "sections": [
+    {
+      "heading": "Section-A",
+      "subheading": null,
+      "instructions": "5X4=20",
+      "questions": [
+        {
+          "num": "1-",
+          "text": "Discuss the nature and scope of consumer behavior?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2-",
+          "text": "State cross cultural influencing factors of consumer behavior?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3-",
+          "text": "What do you mean by brand loyalty?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4-",
+          "text": "Discuss the stages of organizational buying process?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5-",
+          "text": "Discuss the components of consumer attitude?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section-B",
+      "subheading": null,
+      "instructions": "2X7.5=15",
+      "questions": [
+        {
+          "num": "6-",
+          "text": "Discuss the problems in understanding researching consumer behavior?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7-",
+          "text": "Explain the psychographic factors that influence consumer behavior? With suitable examples?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section –C",
+      "subheading": null,
+      "instructions": "15",
+      "questions": [
+        {
+          "num": "8-",
+          "text": "Describe the factors of consumer satisfaction/dissatisfaction behavior model and state its impact on business?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "15/12/16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "e6926b69f609",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 03/Consumer Behaviour(Marketing Effective) [mms 525].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T02:06:19",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN (UTTARAKHAND)\nEND SEMESTER EXAMINATION- 2016\nMBA III SEMESTER\nMMS-525\nCONSUMER BEHAVIOR (MARKETING ELECTIVE)\n3Hours\n50\nNote: Attempt all questions\nSection-A\n5X4=20\n1- Discuss the nature and scope of consumer behavior?\n2- State cross cultural influencing factors of consumer behavior?\n3- What do you mean by brand loyalty?\n4- Discuss the stages of organizational buying process?\n5- Discuss the components of consumer attitude?\nSection-B\n2X7.5=15\n6- Discuss the problems in understanding researching consumer behavior?\n7- Explain the psychographic factors that influence consumer behavior? With suitable examples?\nSection –C\n15\n8- Describe the factors of consumer satisfaction/dissatisfaction behavior model and state its impact on business?"
+}

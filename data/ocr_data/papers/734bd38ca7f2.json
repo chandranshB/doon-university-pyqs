@@ -1,0 +1,140 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Term Examination, Second Semester, 2013",
+  "academic_year": "2013",
+  "school_department": "School of Communication",
+  "program": "M.A in Communication",
+  "course_code": "COMM-521",
+  "course_title": "Mainstream Cinema and Society",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt all Sections:"
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Attempt any ONE of the following : (10 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Discuss analytically any one film shown to you in class. Keep in mind the various aspects of cinema (story, theme, music, performances) while describing the film.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "How was “Waqt” a landmark film in many ways ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Write notes on TWO of the following: ( 5 Marks each)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Alam Ara",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Basu Chatterji's Chitchor",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "A recent mainstream film you have seen",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Yash Chopra's films",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Rajshri Productions",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Write on any TWO of the following : ( 5 Marks Each)",
+      "questions": [
+        {
+          "num": "1)",
+          "text": "Shammi Kapoor as a romantic hero",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "Amitabh Bachchan as the “angry young man” of the 70s",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3)",
+          "text": "The formula films of the 1960s ( musical romantic comedies)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4)",
+          "text": "Raj Kapoor as a Director",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "6-4-2013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 20,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 20 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "734bd38ca7f2",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 02/Mainstream Cinema and Society [comm-521(2013)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T02:05:58",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Term Examination, Second Semester, 2013\n2013\nSchool of Communication\nM.A in Communication\nCOMM-521\nMainstream Cinema and Society\n2 Hours\n30\nAttempt all Sections:\nSection A\nAttempt any ONE of the following : (10 Marks)\n1 Discuss analytically any one film shown to you in class. Keep in mind the various aspects of cinema (story, theme, music, performances) while describing the film.\n2 How was “Waqt” a landmark film in many ways ?\nSection B\nWrite notes on TWO of the following: ( 5 Marks each)\n1 Alam Ara\n2 Basu Chatterji's Chitchor\n3 A recent mainstream film you have seen\n4 Yash Chopra's films\n5 Rajshri Productions\nSection C\nWrite on any TWO of the following : ( 5 Marks Each)\n1) Shammi Kapoor as a romantic hero\n2) Amitabh Bachchan as the “angry young man” of the 70s\n3) The formula films of the 1960s ( musical romantic comedies)\n4) Raj Kapoor as a Director"
+}

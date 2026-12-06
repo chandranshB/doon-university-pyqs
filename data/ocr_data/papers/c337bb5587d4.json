@@ -1,0 +1,154 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Final Semester Examination, Third Semester, 2015",
+  "academic_year": null,
+  "school_department": "Department of German Studies",
+  "program": "M.A (German, Spanish, French, Japanese)",
+  "course_code": "LEL- 434",
+  "course_title": "Structure and Functioning of EU-I",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "(2X5=10 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is Euro Area?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is SGP?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is NATO?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is PFP?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What are the Key issues of NATO enlargement?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "5X4= 20 Marks) (Answer-any-Four)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is the history of EU Enlargement?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Write a short Note on Euro and Economic Monetary Union.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "How and why has NATO enlarged?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Explain the three Pillars of Maastricht Treaty.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What is Single European Act?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "(10X2=20 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What are the Key issues and benefits of EU Enlargement?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": null,
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "What is EFTA?",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "What are the main institutions of EU?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "22.12.2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "c337bb5587d4",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 03/Structure and Functioning of EU-I [lel-434].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T02:09:44",
+  "plain_text": "Doon University, Dehradun\nFinal Semester Examination, Third Semester, 2015\nDepartment of German Studies\nM.A (German, Spanish, French, Japanese)\nLEL- 434\nStructure and Functioning of EU-I\n3 Hours\n50\nSection A\n(2X5=10 Marks)\n1 What is Euro Area?\n2 What is SGP?\n3 What is NATO?\n4 What is PFP?\n5 What are the Key issues of NATO enlargement?\nSection B\n5X4= 20 Marks) (Answer-any-Four)\n1 What is the history of EU Enlargement?\n2 Write a short Note on Euro and Economic Monetary Union.\n3 How and why has NATO enlarged?\n4 Explain the three Pillars of Maastricht Treaty.\n5 What is Single European Act?\nSection C\n(10X2=20 Marks)\n1 What are the Key issues and benefits of EU Enlargement?\n2 None\na. What is EFTA?\nb. What are the main institutions of EU?"
+}

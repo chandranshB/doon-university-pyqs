@@ -1,0 +1,103 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Second Semester, 2013",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "MA in Communication (5yrs Integrated)",
+  "course_code": "COMM -152",
+  "course_title": "Visual Communication",
+  "time_allowed": null,
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Part A",
+      "subheading": null,
+      "instructions": "Written Examination\nTime Allowed: 1 ½ Hours\nMaximum Marks: 10\nNote: Attempt all Questions",
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "Write down the name of artist primary colors. Show the secondary and tertiary colors with the help of color wheel. Or Discuss Relative size and Linear perspective with suitable diagrams.",
+          "marks": "(4Marks)",
+          "subquestions": []
+        },
+        {
+          "num": "Q2",
+          "text": "Write short notes on any three of the following:",
+          "marks": "(2+2+2Marks)",
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Pattern",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Similarity",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Implied Motion",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "Warm Colours and Cool Colours",
+              "marks": null
+            },
+            {
+              "label": "(e)",
+              "text": "Line",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Part B",
+      "subheading": null,
+      "instructions": "Viva\n(Maximum Marks: 5)",
+      "questions": []
+    },
+    {
+      "heading": "Part C",
+      "subheading": null,
+      "instructions": "PPT Presentation and/or Report on any topic related Visual Communication\n(Maximum Marks: 10)",
+      "questions": []
+    },
+    {
+      "heading": "Part D",
+      "subheading": null,
+      "instructions": "Activity/Design of related concepts of Visual Communication\n(Maximum Marks: 25)",
+      "questions": []
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "3-6-013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 41,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 41 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "f3c5bfd57045",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 02/Visual Communication [comm152(2013)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T02:11:12",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Second Semester, 2013\nSchool of Communication\nMA in Communication (5yrs Integrated)\nCOMM -152\nVisual Communication\n50\nPart A\nWritten Examination\nTime Allowed: 1 ½ Hours\nMaximum Marks: 10\nNote: Attempt all Questions\nQ1 Write down the name of artist primary colors. Show the secondary and tertiary colors with the help of color wheel. Or Discuss Relative size and Linear perspective with suitable diagrams.\nQ2 Write short notes on any three of the following:\n(a) Pattern\n(b) Similarity\n(c) Implied Motion\n(d) Warm Colours and Cool Colours\n(e) Line\nPart B\nViva\n(Maximum Marks: 5)\nPart C\nPPT Presentation and/or Report on any topic related Visual Communication\n(Maximum Marks: 10)\nPart D\nActivity/Design of related concepts of Visual Communication\n(Maximum Marks: 25)"
+}

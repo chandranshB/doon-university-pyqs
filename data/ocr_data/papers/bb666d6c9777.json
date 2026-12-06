@@ -1,0 +1,96 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination 2017",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated Japanese, French, Chinese (4th semester)",
+  "course_code": "LEL 442",
+  "course_title": "Indo Japan Relations",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Section A, B and C."
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Answer the following questions into 100- 150 words.",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "How foreign religions have influenced Japanese mind? Explain in detail.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "what was the role of Subhas Chandra Bose in strengthening Indo Japan relations?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Answer the following questions into 200- 250 words.",
+      "questions": [
+        {
+          "num": "Q.3",
+          "text": "Explain about the activities of Rash Behari Bose in India and Japan.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.4",
+          "text": "Do you think that Sanskrit and Japanese language have some similarities? If yes, give some examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Answer the following question into 400- 450 words.",
+      "questions": [
+        {
+          "num": "Q.5",
+          "text": "Discuss about the collaboration of Maruti – Suzuki in India. What were the challenges and difficulties that Japanese had to confront in India?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 700,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "bb666d6c9777",
+  "source_path": "01_Question_Papers (PYQs)/Department of Japanese Studies/Semester 04/Indo Japan Relations [LEL 442].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T02:17:47",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination 2017\nSchool of Languages\nM.A. Integrated Japanese, French, Chinese (4th semester)\nLEL 442\nIndo Japan Relations\n2 Hours\n30\nNote: Attempt All Questions from Section A, B and C.\nSection A\nAnswer the following questions into 100- 150 words.\nQ.1 How foreign religions have influenced Japanese mind? Explain in detail.\nQ.2 what was the role of Subhas Chandra Bose in strengthening Indo Japan relations?\nSection B\nAnswer the following questions into 200- 250 words.\nQ.3 Explain about the activities of Rash Behari Bose in India and Japan.\nQ.4 Do you think that Sanskrit and Japanese language have some similarities? If yes, give some examples.\nSection C\nAnswer the following question into 400- 450 words.\nQ.5 Discuss about the collaboration of Maruti – Suzuki in India. What were the challenges and difficulties that Japanese had to confront in India?"
+}

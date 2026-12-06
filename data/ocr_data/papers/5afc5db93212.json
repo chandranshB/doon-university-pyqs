@@ -1,0 +1,115 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "MID SEMESTER EXAMINATION MARCH 2017",
+  "academic_year": null,
+  "school_department": "SCHOOL OF MANAGEMENT",
+  "program": "IMBA-VIII SEMESTER",
+  "course_code": "IMBA-802",
+  "course_title": "Comparative International Management",
+  "time_allowed": null,
+  "max_marks": null,
+  "general_instructions": [
+    "Note: Attempt any five Questions. All questions carry equal marks. (6 marks each)."
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "What is comparative international Management? Describe Farmer-Richman modal of comparative international management.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Explain Koontz Modal of Comparative international Management.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "What is international staffing function of management? Describe different approaches of international management staffing.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.4",
+          "text": "Describe qualifications and characteristics required for the selection of international managers.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.5",
+          "text": "Describe various techniques for training foreign assignees.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.6",
+          "text": "Explain the following terms:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A)",
+              "text": "Expatriates",
+              "marks": null
+            },
+            {
+              "label": "B)",
+              "text": "Attrition rate",
+              "marks": null
+            },
+            {
+              "label": "C)",
+              "text": "Transpatriates",
+              "marks": null
+            },
+            {
+              "label": "D)",
+              "text": "Parent Country Nationals",
+              "marks": null
+            },
+            {
+              "label": "E)",
+              "text": "Host Country Nationals",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "21-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 0,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "5afc5db93212",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 08/Comparative International Management [IMBA 802].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T02:00:15",
+  "plain_text": "DOON UNIVERSITY\nMID SEMESTER EXAMINATION MARCH 2017\nSCHOOL OF MANAGEMENT\nIMBA-VIII SEMESTER\nIMBA-802\nComparative International Management\nNote: Attempt any five Questions. All questions carry equal marks. (6 marks each).\nQ.1 What is comparative international Management? Describe Farmer-Richman modal of comparative international management.\nQ.2 Explain Koontz Modal of Comparative international Management.\nQ.3 What is international staffing function of management? Describe different approaches of international management staffing.\nQ.4 Describe qualifications and characteristics required for the selection of international managers.\nQ.5 Describe various techniques for training foreign assignees.\nQ.6 Explain the following terms:\nA) Expatriates\nB) Attrition rate\nC) Transpatriates\nD) Parent Country Nationals\nE) Host Country Nationals"
+}

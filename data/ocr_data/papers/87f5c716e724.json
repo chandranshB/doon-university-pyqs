@@ -1,0 +1,117 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN (UTTARAKHAND)",
+  "exam_title": "END SEMESTER EXAMINATION- 2016",
+  "academic_year": null,
+  "school_department": null,
+  "program": "IMBA V SEMESTER",
+  "course_code": "IMBA-505",
+  "course_title": "RURAL MARKETING",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt all questions"
+  ],
+  "sections": [
+    {
+      "heading": "Section-A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "What are the components of rural marketing?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Discuss the occupation and expenditure pattern of rural consumer?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What are the socio-cultural factors of rural consumer?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What do you mean of diffusion of innovation? Explain with example?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Discuss rural market segmentation?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section-B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "6",
+          "text": "Describe rural marketing environment in detail and discuss the problems faced by a firm while operating in rural area?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Discuss the consumer personality and lifestyle components? How it influences rural consumer buying behavior?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section-C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "8",
+          "text": "Discuss segmenting, targeting and positioning strategy of rural marketing in case of durable products?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "16-12-16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "87f5c716e724",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 05/Rural Marketing [imba 505].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T02:15:01",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN (UTTARAKHAND)\nEND SEMESTER EXAMINATION- 2016\nIMBA V SEMESTER\nIMBA-505\nRURAL MARKETING\n3Hours\n50\nNote: Attempt all questions\nSection-A\n1 What are the components of rural marketing?\n2 Discuss the occupation and expenditure pattern of rural consumer?\n3 What are the socio-cultural factors of rural consumer?\n4 What do you mean of diffusion of innovation? Explain with example?\n5 Discuss rural market segmentation?\nSection-B\n6 Describe rural marketing environment in detail and discuss the problems faced by a firm while operating in rural area?\n7 Discuss the consumer personality and lifestyle components? How it influences rural consumer buying behavior?\nSection-C\n8 Discuss segmenting, targeting and positioning strategy of rural marketing in case of durable products?"
+}

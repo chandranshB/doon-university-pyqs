@@ -1,0 +1,145 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Semester Final Examination",
+  "academic_year": null,
+  "school_department": null,
+  "program": "M.A.Communication (3rd Semester)",
+  "course_code": "Comm 613",
+  "course_title": "Advertising Management",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Answer ONE of the following (15 Marks)",
+      "questions": [
+        {
+          "num": "1)",
+          "text": "Discuss the Structure and functions of an Advertising Agency.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "Discuss Classification of Advertisements",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Answer any ONE of the following (10 Marks)",
+      "questions": [
+        {
+          "num": "1)",
+          "text": "Discuss Consumer Behaviour",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "Elaborate on the Need, purpose and benefits of advertising",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Write notes on any FIVE of the following( 5 marks each) :",
+      "questions": [
+        {
+          "num": "1)",
+          "text": "Ad strategy and campaign planning",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "Negative impacts of advertising on society",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3)",
+          "text": "Role of Research in Advertising",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4)",
+          "text": "Advertising situations",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5)",
+          "text": "A brief history of advertising",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6)",
+          "text": "Positive impact of advertising on society",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7)",
+          "text": "Advertising in the marketing mix",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8)",
+          "text": "ASCI",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "18-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 30,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 30 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "3f99b5e98c99",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 03/Advertising Management [comm-613]_1235.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T02:08:34",
+  "plain_text": "Doon University\nSemester Final Examination\nM.A.Communication (3rd Semester)\nComm 613\nAdvertising Management\n3 Hours\n50\nSection A\nAnswer ONE of the following (15 Marks)\n1) Discuss the Structure and functions of an Advertising Agency.\n2) Discuss Classification of Advertisements\nSection B\nAnswer any ONE of the following (10 Marks)\n1) Discuss Consumer Behaviour\n2) Elaborate on the Need, purpose and benefits of advertising\nSection C\nWrite notes on any FIVE of the following( 5 marks each) :\n1) Ad strategy and campaign planning\n2) Negative impacts of advertising on society\n3) Role of Research in Advertising\n4) Advertising situations\n5) A brief history of advertising\n6) Positive impact of advertising on society\n7) Advertising in the marketing mix\n8) ASCI"
+}

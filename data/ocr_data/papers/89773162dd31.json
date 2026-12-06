@@ -1,0 +1,115 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Fourth Semester-2014",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated ( Chinese German Spanish )",
+  "course_code": "LEL-441",
+  "course_title": "Hispanic World: Culture & Civilization-II",
+  "time_allowed": "3 hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A and B"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Attempt all Questions.",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Write short notes on any four of the following:",
+          "marks": "(Marks: 5x4=20)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "Eva Perón",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "Mexico-US Bordertown Ciudad Juárez",
+              "marks": null
+            },
+            {
+              "label": "(iii)",
+              "text": "Latin American Music",
+              "marks": null
+            },
+            {
+              "label": "(iv)",
+              "text": "Emiliano Zapata",
+              "marks": null
+            },
+            {
+              "label": "(v)",
+              "text": "NAFTA",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Attempt all Questions.",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Attempt any three of the following:",
+          "marks": "(Marks: 10x3=30)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "Who carries out the dead body at the end of the film Westside story? What might this symbolize? Discuss the Latin/Hispanic identity prevailing in the US along lines of this film.",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "Discuss women, work and politics in contemporary Latin America keeping into mind the films you have seen in this course.",
+              "marks": null
+            },
+            {
+              "label": "(iii)",
+              "text": "One of the taglines to market the film La Bamba was ‘Born to poverty. Destined for stardom. He lived the American Dream.’ Argue.",
+              "marks": null
+            },
+            {
+              "label": "(iv)",
+              "text": "Discuss the early 20th Century Mexico under the dictatorship of Porfirio Diaz taking into account the film ¡Viva Zapata!.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "31/5/2014"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "89773162dd31",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 04/Hispanic World_ Culture and Civilization-II [LEL-441(2014)]_30.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T02:29:27",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Fourth Semester-2014\nSchool of Languages\nM.A. Integrated ( Chinese German Spanish )\nLEL-441\nHispanic World: Culture & Civilization-II\n3 hours\n50\nNote: Attempt All Questions from Sections A and B\nSECTION: A\nAttempt all Questions.\n1. Write short notes on any four of the following:\n(i) Eva Perón\n(ii) Mexico-US Bordertown Ciudad Juárez\n(iii) Latin American Music\n(iv) Emiliano Zapata\n(v) NAFTA\nSECTION: B\nAttempt all Questions.\n1. Attempt any three of the following:\n(i) Who carries out the dead body at the end of the film Westside story? What might this symbolize? Discuss the Latin/Hispanic identity prevailing in the US along lines of this film.\n(ii) Discuss women, work and politics in contemporary Latin America keeping into mind the films you have seen in this course.\n(iii) One of the taglines to market the film La Bamba was ‘Born to poverty. Destined for stardom. He lived the American Dream.’ Argue.\n(iv) Discuss the early 20th Century Mexico under the dictatorship of Porfirio Diaz taking into account the film ¡Viva Zapata!."
+}

@@ -1,0 +1,133 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Mid Term Examination, even Semester, 2016",
+  "academic_year": null,
+  "school_department": "School of social science",
+  "program": "M.A. (Economics) 2nd Sem",
+  "course_code": "SSE-532",
+  "course_title": "Econometrics",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A: Attempt Any Two",
+      "subheading": null,
+      "instructions": "(2*5= 10.marks)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "find out the relationship between",
+          "marks": "5 marks",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A.",
+              "text": "Econometrics and mathematical economics.",
+              "marks": null
+            },
+            {
+              "label": "B.",
+              "text": "Econometrics and statistics.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2.",
+          "text": "Var {b1}> var (b1*) proof the minimum variance property.",
+          "marks": "5 marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Explain T test and Z test for the significance of estimators of SRF.",
+          "marks": "5 marks",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B: Attempt Any Two",
+      "subheading": null,
+      "instructions": "(2*5= 10 marks)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What are the divisions of Econometrics?",
+          "marks": "5 marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Prove the relationship between R^2 and slop of regression line is given by R^2 = β1 *{Σ xy/ Σ y^2}",
+          "marks": "5 marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Given the following estimated consumption function ĉt = 1500+ .82yt r^2=.95 and n=15 Test on the β0 and β1, they are significant or not",
+          "marks": "5 marks",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C: Attempt Any Two",
+      "subheading": null,
+      "instructions": "(2*5= 10 marks)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Explain Bivariate and multivariate regression model with examples.",
+          "marks": "5 marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Derive the formula for the β0 and β1 with the OLS method for the model Y= β0 +β1x + u .",
+          "marks": "5 marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Explain the model with more than two independent variables and generalize the formula for their estimators.",
+          "marks": "5 marks",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "4-4-2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "52d8bb172ca5",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/M.A. Economics/Semester 02/Econometrics [sse-532].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T02:04:38",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Mid Term Examination, even Semester, 2016\nSchool of social science\nM.A. (Economics) 2nd Sem\nSSE-532\nEconometrics\n2 Hours\n30\nSection A: Attempt Any Two\n(2*5= 10.marks)\n1. find out the relationship between\nA. Econometrics and mathematical economics.\nB. Econometrics and statistics.\n2. Var {b1}> var (b1*) proof the minimum variance property.\n3. Explain T test and Z test for the significance of estimators of SRF.\nSection B: Attempt Any Two\n(2*5= 10 marks)\n1. What are the divisions of Econometrics?\n2. Prove the relationship between R^2 and slop of regression line is given by R^2 = β1 *{Σ xy/ Σ y^2}\n3. Given the following estimated consumption function ĉt = 1500+ .82yt r^2=.95 and n=15 Test on the β0 and β1, they are significant or not\nSection C: Attempt Any Two\n(2*5= 10 marks)\n1. Explain Bivariate and multivariate regression model with examples.\n2. Derive the formula for the β0 and β1 with the OLS method for the model Y= β0 +β1x + u .\n3. Explain the model with more than two independent variables and generalize the formula for their estimators."
+}

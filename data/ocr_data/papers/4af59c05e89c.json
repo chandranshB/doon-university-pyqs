@@ -1,0 +1,73 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "MID SEMESTER EXAMINATION, Fourth Semester",
+  "academic_year": null,
+  "school_department": "Department of German Studies SCHOOL OF LANGUAGES",
+  "program": "M.A. Integrated German",
+  "course_code": "S:LG-208",
+  "course_title": "Contemporary German Speaking Countries",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Beschreiben Sie bitte \"NVA\"",
+          "marks": "(5 Marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Was bedeutet Soziale Marktwissenschaft",
+          "marks": "(5 Marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Was Bedeutet Berliner Blockade",
+          "marks": "(10 Marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Was bedeutet Wirtschaftswunder. Welche Ursachen von den Aufschwung während Wirtschaftswunder kennen Sie",
+          "marks": "(10 Marks)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "22-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "4af59c05e89c",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 04/Contemporary German Speaking Countries [SLG 208].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T01:57:46",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMID SEMESTER EXAMINATION, Fourth Semester\nDepartment of German Studies SCHOOL OF LANGUAGES\nM.A. Integrated German\nS:LG-208\nContemporary German Speaking Countries\n2 Hours\n30\n1. Beschreiben Sie bitte \"NVA\"\n2. Was bedeutet Soziale Marktwissenschaft\n3. Was Bedeutet Berliner Blockade\n4. Was bedeutet Wirtschaftswunder. Welche Ursachen von den Aufschwung während Wirtschaftswunder kennen Sie"
+}

@@ -1,0 +1,147 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Semester Final Examination",
+  "academic_year": null,
+  "school_department": null,
+  "program": "M.A. Communication (3rd Semester)",
+  "course_code": "Comm 614",
+  "course_title": "Creative Strategies & Media Planning for Advertising",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt All Sections"
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Answer any ONE of the following (15 marks)",
+      "questions": [
+        {
+          "num": "1)",
+          "text": "Describe the steps of the Advertising Process.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "Write about various kinds of appeals used in advertising. .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Answer ONE of the following (10 marks)",
+      "questions": [
+        {
+          "num": "1)",
+          "text": "Explain what you understand by creativity in advertising.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "Elaborate on the concept of USP in advertising.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Write notes on any FIVE of the following(5 Marks each) ;",
+      "questions": [
+        {
+          "num": "1)",
+          "text": "Audience measurement",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "Steps of writing a good print ad",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3)",
+          "text": "Concept testing and copy research",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4)",
+          "text": "Steps of writing a good TV.ad script",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5)",
+          "text": "The creative process",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6)",
+          "text": "Brand image and positioning",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7)",
+          "text": "Design and Window displays",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8)",
+          "text": "Discuss your favourite TVC, describing its strengths",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "21-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 30,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 30 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "87784cb23d96",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 03/Creative Stratigies and Media Planning for Advertising [comm-614].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T02:14:44",
+  "plain_text": "Doon University\nSemester Final Examination\nM.A. Communication (3rd Semester)\nComm 614\nCreative Strategies & Media Planning for Advertising\n3 Hours\n50\nAttempt All Sections\nSection A\nAnswer any ONE of the following (15 marks)\n1) Describe the steps of the Advertising Process.\n2) Write about various kinds of appeals used in advertising. .\nSection B\nAnswer ONE of the following (10 marks)\n1) Explain what you understand by creativity in advertising.\n2) Elaborate on the concept of USP in advertising.\nSection C\nWrite notes on any FIVE of the following(5 Marks each) ;\n1) Audience measurement\n2) Steps of writing a good print ad\n3) Concept testing and copy research\n4) Steps of writing a good TV.ad script\n5) The creative process\n6) Brand image and positioning\n7) Design and Window displays\n8) Discuss your favourite TVC, describing its strengths"
+}

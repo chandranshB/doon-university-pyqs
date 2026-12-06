@@ -1,0 +1,147 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Mid Term Examination, 2016",
+  "academic_year": null,
+  "school_department": "School of Social Science",
+  "program": "M.Sc. Semester-IV (Economics)",
+  "course_code": "SSEI-223",
+  "course_title": "International Economics-II",
+  "time_allowed": "2hrs",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section - A",
+      "subheading": null,
+      "instructions": "Attempt all questions Marks:3x2 = 6",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Define the following terms:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A.",
+              "text": "Retaliation",
+              "marks": null
+            },
+            {
+              "label": "B.",
+              "text": "Import quota",
+              "marks": null
+            },
+            {
+              "label": "C.",
+              "text": "Voluntary Export Restraints",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section - B",
+      "subheading": null,
+      "instructions": "Attempt all questions. Marks:2x6 =12",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Write short note on any two:-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Optimum Tariff",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Export Subsidy",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Theory of Second Best",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.2",
+          "text": "What are International cartels? How do their operations restrict trade?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - C",
+      "subheading": null,
+      "instructions": "Attempt any one questions Marks:1x12=12",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "What is meant by trade diversion? What welfare effects will a trade-diverting customs union have on member nations and rest of the world?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Define Tariff. What are partial equilibrium effects of a tariff on",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Consumption effect",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Production effect",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Revenue effect",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "Dead weight loss",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "4 - 4 - 2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "b584a0051ad7",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 04/International Economics-II [ssei-223].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T02:09:22",
+  "plain_text": "Doon University\nMid Term Examination, 2016\nSchool of Social Science\nM.Sc. Semester-IV (Economics)\nSSEI-223\nInternational Economics-II\n2hrs\n30\nSection - A\nAttempt all questions Marks:3x2 = 6\nQ.1 Define the following terms:\nA. Retaliation\nB. Import quota\nC. Voluntary Export Restraints\nSection - B\nAttempt all questions. Marks:2x6 =12\nQ.1 Write short note on any two:-\n(a) Optimum Tariff\n(b) Export Subsidy\n(c) Theory of Second Best\nQ.2 What are International cartels? How do their operations restrict trade?\nSection - C\nAttempt any one questions Marks:1x12=12\nQ.1 What is meant by trade diversion? What welfare effects will a trade-diverting customs union have on member nations and rest of the world?\nQ.2 Define Tariff. What are partial equilibrium effects of a tariff on\n(a) Consumption effect\n(b) Production effect\n(c) Revenue effect\n(d) Dead weight loss"
+}

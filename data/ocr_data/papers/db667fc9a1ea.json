@@ -1,0 +1,131 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon university",
+  "exam_title": "End Semester Examination 2016",
+  "academic_year": null,
+  "school_department": "School of Management",
+  "program": "MBA III Semester",
+  "course_code": "MMS-522",
+  "course_title": "Financial Inclusion",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt all questions"
+  ],
+  "sections": [
+    {
+      "heading": "Section A: Short Questions",
+      "subheading": null,
+      "instructions": "Write short note on each of the following: (2.5*4=10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Meaning of Financial Inclusion",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Co-operative Societies",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Regional Rural Banks",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Development Indicator",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B: Medium Length Questions",
+      "subheading": null,
+      "instructions": "(5*2=10)",
+      "questions": [
+        {
+          "num": "5.",
+          "text": "What is Lead Bank Finance Scheme?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Enumerate the concept of Self Help Groups",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C: Long Questions",
+      "subheading": null,
+      "instructions": "(10*3=30 )",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Write an essay on Microfinance in India.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Explain the factors affecting Financial Inclusion in India.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Describe the relationship between Unique Identification Number and Financial Inclusion.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "What are the major challenges of Financial Inclusion in India.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "7-12-16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "db667fc9a1ea",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 03/Financial Inclusion [mms 522].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T02:03:12",
+  "plain_text": "Doon university\nEnd Semester Examination 2016\nSchool of Management\nMBA III Semester\nMMS-522\nFinancial Inclusion\n3 Hours\n50\nNote: Attempt all questions\nSection A: Short Questions\nWrite short note on each of the following: (2.5*4=10)\n1. Meaning of Financial Inclusion\n2. Co-operative Societies\n3. Regional Rural Banks\n4. Development Indicator\nSection B: Medium Length Questions\n(5*2=10)\n5. What is Lead Bank Finance Scheme?\n6. Enumerate the concept of Self Help Groups\nSection C: Long Questions\n(10*3=30 )\n1. Write an essay on Microfinance in India.\n2. Explain the factors affecting Financial Inclusion in India.\n3. Describe the relationship between Unique Identification Number and Financial Inclusion.\n4. What are the major challenges of Financial Inclusion in India."
+}

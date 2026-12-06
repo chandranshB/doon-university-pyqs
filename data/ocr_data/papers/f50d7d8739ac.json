@@ -1,0 +1,109 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Second Semester- 2013",
+  "academic_year": "2013",
+  "school_department": "School of Communication",
+  "program": "MA in Communication Programme",
+  "course_code": "Comm. 510",
+  "course_title": "Communication Research",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt all the following questions."
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "How do we process the data in a research?",
+          "marks": "(05Marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Define sampling and discuss different types of sampling.",
+          "marks": "(05Marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3",
+          "text": "Write short notes on the following:",
+          "marks": "(10Marks)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Content analysis",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Case study method",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.4",
+          "text": "Identify different steps of sampling process. Elaborate each step with proper example.",
+          "marks": "(10 marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.5",
+          "text": "What do you mean by survey? How do we plan, organise and conduct a survey?",
+          "marks": "(10Marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.6",
+          "text": "How questionnaire is differ from schedule?",
+          "marks": "(05Marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.7",
+          "text": "What is the difference between opinion poll survey and exit poll survey?",
+          "marks": "(05Marks)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "29-5-013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Non-contiguous question sequence: skipped Q2."
+    ]
+  },
+  "id": "f50d7d8739ac",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 02/Communication Research [comm-510(2013)]_278.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T02:25:32",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Second Semester- 2013\n2013\nSchool of Communication\nMA in Communication Programme\nComm. 510\nCommunication Research\n3Hours\n50\nNote: Attempt all the following questions.\nQ1 How do we process the data in a research?\nQ.2 Define sampling and discuss different types of sampling.\nQ3 Write short notes on the following:\n(a) Content analysis\n(b) Case study method\nQ.4 Identify different steps of sampling process. Elaborate each step with proper example.\nQ.5 What do you mean by survey? How do we plan, organise and conduct a survey?\nQ.6 How questionnaire is differ from schedule?\nQ.7 What is the difference between opinion poll survey and exit poll survey?"
+}

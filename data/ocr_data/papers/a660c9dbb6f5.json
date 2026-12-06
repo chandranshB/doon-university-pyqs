@@ -1,0 +1,87 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination, 2014",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated Spanish Semester VII",
+  "course_code": "SLS-403",
+  "course_title": "Cultural History of Spain",
+  "time_allowed": "2hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Answer all questions. (Marks: 5x4=20)",
+      "questions": [
+        {
+          "num": "1)",
+          "text": "¿Cómo define Raymond Williams la palabra ‘cultura’?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "¿Qué es la Casa de Contratación? ¿Elabora Mercantilismo? ¿Había una política económica mercantilista de España en las Indias?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3)",
+          "text": "¿Qué es la Leyenda Negra? ¿Quién fue el exponente más famoso de la Leyenda Negra?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4)",
+          "text": "¿Qué crees, los judíos, los musulmanes y los cristianos creaban un ámbito de tolerancia y vivían juntos con paz en Al-Ándalus durante la edad media, o no? ¿Por qué?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Answer all questions. (Marks: 10)",
+      "questions": [
+        {
+          "num": "1)",
+          "text": "¿Cuáles son las consecuencias inmediatas y graduales de la expulsión de los judíos? ¿Por qué la palabra ‘reconquista’ es problemática? Menciona cualquier otra palabra problemática en el contexto de la historia mundial.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24/9/2014"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "a660c9dbb6f5",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 07/Cultural History of Spain [sls-403(2014)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T02:07:13",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination, 2014\nSchool of Languages\nM.A. Integrated Spanish Semester VII\nSLS-403\nCultural History of Spain\n2hours\n30\nSection A\nAnswer all questions. (Marks: 5x4=20)\n1) ¿Cómo define Raymond Williams la palabra ‘cultura’?\n2) ¿Qué es la Casa de Contratación? ¿Elabora Mercantilismo? ¿Había una política económica mercantilista de España en las Indias?\n3) ¿Qué es la Leyenda Negra? ¿Quién fue el exponente más famoso de la Leyenda Negra?\n4) ¿Qué crees, los judíos, los musulmanes y los cristianos creaban un ámbito de tolerancia y vivían juntos con paz en Al-Ándalus durante la edad media, o no? ¿Por qué?\nSection B\nAnswer all questions. (Marks: 10)\n1) ¿Cuáles son las consecuencias inmediatas y graduales de la expulsión de los judíos? ¿Por qué la palabra ‘reconquista’ es problemática? Menciona cualquier otra palabra problemática en el contexto de la historia mundial."
+}

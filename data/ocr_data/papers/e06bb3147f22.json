@@ -1,0 +1,115 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid semester Examination, 2017",
+  "academic_year": null,
+  "school_department": "School of Media and Communication Studies",
+  "program": "5 years Integrated MA Communication 4th sem",
+  "course_code": "COMM 250",
+  "course_title": "Reporting and writing for Electronic media",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION- A",
+      "subheading": null,
+      "instructions": "All the questions are compulsory.",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Write short notes on any two-",
+          "marks": "2.5X2=05 Marks",
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Anchor",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "VO and Slug",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "Phoner or Phono",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.2",
+          "text": "Write notes on any three-",
+          "marks": "5X3=15 Marks",
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Various sound formats",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "News Package",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "Role of PCR and MCR in News production",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "News bulletin vs News Reel",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION-B",
+      "subheading": null,
+      "instructions": "Answer any one question (Long answer type)",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Define Interview. Write down the various interview formats used in electronic media.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Write a script for the news of “ the Oath ceremony of newly elected CM in Uttarakhand” in TV format.",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "20-3/17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 20,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 20 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "e06bb3147f22",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 04/Reporting and Writing for Electronic Media [COMM 250].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T02:10:53",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid semester Examination, 2017\nSchool of Media and Communication Studies\n5 years Integrated MA Communication 4th sem\nCOMM 250\nReporting and writing for Electronic media\n2 Hours\n30\nSECTION- A\nAll the questions are compulsory.\nQ.1 Write short notes on any two-\na. Anchor\nb. VO and Slug\nc. Phoner or Phono\nQ.2 Write notes on any three-\na. Various sound formats\nb. News Package\nc. Role of PCR and MCR in News production\nd. News bulletin vs News Reel\nSECTION-B\nAnswer any one question (Long answer type)\nQ.1 Define Interview. Write down the various interview formats used in electronic media.\nQ.2 Write a script for the news of “ the Oath ceremony of newly elected CM in Uttarakhand” in TV format."
+}

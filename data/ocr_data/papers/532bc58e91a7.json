@@ -1,0 +1,120 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, Second Semester, 2016",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated Japanese",
+  "course_code": "LEL-443",
+  "course_title": "Indo-Japan Relations II",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "(Marks: 3X5=15)",
+      "questions": [
+        {
+          "num": "I.",
+          "text": "Write short notes on following:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "US-Japan Mutual Security Pact",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Tokyo Trials",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "India-Japan Peace Treaty",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Role of zaibatsu and keiretsu during the occupation period",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "The China factor in India-Japan relations and future trends",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": "(Marks: 7X5=35)",
+      "questions": [
+        {
+          "num": "II.",
+          "text": "Discuss the following:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "The social, economic and political reforms introduced by the Allied Powers during the occupation period.",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "The factors which led to rapid economic development of Japan in the post war period.",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Role of GHQ in drafting new constitution.",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Evolution of India-Japan economic relations and role of political leaders from both countries since independence till now.",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "Describe important features of Japan's foreign policy in modern times. What, according to you should be major focus area for improving India-Japan ties.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "2-6-16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "532bc58e91a7",
+  "source_path": "01_Question_Papers (PYQs)/Department of Japanese Studies/Semester 02/Indo-Japan Relations II [lel-443].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T02:31:03",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, Second Semester, 2016\nSchool of Languages\nM.A. Integrated Japanese\nLEL-443\nIndo-Japan Relations II\n3Hours\n50\nNote: Attempt All Questions.\nSECTION A\n(Marks: 3X5=15)\nI. Write short notes on following:\n1. US-Japan Mutual Security Pact\n2. Tokyo Trials\n3. India-Japan Peace Treaty\n4. Role of zaibatsu and keiretsu during the occupation period\n5. The China factor in India-Japan relations and future trends\nSECTION B\n(Marks: 7X5=35)\nII. Discuss the following:\n1. The social, economic and political reforms introduced by the Allied Powers during the occupation period.\n2. The factors which led to rapid economic development of Japan in the post war period.\n3. Role of GHQ in drafting new constitution.\n4. Evolution of India-Japan economic relations and role of political leaders from both countries since independence till now.\n5. Describe important features of Japan's foreign policy in modern times. What, according to you should be major focus area for improving India-Japan ties."
+}

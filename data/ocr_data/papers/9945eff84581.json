@@ -1,0 +1,212 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid- Semester Exam (III Semester, 2014-15)",
+  "academic_year": "2014-15",
+  "school_department": "School of Languages",
+  "program": "M.A Integrated (Chinese)",
+  "course_code": "SLC 201",
+  "course_title": "Selected Readings I",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "(1)",
+          "text": "请给下列词语填上补语：",
+          "marks": "(0.5x5=2.5)",
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "摸______",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "富裕______",
+              "marks": null
+            },
+            {
+              "label": "(iii)",
+              "text": "拒绝______",
+              "marks": null
+            },
+            {
+              "label": "(iv)",
+              "text": "态度______",
+              "marks": null
+            },
+            {
+              "label": "(v)",
+              "text": "讲究______",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "(2)",
+          "text": "请用下列词语造句：",
+          "marks": "(1x10=10))",
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "重新",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "轻易",
+              "marks": null
+            },
+            {
+              "label": "(iii)",
+              "text": "而",
+              "marks": null
+            },
+            {
+              "label": "(iv)",
+              "text": "不得不",
+              "marks": null
+            },
+            {
+              "label": "(v)",
+              "text": "下去",
+              "marks": null
+            },
+            {
+              "label": "(vi)",
+              "text": "凡",
+              "marks": null
+            },
+            {
+              "label": "(vii)",
+              "text": "何必",
+              "marks": null
+            },
+            {
+              "label": "(viii)",
+              "text": "一时",
+              "marks": null
+            },
+            {
+              "label": "(ix)",
+              "text": "好在",
+              "marks": null
+            },
+            {
+              "label": "(x)",
+              "text": "未免",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "(3)",
+          "text": "整理句子：",
+          "marks": "(0.5x5=2.5)",
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "在 故意 他 借口 是 分明 我",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "无数 克服 困难 了 他 才 成功 获得 了",
+              "marks": null
+            },
+            {
+              "label": "(iii)",
+              "text": "你 这么 呢 何必 讲究",
+              "marks": null
+            },
+            {
+              "label": "(iv)",
+              "text": "学生 好 称赞 老师 他 个 是",
+              "marks": null
+            },
+            {
+              "label": "(v)",
+              "text": "回答 他 从容 很 问题 总 是",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "(1)",
+          "text": "根据课文内容回答问题：",
+          "marks": "(3x5=15)",
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "“希望工程”是什么？",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "寄邮包的人是谁？他为什么给“我”寄邮包？",
+              "marks": null
+            },
+            {
+              "label": "(iii)",
+              "text": "“我”为什么说“你，是叔叔的‘希望工程’”？",
+              "marks": null
+            },
+            {
+              "label": "(iv)",
+              "text": "差不多先生有什么特点？",
+              "marks": null
+            },
+            {
+              "label": "(v)",
+              "text": "差不多先生是怎么死的？",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24/9/2014"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "9945eff84581",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 03/Selected Readings- I (Chinese) [slc-201]_197.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T02:18:33",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid- Semester Exam (III Semester, 2014-15)\n2014-15\nSchool of Languages\nM.A Integrated (Chinese)\nSLC 201\nSelected Readings I\n2 Hours\n30\nSECTION A\n(1) 请给下列词语填上补语：\n(i) 摸______\n(ii) 富裕______\n(iii) 拒绝______\n(iv) 态度______\n(v) 讲究______\n(2) 请用下列词语造句：\n(i) 重新\n(ii) 轻易\n(iii) 而\n(iv) 不得不\n(v) 下去\n(vi) 凡\n(vii) 何必\n(viii) 一时\n(ix) 好在\n(x) 未免\nSECTION B\n(3) 整理句子：\n(i) 在 故意 他 借口 是 分明 我\n(ii) 无数 克服 困难 了 他 才 成功 获得 了\n(iii) 你 这么 呢 何必 讲究\n(iv) 学生 好 称赞 老师 他 个 是\n(v) 回答 他 从容 很 问题 总 是\nSECTION C\n(1) 根据课文内容回答问题：\n(i) “希望工程”是什么？\n(ii) 寄邮包的人是谁？他为什么给“我”寄邮包？\n(iii) “我”为什么说“你，是叔叔的‘希望工程’”？\n(iv) 差不多先生有什么特点？\n(v) 差不多先生是怎么死的？"
+}

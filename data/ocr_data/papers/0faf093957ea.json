@@ -1,0 +1,91 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Exam, 2017",
+  "academic_year": null,
+  "school_department": null,
+  "program": null,
+  "course_code": "SLG-507",
+  "course_title": "Texts of German Literature – II",
+  "time_allowed": "2 hrs",
+  "max_marks": "30",
+  "general_instructions": [
+    "Alle Fragen sind obligatorisch."
+  ],
+  "sections": [
+    {
+      "heading": "Bereich A:",
+      "subheading": null,
+      "instructions": "Punkt: 5+5",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Warum regt sich der Tourist so über die Ruhe und Gelassenheit des Fischers in der Kurzgeschichte Anekdote zur Senkung der Arbeitsmoral von Heinrich Böll auf?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Was wird in der Kurzgeschichte Masken von Max von der Grün alles hinter Masken versteckt?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Bereich B:",
+      "subheading": null,
+      "instructions": "Punkt: 10",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Wie wird die Geschichte der Vergewaltigung in der Ballade Heidenröslein von Goethe geboten?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Bereich C:",
+      "subheading": null,
+      "instructions": "Punkt: 10",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Die Ballade Der Gott und die Bajadere endet mit diesen Worten, die so etwas wie eine Moral bieten: Es freut sich die Gottheit der reuigen Sünder; Unsterbliche heben verlorene Kinder mit feurigen Armen zum Himmel empor. Bitte analysieren Sie diese Zeilen in ihren eigenen Worten!",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "22-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 25,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 25 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "0faf093957ea",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 10/Texts of German Literature-II [SLG 507].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T02:17:12",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Exam, 2017\nSLG-507\nTexts of German Literature – II\n2 hrs\n30\nAlle Fragen sind obligatorisch.\nBereich A:\nPunkt: 5+5\n1. Warum regt sich der Tourist so über die Ruhe und Gelassenheit des Fischers in der Kurzgeschichte Anekdote zur Senkung der Arbeitsmoral von Heinrich Böll auf?\n2. Was wird in der Kurzgeschichte Masken von Max von der Grün alles hinter Masken versteckt?\nBereich B:\nPunkt: 10\n1. Wie wird die Geschichte der Vergewaltigung in der Ballade Heidenröslein von Goethe geboten?\nBereich C:\nPunkt: 10\n1. Die Ballade Der Gott und die Bajadere endet mit diesen Worten, die so etwas wie eine Moral bieten: Es freut sich die Gottheit der reuigen Sünder; Unsterbliche heben verlorene Kinder mit feurigen Armen zum Himmel empor. Bitte analysieren Sie diese Zeilen in ihren eigenen Worten!"
+}

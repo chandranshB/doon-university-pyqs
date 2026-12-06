@@ -1,0 +1,119 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, odd Semester, 2016",
+  "academic_year": "2016",
+  "school_department": "School of social science",
+  "program": "M.Sc. (Economics) 7th Sem",
+  "course_code": "SSEI (512)",
+  "course_title": "Econometric Theory",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "What are the source of autocorrelation and explain Durbin Watson D static model",
+          "marks": "5 Marks",
+          "subquestions": [
+            {
+              "label": "OR",
+              "text": "How to identify hetroscadasticity, Brief about two important methods",
+              "marks": "5 Marks"
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "text": "Explain the consequences of Multicollinearity",
+          "marks": "5 Marks",
+          "subquestions": [
+            {
+              "label": "OR",
+              "text": "Discuss about Farrar Glauber test",
+              "marks": "5 Marks"
+            }
+          ]
+        },
+        {
+          "num": "3",
+          "text": "Explain the linear Probability Model",
+          "marks": "5 Marks",
+          "subquestions": [
+            {
+              "label": "OR",
+              "text": "Differentiate between logit and probit Model",
+              "marks": "5 Marks"
+            }
+          ]
+        },
+        {
+          "num": "4",
+          "text": "Differentiate between autoregressive and distributed Lag models",
+          "marks": "5 Marks",
+          "subquestions": [
+            {
+              "label": "OR",
+              "text": "Why and when we use Lags in econometric model, Explain",
+              "marks": "5 Marks"
+            }
+          ]
+        },
+        {
+          "num": "5",
+          "text": "What is Partial adjustment or stock adjustment Model",
+          "marks": "5 Marks",
+          "subquestions": [
+            {
+              "label": "Or",
+              "text": "Discuss about Kyock Model",
+              "marks": "5 Marks"
+            }
+          ]
+        },
+        {
+          "num": "6",
+          "text": "What is Almon Approach to distributed Lag Model",
+          "marks": "7 Marks",
+          "subquestions": [
+            {
+              "label": "OR",
+              "text": null,
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "16/12/16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 32,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 32 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "699062e1a78e",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 07/Econometric Theory [SSEI 512].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T02:09:59",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, odd Semester, 2016\n2016\nSchool of social science\nM.Sc. (Economics) 7th Sem\nSSEI (512)\nEconometric Theory\n3Hours\n50\n1 What are the source of autocorrelation and explain Durbin Watson D static model\nOR How to identify hetroscadasticity, Brief about two important methods\n2 Explain the consequences of Multicollinearity\nOR Discuss about Farrar Glauber test\n3 Explain the linear Probability Model\nOR Differentiate between logit and probit Model\n4 Differentiate between autoregressive and distributed Lag models\nOR Why and when we use Lags in econometric model, Explain\n5 What is Partial adjustment or stock adjustment Model\nOr Discuss about Kyock Model\n6 What is Almon Approach to distributed Lag Model\nOR None"
+}

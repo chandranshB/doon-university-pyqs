@@ -1,0 +1,115 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, IMBA- Eighth Semester, 2017",
+  "academic_year": "2017",
+  "school_department": "School of Management",
+  "program": "IMBA",
+  "course_code": "IMBA– 805",
+  "course_title": "Advertising & Sales Management",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt all Questions."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION – A",
+      "subheading": null,
+      "instructions": "(2x5 =10 Marks)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Define the following terms:-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a-",
+              "text": "TRP",
+              "marks": null
+            },
+            {
+              "label": "b-",
+              "text": "Sales Promotion",
+              "marks": null
+            },
+            {
+              "label": "c-",
+              "text": "Advertising Agency",
+              "marks": null
+            },
+            {
+              "label": "d-",
+              "text": "AIDA",
+              "marks": null
+            },
+            {
+              "label": "e-",
+              "text": "Print Media",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION - B",
+      "subheading": null,
+      "instructions": "Note: Attempt all Questions. (5x4=20 Marks)",
+      "questions": [
+        {
+          "num": "Q1:",
+          "text": "Distinguish between DAGMAR and Lavidge Steiner Model of Communication. Explain with suitable examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Explain in detail the relationship between Advertising and Integrated Marketing Communication. Quote examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Describe the vital role Social Web Media in the Advertising Domain today. Quote various players in this domain?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "Explain STP and its role in Advertising Planning & Management.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "23/3/17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "3fa552c77993",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 08/Advertising and Sales Management [IMBA 805].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T02:16:55",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, IMBA- Eighth Semester, 2017\n2017\nSchool of Management\nIMBA\nIMBA– 805\nAdvertising & Sales Management\n2 Hours\n30\nNote: Attempt all Questions.\nSECTION – A\n(2x5 =10 Marks)\nQ1. Define the following terms:-\na- TRP\nb- Sales Promotion\nc- Advertising Agency\nd- AIDA\ne- Print Media\nSECTION - B\nNote: Attempt all Questions. (5x4=20 Marks)\nQ1: Distinguish between DAGMAR and Lavidge Steiner Model of Communication. Explain with suitable examples.\nQ2. Explain in detail the relationship between Advertising and Integrated Marketing Communication. Quote examples.\nQ3. Describe the vital role Social Web Media in the Advertising Domain today. Quote various players in this domain?\nQ4. Explain STP and its role in Advertising Planning & Management."
+}

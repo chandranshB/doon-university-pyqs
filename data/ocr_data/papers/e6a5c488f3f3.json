@@ -1,0 +1,124 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Semester Examination, MBA- Fourth Semester, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Management",
+  "program": "MBA- Fourth Semester",
+  "course_code": "MMS – 540",
+  "course_title": "Services Marketing",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt all Questions from Sections A."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : Short answer type questions:",
+      "subheading": null,
+      "instructions": "2 Marks each",
+      "questions": [
+        {
+          "num": "1",
+          "text": "TAT",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Service Triangle",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Six Sigma",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Service Quality",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "ISO",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION-B (Long Answer Type)",
+      "subheading": null,
+      "instructions": "(Answer any 4 questions, each carrie 5 marks)",
+      "questions": [
+        {
+          "num": "Q1)",
+          "text": "Explain in details the FIVE-GAPS as highlighted in the Service Quality Model developed by Parasuram, Ziethaml & Berry.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2)",
+          "text": "Explain in detail— how the study & application of additional 3 P's namely people, process & physical evidence:- enable service provider to achieve sustainable competitive advantage.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3)",
+          "text": "Explain in detail as to why the demand for services marketing knowledge has increased in recent years? Quote practical examples?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4)",
+          "text": "Elucidate all the dimensions of Servicescape Model. Explain in detail with examples on every dimension.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q5).",
+          "text": "What are the various determinants of Service Quality? Explain in detail with examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 6,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 6 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "e6a5c488f3f3",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 04/Service Marketing [mms-540].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T02:16:21",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Semester Examination, MBA- Fourth Semester, 2016\n2016\nSchool of Management\nMBA- Fourth Semester\nMMS – 540\nServices Marketing\n2 Hours\n30\nNote: Attempt all Questions from Sections A.\nSECTION : Short answer type questions:\n2 Marks each\n1 TAT\n2 Service Triangle\n3 Six Sigma\n4 Service Quality\n5 ISO\nSECTION-B (Long Answer Type)\n(Answer any 4 questions, each carrie 5 marks)\nQ1) Explain in details the FIVE-GAPS as highlighted in the Service Quality Model developed by Parasuram, Ziethaml & Berry.\nQ2) Explain in detail— how the study & application of additional 3 P's namely people, process & physical evidence:- enable service provider to achieve sustainable competitive advantage.\nQ3) Explain in detail as to why the demand for services marketing knowledge has increased in recent years? Quote practical examples?\nQ4) Elucidate all the dimensions of Servicescape Model. Explain in detail with examples on every dimension.\nQ5). What are the various determinants of Service Quality? Explain in detail with examples."
+}

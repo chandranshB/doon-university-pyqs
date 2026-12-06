@@ -1,0 +1,82 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Internal Examinations, 2015-16",
+  "academic_year": null,
+  "school_department": null,
+  "program": "I MBA",
+  "course_code": "I MBA 401",
+  "course_title": "Quantitative Techniques",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Answer all Questions."
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What is a balanced transportation problem?",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is meant by “rim condition”?",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What are the methods of finding Initial Feasible Solution to a transportation problem?",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "A company has four plants at USA, UK, France and Germany manufacturing 200 units each. The company has to transport 150units of products to each of the three destinations: Iran, Iraq, and Syria. The unit cost of transporting products from each manufacturing center to each destination center is given below: Find the optimal transportation route.",
+          "marks": "12",
+          "table_markdown": "| | IRAN | IRAQ | SYRIA | SUPPLY |\n|---|---|---|---|---|\n| USA | 8 | 6 | 5 | 150 |\n| UK | 6 | 6 | 6 | 150 |\n| FRANCE | 10 | 8 | 4 | 150 |\n| GERMANY | 8 | 6 | 4 | 150 |\n| DEMAND | 200 | 200 | 200 | 600 |",
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Solve the following LP problem:\nMax z= 800 x1+600 x2+ 300 x3\nSubject to:\n10 x1+ 4x2+ 5 x3≤ 2000\n2x1+5 x2+ 4x3 ≤ 1000\nx1, x2, x3 ≥ 0",
+          "marks": "12",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "20-3-2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "f2299e2a935f",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 04/Quantitative Techniques [imba-401].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T02:20:48",
+  "plain_text": "Doon University\nInternal Examinations, 2015-16\nI MBA\nI MBA 401\nQuantitative Techniques\n2 Hours\n30\nAnswer all Questions.\n1. What is a balanced transportation problem?\n2 What is meant by “rim condition”?\n3 What are the methods of finding Initial Feasible Solution to a transportation problem?\n4. A company has four plants at USA, UK, France and Germany manufacturing 200 units each. The company has to transport 150units of products to each of the three destinations: Iran, Iraq, and Syria. The unit cost of transporting products from each manufacturing center to each destination center is given below: Find the optimal transportation route.\n| | IRAN | IRAQ | SYRIA | SUPPLY |\n|---|---|---|---|---|\n| USA | 8 | 6 | 5 | 150 |\n| UK | 6 | 6 | 6 | 150 |\n| FRANCE | 10 | 8 | 4 | 150 |\n| GERMANY | 8 | 6 | 4 | 150 |\n| DEMAND | 200 | 200 | 200 | 600 |\n5. Solve the following LP problem:\nMax z= 800 x1+600 x2+ 300 x3\nSubject to:\n10 x1+ 4x2+ 5 x3≤ 2000\n2x1+5 x2+ 4x3 ≤ 1000\nx1, x2, x3 ≥ 0"
+}

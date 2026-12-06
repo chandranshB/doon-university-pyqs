@@ -1,0 +1,82 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination, First Semester; 2012",
+  "academic_year": "2012",
+  "school_department": "School of Social Sciences",
+  "program": "M.Sc. Integrated (Economics)",
+  "course_code": "SSE(I)- 102",
+  "course_title": "Computer Application",
+  "time_allowed": "2 Hrs.",
+  "max_marks": "50",
+  "general_instructions": [
+    "All questions are compulsory"
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Describe in detail how to prepare an effective presentation. Write some popular PowerPoint presentation software's.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Describe in detail basic elements of Microsoft excel and write some popular spreadsheet software's.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What is a word processor and describe its features.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Describe in detail how to prepare a report in a word processor.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Describe in detail how to perform arithmetic and statistical functions with spreadsheet.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "15/10/2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "93f4ee7d6f56",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/M.A. Economics/Semester 01/Computer Application [sse-102].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T02:39:12",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination, First Semester; 2012\n2012\nSchool of Social Sciences\nM.Sc. Integrated (Economics)\nSSE(I)- 102\nComputer Application\n2 Hrs.\n50\nAll questions are compulsory\n1. Describe in detail how to prepare an effective presentation. Write some popular PowerPoint presentation software's.\n2. Describe in detail basic elements of Microsoft excel and write some popular spreadsheet software's.\n3. What is a word processor and describe its features.\n4. Describe in detail how to prepare a report in a word processor.\n5. Describe in detail how to perform arithmetic and statistical functions with spreadsheet."
+}

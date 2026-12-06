@@ -1,0 +1,113 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination, Fourth Semester, 2016",
+  "academic_year": null,
+  "school_department": "School of Management",
+  "program": null,
+  "course_code": "MMS 542",
+  "course_title": "Organization Development & Change",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Attempt any five questions in about 50-100 words each. (Marks 5*2=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Define Organizational Development.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is laboratory training ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is Kurt Lewin's change model?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What are the elements of action research model?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What is diagnosis in context of OD?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "What is normative model?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Attempt any two questions in about 500 words each. (Marks: 2*10=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "\"Organization Development is a process for teaching people how to solve problems, take advantage of opportunities and learn how to do that better and better over time.\" Amplify the statement and explain the nature of Organization Development.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "The action research model will continue to be the dominant methodological basis for planned change in near future\". In the light of this statement explain the Action Research Model in detail.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "“OD is more than a set of tools and techniques “. Discuss the evolution of Organization Development in the light of this statement.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "7ce58b010b5d",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 04/Organizational Development and Change [mms-542].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T01:57:32",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination, Fourth Semester, 2016\nSchool of Management\nMMS 542\nOrganization Development & Change\n2 Hours\n30\nSECTION: A\nAttempt any five questions in about 50-100 words each. (Marks 5*2=10)\n1 Define Organizational Development.\n2 What is laboratory training ?\n3 What is Kurt Lewin's change model?\n4 What are the elements of action research model?\n5 What is diagnosis in context of OD?\n6 What is normative model?\nSECTION: B\nAttempt any two questions in about 500 words each. (Marks: 2*10=20)\n1 \"Organization Development is a process for teaching people how to solve problems, take advantage of opportunities and learn how to do that better and better over time.\" Amplify the statement and explain the nature of Organization Development.\n2 The action research model will continue to be the dominant methodological basis for planned change in near future\". In the light of this statement explain the Action Research Model in detail.\n3 “OD is more than a set of tools and techniques “. Discuss the evolution of Organization Development in the light of this statement."
+}

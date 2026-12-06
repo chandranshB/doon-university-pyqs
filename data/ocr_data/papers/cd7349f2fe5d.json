@@ -1,0 +1,138 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination, 2016",
+  "academic_year": null,
+  "school_department": "Department of Spanish Studies School of Languages",
+  "program": "M.A. Integrated Semester II",
+  "course_code": "SLS-110",
+  "course_title": "Spanish History & Culture II",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt all questions."
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Answer the following questions. (Marks: 5x1=5)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write 3 major events of 1492, Spain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Define \"Convivencia\".",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Who was Manuel Godoy?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Who were \"Guerrillos\"?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What were \"taifas\"?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Answer any 4 the following in 150-200 words. (Marks: 3x3=9)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What was The Second Republic, Spain?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "How Spain became a democratic nation? Explain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What were the reforms given by Republicans? Explain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Explain briefly The Golden Age of Spain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Answer the following questions (500-700 words) (Marks: 2x8=16)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain The French Invasion of Spain & Constitution of Cadiz,1812",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Write an essay on The Spanish Civil War, its impact on Spain and on Spanish society and Foreign intervention during Franco's Regime.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "4-4-2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "cd7349f2fe5d",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 02/Spanish History and Culture-II [sls-110].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T02:05:37",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination, 2016\nDepartment of Spanish Studies School of Languages\nM.A. Integrated Semester II\nSLS-110\nSpanish History & Culture II\n2 hours\n30\nNote: Attempt all questions.\nSection A\nAnswer the following questions. (Marks: 5x1=5)\n1 Write 3 major events of 1492, Spain.\n2 Define \"Convivencia\".\n3 Who was Manuel Godoy?\n4 Who were \"Guerrillos\"?\n5 What were \"taifas\"?\nSection B\nAnswer any 4 the following in 150-200 words. (Marks: 3x3=9)\n1 What was The Second Republic, Spain?\n2 How Spain became a democratic nation? Explain.\n3 What were the reforms given by Republicans? Explain.\n4 Explain briefly The Golden Age of Spain.\nSection C\nAnswer the following questions (500-700 words) (Marks: 2x8=16)\n1 Explain The French Invasion of Spain & Constitution of Cadiz,1812\n2 Write an essay on The Spanish Civil War, its impact on Spain and on Spanish society and Foreign intervention during Franco's Regime."
+}

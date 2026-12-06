@@ -1,0 +1,117 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "END TERM EXAMINATION, DECEMBER-2016, SCHOOL OF MASS COMMUNICATION",
+  "academic_year": "DECEMBER-2016",
+  "school_department": "SCHOOL OF MASS COMMUNICATION",
+  "program": "5 YEAR INTEGRATED MSc, Ist SEMESTER",
+  "course_code": "SSG 571(1)",
+  "course_title": "ENGLISH LANGUAGE, LITERATURE AND APPLICATIONS.",
+  "time_allowed": "3hrs",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section – A",
+      "subheading": null,
+      "instructions": "Explain the following terms with suitable examples:",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Essay writing",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Subjective Essay",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Objective Essays",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Prose writing",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Poetry/Verse",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "6.",
+          "text": "Write an application to the Registrar of your university requesting him to give you some time to pay the fees, as due to demonetisation it is difficult to arrange and transact the money, due to long ques outside the banks etc.",
+          "marks": "7m",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Write a short objective essay (250words) of how cashless transactions will help reduce black money.",
+          "marks": "8m",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "8.",
+          "text": "Write all the salient (important) points mentioned by A.C. Benson in his essay on ‘The Art of the Essayist’, which helps to beautify the expression of any subjective essay.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "19/12/16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 15,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 15 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "d9c68b6f7112",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 01/English Language,Literature and Applications [ssg 571].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T02:04:14",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEND TERM EXAMINATION, DECEMBER-2016, SCHOOL OF MASS COMMUNICATION\nDECEMBER-2016\nSCHOOL OF MASS COMMUNICATION\n5 YEAR INTEGRATED MSc, Ist SEMESTER\nSSG 571(1)\nENGLISH LANGUAGE, LITERATURE AND APPLICATIONS.\n3hrs\n50\nSection – A\nExplain the following terms with suitable examples:\n1. Essay writing\n2. Subjective Essay\n3. Objective Essays\n4. Prose writing\n5. Poetry/Verse\nSection – B\n6. Write an application to the Registrar of your university requesting him to give you some time to pay the fees, as due to demonetisation it is difficult to arrange and transact the money, due to long ques outside the banks etc.\n7. Write a short objective essay (250words) of how cashless transactions will help reduce black money.\nSection – C\n8. Write all the salient (important) points mentioned by A.C. Benson in his essay on ‘The Art of the Essayist’, which helps to beautify the expression of any subjective essay."
+}

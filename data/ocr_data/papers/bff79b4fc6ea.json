@@ -1,0 +1,178 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Semester Examination, 2017 (Semester- IV)",
+  "academic_year": "2017",
+  "school_department": "School of Languages",
+  "program": "MA Integrated Chinese",
+  "course_code": "SLC- 208",
+  "course_title": "Composition-II",
+  "time_allowed": "2hrs",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section – A",
+      "subheading": null,
+      "instructions": "(Any 2, 2*10=20, word limit 600)",
+      "questions": [
+        {
+          "num": "a",
+          "text": "写一篇记叙童年趣事的作文。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "b",
+          "text": "写一篇作文，介绍你的家乡。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "c",
+          "text": "写一篇小故事，故事内容可以自编，也可以在本国的民间故事，历史故事，寓言，童话中选。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – B",
+      "subheading": null,
+      "instructions": "Make sentences with the following words and expressions (Any 5, 5*1=5).",
+      "questions": [
+        {
+          "num": "a",
+          "text": "拿起。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "b",
+          "text": "递给。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "c",
+          "text": "跑出。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "d",
+          "text": "不知不觉",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "e",
+          "text": "办手续",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "f",
+          "text": "禁不住",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "g",
+          "text": "一。 。 就。 。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – C",
+      "subheading": null,
+      "instructions": "Make a meaningful paragraph by rearranging the following sentences. (5 marks)",
+      "questions": [
+        {
+          "num": "a",
+          "text": "我本来以为只要 10 天左右就可以翻译完。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "b",
+          "text": "我把文章全部读懂就花了差不多一个星期。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "c",
+          "text": "这件事害得我寒假哪儿都没去成。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "d",
+          "text": "我必须利用寒假翻译两篇文章，一篇是汉译英，一篇是英译汉。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "e",
+          "text": "我很快就发现我估计错了。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "f",
+          "text": "我的整个寒假都是在学校度过的。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "g",
+          "text": "三个星期过去了我还没有译完。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "23/3/2017"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "bff79b4fc6ea",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 04/Composition-II [SLC 208]_1378.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T02:27:53",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Semester Examination, 2017 (Semester- IV)\n2017\nSchool of Languages\nMA Integrated Chinese\nSLC- 208\nComposition-II\n2hrs\n30\nSection – A\n(Any 2, 2*10=20, word limit 600)\na 写一篇记叙童年趣事的作文。\nb 写一篇作文，介绍你的家乡。\nc 写一篇小故事，故事内容可以自编，也可以在本国的民间故事，历史故事，寓言，童话中选。\nSection – B\nMake sentences with the following words and expressions (Any 5, 5*1=5).\na 拿起。\nb 递给。\nc 跑出。\nd 不知不觉\ne 办手续\nf 禁不住\ng 一。 。 就。 。\nSection – C\nMake a meaningful paragraph by rearranging the following sentences. (5 marks)\na 我本来以为只要 10 天左右就可以翻译完。\nb 我把文章全部读懂就花了差不多一个星期。\nc 这件事害得我寒假哪儿都没去成。\nd 我必须利用寒假翻译两篇文章，一篇是汉译英，一篇是英译汉。\ne 我很快就发现我估计错了。\nf 我的整个寒假都是在学校度过的。\ng 三个星期过去了我还没有译完。"
+}

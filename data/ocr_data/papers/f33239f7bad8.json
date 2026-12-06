@@ -1,0 +1,92 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, December 2016",
+  "academic_year": null,
+  "school_department": "School of Media and Communication Studies",
+  "program": "5 Years Integrated M.A. in Media and Communication Studies, Semester I",
+  "course_code": "COMM 103",
+  "course_title": "Basic Computer Application for Media",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Part A",
+      "subheading": null,
+      "instructions": "(10 Marks)",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Write short note on any two of the following (Max. 160 words)",
+          "marks": "(Marks 2.5 X2= 5 Marks)",
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Corel Draw",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Video Editing",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Web Journalism",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.3",
+          "text": "“Mobile phone has changed the watching and listening habits of the people.” Give your Opinion with suitable examples.",
+          "marks": "(5 Marks)",
+          "subquestions": [
+            {
+              "label": "OR",
+              "text": "“ Social media has changed the style of Journalism” Discuss.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Part B",
+      "subheading": null,
+      "instructions": "(40 Marks)",
+      "questions": [
+        {
+          "num": "",
+          "text": "Related Assignments/Production",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "7-12-16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "f33239f7bad8",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 01/Basic Computer Application for Media [comm 103].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T02:02:05",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, December 2016\nSchool of Media and Communication Studies\n5 Years Integrated M.A. in Media and Communication Studies, Semester I\nCOMM 103\nBasic Computer Application for Media\n3 Hours\n50\nPart A\n(10 Marks)\nQ.1 Write short note on any two of the following (Max. 160 words)\n(a) Corel Draw\n(b) Video Editing\n(c) Web Journalism\nQ.3 “Mobile phone has changed the watching and listening habits of the people.” Give your Opinion with suitable examples.\nOR “ Social media has changed the style of Journalism” Discuss.\nPart B\n(40 Marks)\nRelated Assignments/Production"
+}

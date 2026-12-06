@@ -1,0 +1,118 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination, Fourth Semester, 2013",
+  "academic_year": "2013",
+  "school_department": "School of Management",
+  "program": "MBA",
+  "course_code": "MMS- 547",
+  "course_title": "Cross Cultural Consumer Buying Behavior",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note : Attempt any three Questions."
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Describe the needs that the following products would satisfy. Based on your answer, in each case suggest what appeals should the marketer use to motivate the customers to buy the products?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "A music system",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "A motorcycle",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "A washing machine",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2.",
+          "text": "For the following products, suggest the type of reference groups that can be expected to influence the purchase decisions. Justify your answer in each of the case:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Expensive watches",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Refrigerators",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Vacation packages",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3.",
+          "text": "Describe the role of cultural values in influencing consumer behavior. How would you, as a marketer of credit cards utilize your knowledge of culture to market these products in India? Discuss in detail.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Write short notes on:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Theories of Consumer Choice",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Consumer involvement, knowledge, and problem-solving variations",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "2.4.2013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "ef7b6f708c07",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 04/Cross Cultural Consumer Buying Behaviour [mms-547(2013)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T02:16:40",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination, Fourth Semester, 2013\n2013\nSchool of Management\nMBA\nMMS- 547\nCross Cultural Consumer Buying Behavior\n2 hours\n30\nNote : Attempt any three Questions.\n1. Describe the needs that the following products would satisfy. Based on your answer, in each case suggest what appeals should the marketer use to motivate the customers to buy the products?\n1. A music system\n2. A motorcycle\n3. A washing machine\n2. For the following products, suggest the type of reference groups that can be expected to influence the purchase decisions. Justify your answer in each of the case:\n1. Expensive watches\n2. Refrigerators\n3. Vacation packages\n3. Describe the role of cultural values in influencing consumer behavior. How would you, as a marketer of credit cards utilize your knowledge of culture to market these products in India? Discuss in detail.\n4. Write short notes on:\n1. Theories of Consumer Choice\n2. Consumer involvement, knowledge, and problem-solving variations"
+}

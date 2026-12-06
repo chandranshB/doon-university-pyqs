@@ -1,0 +1,138 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, Third Semester",
+  "academic_year": null,
+  "school_department": "Department of German Studies",
+  "program": "MA Integrated- ( German)",
+  "course_code": "SLG-203",
+  "course_title": "Contemporary German Speaking Countries",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "(2X5=10 Marks) (Nur Fünf)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Wann findet Konferenz von Jalta statt. Was war sein Ergebnis",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Was bedeutet Truman Doktrin",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Was für ein Parlament gibt es in der Schweiz",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Schreiben Sie die Namen von Bundesländer von Österreich",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Was bedeutet Auseinandersetzung von Weltanschauung",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Welche Sehenswürdigkeiten von Deutschland kennen Sie",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "(5X4=20 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Erklären Sie bitte “kalter Krieg”",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Schreiben Sie über “Großherzogtum Luxemburg”",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Was wissen Sie über Währungsreform in Indien",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Erläutern Sie bitte “Konferenz von Potsdam”",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "(7.5X2+5=20Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Erklären Sie bitte diese Begriffe\nNATO\nWarschauer Pakt\nWährungsreform in Deutschland",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "5/12/16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 45,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 45 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "5f09bf2eb93c",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 03/Contemperory German Speaking Countries [slg 203].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T01:58:45",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, Third Semester\nDepartment of German Studies\nMA Integrated- ( German)\nSLG-203\nContemporary German Speaking Countries\n3 Hours\n50\nSection A\n(2X5=10 Marks) (Nur Fünf)\n1 Wann findet Konferenz von Jalta statt. Was war sein Ergebnis\n2 Was bedeutet Truman Doktrin\n3 Was für ein Parlament gibt es in der Schweiz\n4 Schreiben Sie die Namen von Bundesländer von Österreich\n5 Was bedeutet Auseinandersetzung von Weltanschauung\n6 Welche Sehenswürdigkeiten von Deutschland kennen Sie\nSection B\n(5X4=20 Marks)\n1 Erklären Sie bitte “kalter Krieg”\n2 Schreiben Sie über “Großherzogtum Luxemburg”\n3 Was wissen Sie über Währungsreform in Indien\n4 Erläutern Sie bitte “Konferenz von Potsdam”\nSection C\n(7.5X2+5=20Marks)\n1 Erklären Sie bitte diese Begriffe\nNATO\nWarschauer Pakt\nWährungsreform in Deutschland"
+}

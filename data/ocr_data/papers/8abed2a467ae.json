@@ -1,0 +1,99 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "Make-UP Exam , OCTOBER 2014",
+  "academic_year": null,
+  "school_department": "SCHOOL OF MASS COMMUNICATION",
+  "program": "MA INTEGRATED",
+  "course_code": "COMM-100",
+  "course_title": "LANGUAGE SKILLS",
+  "time_allowed": "2hrs",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section – A",
+      "subheading": null,
+      "instructions": "8m",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Define and explain any 4 parts of speech with a sentence to demonstrate your definition.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Explain how a full-stop, comma, colon and apostrophe are used in sentences of your own.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – B",
+      "subheading": null,
+      "instructions": "10m",
+      "questions": [
+        {
+          "num": "3.",
+          "text": "Write a letter to your course instructor to help you decide on the subject you need to specialise in, based on your abilities and future career prospects.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Write a letter to your HOD to help you find a suitable organization where you could complete your internship during your summer vacation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – C",
+      "subheading": null,
+      "instructions": "12m",
+      "questions": [
+        {
+          "num": "5.",
+          "text": "How does taking an interview of famous personalities, help a Media House?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "How do interactions with the public through the media help the politicians?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "8abed2a467ae",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 01/Language Skills [comm-100].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T02:36:37",
+  "plain_text": "DOON UNIVERSITY\nMake-UP Exam , OCTOBER 2014\nSCHOOL OF MASS COMMUNICATION\nMA INTEGRATED\nCOMM-100\nLANGUAGE SKILLS\n2hrs\n30\nSection – A\n8m\n1. Define and explain any 4 parts of speech with a sentence to demonstrate your definition.\n2. Explain how a full-stop, comma, colon and apostrophe are used in sentences of your own.\nSection – B\n10m\n3. Write a letter to your course instructor to help you decide on the subject you need to specialise in, based on your abilities and future career prospects.\n4. Write a letter to your HOD to help you find a suitable organization where you could complete your internship during your summer vacation.\nSection – C\n12m\n5. How does taking an interview of famous personalities, help a Media House?\n6. How do interactions with the public through the media help the politicians?"
+}

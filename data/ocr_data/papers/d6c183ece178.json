@@ -1,0 +1,89 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2017, Fourth Semester",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": null,
+  "course_code": "LEL 441",
+  "course_title": "Hispanic World II",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt any 5 questions."
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is multiculturalism in the context of Latin America?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "How can you compare British colonial history with the Spanish colonialism in America Latina? Also point out the differences in the attitude of the two colonial forces towards their colonies.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is the theme of the movie The Milagro Beanfield War ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Describe the story of Cristopher Columbus through the movie –“1498- The Conquest of Paradise”?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Discover the journey of Che Guevara through Latin America based on the movie The Motorcycle Diaries?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "What are the incidents which the movie ‘Bordertown’ explores?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "28-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "d6c183ece178",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 04/Hispanic World-II [LEL 441]_1580.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-06T02:02:22",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2017, Fourth Semester\nSchool of Languages\nLEL 441\nHispanic World II\n2 hours\n30\nAttempt any 5 questions.\n1 What is multiculturalism in the context of Latin America?\n2 How can you compare British colonial history with the Spanish colonialism in America Latina? Also point out the differences in the attitude of the two colonial forces towards their colonies.\n3 What is the theme of the movie The Milagro Beanfield War ?\n4 Describe the story of Cristopher Columbus through the movie –“1498- The Conquest of Paradise”?\n5 Discover the journey of Che Guevara through Latin America based on the movie The Motorcycle Diaries?\n6 What are the incidents which the movie ‘Bordertown’ explores?"
+}

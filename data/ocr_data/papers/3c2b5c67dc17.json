@@ -1,0 +1,136 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Mid Semester Examination, 2016",
+  "academic_year": null,
+  "school_department": "School of Social Sciences",
+  "program": "MSc Semester – VI (Economics)",
+  "course_code": "SSEI - 655",
+  "course_title": "Regional Development with Special Emphasis On Uttarakhand",
+  "time_allowed": "2hrs",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section -A",
+      "subheading": null,
+      "instructions": "(4x2 = 8 Marks) Attempt all questions",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Write a brief note on the forest resources of Uttarakhand.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What are the different classes of urbanization according to the Census of India?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Briefly discuss the various health problems that affect the development of the state.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "How can one’s occupation have an effect on the life expectancy?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section –B",
+      "subheading": null,
+      "instructions": "(4x3 =12 Marks) Attempt all questions",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What is HDI and how is it measured?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Define Demographic Dividend and explain the demographic features of Uttarakhand.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "How can women be encouraged to take part in the modern world? (In context of Uttarakhand).",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Define poverty. State different methods to calculate poverty and what are the different policies formed by the government to reduce poverty?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section -C",
+      "subheading": null,
+      "instructions": "(2x5 = 10 Marks) Attempt any two questions",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Discuss the various problems in education scenario of the state. What are the recommendations from your point of view?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Discuss the sectoral employment pattern of Uttarakhand.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Discuss the role of fertility and its effect on the state’s development process.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "4-4-2016."
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "3c2b5c67dc17",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 06/Regional Development with Special Emphasis on Uttarakhand [ssei-655].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-06T02:20:29",
+  "plain_text": "Doon University, Dehradun\nMid Semester Examination, 2016\nSchool of Social Sciences\nMSc Semester – VI (Economics)\nSSEI - 655\nRegional Development with Special Emphasis On Uttarakhand\n2hrs\n30\nSection -A\n(4x2 = 8 Marks) Attempt all questions\n1. Write a brief note on the forest resources of Uttarakhand.\n2. What are the different classes of urbanization according to the Census of India?\n3. Briefly discuss the various health problems that affect the development of the state.\n4. How can one’s occupation have an effect on the life expectancy?\nSection –B\n(4x3 =12 Marks) Attempt all questions\n1. What is HDI and how is it measured?\n2. Define Demographic Dividend and explain the demographic features of Uttarakhand.\n3. How can women be encouraged to take part in the modern world? (In context of Uttarakhand).\n4. Define poverty. State different methods to calculate poverty and what are the different policies formed by the government to reduce poverty?\nSection -C\n(2x5 = 10 Marks) Attempt any two questions\n1. Discuss the various problems in education scenario of the state. What are the recommendations from your point of view?\n2. Discuss the sectoral employment pattern of Uttarakhand.\n3. Discuss the role of fertility and its effect on the state’s development process."
+}
