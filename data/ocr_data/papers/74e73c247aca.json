@@ -1,0 +1,145 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, First Semester, 2012",
+  "academic_year": "2012",
+  "school_department": "School of Communication",
+  "program": "MA Communication",
+  "course_code": "COMM 517",
+  "course_title": "Media Laws & Ethics",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A Attempt any Five.( 150-200 words)",
+      "subheading": null,
+      "instructions": "Write in short about:",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "CyberCrime",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Copyright",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Plagiarism",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Section 5 of OSA",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Article 19(2)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Conflict of Interest",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Antinomian Ethics",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "RTI",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B .( 400- 500 words)",
+      "subheading": null,
+      "instructions": "Attempt any two.",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "What do you mean by Contempt of Court? Describe the types of contempts under the Contempt of Courts Act, 1971?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "What is Defamation? Describe the traditional defences against a Libel?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Define the term “invasion of privacy?” Describe the main circumstances in which a reporter may face invasion of privacy?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section:C",
+      "subheading": "Assignment work",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "“The best people to make laws for the press are journalists themselves.” Write a 800-1000 words commentary on it with appropriate reasons and case studies.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "10/12/2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "74e73c247aca",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 01/Media Laws and Ethics [comm-517].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-07T01:32:30",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, First Semester, 2012\n2012\nSchool of Communication\nMA Communication\nCOMM 517\nMedia Laws & Ethics\n3 Hours\n50\nNote: Attempt All Questions from Sections A,B,C.\nSECTION : A Attempt any Five.( 150-200 words)\nWrite in short about:\n1. CyberCrime\n2. Copyright\n3. Plagiarism\n4. Section 5 of OSA\n5. Article 19(2)\n6. Conflict of Interest\n7. Antinomian Ethics\n8. RTI\nSECTION : B .( 400- 500 words)\nAttempt any two.\nQ1. What do you mean by Contempt of Court? Describe the types of contempts under the Contempt of Courts Act, 1971?\nQ2. What is Defamation? Describe the traditional defences against a Libel?\nQ3. Define the term “invasion of privacy?” Describe the main circumstances in which a reporter may face invasion of privacy?\nSection:C\nAssignment work\nQ1. “The best people to make laws for the press are journalists themselves.” Write a 800-1000 words commentary on it with appropriate reasons and case studies."
+}

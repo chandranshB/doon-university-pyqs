@@ -1,0 +1,131 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Midsem Examination, 2014",
+  "academic_year": "2014",
+  "school_department": "School of Environment & Natural Resources",
+  "program": "M.Sc. (EVS&NRM)",
+  "course_code": "EES- 619",
+  "course_title": "Green Technologies",
+  "time_allowed": "2.00 h",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A: 10 marks",
+      "subheading": null,
+      "instructions": "Attempt any 4 question (each carry 2.5 marks)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Write a short note on Green Technology?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What is 3R approach?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Write a note on Viability in context of- Green Technology.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Name the largest source of Green Energy in India.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "What the PV and CSP stands for?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B: 10 marks",
+      "subheading": null,
+      "instructions": "Attempt any two questions (each carry 5 marks). Answer within 200 words.",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What are the 4 goals of Green Technology?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Power available from the wind is a how mathmatically related to wind speed?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What are Run-of-the-river-hydroelectricity-systems?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C: 10 marks",
+      "subheading": null,
+      "instructions": "Attempt any one questions. (Each carry 10 marks). Answer within 500 words.",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What is the difference bwetween Cradle to grave and Cradle to Cradle approach? Exaplin with examples and Diagram.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Write in deatil about Green Energy, and its perspective in India.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "Third Semester"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 19,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 19 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "dbd5c093bf35",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 03/Green Technologies [ees-619].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-07T01:28:16",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMidsem Examination, 2014\n2014\nSchool of Environment & Natural Resources\nM.Sc. (EVS&NRM)\nEES- 619\nGreen Technologies\n2.00 h\n30\nSection A: 10 marks\nAttempt any 4 question (each carry 2.5 marks)\n1. Write a short note on Green Technology?\n2. What is 3R approach?\n3. Write a note on Viability in context of- Green Technology.\n4. Name the largest source of Green Energy in India.\n5. What the PV and CSP stands for?\nSection B: 10 marks\nAttempt any two questions (each carry 5 marks). Answer within 200 words.\n1. What are the 4 goals of Green Technology?\n2. Power available from the wind is a how mathmatically related to wind speed?\n3. What are Run-of-the-river-hydroelectricity-systems?\nSection C: 10 marks\nAttempt any one questions. (Each carry 10 marks). Answer within 500 words.\n1. What is the difference bwetween Cradle to grave and Cradle to Cradle approach? Exaplin with examples and Diagram.\n2. Write in deatil about Green Energy, and its perspective in India."
+}

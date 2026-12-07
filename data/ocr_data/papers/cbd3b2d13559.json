@@ -1,0 +1,143 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY DEHRADUN",
+  "exam_title": "Mid Semester Examination -2017",
+  "academic_year": null,
+  "school_department": "Department of English, School of Languages",
+  "program": "M.A. English, IV Semester",
+  "course_code": "SLE 513",
+  "course_title": "Literary Theory-II",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": "Answer the following questions briefly in about 25-30 words each:",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Name two important works by Edward Said.",
+          "marks": "(2)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "According to Marx who determines the consciousness?",
+          "marks": "(1)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Who gave the five element model of base and superstructure?",
+          "marks": "(1)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Foucault's What is an Author is the consequence of an essay by a poststructuralist critic. Name the work and the critic.",
+          "marks": "(2)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": "Answer the following in about 150-250 words each:",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What does Raymond-Williams mean by the term ‘determinant’?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is Ideology?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Discuss the problems posed by author’s name.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What are the three designations of Orientalism according to Said. What does each one refer to?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": "Answer any two of the following questions in about 750 words each:",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Discuss author function in detail.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What are Repressive and Ideological State Apparatuses? Discuss any four Ideological State Apparatuses.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Define Oriental, Orient, Orientalist and Orientalism. What is the role of discourse in Orientalism?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Discuss in detail Base and Superstructure by Raymond Williams.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "22-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 925,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "cbd3b2d13559",
+  "source_path": "01_Question_Papers (PYQs)/Department of English/M.A. English/Semester 04/Literary Theory-II [SLE 513].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-07T01:22:14",
+  "plain_text": "DOON UNIVERSITY DEHRADUN\nMid Semester Examination -2017\nDepartment of English, School of Languages\nM.A. English, IV Semester\nSLE 513\nLiterary Theory-II\n2 hours\n30\nAnswer the following questions briefly in about 25-30 words each:\n1 Name two important works by Edward Said.\n2 According to Marx who determines the consciousness?\n3 Who gave the five element model of base and superstructure?\n4 Foucault's What is an Author is the consequence of an essay by a poststructuralist critic. Name the work and the critic.\nAnswer the following in about 150-250 words each:\n1 What does Raymond-Williams mean by the term ‘determinant’?\n2 What is Ideology?\n3 Discuss the problems posed by author’s name.\n4 What are the three designations of Orientalism according to Said. What does each one refer to?\nAnswer any two of the following questions in about 750 words each:\n1 Discuss author function in detail.\n2 What are Repressive and Ideological State Apparatuses? Discuss any four Ideological State Apparatuses.\n3 Define Oriental, Orient, Orientalist and Orientalism. What is the role of discourse in Orientalism?\n4 Discuss in detail Base and Superstructure by Raymond Williams."
+}

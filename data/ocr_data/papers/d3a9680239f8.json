@@ -1,0 +1,183 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY DEHRADUN",
+  "exam_title": "Midterm Examination: March, 2017",
+  "academic_year": "2017",
+  "school_department": "School of Social Sciences",
+  "program": "M Sc (Economics), Fourth Semester",
+  "course_code": "8SEI- 224",
+  "course_title": "ENVIRONMENTAL ECONOMICS",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt all sections."
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": "Short Answer Type Questions to be answered in about 50-75 words",
+      "instructions": "Write short notes on any Four Questions.",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Air Pollution",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Water Pollution",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Sustainable Development",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Bio-diversity",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Marine Pollution",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Global Warming",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Ozone Depletion",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": "Short Answer Type Questions to be answered in about 250 words each",
+      "instructions": "Attempt any FOUR Questions.",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Discuss causes sources and scope of Environmental Damage.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Evaluate Environmental Policy Planning.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Discuss the circular flow model in context of environmental economics.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Discuss the infamous Deepwater Horizon Oil Spill began on April 20, 2010 in the Gulf of Mexico.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Write a note on significance of Kyoto Protocol",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Write a note on Paris Agreement in context of environment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": "Long Answer Type Questions to be answered in about 750 words",
+      "instructions": "Attempt any TWO Questions.",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Discuss the relationship between environment quality and economic development in relevance of Kuznet Curve.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Discuss an economic perspective of Namami Gange program.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Discuss Earth Summit and Agenda 21 in context of growing concern for environment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "location": "header",
+      "printed_text": "Course: ENVIRONMENTAL ECONOMICS",
+      "corrected_text": "8SEI- 224",
+      "kind": "handwritten_override",
+      "likely_intent": "genuine_correction"
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "minor_errata",
+    "score": 94,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [
+      "'Course: ENVIRONMENTAL ECONOMICS' corrected to '8SEI- 224' in scan (header)"
+    ],
+    "warnings": []
+  },
+  "id": "d3a9680239f8",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 04/Environmental Economics [SSEI 224].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-07T01:54:32",
+  "plain_text": "DOON UNIVERSITY DEHRADUN\nMidterm Examination: March, 2017\n2017\nSchool of Social Sciences\nM Sc (Economics), Fourth Semester\n8SEI- 224\nENVIRONMENTAL ECONOMICS\n2 Hours\n30\nAttempt all sections.\nSection A\nShort Answer Type Questions to be answered in about 50-75 words\nWrite short notes on any Four Questions.\n1. Air Pollution\n2. Water Pollution\n3. Sustainable Development\n4. Bio-diversity\n5. Marine Pollution\n6. Global Warming\n7. Ozone Depletion\nSection B\nShort Answer Type Questions to be answered in about 250 words each\nAttempt any FOUR Questions.\n1. Discuss causes sources and scope of Environmental Damage.\n2. Evaluate Environmental Policy Planning.\n3. Discuss the circular flow model in context of environmental economics.\n4. Discuss the infamous Deepwater Horizon Oil Spill began on April 20, 2010 in the Gulf of Mexico.\n5. Write a note on significance of Kyoto Protocol\n6. Write a note on Paris Agreement in context of environment.\nSection C\nLong Answer Type Questions to be answered in about 750 words\nAttempt any TWO Questions.\n1. Discuss the relationship between environment quality and economic development in relevance of Kuznet Curve.\n2. Discuss an economic perspective of Namami Gange program.\n3. Discuss Earth Summit and Agenda 21 in context of growing concern for environment."
+}

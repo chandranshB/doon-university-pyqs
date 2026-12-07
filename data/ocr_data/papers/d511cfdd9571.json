@@ -1,0 +1,160 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, First Semester, 2016-17",
+  "academic_year": "2016-17",
+  "school_department": "School of Management",
+  "program": null,
+  "course_code": "MMS-501",
+  "course_title": "Foundations of Management",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Attempt all questions in brief. (Marks: 10*3=30)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What are the barriers to effective delegation?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What are the various functions of management?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Briefly explain the three administrative skills used by managers?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What are the different types of control?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What are the elements of organisational culture?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "What is line and staff relationship?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Why do people resist change?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "What are the advantages of decentralisation?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "What is the basic assumption of Maslow's theory?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "Distinguish between Theory X and Theory Y.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Attempt any two questions: (Marks: 10*2=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain the Hawthorne Experiments given by Elton Mayo. Do you think informal organisations are important in organisations?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Why is planning known as primary function of management? Describe the steps involved in planning process.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain Herzberg's theory of motivation. How is it different from Maslow's Theory?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Outline the basic theory of Managerial Grid. Which leadership style in the grid is most effective? Give reasons to support your answer.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "location": "question",
+      "printed_text": "What are the elements of organisational culture?",
+      "corrected_text": null,
+      "kind": "struck_through",
+      "likely_intent": "damaged_scan"
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "8-12-16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Damaged or cropped scan area in question: 'What are the elements of organisational culture?'."
+    ]
+  },
+  "id": "d511cfdd9571",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 01/Foundations of Management [mms 501].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-07T01:20:19",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, First Semester, 2016-17\n2016-17\nSchool of Management\nMMS-501\nFoundations of Management\n3 Hours\n50\nSECTION: A\nAttempt all questions in brief. (Marks: 10*3=30)\n1 What are the barriers to effective delegation?\n2 What are the various functions of management?\n3 Briefly explain the three administrative skills used by managers?\n4 What are the different types of control?\n5 What are the elements of organisational culture?\n6 What is line and staff relationship?\n7 Why do people resist change?\n8 What are the advantages of decentralisation?\n9 What is the basic assumption of Maslow's theory?\n10 Distinguish between Theory X and Theory Y.\nSECTION: B\nAttempt any two questions: (Marks: 10*2=20)\n1 Explain the Hawthorne Experiments given by Elton Mayo. Do you think informal organisations are important in organisations?\n2 Why is planning known as primary function of management? Describe the steps involved in planning process.\n3 Explain Herzberg's theory of motivation. How is it different from Maslow's Theory?\n4 Outline the basic theory of Managerial Grid. Which leadership style in the grid is most effective? Give reasons to support your answer."
+}

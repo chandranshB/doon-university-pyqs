@@ -1,0 +1,134 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, First Semester, 2015",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "2 Years M.A. in Communication, Semester III",
+  "course_code": "COMM 631",
+  "course_title": "Principles of Sound, Cinematography and Lighting Techniques",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Part-A",
+      "subheading": null,
+      "instructions": "(20 Marks)",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Define any four of the following (Max. 80 words)",
+          "marks": "(Marks 1X4= 4 Marks)",
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "White balance",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Reflector",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Ambience sound",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "Tripod",
+              "marks": null
+            },
+            {
+              "label": "(e)",
+              "text": "XLR and RCA Connector",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.2",
+          "text": "Write short note on any three of the following (Max. 160 words)",
+          "marks": "(Marks 2X3= 6 Marks)",
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Camera angle",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Audio Console.",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Make- up",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "Hard light Vs Soft light",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.3",
+          "text": "Discuss the importance of lighting in video production. Illustrate three point lighting with suitable diagram.",
+          "marks": "(5Marks)",
+          "subquestions": [
+            {
+              "label": "OR",
+              "text": "Define different Types of Microphones with suitable examples.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q4.",
+          "text": "Define different types of Camera movements with suitable diagrams.",
+          "marks": "(5Marks)",
+          "subquestions": [
+            {
+              "label": "OR",
+              "text": "What precautions should be exercised while going to shoot a news story?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Part B",
+      "subheading": null,
+      "instructions": "(30 Marks)",
+      "questions": []
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "15 - 12 - 2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "d70a1030e4e9",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 01/Principles of Sound,Cinematography and Lighting Techniques [comm-631].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-07T01:55:53",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, First Semester, 2015\nSchool of Communication\n2 Years M.A. in Communication, Semester III\nCOMM 631\nPrinciples of Sound, Cinematography and Lighting Techniques\n3 Hours\n50\nPart-A\n(20 Marks)\nQ.1 Define any four of the following (Max. 80 words)\n(a) White balance\n(b) Reflector\n(c) Ambience sound\n(d) Tripod\n(e) XLR and RCA Connector\nQ.2 Write short note on any three of the following (Max. 160 words)\n(a) Camera angle\n(b) Audio Console.\n(c) Make- up\n(d) Hard light Vs Soft light\nQ.3 Discuss the importance of lighting in video production. Illustrate three point lighting with suitable diagram.\nOR Define different Types of Microphones with suitable examples.\nQ4. Define different types of Camera movements with suitable diagrams.\nOR What precautions should be exercised while going to shoot a news story?\nPart B\n(30 Marks)"
+}

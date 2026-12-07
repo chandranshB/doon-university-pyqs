@@ -1,0 +1,215 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2016",
+  "academic_year": null,
+  "school_department": "School of Environment & Natural Resources (M.Sc.)",
+  "program": null,
+  "course_code": "ENR – 514",
+  "course_title": "Geomatics",
+  "time_allowed": "2Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A, B, C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": "( Short Answer Type Questions/ to be answered in about 25/50/75/150 words.",
+      "instructions": "Attempt any 10Questions. (Marks: 1 x 10=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is an image?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Write the name of two satellites?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is spatial data?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is non spatial data?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What is pixel?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Write four applications where RS and GIS can be used?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "What is vector?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "What is raster?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "What is GPS how it is helpful in RS and GIS?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "Why do we need to understand Map?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "11",
+          "text": "What is Scale and its type",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "12",
+          "text": "What is Contour and why it is important?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": "( Short Answer Type Questions to be answered in about 75/100/250 words.",
+      "instructions": "(Attempt any 4 Questions) (Marks: 2.5x 4=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Describe the basic principles of Remote Sensing?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Define Passive and Active sources of energy?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Why remote sensing is useful?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is GIS how it is linked with RS?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What is Map orientation why it is important in survey?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Define Latitude and Longitude?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Describe small scale and large scale map?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C",
+      "subheading": "( Long Answer Type Questions to be answered in about 750 words.",
+      "instructions": "Attempt any two Questions. (Marks: 5x 2=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain with figure the physics of remote sensing?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Define elements of GIS, link data sets and GIS analysis?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Describe with example how RS and GIS can be used in real world?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "21/4/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "0e76b8d65545",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 02/Geomatics [enr-514].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-07T02:01:29",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2016\nSchool of Environment & Natural Resources (M.Sc.)\nENR – 514\nGeomatics\n2Hours\n30\nNote: Attempt All Questions from Sections A, B, C.\nSECTION : A\n( Short Answer Type Questions/ to be answered in about 25/50/75/150 words.\nAttempt any 10Questions. (Marks: 1 x 10=10)\n1 What is an image?\n2 Write the name of two satellites?\n3 What is spatial data?\n4 What is non spatial data?\n5 What is pixel?\n6 Write four applications where RS and GIS can be used?\n7 What is vector?\n8 What is raster?\n9 What is GPS how it is helpful in RS and GIS?\n10 Why do we need to understand Map?\n11 What is Scale and its type\n12 What is Contour and why it is important?\nSECTION : B\n( Short Answer Type Questions to be answered in about 75/100/250 words.\n(Attempt any 4 Questions) (Marks: 2.5x 4=10)\n1 Describe the basic principles of Remote Sensing?\n2 Define Passive and Active sources of energy?\n3 Why remote sensing is useful?\n4 What is GIS how it is linked with RS?\n5 What is Map orientation why it is important in survey?\n6 Define Latitude and Longitude?\n7 Describe small scale and large scale map?\nSECTION : C\n( Long Answer Type Questions to be answered in about 750 words.\nAttempt any two Questions. (Marks: 5x 2=10)\n1 Explain with figure the physics of remote sensing?\n2 Define elements of GIS, link data sets and GIS analysis?\n3 Describe with example how RS and GIS can be used in real world?"
+}

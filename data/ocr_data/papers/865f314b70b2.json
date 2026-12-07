@@ -1,0 +1,192 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Final Semester Examination, 2016",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "5 years Integrated M.A in Media & Communication Studies, Semester III",
+  "course_code": "COMM-203",
+  "course_title": "Public Relations",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "(Short Answer Type Questions/ to be answered in about max 25-50 words). Attempt all questions. (Marks: 2x5=10)",
+      "questions": [
+        {
+          "num": "I.",
+          "text": "Define Persuasion.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "II.",
+          "text": "What is ETHOS, PATHOS and LOGOS?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "III.",
+          "text": "Define Crisis Communication.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "IV.",
+          "text": "What are the functions of a PR Practitioner?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "V.",
+          "text": "Explain Inverted Pyramid.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(Short Answer Type Questions to be answered in about 150 words). Attempt all questions. (Marks: 5x4=20)",
+      "questions": [
+        {
+          "num": "I.",
+          "text": "What are the Strength and Weakness of Newspapers?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "II.",
+          "text": "Explain the Models of Communication.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "III.",
+          "text": "Mention any four checklists for effective Media Relations?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "IV.",
+          "text": "Explain any two of the following:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "•",
+              "text": "Media Kit",
+              "marks": null
+            },
+            {
+              "label": "•",
+              "text": "Press Release",
+              "marks": null
+            },
+            {
+              "label": "•",
+              "text": "Press Tours / Facilities Visits",
+              "marks": null
+            },
+            {
+              "label": "•",
+              "text": "Open Days",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "(Medium Answer Type Questions to be answered in about 300 words). Attempt any TWO questions. (Marks: 10X2=20)",
+      "questions": [
+        {
+          "num": "I.",
+          "text": "What is the difference between PR and Advertising?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "II.",
+          "text": "Explain the Difference Between PR, Propaganda and Publicity.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "III.",
+          "text": "Explain PR Ethics.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "IV.",
+          "text": "Explain the case study of any one of the following:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "•",
+              "text": "Cadbury Dairy Milk crisis communication",
+              "marks": null
+            },
+            {
+              "label": "•",
+              "text": "Tata Nano crisis communication",
+              "marks": null
+            },
+            {
+              "label": "•",
+              "text": "Maggi crisis communication",
+              "marks": null
+            },
+            {
+              "label": "•",
+              "text": "Coco-cola crisis communication",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "12/12/16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "865f314b70b2",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 03/Public Relations [comm 203].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-07T01:31:25",
+  "plain_text": "Doon University\nFinal Semester Examination, 2016\nSchool of Communication\n5 years Integrated M.A in Media & Communication Studies, Semester III\nCOMM-203\nPublic Relations\n3 Hours\n50\nSECTION: A\n(Short Answer Type Questions/ to be answered in about max 25-50 words). Attempt all questions. (Marks: 2x5=10)\nI. Define Persuasion.\nII. What is ETHOS, PATHOS and LOGOS?\nIII. Define Crisis Communication.\nIV. What are the functions of a PR Practitioner?\nV. Explain Inverted Pyramid.\nSECTION: B\n(Short Answer Type Questions to be answered in about 150 words). Attempt all questions. (Marks: 5x4=20)\nI. What are the Strength and Weakness of Newspapers?\nII. Explain the Models of Communication.\nIII. Mention any four checklists for effective Media Relations?\nIV. Explain any two of the following:\n• Media Kit\n• Press Release\n• Press Tours / Facilities Visits\n• Open Days\nSECTION: C\n(Medium Answer Type Questions to be answered in about 300 words). Attempt any TWO questions. (Marks: 10X2=20)\nI. What is the difference between PR and Advertising?\nII. Explain the Difference Between PR, Propaganda and Publicity.\nIII. Explain PR Ethics.\nIV. Explain the case study of any one of the following:\n• Cadbury Dairy Milk crisis communication\n• Tata Nano crisis communication\n• Maggi crisis communication\n• Coco-cola crisis communication"
+}

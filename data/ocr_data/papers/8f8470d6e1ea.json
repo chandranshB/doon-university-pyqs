@@ -1,0 +1,167 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid - Term Examination, Sixth Semester-2013",
+  "academic_year": "2013",
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated Chinese",
+  "course_code": "SLC-305",
+  "course_title": "Selected Readings-IV",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION-A",
+      "subheading": null,
+      "instructions": "按要求给下列词语搭配上适当的词语： (1×6=6 Marks)",
+      "questions": [
+        {
+          "num": "a",
+          "text": "考察--------(补)",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "b",
+          "text": "(状)---------忠实",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "c",
+          "text": "(动)---------交往",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "d",
+          "text": "(动)---------警惕",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "e",
+          "text": "(主)---------冷淡",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "f",
+          "text": "(定)---------义务",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION-B",
+      "subheading": null,
+      "instructions": "用指定词语完成句子： (2×6=12 Marks)",
+      "questions": [
+        {
+          "num": "a",
+          "text": "每次举行运动会他都参加，----------。 （可见）",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "b",
+          "text": "路上结了冰，他走着走着，----------。 （一下子）",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "c",
+          "text": "----------，代表团又参观访问了西安、南京、杭州三个城市。 （继。。。。之后）",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "d",
+          "text": "我的胃不好，----------。 （与其。。。不如。。。）",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "e",
+          "text": "他明知道他舍不得花钱，----------。 （故意为难）",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "f",
+          "text": "我明天上午要去办手续，----------。 （要不）",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION-C",
+      "subheading": null,
+      "instructions": "根据课文内容回答问题： (2×6=12 Marks)",
+      "questions": [
+        {
+          "num": "a",
+          "text": "陈北姑娘对丈夫怎么样？",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "b",
+          "text": "司机碰见他妻子和小伙子在一起时，三个人各自的心情和表现是怎么样的？",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "c",
+          "text": "司机为什么说自己的妻子不是个轻狂的女人，而是个有情有义的正经女人？",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "d",
+          "text": "为什么说现在中国出现了电话消费热？ 为什么人们急于安装电话？",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "e",
+          "text": "中国电话业的发展前景如何？",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "f",
+          "text": "现在电话的通话方式有了什么变化？",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "9.4.2013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "8f8470d6e1ea",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 06/Selected Readings- IV [slc-305(2013)]_537.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-07T01:16:35",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid - Term Examination, Sixth Semester-2013\n2013\nSchool of Languages\nM.A. Integrated Chinese\nSLC-305\nSelected Readings-IV\n2 hours\n30\nSECTION-A\n按要求给下列词语搭配上适当的词语： (1×6=6 Marks)\na 考察--------(补)\nb (状)---------忠实\nc (动)---------交往\nd (动)---------警惕\ne (主)---------冷淡\nf (定)---------义务\nSECTION-B\n用指定词语完成句子： (2×6=12 Marks)\na 每次举行运动会他都参加，----------。 （可见）\nb 路上结了冰，他走着走着，----------。 （一下子）\nc ----------，代表团又参观访问了西安、南京、杭州三个城市。 （继。。。。之后）\nd 我的胃不好，----------。 （与其。。。不如。。。）\ne 他明知道他舍不得花钱，----------。 （故意为难）\nf 我明天上午要去办手续，----------。 （要不）\nSECTION-C\n根据课文内容回答问题： (2×6=12 Marks)\na 陈北姑娘对丈夫怎么样？\nb 司机碰见他妻子和小伙子在一起时，三个人各自的心情和表现是怎么样的？\nc 司机为什么说自己的妻子不是个轻狂的女人，而是个有情有义的正经女人？\nd 为什么说现在中国出现了电话消费热？ 为什么人们急于安装电话？\ne 中国电话业的发展前景如何？\nf 现在电话的通话方式有了什么变化？"
+}

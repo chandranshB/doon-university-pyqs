@@ -1,0 +1,111 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "MID – TERM EXAMINATIONS, MARCH 2017, SCHOOL OF DESIGN",
+  "academic_year": "2017",
+  "school_department": "SCHOOL OF DESIGN",
+  "program": "B Des, IIND SEMESTER, COMPULSARY ABILITY ENHANCEMENT",
+  "course_code": "ENG 151",
+  "course_title": "COMPULSARY ABILITY ENHANCEMENT",
+  "time_allowed": "2hrs",
+  "max_marks": "30",
+  "general_instructions": [
+    "Time-2hrs",
+    "MM-30"
+  ],
+  "sections": [
+    {
+      "heading": "Section- A",
+      "subheading": null,
+      "instructions": "Define the following terms in yours own words based on your understanding of grammar: (Give examples by using the terms in sentences of your own to explain how it is used in a sentence)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Proper Noun",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Auxiliary Verbs",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Reflexive Pronouns",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Subjective and Objective Essays",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – B",
+      "subheading": null,
+      "instructions": "(5x2=10)",
+      "questions": [
+        {
+          "num": "5.",
+          "text": "Write an application to the Vice-Chancellor of your University, informing him/her about an accident which occurred last week in which you were wounded and were in the hospital, the treatment is still going on so you would not be able to attend your classes for a total of fifteen days. Request for medical leave without which you shall not be able to appear for your end term exams. Give the details of your injuries and also attach the medical certificate. (You are NOT expected to make one and sign as the doctor.)",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Explain why Intra-Personal Communication is the most important kind of Communication.",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section-C",
+      "subheading": null,
+      "instructions": "12m",
+      "questions": [
+        {
+          "num": "7.",
+          "text": "Write an essay on any one of the topics: (Approximately 350 words) Social image is more important than personal happiness to become a successful personality in society. Or The joy and satisfaction born out of original creations is the true elixir (inspiration, source, principle) of all great creators; combining beauty with practicality (ease of usage), contributing to improving the quality of life.",
+          "marks": "12",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "2S-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "71656a713b0e",
+  "source_path": "01_Question_Papers (PYQs)/School of Design/Semester 02/Compulsary Ability Enhancement [ENG 151].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-07T01:51:20",
+  "plain_text": "DOON UNIVERSITY\nMID – TERM EXAMINATIONS, MARCH 2017, SCHOOL OF DESIGN\n2017\nSCHOOL OF DESIGN\nB Des, IIND SEMESTER, COMPULSARY ABILITY ENHANCEMENT\nENG 151\nCOMPULSARY ABILITY ENHANCEMENT\n2hrs\n30\nTime-2hrs\nMM-30\nSection- A\nDefine the following terms in yours own words based on your understanding of grammar: (Give examples by using the terms in sentences of your own to explain how it is used in a sentence)\n1. Proper Noun\n2. Auxiliary Verbs\n3. Reflexive Pronouns\n4. Subjective and Objective Essays\nSection – B\n(5x2=10)\n5. Write an application to the Vice-Chancellor of your University, informing him/her about an accident which occurred last week in which you were wounded and were in the hospital, the treatment is still going on so you would not be able to attend your classes for a total of fifteen days. Request for medical leave without which you shall not be able to appear for your end term exams. Give the details of your injuries and also attach the medical certificate. (You are NOT expected to make one and sign as the doctor.)\n6. Explain why Intra-Personal Communication is the most important kind of Communication.\nSection-C\n12m\n7. Write an essay on any one of the topics: (Approximately 350 words) Social image is more important than personal happiness to become a successful personality in society. Or The joy and satisfaction born out of original creations is the true elixir (inspiration, source, principle) of all great creators; combining beauty with practicality (ease of usage), contributing to improving the quality of life."
+}

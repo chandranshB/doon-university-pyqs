@@ -1,0 +1,148 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, First Semester 2014",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated - Japanese",
+  "course_code": "SL-J 105",
+  "course_title": "Introduction to Japan 1",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "All questions are compulsory."
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "(Small type questions to be answered in (1-2) lines) (Total marks = 10)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Answer the following questions.",
+          "marks": "(Marks = 1 x 6 = 6)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Name the period in which rice cultivation started in Japan.",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Name the food eaten on the first day of the New Year.",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Write the name of four main islands of Japan.",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Name the highest peak of Japan and its altitude.",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "Explain the location of Japan.",
+              "marks": null
+            },
+            {
+              "label": "6.",
+              "text": "Name the Emperor and Prime Minister of Japan.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q2.",
+          "text": "Write the meanings of the following terms: Mugicha, obento, zashiki, teishoku-ya , umeshi, oshibori, yatai, shirumono",
+          "marks": "(Marks 0.5 x 8 = 4)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "(Medium type questions to be answered in (8-10) lines) (Total Marks = 10)",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Write the five main characteristics features of Japanese language.",
+          "marks": "(Marks 3)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Explain in brief the following Japanese terms: Hatsuyume, Otoshidama, Nengajou",
+          "marks": "(Marks 3)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Explain 4 dishes of Japan.",
+          "marks": "(Marks 2)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "List 5 important rules when using chopsticks.",
+          "marks": "(Marks 2)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "(Long answer type questions) (Total Marks = 10)",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Explain about the Japanese love for their nature. Give examples.",
+          "marks": "(Marks 6)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2-",
+          "text": "Explain eight characteristics of a Japanese house. Use Japanese terminology wherever possible.",
+          "marks": "(Marks 4)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 19,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 19 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "2fd22b4f4e34",
+  "source_path": "01_Question_Papers (PYQs)/Department of Japanese Studies/Semester 01/Introduction to Japan 1 [slj-105(2014)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-07T01:27:02",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, First Semester 2014\nSchool of Languages\nM.A. Integrated - Japanese\nSL-J 105\nIntroduction to Japan 1\n2 hours\n30\nAll questions are compulsory.\nSection A\n(Small type questions to be answered in (1-2) lines) (Total marks = 10)\nQ1. Answer the following questions.\n1. Name the period in which rice cultivation started in Japan.\n2. Name the food eaten on the first day of the New Year.\n3. Write the name of four main islands of Japan.\n4. Name the highest peak of Japan and its altitude.\n5. Explain the location of Japan.\n6. Name the Emperor and Prime Minister of Japan.\nQ2. Write the meanings of the following terms: Mugicha, obento, zashiki, teishoku-ya , umeshi, oshibori, yatai, shirumono\nSection B\n(Medium type questions to be answered in (8-10) lines) (Total Marks = 10)\nQ.1 Write the five main characteristics features of Japanese language.\nQ.2 Explain in brief the following Japanese terms: Hatsuyume, Otoshidama, Nengajou\nQ3. Explain 4 dishes of Japan.\nQ4. List 5 important rules when using chopsticks.\nSection C\n(Long answer type questions) (Total Marks = 10)\nQ.1 Explain about the Japanese love for their nature. Give examples.\nQ2- Explain eight characteristics of a Japanese house. Use Japanese terminology wherever possible."
+}

@@ -1,0 +1,115 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examinations, Third Semester; 2012",
+  "academic_year": "2012",
+  "school_department": "School of Communication",
+  "program": "MA Communication",
+  "course_code": "COMM-613",
+  "course_title": "Advertising Management",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section :A",
+      "subheading": null,
+      "instructions": "Note: Attempt any four of the following questions:- (Marks: 5x4=20)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What are the factors that are affecting the behaviour of a consumer?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What do you know about market segmentation?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Why packaging is an important tool of marketing?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Discuss different types of advertising.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "What is the role of advertising so far as society is concerned?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section :B",
+      "subheading": null,
+      "instructions": "Note: Attempt any three of the following questions:- (Marks:10x3=30)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What is advertising research? What it does? Why is it needed?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Define and explain advertising agency. Explain its functions?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What is an ad budget? What factors do influence the size of ad budget?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "What is advertising campaign? Explain steps involved in advertising campaign planning.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "5/12/2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "0f53dc103dc5",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 03/Advertising Management [comm-613].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-07T01:33:54",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examinations, Third Semester; 2012\n2012\nSchool of Communication\nMA Communication\nCOMM-613\nAdvertising Management\n3 Hours\n50\nSection :A\nNote: Attempt any four of the following questions:- (Marks: 5x4=20)\n1. What are the factors that are affecting the behaviour of a consumer?\n2. What do you know about market segmentation?\n3. Why packaging is an important tool of marketing?\n4. Discuss different types of advertising.\n5. What is the role of advertising so far as society is concerned?\nSection :B\nNote: Attempt any three of the following questions:- (Marks:10x3=30)\n1. What is advertising research? What it does? Why is it needed?\n2. Define and explain advertising agency. Explain its functions?\n3. What is an ad budget? What factors do influence the size of ad budget?\n4. What is advertising campaign? Explain steps involved in advertising campaign planning."
+}

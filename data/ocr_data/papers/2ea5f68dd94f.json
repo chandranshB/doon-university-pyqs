@@ -1,0 +1,154 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, Second Semester, 2014",
+  "academic_year": "2014",
+  "school_department": "School of Languages",
+  "program": null,
+  "course_code": "SLE – 110",
+  "course_title": "Advanced English Course for SOL",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A, B, and C."
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Questions to be answered in about 75 words.",
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "Define any five along with suitable examples of each:",
+          "marks": "2x5=10",
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "Apostrophe",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "Alliteration",
+              "marks": null
+            },
+            {
+              "label": "(iii)",
+              "text": "Oxymoron",
+              "marks": null
+            },
+            {
+              "label": "(iv)",
+              "text": "Metonymy",
+              "marks": null
+            },
+            {
+              "label": "(v)",
+              "text": "Ballad",
+              "marks": null
+            },
+            {
+              "label": "(vi)",
+              "text": "Hyperbole",
+              "marks": null
+            },
+            {
+              "label": "(vii)",
+              "text": "Ode",
+              "marks": null
+            },
+            {
+              "label": "(viii)",
+              "text": "Elegy",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Questions to be answered in about 200 words.",
+      "questions": [
+        {
+          "num": "Q2",
+          "text": "Explain following lines of the poems with reference to context:",
+          "marks": "5x3=15",
+          "subquestions": [
+            {
+              "label": "i.",
+              "text": "The world is too much with us; late and soon,/ Getting and spending, we lay waste our powers/ Little we see in Nature that is ours;",
+              "marks": null
+            },
+            {
+              "label": "ii.",
+              "text": "When I consider how my light is spent/ Ere half my days in this dark world and wide.",
+              "marks": null
+            },
+            {
+              "label": "iii.",
+              "text": "Is there aught you need that my hand withhold/ Rich gifts of raiment or grain or gold,/ Lo I have flung to the East and West/ Priceless treasure torn from my breast.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q3",
+          "text": "Write critical appreciation of a movie.",
+          "marks": "5x1=5",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Questions to be answered in about 500 words.",
+      "questions": [
+        {
+          "num": "Q4",
+          "text": "Write an essay on Rabindranath Tagore's life and achievements with a focus on his drama The Post Office.",
+          "marks": "10x1=10",
+          "subquestions": []
+        },
+        {
+          "num": "Q5",
+          "text": "Write the critical analysis of John Milton's Sonnet “On His Blindness” in detail.",
+          "marks": "10x1=10",
+          "subquestions": [
+            {
+              "label": "Or",
+              "text": "Write the critical appreciation of William Wordsworth’s “The World is too much with us”.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "30/5/2014"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 775,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "2ea5f68dd94f",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 02/Advance English Course for SOL [SLE-110(2014)]_24.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-07T01:35:36",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, Second Semester, 2014\n2014\nSchool of Languages\nSLE – 110\nAdvanced English Course for SOL\n3 Hours\n50\nNote: Attempt All Questions from Sections A, B, and C.\nSection A\nQuestions to be answered in about 75 words.\nQ1 Define any five along with suitable examples of each:\n(i) Apostrophe\n(ii) Alliteration\n(iii) Oxymoron\n(iv) Metonymy\n(v) Ballad\n(vi) Hyperbole\n(vii) Ode\n(viii) Elegy\nSection B\nQuestions to be answered in about 200 words.\nQ2 Explain following lines of the poems with reference to context:\ni. The world is too much with us; late and soon,/ Getting and spending, we lay waste our powers/ Little we see in Nature that is ours;\nii. When I consider how my light is spent/ Ere half my days in this dark world and wide.\niii. Is there aught you need that my hand withhold/ Rich gifts of raiment or grain or gold,/ Lo I have flung to the East and West/ Priceless treasure torn from my breast.\nQ3 Write critical appreciation of a movie.\nSection C\nQuestions to be answered in about 500 words.\nQ4 Write an essay on Rabindranath Tagore's life and achievements with a focus on his drama The Post Office.\nQ5 Write the critical analysis of John Milton's Sonnet “On His Blindness” in detail.\nOr Write the critical appreciation of William Wordsworth’s “The World is too much with us”."
+}

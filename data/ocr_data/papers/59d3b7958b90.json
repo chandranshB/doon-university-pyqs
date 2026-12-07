@@ -1,0 +1,147 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Fourth Semester, 2013",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "M.A. Integrated Communication",
+  "course_code": "COMM: 250",
+  "course_title": "Reporting and Writing for Electronic Media",
+  "time_allowed": "3 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt Questions from All the Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": null,
+      "instructions": "( Short Answer Type Questions to be answered in about 50 words.) Marks 2x5 = 10)",
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "Write short notes on any FIVE-",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Intro",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Documentary",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Anchor Read",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "OB Van",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "Two Ways",
+              "marks": null
+            },
+            {
+              "label": "6.",
+              "text": "Radio Package",
+              "marks": null
+            },
+            {
+              "label": "7.",
+              "text": "GOAL",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": null,
+      "instructions": "( Short Answer Type Questions to be answered in about 250 words)",
+      "questions": [
+        {
+          "num": "Q2",
+          "text": "Answer any two questions.",
+          "marks": "(Marks: 2 x 4 =8)",
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "What do you mean by show in action technique? Describe the skills required for writing a feature.",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Suppose you are asked to do a biographical interview of Mahendra Singh Dhoni..Prepare a list of 10 tentative questions in order .",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Write a scene setting or mood piece about any interesting place or event.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": "Long Answer type question.",
+      "questions": [
+        {
+          "num": "Q3.",
+          "text": "Answer any two. ( approx. 400 words )",
+          "marks": "(Marks: 2 x 6 =12)",
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Take an imaginary trip to the Doon University campus and generate as many ideas as you can.Write about the treatment of those stories.",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Write an essay on Presentation Skills .",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Suppose you are live on Air and there is a breaking news of Hijack of an aeroplane .What questions would you ask in the two way from the Correspondent who is following the story?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "3-6-013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 272,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "59d3b7958b90",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 04/Reporting and Writing for Print Media [comm-250(2013)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-07T01:46:24",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Fourth Semester, 2013\nSchool of Communication\nM.A. Integrated Communication\nCOMM: 250\nReporting and Writing for Electronic Media\n3 Hours\n30\nNote: Attempt Questions from All the Sections A,B,C.\nSECTION : A\n( Short Answer Type Questions to be answered in about 50 words.) Marks 2x5 = 10)\nQ1 Write short notes on any FIVE-\n1. Intro\n2. Documentary\n3. Anchor Read\n4. OB Van\n5. Two Ways\n6. Radio Package\n7. GOAL\nSECTION : B\n( Short Answer Type Questions to be answered in about 250 words)\nQ2 Answer any two questions.\n1. What do you mean by show in action technique? Describe the skills required for writing a feature.\n2. Suppose you are asked to do a biographical interview of Mahendra Singh Dhoni..Prepare a list of 10 tentative questions in order .\n3. Write a scene setting or mood piece about any interesting place or event.\nSECTION C\nLong Answer type question.\nQ3. Answer any two. ( approx. 400 words )\n1. Take an imaginary trip to the Doon University campus and generate as many ideas as you can.Write about the treatment of those stories.\n2. Write an essay on Presentation Skills .\n3. Suppose you are live on Air and there is a breaking news of Hijack of an aeroplane .What questions would you ask in the two way from the Correspondent who is following the story?"
+}

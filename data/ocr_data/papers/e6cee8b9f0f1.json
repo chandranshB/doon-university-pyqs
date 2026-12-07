@@ -1,0 +1,105 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Mid-Term Examination, Fourth Semester, March, 2017",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "MA Integrated (Chinese)",
+  "course_code": "SLC-210",
+  "course_title": "Contemporary China (1949on words)",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt all questions section from A,B and C"
+  ],
+  "sections": [
+    {
+      "heading": "Section – A",
+      "subheading": null,
+      "instructions": "Answer all questions (400 words)",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Discuss, Deng's China tilted towards the West; but why?",
+          "marks": "(Marks 8x1=8)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – B",
+      "subheading": null,
+      "instructions": "Answer all questions (350 words)",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Discuss, Deng was innovative, reformer and visionary, yet his model Of development produced side effects, such as, corruption and disparity.",
+          "marks": "(Marks 6x1=6)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Discuss, Deng argued that “Socialism must be materially rich to triumph Over Capitalism”",
+          "marks": "(350 words) (Marks: 6x1=6)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2",
+          "text": "Write short notes on (150 words each)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "The Student movement of China (4th June 1989)",
+              "marks": "(Marks:4x1=4)"
+            },
+            {
+              "label": "2.",
+              "text": "The Fifth Modernization.",
+              "marks": "(Marks:3x1=3)"
+            },
+            {
+              "label": "3.",
+              "text": "The 12th Party Congress (1982)",
+              "marks": "(Marks:3x1=3)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "22-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 766,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "e6cee8b9f0f1",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 04/Contemporary China (1949 Onwards) [SLC 210]_1380.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-07T01:23:29",
+  "plain_text": "Doon University, Dehradun\nMid-Term Examination, Fourth Semester, March, 2017\nSchool of Languages\nMA Integrated (Chinese)\nSLC-210\nContemporary China (1949on words)\n2 hours\n30\nAttempt all questions section from A,B and C\nSection – A\nAnswer all questions (400 words)\nQ.1 Discuss, Deng's China tilted towards the West; but why?\nSection – B\nAnswer all questions (350 words)\nQ.1 Discuss, Deng was innovative, reformer and visionary, yet his model Of development produced side effects, such as, corruption and disparity.\nSection – C\nQ.1 Discuss, Deng argued that “Socialism must be materially rich to triumph Over Capitalism”\nQ2 Write short notes on (150 words each)\n1. The Student movement of China (4th June 1989)\n2. The Fifth Modernization.\n3. The 12th Party Congress (1982)"
+}

@@ -1,0 +1,91 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Final Examination, Fourth Semester, May-June, 2016",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M. A. Integrated (Chinese)",
+  "course_code": "SLC – 210",
+  "course_title": "Social, Political and Economic conditions of Contemporary China",
+  "time_allowed": "3hour",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt all Questions from Section A, B, and C"
+  ],
+  "sections": [
+    {
+      "heading": "Section – A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Explain, the Special Economic Zones of the People’s Republic of China.",
+          "marks": "(400words) (Marks: 1x10=10)",
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Discuss, Deng’s Policies Paved the way for “Middle Class” to emerge in China, which Mao was opposed to.",
+          "marks": "(400words) (Marks: 1x10=10)",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Discuss, Jiang Zemin proved to be a worthy successor of Deng.",
+          "marks": "(400 words) (Marks: 1x10=10)",
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Discuss, Hu Jintao’s concept of “Scientific Outlook of Development”.",
+          "marks": "(400 words) (Marks: 1x10=10)",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1.",
+          "text": "Discuss, in detail, Mao and Deng, both wanted to build “A Modern, Strong and Prosperous China”, but with deferent world view and programme”?",
+          "marks": "(400 Words) (Marks: 1x10=10)",
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "25/5/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "e78915fee8b6",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 04/Social,Political and Economic conditions of Contemporary China [slc-210]_582.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-07T01:59:21",
+  "plain_text": "Doon University, Dehradun\nFinal Examination, Fourth Semester, May-June, 2016\nSchool of Languages\nM. A. Integrated (Chinese)\nSLC – 210\nSocial, Political and Economic conditions of Contemporary China\n3hour\n50\nAttempt all Questions from Section A, B, and C\nSection – A\nQ.1 Explain, the Special Economic Zones of the People’s Republic of China.\nQ.2 Discuss, Deng’s Policies Paved the way for “Middle Class” to emerge in China, which Mao was opposed to.\nSection – B\nQ.1 Discuss, Jiang Zemin proved to be a worthy successor of Deng.\nQ.2 Discuss, Hu Jintao’s concept of “Scientific Outlook of Development”.\nSection – C\nQ.1. Discuss, in detail, Mao and Deng, both wanted to build “A Modern, Strong and Prosperous China”, but with deferent world view and programme”?"
+}

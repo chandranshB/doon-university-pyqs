@@ -1,0 +1,129 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Term Examination, Second Semester, 2013",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "M.A. Communication",
+  "course_code": "COMM – 580",
+  "course_title": "Print Design & Production",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A, B, C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Short Answer Type Questions to be answered in about 25 words).",
+      "instructions": "Every question is of two marks. (Marks: 2x3=6)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is do you understand by the terms:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "Typeface",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "Fonts",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "text": "Write the headline of the lead copy of today’s newspaper you read. What font did the copy used.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is CMYK and RGB stands for.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Short Answer Type Questions to be answered in about 150 words)",
+      "instructions": "Every question is of 4 marks (Marks: 4x3=12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "The Typographer is to the text same as the director is to the script. Explain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "‘To do more than the world does for you’. How does the quote illuminating basic nature of black & white.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Give a brief account of the font you prefer most of the times while writing a copy/text.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Long Answer Type Questions to be answered in about 750 words).",
+      "instructions": "Every question is of 6 marks. (Marks: 6 x2=12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "‘To design is to add value and meaning rather than simply assembling and editing’, Explain the sentence with the help of suitable example (s).",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "If one says ‘red’ and there are fifty people listening, it can be expected that there will be fifty reds in their minds. And all these reds will be very different. Explain and support your answer using any anecdote as per your experiences.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "8.",
+    "3.4.2013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "946ffe5d3da7",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 02/Print Design and Production [comm-580(2013)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-07T01:46:04",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Term Examination, Second Semester, 2013\nSchool of Communication\nM.A. Communication\nCOMM – 580\nPrint Design & Production\n2 Hours\n30\nNote: Attempt All Questions from Sections A, B, C.\nSECTION: A\n(Short Answer Type Questions to be answered in about 25 words).\nEvery question is of two marks. (Marks: 2x3=6)\n1 What is do you understand by the terms:\n(i) Typeface\n(ii) Fonts\n2 Write the headline of the lead copy of today’s newspaper you read. What font did the copy used.\n3 What is CMYK and RGB stands for.\nSECTION: B\n(Short Answer Type Questions to be answered in about 150 words)\nEvery question is of 4 marks (Marks: 4x3=12)\n1 The Typographer is to the text same as the director is to the script. Explain.\n2 ‘To do more than the world does for you’. How does the quote illuminating basic nature of black & white.\n3 Give a brief account of the font you prefer most of the times while writing a copy/text.\nSECTION: C\n(Long Answer Type Questions to be answered in about 750 words).\nEvery question is of 6 marks. (Marks: 6 x2=12)\n1 ‘To design is to add value and meaning rather than simply assembling and editing’, Explain the sentence with the help of suitable example (s).\n2 If one says ‘red’ and there are fifty people listening, it can be expected that there will be fifty reds in their minds. And all these reds will be very different. Explain and support your answer using any anecdote as per your experiences."
+}

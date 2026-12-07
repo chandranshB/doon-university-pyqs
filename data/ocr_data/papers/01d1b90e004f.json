@@ -1,0 +1,120 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Semester Examination, Third Semester, 2014",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated(German)",
+  "course_code": "LEL-434",
+  "course_title": "Structure and Functioning of EU",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section: A(2X5=10 Marks)",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What is Shuman Plan?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Who proposed the formation of European Coal and steal Community. What do you understand by former six?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "When was Treaty of Paris and Treaty of Rome signed?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "What was EFTA and who were its members?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "How many members are there in European Union. What is BENELUX?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section: B(4X2=8 Marks)",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What is single European Act? Discuss the Origin and evolution of European Union.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What is Maastricht Treaty. Briefly discuss the pillers of Maastricht Treaty?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section: C(6X2=12 Marks)",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What are the main institutions of European Union, and what is the purpose of each?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What was French Dilema after 1945?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "01d1b90e004f",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 03/Structure and Functioning of EU [lel-434(2014)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-07T01:21:55",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Semester Examination, Third Semester, 2014\nSchool of Languages\nM.A. Integrated(German)\nLEL-434\nStructure and Functioning of EU\n2 Hours\n30\nSection: A(2X5=10 Marks)\n1. What is Shuman Plan?\n2. Who proposed the formation of European Coal and steal Community. What do you understand by former six?\n3. When was Treaty of Paris and Treaty of Rome signed?\n4. What was EFTA and who were its members?\n5. How many members are there in European Union. What is BENELUX?\nSection: B(4X2=8 Marks)\n1. What is single European Act? Discuss the Origin and evolution of European Union.\n2. What is Maastricht Treaty. Briefly discuss the pillers of Maastricht Treaty?\nSection: C(6X2=12 Marks)\n1. What are the main institutions of European Union, and what is the purpose of each?\n2. What was French Dilema after 1945?"
+}

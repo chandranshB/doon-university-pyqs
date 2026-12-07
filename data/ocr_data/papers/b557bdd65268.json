@@ -1,0 +1,100 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Mid-Term Examination, Second Semester, March, 2017",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "MA Integrated (Chinese)",
+  "course_code": "SLC-110",
+  "course_title": "Introduction to China (From 1840 to 1949)",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt all questions section from A,B and C"
+  ],
+  "sections": [
+    {
+      "heading": "Section – A",
+      "subheading": null,
+      "instructions": "Answer all questions (350 words)",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Explain, the impact of Nanjing Treaty on China.",
+          "marks": "(Marks 8x1=8)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – B",
+      "subheading": null,
+      "instructions": "Answer all questions (300 words)",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Discuss, the Taiping Revolution (1850-1864) in detail and also mention about the leader of Taiping.",
+          "marks": "(Marks 6x1=6)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – C",
+      "subheading": null,
+      "instructions": "Answer all questions (300 words each)",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Discuss, the positive and negative aspects of “Self strengthening Movement of China”.",
+          "marks": "(Marks 6x1=6)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Write short notes (150 words each)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A.",
+              "text": "A Century of rebellion, peasant uprising, humiliation and intellectual awakening.",
+              "marks": "(Marks 5x1=5)"
+            },
+            {
+              "label": "B.",
+              "text": "The reform movement of 1898.",
+              "marks": "(Marks 5x1=5)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "20-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 950,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "b557bdd65268",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 02/Introduction to China(From 1840 to 1949) [SLC 110]_1376.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-07T01:47:37",
+  "plain_text": "Doon University, Dehradun\nMid-Term Examination, Second Semester, March, 2017\nSchool of Languages\nMA Integrated (Chinese)\nSLC-110\nIntroduction to China (From 1840 to 1949)\n2 hours\n30\nAttempt all questions section from A,B and C\nSection – A\nAnswer all questions (350 words)\nQ.1 Explain, the impact of Nanjing Treaty on China.\nSection – B\nAnswer all questions (300 words)\nQ.1 Discuss, the Taiping Revolution (1850-1864) in detail and also mention about the leader of Taiping.\nSection – C\nAnswer all questions (300 words each)\nQ.1 Discuss, the positive and negative aspects of “Self strengthening Movement of China”.\nQ.2 Write short notes (150 words each)\nA. A Century of rebellion, peasant uprising, humiliation and intellectual awakening.\nB. The reform movement of 1898."
+}

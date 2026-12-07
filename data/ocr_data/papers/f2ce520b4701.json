@@ -1,0 +1,146 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Term Examination, Fourth Semester-2013, School of Languages",
+  "academic_year": "2013",
+  "school_department": "School of Languages",
+  "program": "M.A Integrated (Chinese)",
+  "course_code": "SLC- 209",
+  "course_title": "Introduction to Chinese Culture-II",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt all the questions"
+  ],
+  "sections": [
+    {
+      "heading": "Section A: Attempt all questions.",
+      "subheading": null,
+      "instructions": "(Marks: 1X8=8)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "填空：",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "一）",
+              "text": "汉字起源于__________。汉字以________为基础，----，----，----结合于一体，成为一种独特的表意体系的文字。",
+              "marks": null
+            },
+            {
+              "label": "二）",
+              "text": "现在发现的最早最成熟的文字是__________",
+              "marks": null
+            },
+            {
+              "label": "三）",
+              "text": "石窟起源于______，是______建筑的一种。",
+              "marks": null
+            },
+            {
+              "label": "四）",
+              "text": "中国的“陶都”是______，“瓷都”是______。",
+              "marks": null
+            },
+            {
+              "label": "五）",
+              "text": "中国著名书法家______被称为“书圣”。他的代表作是______。",
+              "marks": null
+            },
+            {
+              "label": "六）",
+              "text": "京剧的音乐是______和______的合奏。",
+              "marks": null
+            },
+            {
+              "label": "七）",
+              "text": "陶瓷是______和______的合称。",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section B: Attempt any five questions. (100 字左右)",
+      "subheading": null,
+      "instructions": "(Marks: 5X2=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "云冈石窟的佛像是泥土的还是雕刻的？为什么？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "兵马俑是什么？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "中国著名的“四大石窟”有哪些？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "唐三彩有什么特点？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "“文房四宝”是什么？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "行当是什么？京剧的行当分几大类？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "著名的“永字八法”是什么？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 18,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 18 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "f2ce520b4701",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 04/Introduction to Chinese Culture-II [slc-209(2013)]_535.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-07T01:25:39",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Term Examination, Fourth Semester-2013, School of Languages\n2013\nSchool of Languages\nM.A Integrated (Chinese)\nSLC- 209\nIntroduction to Chinese Culture-II\n2 Hours\n30\nNote: Attempt all the questions\nSection A: Attempt all questions.\n(Marks: 1X8=8)\n1 填空：\n一） 汉字起源于__________。汉字以________为基础，----，----，----结合于一体，成为一种独特的表意体系的文字。\n二） 现在发现的最早最成熟的文字是__________\n三） 石窟起源于______，是______建筑的一种。\n四） 中国的“陶都”是______，“瓷都”是______。\n五） 中国著名书法家______被称为“书圣”。他的代表作是______。\n六） 京剧的音乐是______和______的合奏。\n七） 陶瓷是______和______的合称。\nSection B: Attempt any five questions. (100 字左右)\n(Marks: 5X2=10)\n1 云冈石窟的佛像是泥土的还是雕刻的？为什么？\n2 兵马俑是什么？\n3 中国著名的“四大石窟”有哪些？\n4 唐三彩有什么特点？\n5 “文房四宝”是什么？\n6 行当是什么？京剧的行当分几大类？\n7 著名的“永字八法”是什么？"
+}

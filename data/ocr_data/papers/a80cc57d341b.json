@@ -1,0 +1,140 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Mid Term Examination March, 2016",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "MA Integrated (Chinese, Japanese, French, Spanish, German)",
+  "course_code": "LEL-430",
+  "course_title": "Sino –Indian Relations Through History (Part II)",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt all questions section from A,B and C"
+  ],
+  "sections": [
+    {
+      "heading": "Section – A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Discuss, the Post-colonial tension between India and China: A phase of Trust and Mistrust.",
+          "marks": "(350 words) (Marks 1x8=8)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Explain, the causes of Sino-Indian war (1962) Also mention its internal effects and reaction of International Community.",
+          "marks": "(350 words) (Marks 1x6=6)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Discuss, the Sino-Indian Relations during the Cold War.",
+          "marks": "(350 words) (Marks 1x6=6)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Write the correct answer in your answer sheet.",
+          "marks": "(Marks 1x10=10)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Which year was convened the Shimla Conference?",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "How many countries participated in The Shimla Conference?",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "Aksia Chin Comprises the area of Western Sector or the Eastern Sector?",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "Which year was established Diplomatic Relations between India and China?",
+              "marks": null
+            },
+            {
+              "label": "e.",
+              "text": "Who was the First Indian Ambassador to China?",
+              "marks": null
+            },
+            {
+              "label": "f.",
+              "text": "Which leader of China initially referred to India as a “Puppet to Imperialism?",
+              "marks": null
+            },
+            {
+              "label": "g.",
+              "text": "Which year, the PLA of China marched in to Lahasa?",
+              "marks": null
+            },
+            {
+              "label": "h.",
+              "text": "Which year the Tibetan leader, Dalai Lama, accepted the 17 point agreement with China?",
+              "marks": null
+            },
+            {
+              "label": "i.",
+              "text": "Which year Jawahar Lal Nehru acknowledged Tibet as an Autonomous Region of China?",
+              "marks": null
+            },
+            {
+              "label": "j.",
+              "text": "Which year was organized the Bandung Conference?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "5/4/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "a80cc57d341b",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 04/Sino-Indian Relations Through History (Part II) [lel-430]_593.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-07T01:18:14",
+  "plain_text": "Doon University, Dehradun\nMid Term Examination March, 2016\nSchool of Languages\nMA Integrated (Chinese, Japanese, French, Spanish, German)\nLEL-430\nSino –Indian Relations Through History (Part II)\n2 hours\n30\nAttempt all questions section from A,B and C\nSection – A\nQ.1 Discuss, the Post-colonial tension between India and China: A phase of Trust and Mistrust.\nSection – B\nQ.1 Explain, the causes of Sino-Indian war (1962) Also mention its internal effects and reaction of International Community.\nSection – C\nQ.1 Discuss, the Sino-Indian Relations during the Cold War.\nQ.2 Write the correct answer in your answer sheet.\na. Which year was convened the Shimla Conference?\nb. How many countries participated in The Shimla Conference?\nc. Aksia Chin Comprises the area of Western Sector or the Eastern Sector?\nd. Which year was established Diplomatic Relations between India and China?\ne. Who was the First Indian Ambassador to China?\nf. Which leader of China initially referred to India as a “Puppet to Imperialism?\ng. Which year, the PLA of China marched in to Lahasa?\nh. Which year the Tibetan leader, Dalai Lama, accepted the 17 point agreement with China?\ni. Which year Jawahar Lal Nehru acknowledged Tibet as an Autonomous Region of China?\nj. Which year was organized the Bandung Conference?"
+}

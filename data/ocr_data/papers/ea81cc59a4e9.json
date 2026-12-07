@@ -1,0 +1,135 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Semester Examination, 2017",
+  "academic_year": "2017",
+  "school_department": "Department of English, School of Languages",
+  "program": "M.A. English, Second Semester",
+  "course_code": "SLE 508",
+  "course_title": "British Poetry II",
+  "time_allowed": "2 hrs",
+  "max_marks": "30",
+  "general_instructions": [
+    "Answer all of the following questions in about 25-50 words.",
+    "Write short notes (150-250 words) with reference to context on all three of the following.",
+    "Answer any two of the following questions in about 750 words."
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": "Q. 1 Q. 1. Answer all of the following questions in about 25-50 words: (06)",
+      "questions": [
+        {
+          "num": "i)",
+          "text": "Name the respective poems from which the lines written below are taken:",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "With which, like flowers that mock the corse beneath, /He had adorn'd and hid the coming bulk of Death.",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "What dwelling shall receive me? in what vale/Shall be my harbour?",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Of beechen green, and shadows numberless, / Singest of summer in full-throated ease.",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "I see the old Moon in her lap, foretelling / The coming-on of rain and squally blast.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "ii)",
+          "text": "Match the following:",
+          "marks": null,
+          "table_markdown": "| | A | B |\n|---|---|---|\n| a) | Dejection:An Ode | i. Adonais |\n| b) | Urania | ii. Coleridge |\n| c) | Grecian Urn | iii. Spots of Time |\n| d) | The Prelude | iv. Keats |",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": "Q. 2. Write short notes (150-250 words) with reference to context on all three of the following: (12)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "\"My genial spirits fail; /And what can these avail/ To lift the smothering weight from off my breast?\"",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "\"Life, like a dome of many-colour'd glass,/ Stains the white radiance of Eternity,/Until Death tramples it to fragments.\"",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "\"And what shoulder, & what art/Could twist the sinews of thy heart?\"",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": "Q. 3. Answer any two of the following questions in about 750 words: (12)",
+      "questions": [
+        {
+          "num": "i.",
+          "text": "Discuss \"Adonais\" as Shelley's self-portrait in Keats's death.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "ii.",
+          "text": "Discuss 'Spots of time' in Wordworth's Prelude (Book 1).",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "iii.",
+          "text": "Discuss 'The Tyger' and 'The Lamb' as poems that complement each other.",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "23/3/17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 6,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 6 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "ea81cc59a4e9",
+  "source_path": "01_Question_Papers (PYQs)/Department of English/M.A. English/Semester 02/British Poetry II [SLE 508].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-07T01:45:15",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Semester Examination, 2017\n2017\nDepartment of English, School of Languages\nM.A. English, Second Semester\nSLE 508\nBritish Poetry II\n2 hrs\n30\nAnswer all of the following questions in about 25-50 words.\nWrite short notes (150-250 words) with reference to context on all three of the following.\nAnswer any two of the following questions in about 750 words.\nQ. 1 Q. 1. Answer all of the following questions in about 25-50 words: (06)\ni) Name the respective poems from which the lines written below are taken:\n1. With which, like flowers that mock the corse beneath, /He had adorn'd and hid the coming bulk of Death.\n2. What dwelling shall receive me? in what vale/Shall be my harbour?\n3. Of beechen green, and shadows numberless, / Singest of summer in full-throated ease.\n4. I see the old Moon in her lap, foretelling / The coming-on of rain and squally blast.\nii) Match the following:\n| | A | B |\n|---|---|---|\n| a) | Dejection:An Ode | i. Adonais |\n| b) | Urania | ii. Coleridge |\n| c) | Grecian Urn | iii. Spots of Time |\n| d) | The Prelude | iv. Keats |\nQ. 2. Write short notes (150-250 words) with reference to context on all three of the following: (12)\n1. \"My genial spirits fail; /And what can these avail/ To lift the smothering weight from off my breast?\"\n2. \"Life, like a dome of many-colour'd glass,/ Stains the white radiance of Eternity,/Until Death tramples it to fragments.\"\n3. \"And what shoulder, & what art/Could twist the sinews of thy heart?\"\nQ. 3. Answer any two of the following questions in about 750 words: (12)\ni. Discuss \"Adonais\" as Shelley's self-portrait in Keats's death.\nii. Discuss 'Spots of time' in Wordworth's Prelude (Book 1).\niii. Discuss 'The Tyger' and 'The Lamb' as poems that complement each other."
+}

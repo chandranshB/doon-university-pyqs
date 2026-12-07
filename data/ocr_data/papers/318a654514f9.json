@@ -1,0 +1,204 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Second Semester- 2013",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated (German)",
+  "course_code": "SLG-109",
+  "course_title": "German through Films",
+  "time_allowed": "3 Hrs",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Ergänzen Sie die Lücke!",
+          "marks": "10X1=10 Marks",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1)",
+              "text": "Ich parke mein Auto __________ der Brücke,",
+              "marks": null
+            },
+            {
+              "label": "2)",
+              "text": "Auch __________ dem Baum steht ein Auto.",
+              "marks": null
+            },
+            {
+              "label": "3)",
+              "text": "Das Schiff fährt ____ dem Fluss.",
+              "marks": null
+            },
+            {
+              "label": "4)",
+              "text": "__________ der Kirche steht ein Brunnen.",
+              "marks": null
+            },
+            {
+              "label": "5)",
+              "text": "Die Tafel im Klassenzimmer hängt __________ der Wand.",
+              "marks": null
+            },
+            {
+              "label": "6)",
+              "text": "Ich stelle das Buch __________ das Regal.",
+              "marks": null
+            },
+            {
+              "label": "7)",
+              "text": "Du stellst die Blumenvase __________ den Tisch.",
+              "marks": null
+            },
+            {
+              "label": "8)",
+              "text": "Warum sitzst du so faul __________ dem Stuhl?",
+              "marks": null
+            },
+            {
+              "label": "9)",
+              "text": "Er hängt das Bild __________ die Wand.",
+              "marks": null
+            },
+            {
+              "label": "10)",
+              "text": "Viele Vögel sitzen __________ dem Dach.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "text": "Bitte bilden Sie Sätze!",
+          "marks": "5 Marks",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1)",
+              "text": "aufstehen",
+              "marks": null
+            },
+            {
+              "label": "2)",
+              "text": "liegen",
+              "marks": null
+            },
+            {
+              "label": "3)",
+              "text": "springen",
+              "marks": null
+            },
+            {
+              "label": "4)",
+              "text": "helfen",
+              "marks": null
+            },
+            {
+              "label": "5)",
+              "text": "fahren",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3",
+          "text": "Bitte ergänzen Sie die Lücke! (wenn oder weil oder denn)",
+          "marks": "5 Marks",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1)",
+              "text": "Frank Mey sucht eine neue Arbeit, .................... er hatte einen Unfall.",
+              "marks": null
+            },
+            {
+              "label": "2)",
+              "text": "Max muss Automechaniker werden, .................... seine Eltern eine Werkstatt haben.",
+              "marks": null
+            },
+            {
+              "label": "3)",
+              "text": "Wir müssen in den Buchladen, .................... ich einen neuen Abenteuerroman kaufen möchte.",
+              "marks": null
+            },
+            {
+              "label": "4)",
+              "text": "Wir müssen uns beeilen, .................... der Supermarkt schließt um 19 Uhr.",
+              "marks": null
+            },
+            {
+              "label": "5)",
+              "text": "Ich freue mich immer, .................... du mich aufrufst.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Welche Filme haben Sie während des Semesters gesehen? Welcher Film haben Sie am interessantesten gefunden und warum?",
+          "marks": "5 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Hörverstehen!",
+          "marks": "15 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Oral Exam",
+          "marks": "10 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "4-5-013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "318a654514f9",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 02/German Through Films [slg-109(2013)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-07T02:01:56",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Second Semester- 2013\nSchool of Languages\nM.A. Integrated (German)\nSLG-109\nGerman through Films\n3 Hrs\n50\nSection A\n1 Ergänzen Sie die Lücke!\n1) Ich parke mein Auto __________ der Brücke,\n2) Auch __________ dem Baum steht ein Auto.\n3) Das Schiff fährt ____ dem Fluss.\n4) __________ der Kirche steht ein Brunnen.\n5) Die Tafel im Klassenzimmer hängt __________ der Wand.\n6) Ich stelle das Buch __________ das Regal.\n7) Du stellst die Blumenvase __________ den Tisch.\n8) Warum sitzst du so faul __________ dem Stuhl?\n9) Er hängt das Bild __________ die Wand.\n10) Viele Vögel sitzen __________ dem Dach.\n2 Bitte bilden Sie Sätze!\n1) aufstehen\n2) liegen\n3) springen\n4) helfen\n5) fahren\n3 Bitte ergänzen Sie die Lücke! (wenn oder weil oder denn)\n1) Frank Mey sucht eine neue Arbeit, .................... er hatte einen Unfall.\n2) Max muss Automechaniker werden, .................... seine Eltern eine Werkstatt haben.\n3) Wir müssen in den Buchladen, .................... ich einen neuen Abenteuerroman kaufen möchte.\n4) Wir müssen uns beeilen, .................... der Supermarkt schließt um 19 Uhr.\n5) Ich freue mich immer, .................... du mich aufrufst.\nSection B\n1 Welche Filme haben Sie während des Semesters gesehen? Welcher Film haben Sie am interessantesten gefunden und warum?\n2 Hörverstehen!\nSection C\n1 Oral Exam"
+}

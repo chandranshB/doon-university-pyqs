@@ -1,0 +1,166 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Second Semester, 2016",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "5-Year Integrated MA in Communication",
+  "course_code": "COMM-152",
+  "course_title": "Visual Communication",
+  "time_allowed": "1 ½ hrs",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Sections (A, B and C)"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "(Marks: 1x8=8)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "The term Visual Literacy was coined by ________ in the year 1968.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "________ are the earliest form of visual communication discovered by the human race.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "The Nazca Lines are an example of ________.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "The script developed by the Sumerians is called ________.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Ground and figure is a selective process. (True/False)*",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Symmetrically balanced images tend to hold the attention for longer as opposed to asymmetrically balanced images. (True/False)*",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Dynamic balance is also known as Formal Balance. (True/False)*",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "Logograms can be deciphered with simple intuitiveness and basic knowledge. (True/False)*",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "*",
+          "text": "Correct the statements that are false.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": "(Marks: 4x3=12)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What is the Ganzfeld Experiment? Elaborate its impact in the field of Visual Communication.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Briefly trace the development of the Alphabet from the earliest form of Visual Communication.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Who were the Cro-Magnons and what was their contribution to the development of art and culture?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": "(Marks: 10x1=10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What is Visual Communication? ‘Visual Communication works as a survival skill form the moment we are born’. Do you agree? Elaborate with examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "OR",
+          "text": "",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Discuss the importance of Balance and Emphasis for the visual medium. How can one achieve Balance and create Emphasis in a composition?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "30-3-2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "093374aca71e",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 02/Visual Communication [comm-152].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-07T01:58:07",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Second Semester, 2016\nSchool of Communication\n5-Year Integrated MA in Communication\nCOMM-152\nVisual Communication\n1 ½ hrs\n30\nNote: Attempt All Sections (A, B and C)\nSECTION A\n(Marks: 1x8=8)\n1. The term Visual Literacy was coined by ________ in the year 1968.\n2. ________ are the earliest form of visual communication discovered by the human race.\n3. The Nazca Lines are an example of ________.\n4. The script developed by the Sumerians is called ________.\n5. Ground and figure is a selective process. (True/False)*\n6. Symmetrically balanced images tend to hold the attention for longer as opposed to asymmetrically balanced images. (True/False)*\n7. Dynamic balance is also known as Formal Balance. (True/False)*\n8. Logograms can be deciphered with simple intuitiveness and basic knowledge. (True/False)*\n* Correct the statements that are false.\nSECTION B\n(Marks: 4x3=12)\n1. What is the Ganzfeld Experiment? Elaborate its impact in the field of Visual Communication.\n2. Briefly trace the development of the Alphabet from the earliest form of Visual Communication.\n3. Who were the Cro-Magnons and what was their contribution to the development of art and culture?\nSECTION C\n(Marks: 10x1=10)\n1. What is Visual Communication? ‘Visual Communication works as a survival skill form the moment we are born’. Do you agree? Elaborate with examples.\nOR\n2. Discuss the importance of Balance and Emphasis for the visual medium. How can one achieve Balance and create Emphasis in a composition?"
+}

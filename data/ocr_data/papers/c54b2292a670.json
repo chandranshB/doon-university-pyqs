@@ -1,0 +1,177 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Final Semester Examination, 2016",
+  "academic_year": null,
+  "school_department": "School of Social Sciences",
+  "program": "Msc Semester – IV (Economics)",
+  "course_code": "SSE - 213",
+  "course_title": "History of Economic Thought",
+  "time_allowed": "3hrs",
+  "max_marks": "50",
+  "general_instructions": [
+    "Section A consists of 10 questions of 2 marks each. All are compulsory.",
+    "Section B consists of 6 questions of 3 marks each. All are compulsory.",
+    "Section C consists of 3 questions of 6 marks each. Attempt any 2 out of them."
+  ],
+  "sections": [
+    {
+      "heading": "Section – A",
+      "subheading": null,
+      "instructions": "(2x10=20marks) Briefly explain the following terms:",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Reciprocal demand.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Scientific Socialism.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Phillips Curve.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Great Depression.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Offer curve.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "NAIRU.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Effective demand.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Multiplier.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "Elasticity of demand and supply.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "M-C-M and C-M-C Model.",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – B",
+      "subheading": null,
+      "instructions": "(6x3= 18 marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain the concept of Dialectical Materialism as explained by Karl Marx.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Differentiate between economies and diseconomies of scale.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Briefly explain the theory of comparative advantage.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Explain the concept of Ricardian Equivalence.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Explain the monetary policy and what are its different tools?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Explain the concept of wage rigidity.",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – C",
+      "subheading": null,
+      "instructions": "(2x6 = 12marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "As money supply increases, the level of price also rises. Explain this classical theory with the help of formulas.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Why did Schumpeter focus on innovations and entrepreneurs?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Differentiate between mercantilism capitalism and socialism.",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24/5/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "c54b2292a670",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 04/History of Economic Thought [sse-213].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-07T01:21:17",
+  "plain_text": "Doon University, Dehradun\nFinal Semester Examination, 2016\nSchool of Social Sciences\nMsc Semester – IV (Economics)\nSSE - 213\nHistory of Economic Thought\n3hrs\n50\nSection A consists of 10 questions of 2 marks each. All are compulsory.\nSection B consists of 6 questions of 3 marks each. All are compulsory.\nSection C consists of 3 questions of 6 marks each. Attempt any 2 out of them.\nSection – A\n(2x10=20marks) Briefly explain the following terms:\n1 Reciprocal demand.\n2 Scientific Socialism.\n3 Phillips Curve.\n4 Great Depression.\n5 Offer curve.\n6 NAIRU.\n7 Effective demand.\n8 Multiplier.\n9 Elasticity of demand and supply.\n10 M-C-M and C-M-C Model.\nSection – B\n(6x3= 18 marks)\n1 Explain the concept of Dialectical Materialism as explained by Karl Marx.\n2 Differentiate between economies and diseconomies of scale.\n3 Briefly explain the theory of comparative advantage.\n4 Explain the concept of Ricardian Equivalence.\n5 Explain the monetary policy and what are its different tools?\n6 Explain the concept of wage rigidity.\nSection – C\n(2x6 = 12marks)\n1 As money supply increases, the level of price also rises. Explain this classical theory with the help of formulas.\n2 Why did Schumpeter focus on innovations and entrepreneurs?\n3 Differentiate between mercantilism capitalism and socialism."
+}

@@ -1,0 +1,143 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Semester Examination, 2014",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "5-Year Integrated MA in Communication, Semester III",
+  "course_code": "COMM-204",
+  "course_title": "Lights Camera Sound",
+  "time_allowed": "2 hrs",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt All Sections."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "Write short notes on: (Marks: 2x6=12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Impedance",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Sound Envelope",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Polar Pattern",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Psychoacoustics",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Proximity Effect",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Mixing Board",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": "Outline the difference between. Any TWO: (Marks: 3x2=6)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Pressure Operated & Pressure Gradient microphones",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Dynamic Range & Sound Frequency Spectrum",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Fade-in & Fade-out, Cross-fade & Fade-under",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": "Attempt any TWO: (Marks: 6x2=12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain the working of a ribbon microphone. Chalk out its uses and limitations.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What considerations should be taken into account while choosing a microphone? Elaborate with suitable examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Outline the importance of sound in any production.-What are the various ways in which it manifests itself?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "cfb59b20676a",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 03/Lights Camera Sound [comm-204].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-07T01:19:12",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Semester Examination, 2014\nSchool of Communication\n5-Year Integrated MA in Communication, Semester III\nCOMM-204\nLights Camera Sound\n2 hrs\n30\nAttempt All Sections.\nSECTION A\nWrite short notes on: (Marks: 2x6=12)\n1 Impedance\n2 Sound Envelope\n3 Polar Pattern\n4 Psychoacoustics\n5 Proximity Effect\n6 Mixing Board\nSECTION B\nOutline the difference between. Any TWO: (Marks: 3x2=6)\n1 Pressure Operated & Pressure Gradient microphones\n2 Dynamic Range & Sound Frequency Spectrum\n3 Fade-in & Fade-out, Cross-fade & Fade-under\nSECTION C\nAttempt any TWO: (Marks: 6x2=12)\n1 Explain the working of a ribbon microphone. Chalk out its uses and limitations.\n2 What considerations should be taken into account while choosing a microphone? Elaborate with suitable examples.\n3 Outline the importance of sound in any production.-What are the various ways in which it manifests itself?"
+}

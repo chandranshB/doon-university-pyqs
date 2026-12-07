@@ -1,0 +1,115 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Third Semester 2014",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated (Spanish)",
+  "course_code": "SLS 203",
+  "course_title": "Communicative Spanish",
+  "time_allowed": "30 Mins",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION : A (Audio Comprehension)",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "I.",
+          "text": "Vas a ver un video informativo sobre la Marca Personal. Señala si las siguientes frases son Verdaderas o Falsas según el video que has visto.",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "El Marketing Personal es comunicar lo que nos hace ser relevante, diferente y visible.",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Coca Cola ha podido crear una imagen positiva a través de su marketing.",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "El Marketing Personal ayuda en diferenciarte del resto de profesionales.",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Barack Obama ha podido ganar elecciones en EE.UU porque ha creado una marca personal como una persona valiosa, fiable y deseable.",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "Los objetivos de tu marca personal debe incluir ser invisible a los competidores, empresas o clientes.",
+              "marks": null
+            },
+            {
+              "label": "6.",
+              "text": "“Palancas” en este contexto refiere a tus habilidades.",
+              "marks": null
+            },
+            {
+              "label": "7.",
+              "text": "Es mejor elegir una profesión especializada porque así disminuye la competición.",
+              "marks": null
+            },
+            {
+              "label": "8.",
+              "text": "Es mejor no gastar tiempo en los redes sociales del internet, “networking” y blogs cuando quieres crear una marca personal.",
+              "marks": null
+            },
+            {
+              "label": "9.",
+              "text": "Tener muchísimos contactos aumenta la competición y hace difícil la búsqueda de oportunidades de trabajo.",
+              "marks": null
+            },
+            {
+              "label": "10.",
+              "text": "La marca personal te ayuda ser percibido como un líder en tu campo.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B and C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "",
+          "text": "Oral Interaction in course in-charge's office",
+          "marks": "20",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "b9abb3937835",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 03/Communicative Spanish [sls-203(2014)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-07T01:56:18",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Third Semester 2014\nSchool of Languages\nM.A. Integrated (Spanish)\nSLS 203\nCommunicative Spanish\n30 Mins\n30\nSECTION : A (Audio Comprehension)\nI. Vas a ver un video informativo sobre la Marca Personal. Señala si las siguientes frases son Verdaderas o Falsas según el video que has visto.\n1. El Marketing Personal es comunicar lo que nos hace ser relevante, diferente y visible.\n2. Coca Cola ha podido crear una imagen positiva a través de su marketing.\n3. El Marketing Personal ayuda en diferenciarte del resto de profesionales.\n4. Barack Obama ha podido ganar elecciones en EE.UU porque ha creado una marca personal como una persona valiosa, fiable y deseable.\n5. Los objetivos de tu marca personal debe incluir ser invisible a los competidores, empresas o clientes.\n6. “Palancas” en este contexto refiere a tus habilidades.\n7. Es mejor elegir una profesión especializada porque así disminuye la competición.\n8. Es mejor no gastar tiempo en los redes sociales del internet, “networking” y blogs cuando quieres crear una marca personal.\n9. Tener muchísimos contactos aumenta la competición y hace difícil la búsqueda de oportunidades de trabajo.\n10. La marca personal te ayuda ser percibido como un líder en tu campo.\nSECTION : B and C\nOral Interaction in course in-charge's office"
+}

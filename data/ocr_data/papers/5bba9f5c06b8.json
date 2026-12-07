@@ -1,0 +1,136 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "First Semester Examination, 2016",
+  "academic_year": null,
+  "school_department": "School of Media & Communication Studies",
+  "program": "M.A. (2 Years), First Semester",
+  "course_code": "COMM-520",
+  "course_title": "Journalism: Skills & Concept",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Note: Answer ALL the questions (Marks: 3x4=12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Define Cultural beat.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Write a note on 'Reporting' with objectivity.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What are the facets of 'Subbing'.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Note: Answer any FOUR questions (Marks: 4x5=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is Journalistic writing. How is it different from Class room Writing. Give examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "A newspaper has one day life in comparison of Electronic Media. It is true. Explain it with examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "News writing begins with good headline followed by intro and body copy. Explain with examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is the meaning of news gathering from different sources. Explain with examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What is Journalism. Is there any role of journalism to educate society. Define it.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "Note: Answer any TWO questions (Marks: 2x9=18)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Critically analyze the role and importance of an editorial in a newspaper? Support your answer with suitable examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Report writing is a creative skill of writing about data, information and events etc. to bring awareness to readers and help social change. Discuss.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is a 'Feature'. What is the difference between Feature and general news story? Explain with examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "8/12/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "5bba9f5c06b8",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 01/Journalism-Skills and Concept [comm 520].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-07T01:23:51",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFirst Semester Examination, 2016\nSchool of Media & Communication Studies\nM.A. (2 Years), First Semester\nCOMM-520\nJournalism: Skills & Concept\n3 Hours\n50\nSECTION: A\nNote: Answer ALL the questions (Marks: 3x4=12)\n1 Define Cultural beat.\n2 Write a note on 'Reporting' with objectivity.\n3 What are the facets of 'Subbing'.\nSECTION: B\nNote: Answer any FOUR questions (Marks: 4x5=20)\n1 What is Journalistic writing. How is it different from Class room Writing. Give examples.\n2 A newspaper has one day life in comparison of Electronic Media. It is true. Explain it with examples.\n3 News writing begins with good headline followed by intro and body copy. Explain with examples.\n4 What is the meaning of news gathering from different sources. Explain with examples.\n5 What is Journalism. Is there any role of journalism to educate society. Define it.\nSECTION: C\nNote: Answer any TWO questions (Marks: 2x9=18)\n1 Critically analyze the role and importance of an editorial in a newspaper? Support your answer with suitable examples.\n2 Report writing is a creative skill of writing about data, information and events etc. to bring awareness to readers and help social change. Discuss.\n3 What is a 'Feature'. What is the difference between Feature and general news story? Explain with examples."
+}

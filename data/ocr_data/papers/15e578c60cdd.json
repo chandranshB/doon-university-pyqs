@@ -1,0 +1,115 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Mid semester Examination, 2017",
+  "academic_year": null,
+  "school_department": "School of Social Science",
+  "program": "M.A. Semester-II / M.Sc Semester-VII",
+  "course_code": "SSE-530/SSEI-520",
+  "course_title": "Microeconomics-II/Advanced Microeconomics-II",
+  "time_allowed": "2hrs",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section - A",
+      "subheading": null,
+      "instructions": "Attempt all questions Marks:2*4=8",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Explain the following relations:-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Expenditure on research & development and average profit margin",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Diversification rate and growth rate of capital supply",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Advertisement expenditure and sales revenue as discussed by Baumol",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "Discretionary profits and staff expenditure",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section - B",
+      "subheading": null,
+      "instructions": "Attempt all questions. Marks:2*5=10",
+      "questions": [
+        {
+          "num": "Q.2",
+          "text": "Write a short note on indeterminate solution.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "What is meant by price rigidity? Why are prices rigid under oligopoly? Explain with the help of the kinked demand curve model.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - C",
+      "subheading": null,
+      "instructions": "Attempt any one question Marks:1*12=12",
+      "questions": [
+        {
+          "num": "Q.4",
+          "text": "Narrate the recent development in Cournot model.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.5",
+          "text": "Explain the relevance of Baumol's sales maximization concept for managerial economics. How equilibrium can be achieved when minimum profit constraint is operative.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "15e578c60cdd",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/M.A. Economics/Semester 02/Microeconomics-II [SSE 530, SSEI 520].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-07T01:30:38",
+  "plain_text": "Doon University, Dehradun\nMid semester Examination, 2017\nSchool of Social Science\nM.A. Semester-II / M.Sc Semester-VII\nSSE-530/SSEI-520\nMicroeconomics-II/Advanced Microeconomics-II\n2hrs\n30\nSection - A\nAttempt all questions Marks:2*4=8\nQ.1 Explain the following relations:-\n(a) Expenditure on research & development and average profit margin\n(b) Diversification rate and growth rate of capital supply\n(c) Advertisement expenditure and sales revenue as discussed by Baumol\n(d) Discretionary profits and staff expenditure\nSection - B\nAttempt all questions. Marks:2*5=10\nQ.2 Write a short note on indeterminate solution.\nQ.3 What is meant by price rigidity? Why are prices rigid under oligopoly? Explain with the help of the kinked demand curve model.\nSection - C\nAttempt any one question Marks:1*12=12\nQ.4 Narrate the recent development in Cournot model.\nQ.5 Explain the relevance of Baumol's sales maximization concept for managerial economics. How equilibrium can be achieved when minimum profit constraint is operative."
+}

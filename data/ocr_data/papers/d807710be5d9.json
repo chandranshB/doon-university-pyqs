@@ -1,0 +1,122 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Mid Semester Examination, March 2017",
+  "academic_year": null,
+  "school_department": "DEPARTMENT OF FRENCH AND FRANCOPHONE STUDIES School of Languages",
+  "program": "B.A. (hons.) 3rd year, Semester VI",
+  "course_code": "SLF – 312",
+  "course_title": "Elements of Indian Society, Politics & Economy (in French)",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Expliquez très brièvement les termes suivants.",
+          "marks": "(5 x 2 = 10 points)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Libéralisation économique",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Démonétisation",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Gouvernance par coalition",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Endogamie",
+              "marks": null
+            },
+            {
+              "label": "e)",
+              "text": "Démocratie parlementaire",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": "4 questions au choix",
+      "questions": [
+        {
+          "num": "2",
+          "text": "Qu'entendez-vous par « la politique de voisinage » ? Comment l'Inde a adopté cette politique ?",
+          "marks": "(5 points)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "« Comprendre les castes, c'est essayer de comprendre l'Inde et les Indiens ». Commentez avec des exemples concrets.",
+          "marks": "(5 points)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Quelles stratégies ont été adoptées lors des élections législatives d'Uttar Pradesh en février dernier ?",
+          "marks": "(5 points)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "La mesure radicale de la démonétisation, prise par le gouvernement indien en novembre 2016, démontre un impact très fort sur l'économie, la société et la politique de l'Inde. Êtes-vous pour ou contre cette décision ? Donnez des exemples pour soutenir votre argument.",
+          "marks": "(5 points)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Comment expliquerez-vous le concept du mariage arrangé en Inde à un/e ami/e français/e ?",
+          "marks": "(5 points)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "29-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 14,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 14 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "d807710be5d9",
+  "source_path": "01_Question_Papers (PYQs)/Department of French and Francophone Studies/Semester 06/Elements of Indian Society,Politics and Economy (in French) [SLF 312].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-07T02:02:54",
+  "plain_text": "Doon University\nMid Semester Examination, March 2017\nDEPARTMENT OF FRENCH AND FRANCOPHONE STUDIES School of Languages\nB.A. (hons.) 3rd year, Semester VI\nSLF – 312\nElements of Indian Society, Politics & Economy (in French)\n2 Hours\n30\n1 Expliquez très brièvement les termes suivants.\na) Libéralisation économique\nb) Démonétisation\nc) Gouvernance par coalition\nd) Endogamie\ne) Démocratie parlementaire\n4 questions au choix\n2 Qu'entendez-vous par « la politique de voisinage » ? Comment l'Inde a adopté cette politique ?\n3 « Comprendre les castes, c'est essayer de comprendre l'Inde et les Indiens ». Commentez avec des exemples concrets.\n4 Quelles stratégies ont été adoptées lors des élections législatives d'Uttar Pradesh en février dernier ?\n5 La mesure radicale de la démonétisation, prise par le gouvernement indien en novembre 2016, démontre un impact très fort sur l'économie, la société et la politique de l'Inde. Êtes-vous pour ou contre cette décision ? Donnez des exemples pour soutenir votre argument.\n6 Comment expliquerez-vous le concept du mariage arrangé en Inde à un/e ami/e français/e ?"
+}

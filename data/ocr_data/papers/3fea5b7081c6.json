@@ -1,0 +1,159 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Second Semester, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Environment & Natural Resources",
+  "program": "M.Sc. (Natural Resource Management)",
+  "course_code": "ENR 516",
+  "course_title": "Biodiversity Assessment & Conservation",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt Questions from All Sections A, B, C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Attempt any Five Questions. (Marks 2x5=10)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Name any four Scientists working in the area of Biodiversity Conservation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Differentiate between biological and chemical evolution",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Differentiate between specialist and generalist species.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "What is background extinction? How it is different from mass extinction?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q5.",
+          "text": "What are the six kingdoms of classification.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q6.",
+          "text": "Differentiate between Species diversity, genetic diversity and ecosystem diversity.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Attempt any Five Questions (Marks: 3x5=15)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "What is CBD? Discuss the CBD 2010 targets.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "What are aquatic biomes. Discuss the ecological and economic services provided by freshwater.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Explain the factors affecting distribution of biodiversity ? Discuss the status of biodiversity of India.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "Who is the father of modern taxonomy? Write a note on Bionomial Nomenclature.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q5.",
+          "text": "Discuss the methods for measuring biodiversity ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q6.",
+          "text": "What do you understand by biodiversity hotspot? Discuss the two hotspots of India .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "Attempt any ONE Question. (Marks: 1x5=5)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Discuss alpha, beta and Gamma diversity with suitable example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "What are Wetlands. Discuss their functional value and importance for the conservation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "4-4-2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "3fea5b7081c6",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 02/Biodiversity Assessment and Conservation [enr-516].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-07T02:02:13",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Second Semester, 2016\n2016\nSchool of Environment & Natural Resources\nM.Sc. (Natural Resource Management)\nENR 516\nBiodiversity Assessment & Conservation\n2 Hours\n30\nNote: Attempt Questions from All Sections A, B, C.\nSECTION: A\nAttempt any Five Questions. (Marks 2x5=10)\nQ1. Name any four Scientists working in the area of Biodiversity Conservation.\nQ2. Differentiate between biological and chemical evolution\nQ3. Differentiate between specialist and generalist species.\nQ4. What is background extinction? How it is different from mass extinction?\nQ5. What are the six kingdoms of classification.\nQ6. Differentiate between Species diversity, genetic diversity and ecosystem diversity.\nSECTION: B\nAttempt any Five Questions (Marks: 3x5=15)\nQ1. What is CBD? Discuss the CBD 2010 targets.\nQ2. What are aquatic biomes. Discuss the ecological and economic services provided by freshwater.\nQ3. Explain the factors affecting distribution of biodiversity ? Discuss the status of biodiversity of India.\nQ4. Who is the father of modern taxonomy? Write a note on Bionomial Nomenclature.\nQ5. Discuss the methods for measuring biodiversity ?\nQ6. What do you understand by biodiversity hotspot? Discuss the two hotspots of India .\nSECTION: C\nAttempt any ONE Question. (Marks: 1x5=5)\nQ1. Discuss alpha, beta and Gamma diversity with suitable example.\nQ2. What are Wetlands. Discuss their functional value and importance for the conservation."
+}

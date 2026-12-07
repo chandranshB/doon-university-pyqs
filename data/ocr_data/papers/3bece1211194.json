@@ -1,0 +1,80 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Tenth Semester, 2017",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. (5 years integrated) in German",
+  "course_code": "SLG-505",
+  "course_title": "Introduction to Philosophy – II",
+  "time_allowed": "2 hrs.",
+  "max_marks": "30",
+  "general_instructions": [
+    "Beantworten Sie beliebige drei der folgenden Fragen. Alle Fragen tragen denselben Wert."
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Was für eine philosophische Richtung wird als Empirismus bezeichnet? Wo hat Empirismus zunächst Fuß gefasst? Begründen Sie und nennen Sie mindestens 3-4 Vorläufer des Empirismus und gehen Sie dabei auf deren Verdienste ein!",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Stellen Sie dar, wie sich Locke im Gegensatz zu Descartes und Leibniz befand!",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Erörtern Sie, was Locke unter einfachen und komplexen Ideen meint! Was für eine Rolle spielen diesartige Ideen in seiner Philosophie?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Erklären Sie Berkeleys These Phänomen unseres Bewußtseins und zeigen Sie noch, wie er damit die Inkonsequenzen der Lockschen Philosophie beseitigt!",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Setzen Sie sich mit Humes empirischer Theorie des Menschen auseinander!",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "3bece1211194",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 10/Introduction to Philosophy-II [SLG 505].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-07T01:21:41",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Tenth Semester, 2017\nSchool of Languages\nM.A. (5 years integrated) in German\nSLG-505\nIntroduction to Philosophy – II\n2 hrs.\n30\nBeantworten Sie beliebige drei der folgenden Fragen. Alle Fragen tragen denselben Wert.\n1 Was für eine philosophische Richtung wird als Empirismus bezeichnet? Wo hat Empirismus zunächst Fuß gefasst? Begründen Sie und nennen Sie mindestens 3-4 Vorläufer des Empirismus und gehen Sie dabei auf deren Verdienste ein!\n2 Stellen Sie dar, wie sich Locke im Gegensatz zu Descartes und Leibniz befand!\n3 Erörtern Sie, was Locke unter einfachen und komplexen Ideen meint! Was für eine Rolle spielen diesartige Ideen in seiner Philosophie?\n4 Erklären Sie Berkeleys These Phänomen unseres Bewußtseins und zeigen Sie noch, wie er damit die Inkonsequenzen der Lockschen Philosophie beseitigt!\n5 Setzen Sie sich mit Humes empirischer Theorie des Menschen auseinander!"
+}

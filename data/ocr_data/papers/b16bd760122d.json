@@ -1,0 +1,157 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Term Examination, Second Semester; 2013",
+  "academic_year": "2013",
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated Chinese",
+  "course_code": "SLC-106",
+  "course_title": "Intonation and Conversation",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION-A",
+      "subheading": null,
+      "instructions": "Please take down the dictation for the following words: (1x6=6 Marks)",
+      "questions": [
+        {
+          "num": "a",
+          "text": "虽然",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "b",
+          "text": "解决",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "c",
+          "text": "汉族",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "d",
+          "text": "村子",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "e",
+          "text": "讲桌",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "f",
+          "text": "方便",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION-B",
+      "subheading": null,
+      "instructions": "Please take down the dictation for the following sentences: (2x6=12 Marks)",
+      "questions": [
+        {
+          "num": "a",
+          "text": "我把那篇小说翻译完了。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "b",
+          "text": "今年的小麦产量比去年增加了七千斤。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "c",
+          "text": "这个村子没有那个村子那么大。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "d",
+          "text": "农民的生活越来越好。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "e",
+          "text": "那个病人被大夫救活了。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "f",
+          "text": "除了她学英语以外，我们都学汉语。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION-C",
+      "subheading": null,
+      "instructions": "Please take down the dictation for the following two paragraphs: (2x6=12 Marks)",
+      "questions": [
+        {
+          "num": "a",
+          "text": "两千多年以前，齐国有个叫田忌的，最喜欢赛马。一天齐王对他说：“听说你最近又买了几匹好马，我们再赛一赛，好不好？”田忌知道自己的马没有齐王的好，上次赛马他就输了，可是齐王提出来比赛，他只好答应。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "b",
+          "text": "一下飞机，我们就受到中国朋友的热烈欢迎。他们对我们说：“你们好，欢迎你们！路上辛苦了，坐这么长时间的飞机，一定很累吧！”我们对中国朋友的关心表示感谢。我说：“我们谁都愿意快一点儿到北京，虽然有一点儿累，但是很高兴”",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "2.4.2013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "b16bd760122d",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 02/Intonation and Conversation [slc-106(2013)]_530.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-07T01:57:29",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Term Examination, Second Semester; 2013\n2013\nSchool of Languages\nM.A. Integrated Chinese\nSLC-106\nIntonation and Conversation\n2 hours\n30\nSECTION-A\nPlease take down the dictation for the following words: (1x6=6 Marks)\na 虽然\nb 解决\nc 汉族\nd 村子\ne 讲桌\nf 方便\nSECTION-B\nPlease take down the dictation for the following sentences: (2x6=12 Marks)\na 我把那篇小说翻译完了。\nb 今年的小麦产量比去年增加了七千斤。\nc 这个村子没有那个村子那么大。\nd 农民的生活越来越好。\ne 那个病人被大夫救活了。\nf 除了她学英语以外，我们都学汉语。\nSECTION-C\nPlease take down the dictation for the following two paragraphs: (2x6=12 Marks)\na 两千多年以前，齐国有个叫田忌的，最喜欢赛马。一天齐王对他说：“听说你最近又买了几匹好马，我们再赛一赛，好不好？”田忌知道自己的马没有齐王的好，上次赛马他就输了，可是齐王提出来比赛，他只好答应。\nb 一下飞机，我们就受到中国朋友的热烈欢迎。他们对我们说：“你们好，欢迎你们！路上辛苦了，坐这么长时间的飞机，一定很累吧！”我们对中国朋友的关心表示感谢。我说：“我们谁都愿意快一点儿到北京，虽然有一点儿累，但是很高兴”"
+}

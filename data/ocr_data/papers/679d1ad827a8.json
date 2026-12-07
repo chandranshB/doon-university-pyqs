@@ -1,0 +1,143 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Third Semester; 2012",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "M.A. Communication",
+  "course_code": "COMM 604",
+  "course_title": "Online Journalism",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A: Attempt any Five.",
+      "subheading": null,
+      "instructions": "Write in short about: (50-100 words) (Marks 10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Tim Berners Lee",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Tweet",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Web Culture",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "HTML",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Operating System",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Social Media",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Email Spoofing",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "Web Server",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B:",
+      "subheading": null,
+      "instructions": "Attempt any two( 300-500 words) (Marks 20).",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "What do you mean by Network Society? Do you find yourself a part of this society? Why or Why not?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "What elements do you find in your facebook home page? Make a sketch of the page and explain the main elements?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Differentiate between traditional journalism and citizen journalism? Why is Internet considered as the best platform for citizen journos?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C : PRACTICAL",
+      "subheading": null,
+      "instructions": "To be Submitted by the student at the time of Exam. (Marks 20)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Update your blog with new design, templates and write a series of 4 blogs about your experience during Himachal study tour.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 370,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "679d1ad827a8",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 03/Online Journalism [comm-604].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-07T01:47:15",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Third Semester; 2012\nSchool of Communication\nM.A. Communication\nCOMM 604\nOnline Journalism\n3 Hours\n50\nNote: Attempt All Questions from Sections A,B,C.\nSECTION A: Attempt any Five.\nWrite in short about: (50-100 words) (Marks 10)\n1. Tim Berners Lee\n2. Tweet\n3. Web Culture\n4. HTML\n5. Operating System\n6. Social Media\n7. Email Spoofing\n8. Web Server\nSECTION B:\nAttempt any two( 300-500 words) (Marks 20).\nQ1. What do you mean by Network Society? Do you find yourself a part of this society? Why or Why not?\nQ2. What elements do you find in your facebook home page? Make a sketch of the page and explain the main elements?\nQ3. Differentiate between traditional journalism and citizen journalism? Why is Internet considered as the best platform for citizen journos?\nSECTION C : PRACTICAL\nTo be Submitted by the student at the time of Exam. (Marks 20)\n1. Update your blog with new design, templates and write a series of 4 blogs about your experience during Himachal study tour."
+}

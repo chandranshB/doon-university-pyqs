@@ -1,0 +1,152 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "END TERM EXAMINATION, DECEMBER-2016, SCHOOL OF TECHNOLOGY",
+  "academic_year": "DECEMBER-2016",
+  "school_department": "SCHOOL OF TECHNOLOGY",
+  "program": "5 YEAR INTEGRATED MCA, 3RD SEMESTER",
+  "course_code": "STM 517",
+  "course_title": "TECHNICAL WRITING",
+  "time_allowed": "3hrs",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section - A",
+      "subheading": null,
+      "instructions": "Define the following terms:",
+      "questions": [
+        {
+          "num": "1",
+          "text": "7 C's of Communication",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Memorandum",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Proposal",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Analytical Report",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Informational Report",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "6",
+          "text": "What are the various kinds of meetings required in the professional field? Explain giving examples. (Use 75 to 100 words in your answer)",
+          "marks": "5m",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "What important points should you keep in mind while giving a presentation? Explain.",
+          "marks": "5m",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "What is the meaning and purpose of an interview? What are the various types of interviews?",
+          "marks": "5m",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "9",
+          "text": "You are applying for a job at an MNC with branches all over the world. Write a job application mentioning that you are also attaching your Resume with it.",
+          "marks": "5m",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "Read the following examples carefully and identify the Communication Model or Theory you can associate it with. Give reasons for your answer.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "A communication from the border (LOC) to the centre that there has been firing all night from across the border.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "An official negotiation on the sale of software to delegates from another country which in the manner in which they look after the delegates is important.",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "The launching of a product.",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "The research work being carried out on a tribe in a remote destination; the communication between the researchers and natives of the tribe.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "17-12-16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 20,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 20 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "879325015ad0",
+  "source_path": "01_Question_Papers (PYQs)/School of Technology/MCA/Semester 03/Technical Writing [stm517].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-07T01:54:49",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEND TERM EXAMINATION, DECEMBER-2016, SCHOOL OF TECHNOLOGY\nDECEMBER-2016\nSCHOOL OF TECHNOLOGY\n5 YEAR INTEGRATED MCA, 3RD SEMESTER\nSTM 517\nTECHNICAL WRITING\n3hrs\n50\nSection - A\nDefine the following terms:\n1 7 C's of Communication\n2 Memorandum\n3 Proposal\n4 Analytical Report\n5 Informational Report\nSection – B\n6 What are the various kinds of meetings required in the professional field? Explain giving examples. (Use 75 to 100 words in your answer)\n7 What important points should you keep in mind while giving a presentation? Explain.\n8 What is the meaning and purpose of an interview? What are the various types of interviews?\nSection – C\n9 You are applying for a job at an MNC with branches all over the world. Write a job application mentioning that you are also attaching your Resume with it.\n10 Read the following examples carefully and identify the Communication Model or Theory you can associate it with. Give reasons for your answer.\na) A communication from the border (LOC) to the centre that there has been firing all night from across the border.\nb) An official negotiation on the sale of software to delegates from another country which in the manner in which they look after the delegates is important.\nc) The launching of a product.\nd) The research work being carried out on a tribe in a remote destination; the communication between the researchers and natives of the tribe."
+}

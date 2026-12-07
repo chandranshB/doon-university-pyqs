@@ -1,0 +1,136 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Second Semester, 2017",
+  "academic_year": null,
+  "school_department": "School of Media and Communication Studies",
+  "program": "M.A Communication 2 Years",
+  "course_code": "COMM-517",
+  "course_title": "Media Policies, Laws, Regulations and Ethics",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Short Answer Type Questions/ to be answered in about 50 words.",
+      "instructions": "Attempt Any Five Questions. (Marks:2X5=10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Censorship.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Patent.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Copyright.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Social Justice.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Right to work.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Constitutional amendment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Short Answer Type Questions to be answered in about 250 words.",
+      "instructions": "Attempt Any Four Questions. (Marks:5X2=10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Explain the emergency provisions of constitution.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Why uniform civil code is so controversial in India?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What is the role of ombudsman?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Long Answer Type Questions to be answered in about 750 words.",
+      "instructions": "Attempt Any One Questions. (Marks:10X1=10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Describe the limitations on freedom of speech and expression.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Discuss both the aspects of global Intellectual Property Rights (IPR) Regime.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "dbb1a10947ac",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 02/Media,Policies,Laws,Regulations and Ethics [COMM 517].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-07T01:25:54",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Second Semester, 2017\nSchool of Media and Communication Studies\nM.A Communication 2 Years\nCOMM-517\nMedia Policies, Laws, Regulations and Ethics\n2 Hours\n30\nSECTION: A\n(Short Answer Type Questions/ to be answered in about 50 words.\nAttempt Any Five Questions. (Marks:2X5=10)\n1. Censorship.\n2. Patent.\n3. Copyright.\n4. Social Justice.\n5. Right to work.\n6. Constitutional amendment.\nSECTION: B\n(Short Answer Type Questions to be answered in about 250 words.\nAttempt Any Four Questions. (Marks:5X2=10)\n1. Explain the emergency provisions of constitution.\n2. Why uniform civil code is so controversial in India?\n3. What is the role of ombudsman?\nSECTION: C\n(Long Answer Type Questions to be answered in about 750 words.\nAttempt Any One Questions. (Marks:10X1=10)\n1. Describe the limitations on freedom of speech and expression.\n2. Discuss both the aspects of global Intellectual Property Rights (IPR) Regime."
+}

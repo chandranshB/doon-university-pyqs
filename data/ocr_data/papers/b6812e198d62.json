@@ -1,0 +1,117 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Eighth Semester, 2016",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated (Spanish)",
+  "course_code": "SLS –408",
+  "course_title": "Introduction to Theories of Literature",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": null,
+      "instructions": "Attempt any FIVE (5) Questions. (Marks: 2 x 5=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "¿Qué es la Catarsis, según Aristóteles, y, cómo puede provocarla una obra literaria?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "¿Qué es Natryasastra? ¿Quién escribió esta obra?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "En la República de Platón los gobernantes deben censurar ciertos tipos de poemas. ¿Cuáles y por qué?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "¿Qué es el ‘extrañamiento’ (defamiliarization) según el formalismo ruso? ¿Quién desarrolló este concepto?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "¿Quién era Longinus y cómo es la literatura según él?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "¿Quién era Claude Levi Strauss y Vladimir Propp?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explica y elabora el concepto del Lenguaje según Saussure. (Escribe en menos de 700 palabras)",
+          "marks": "8",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Escribe un breve ensayo sobre la teoría literaria clásica. Menciona las diferencias entre las ideas de Platón y Aristóteles sobre la literatura. (Escribe en menos de 1000 palabras)",
+          "marks": "12",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "31/03/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "b6812e198d62",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 08/introduction to Theories and Literarure [sls-408].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-07T01:51:51",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Eighth Semester, 2016\nSchool of Languages\nM.A. Integrated (Spanish)\nSLS –408\nIntroduction to Theories of Literature\n2 Hours\n30\nNote: Attempt All Questions from Sections A,B,C.\nSECTION : A\nAttempt any FIVE (5) Questions. (Marks: 2 x 5=10)\n1 ¿Qué es la Catarsis, según Aristóteles, y, cómo puede provocarla una obra literaria?\n2 ¿Qué es Natryasastra? ¿Quién escribió esta obra?\n3 En la República de Platón los gobernantes deben censurar ciertos tipos de poemas. ¿Cuáles y por qué?\n4 ¿Qué es el ‘extrañamiento’ (defamiliarization) según el formalismo ruso? ¿Quién desarrolló este concepto?\n5 ¿Quién era Longinus y cómo es la literatura según él?\n6 ¿Quién era Claude Levi Strauss y Vladimir Propp?\nSECTION : B\n1 Explica y elabora el concepto del Lenguaje según Saussure. (Escribe en menos de 700 palabras)\nSECTION : C\n1 Escribe un breve ensayo sobre la teoría literaria clásica. Menciona las diferencias entre las ideas de Platón y Aristóteles sobre la literatura. (Escribe en menos de 1000 palabras)"
+}

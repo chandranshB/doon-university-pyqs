@@ -1,0 +1,143 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Term Examination, 2017",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "M.A. (Mass Communication)-2 Year",
+  "course_code": "COMM – 505",
+  "course_title": "Introduction to Strategic Communication",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Short Answer Type Questions/ to be answered in about 25 words.",
+      "instructions": "Attempt any FIVE Questions. (Marks:2*5=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Expand RPCE.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is a Communiqué?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Expand PRSI. When was it established?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is Public Opinion?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Name any two PR agencies.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Name any two advertising-agencies.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Short Answer Type Questions to be answered in about 75 words.",
+      "instructions": "Attempt any FOUR Questions. (Marks:5*4=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain the four phases of PR development.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What do you mean by ‘public’ with respect to PR? Explain in detail.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain Social Responsibility and Change Agent as a principle of PR?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is advertising? Enlist and explain the major elements that would be required to define advertising.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What is spin? Explain with examples. Who is a spin doctor?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "What is DAGMAR? Explain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "‘PR and Advertising are management functions’. Define the statement.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "28-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "a8028ae2802f",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 02/Introduction to Strategic Communication [COMM 505].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-07T02:02:31",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Term Examination, 2017\nSchool of Communication\nM.A. (Mass Communication)-2 Year\nCOMM – 505\nIntroduction to Strategic Communication\n2 Hours\n30\nSECTION: A\n(Short Answer Type Questions/ to be answered in about 25 words.\nAttempt any FIVE Questions. (Marks:2*5=10)\n1 Expand RPCE.\n2 What is a Communiqué?\n3 Expand PRSI. When was it established?\n4 What is Public Opinion?\n5 Name any two PR agencies.\n6 Name any two advertising-agencies.\nSECTION: B\n(Short Answer Type Questions to be answered in about 75 words.\nAttempt any FOUR Questions. (Marks:5*4=20)\n1 Explain the four phases of PR development.\n2 What do you mean by ‘public’ with respect to PR? Explain in detail.\n3 Explain Social Responsibility and Change Agent as a principle of PR?\n4 What is advertising? Enlist and explain the major elements that would be required to define advertising.\n5 What is spin? Explain with examples. Who is a spin doctor?\n6 What is DAGMAR? Explain.\n7 ‘PR and Advertising are management functions’. Define the statement."
+}

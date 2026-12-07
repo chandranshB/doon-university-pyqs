@@ -1,0 +1,138 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, M. Sc Sixth Semester 2017",
+  "academic_year": "2017",
+  "school_department": "School of Social Sciences",
+  "program": "M. Sc Sixth Semester",
+  "course_code": "SSEI 321",
+  "course_title": "DEVELOPMENT ECONOMICS",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A and B and one from Section C."
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Attempt all Questions. (5x2=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain the concept of Economic Development according to Joseph Schumpeter.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Differentiate between the traditional and modern approach to the concept of Economic Development",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What do you understand by PQLI? What are its elements",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What determines the subsistence wage at which the surplus labour is available for-employment-in the capitalist-sector-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What do you mean by capitalist surplus",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt all Questions. (4x3=12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain the positive effects of population growth",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain the major issue in the measurement of the per capita income in underdeveloped countries",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Lewis theory applies only to underdeveloped countries. Explain",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What do you mean by demographic transition",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Attempt any one question. (8x1=8)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain Lewis theory of unlimited supply of labour",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain the structural features of underdeveloped countries. Compare them with developed countries",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "22-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "8ee5718bbcc4",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 06/Development Economics [SSEI 321].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-07T01:31:09",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, M. Sc Sixth Semester 2017\n2017\nSchool of Social Sciences\nM. Sc Sixth Semester\nSSEI 321\nDEVELOPMENT ECONOMICS\n2 Hours\n30\nNote: Attempt All Questions from Sections A and B and one from Section C.\nSection A\nAttempt all Questions. (5x2=10)\n1 Explain the concept of Economic Development according to Joseph Schumpeter.\n2 Differentiate between the traditional and modern approach to the concept of Economic Development\n3 What do you understand by PQLI? What are its elements\n4 What determines the subsistence wage at which the surplus labour is available for-employment-in the capitalist-sector-\n5 What do you mean by capitalist surplus\nSection B\nAttempt all Questions. (4x3=12)\n1 Explain the positive effects of population growth\n2 Explain the major issue in the measurement of the per capita income in underdeveloped countries\n3 Lewis theory applies only to underdeveloped countries. Explain\n4 What do you mean by demographic transition\nSection C\nAttempt any one question. (8x1=8)\n1 Explain Lewis theory of unlimited supply of labour\n2 Explain the structural features of underdeveloped countries. Compare them with developed countries"
+}

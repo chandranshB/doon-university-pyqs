@@ -1,0 +1,113 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Make-up Examination, 2014",
+  "academic_year": null,
+  "school_department": "School of Social Science",
+  "program": "MSc. Semester-IV(Economics)",
+  "course_code": "SSEI-659",
+  "course_title": "Financial Institutions & Financial Market",
+  "time_allowed": "2hrs",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section - A",
+      "subheading": null,
+      "instructions": "Attempt all questions Marks:2x4 = 8",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "What is meant by Financial Market?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "How does the fluctuation in the exchange rate affect the economy?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "Briefly state the role of financial institution in financial markets?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.4",
+          "text": "Distinguish between Commercial-banks and Investment-banks.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - B",
+      "subheading": null,
+      "instructions": "Attempt all questions Marks:2x6 =12",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Describe the advantages and disadvantages of Stock Market in our life.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "How does the financial institution play an important role in international economy?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - C",
+      "subheading": null,
+      "instructions": "Attempt any one question Marks:1x10 =10",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Describe the role of Financial Markets in globalised economy?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "How does risk sharing benefit both financial intermediaries and private investors?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "723bd539c190",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 04/Financial Institutions and Financial Markets [ssei-659].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-07T01:24:14",
+  "plain_text": "Doon University, Dehradun\nMake-up Examination, 2014\nSchool of Social Science\nMSc. Semester-IV(Economics)\nSSEI-659\nFinancial Institutions & Financial Market\n2hrs\n30\nSection - A\nAttempt all questions Marks:2x4 = 8\nQ.1 What is meant by Financial Market?\nQ.2 How does the fluctuation in the exchange rate affect the economy?\nQ.3 Briefly state the role of financial institution in financial markets?\nQ.4 Distinguish between Commercial-banks and Investment-banks.\nSection - B\nAttempt all questions Marks:2x6 =12\nQ.1 Describe the advantages and disadvantages of Stock Market in our life.\nQ.2 How does the financial institution play an important role in international economy?\nSection - C\nAttempt any one question Marks:1x10 =10\nQ.1 Describe the role of Financial Markets in globalised economy?\nQ.2 How does risk sharing benefit both financial intermediaries and private investors?"
+}

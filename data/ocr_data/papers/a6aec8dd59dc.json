@@ -1,0 +1,94 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Semester Examination, Fifth Semester,2014",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated(German)",
+  "course_code": "302",
+  "course_title": "German Linguistics",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Answer all the Questions"
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": "Section: A (10 Marks)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Was ist Sprachwissenschaft, welchen Kerngebieten von Sprachwissenschaft kennen Sie",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Was verstehen Sie unter dem Begriff Minimalpaaren. Geben Sie einige Beispiele aus englischen und deutschen Sprache",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": "Section: B (10 Marks)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Welche Laute sind /p/b/m/. Was ist der Unterschied zwischen Assoziation und Konvention. Was verstehen Sie unter dem Begriffen Konsonanten und Frikative (1+2+3=5)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Was ist der Unterschied zwischen Phonem und Allophon erläutern Sie bitte",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": "Section: C (10 Marks)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Machen Sie eine Tabelle von Artikulationsarten und Artikulationsorten in Konsonanten. Machen Sie ein Schaubild von Artikulationskanal( speech tract).",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "a6aec8dd59dc",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 05/German Linguistics [slg-302]_76.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-07T01:56:36",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Semester Examination, Fifth Semester,2014\nSchool of Languages\nM.A. Integrated(German)\n302\nGerman Linguistics\n2 Hours\n30\nNote: Answer all the Questions\nSection: A (10 Marks)\n1. Was ist Sprachwissenschaft, welchen Kerngebieten von Sprachwissenschaft kennen Sie\n2. Was verstehen Sie unter dem Begriff Minimalpaaren. Geben Sie einige Beispiele aus englischen und deutschen Sprache\nSection: B (10 Marks)\n1. Welche Laute sind /p/b/m/. Was ist der Unterschied zwischen Assoziation und Konvention. Was verstehen Sie unter dem Begriffen Konsonanten und Frikative (1+2+3=5)\n2. Was ist der Unterschied zwischen Phonem und Allophon erläutern Sie bitte\nSection: C (10 Marks)\n1. Machen Sie eine Tabelle von Artikulationsarten und Artikulationsorten in Konsonanten. Machen Sie ein Schaubild von Artikulationskanal( speech tract)."
+}

@@ -1,0 +1,144 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "End semester examination, 2016",
+  "academic_year": null,
+  "school_department": "School of Social Sciences",
+  "program": "M.SC, Semester 1 (Economics)",
+  "course_code": "SSG 572 (I)",
+  "course_title": "Basic of Computer Application",
+  "time_allowed": "3hrs",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SEC- A",
+      "subheading": null,
+      "instructions": "Attempt all questions. Marks [5*2=10]",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Define spamming and give some example of spam filter products.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Define application software and utilities software.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Differentiate between modem and router.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Define hyperlinks",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Explain the concept of workbook and worksheet.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SEC- B",
+      "subheading": null,
+      "instructions": "Attempt any four questions. Marks [4*5=20]",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Define conditional formatting and specifying it (with the help of steps and diagram).",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Explain MS.DOS and write a short note on Internal and External commands.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Define intranet and its characteristics and advantages.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Define the concept of internet protocol and write short note on FTP (File transfer protocol) and HTTP (Hypertext transfer protocol).",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Define header and footer, write all five steps to insert header and footer.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SEC- C",
+      "subheading": null,
+      "instructions": "Attempt all questions Marks [2*10=20]",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Explain the concept of cell references, with the help of suitable numerical example and formulas.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Explain all four generations of computer application with the help of following points: The years, switching device, storage device, speed, operating system, language, and application.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "10/12/2016",
+    "10/12/16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "03c8d0bb830d",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 03/Basic of Computer Application [SSG 572 (I)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-07T01:52:07",
+  "plain_text": "Doon University, Dehradun\nEnd semester examination, 2016\nSchool of Social Sciences\nM.SC, Semester 1 (Economics)\nSSG 572 (I)\nBasic of Computer Application\n3hrs\n50\nSEC- A\nAttempt all questions. Marks [5*2=10]\n1. Define spamming and give some example of spam filter products.\n2. Define application software and utilities software.\n3. Differentiate between modem and router.\n4. Define hyperlinks\n5. Explain the concept of workbook and worksheet.\nSEC- B\nAttempt any four questions. Marks [4*5=20]\n1. Define conditional formatting and specifying it (with the help of steps and diagram).\n2. Explain MS.DOS and write a short note on Internal and External commands.\n3. Define intranet and its characteristics and advantages.\n4. Define the concept of internet protocol and write short note on FTP (File transfer protocol) and HTTP (Hypertext transfer protocol).\n5. Define header and footer, write all five steps to insert header and footer.\nSEC- C\nAttempt all questions Marks [2*10=20]\n1. Explain the concept of cell references, with the help of suitable numerical example and formulas.\n2. Explain all four generations of computer application with the help of following points: The years, switching device, storage device, speed, operating system, language, and application."
+}

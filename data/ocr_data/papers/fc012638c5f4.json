@@ -1,0 +1,136 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Exam, October-2014",
+  "academic_year": null,
+  "school_department": "School of Environment & Natural Resources",
+  "program": "M Tech (Environmental Technology) – Sem. III",
+  "course_code": "ETC- 592",
+  "course_title": "Life Cycle Assessment and Design Environment",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section: A",
+      "subheading": "(Short Answer Type Questions/ to be answered in about 250 words. Attempt all Questions",
+      "instructions": "(Short Answer Type Questions/ to be answered in about 250 words. Attempt all Questions",
+      "questions": [
+        {
+          "num": "Q 1",
+          "text": "Define",
+          "marks": "(10)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "Present worth",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "Net present value",
+              "marks": null
+            },
+            {
+              "label": "(iii)",
+              "text": "Depreciation",
+              "marks": null
+            },
+            {
+              "label": "(iv)",
+              "text": "Internal rate of return",
+              "marks": null
+            },
+            {
+              "label": "(v)",
+              "text": "Annual Cost",
+              "marks": null
+            },
+            {
+              "label": "(vi)",
+              "text": "Resource consumption",
+              "marks": null
+            },
+            {
+              "label": "(vii)",
+              "text": "System Boundaries",
+              "marks": null
+            },
+            {
+              "label": "(viii)",
+              "text": "Inventory",
+              "marks": null
+            },
+            {
+              "label": "(ix)",
+              "text": "Functional Unit",
+              "marks": null
+            },
+            {
+              "label": "(x)",
+              "text": "Sustainability",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": "Long answer Type questions:",
+      "instructions": "Long answer Type questions:",
+      "questions": [
+        {
+          "num": "Q2 (a)",
+          "text": "Why do life-cycle assessment? How is life-cycle assessment used by manufacturers?",
+          "marks": "(5)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2 (b)",
+          "text": "What is a product life-cycle and what are the various product life cycle stages?",
+          "marks": "(5)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3 (a)",
+          "text": "What is the procedure for Planning an LCA Project?",
+          "marks": "(6)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3(b)",
+          "text": "Write notes on the major Environmental effects considered in Life cycle assessment.",
+          "marks": "(4)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 270,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "fc012638c5f4",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/M.Tech/Semester 03/Life Cycle Assessment and Design Environment [etc-592].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-07T01:34:38",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Exam, October-2014\nSchool of Environment & Natural Resources\nM Tech (Environmental Technology) – Sem. III\nETC- 592\nLife Cycle Assessment and Design Environment\n2 Hours\n30\nSection: A\n(Short Answer Type Questions/ to be answered in about 250 words. Attempt all Questions\n(Short Answer Type Questions/ to be answered in about 250 words. Attempt all Questions\nQ 1 Define\n(i) Present worth\n(ii) Net present value\n(iii) Depreciation\n(iv) Internal rate of return\n(v) Annual Cost\n(vi) Resource consumption\n(vii) System Boundaries\n(viii) Inventory\n(ix) Functional Unit\n(x) Sustainability\nSection B\nLong answer Type questions:\nLong answer Type questions:\nQ2 (a) Why do life-cycle assessment? How is life-cycle assessment used by manufacturers?\nQ2 (b) What is a product life-cycle and what are the various product life cycle stages?\nQ3 (a) What is the procedure for Planning an LCA Project?\nQ3(b) Write notes on the major Environmental effects considered in Life cycle assessment."
+}

@@ -1,0 +1,139 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Fourth Semester- 2013",
+  "academic_year": "2013",
+  "school_department": "School of Communication",
+  "program": "MA Communication",
+  "course_code": "COMM 622",
+  "course_title": "Global Communication",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": "( Very Short Answer Type Questions to be answered in about 80-100 words )",
+      "instructions": "(20 marks ) Write in brief about : ( attempt any 5)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Reuters",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Dan Brown",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Tension in Korean Peninsula",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Guantanamo Bay",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Syria Crisis",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Shahbag Movement",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Rohingya Muslims",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Cannes film festival",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": "( Short Answer Type Questions to be answered in about 300-400 words. )",
+      "instructions": "Attempt any 2 (15 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Discuss the course of events that took place after the attack on Sarabjit Singh in the Pakistani jail? What was the impact of this episode on Indo Pak relations?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain the Sino Indian Crisis in light of recent border dispute? Did media play any role in resolving the conflict?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Does New Media play any effective role in providing information and news to the “information poor” society.",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": "( Long Answer type Questions to be answered in 600-700 words)",
+      "instructions": "Attempt any one 15 marks",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Do you think the report and recommendations of the Macbride Commission has any relevance today? Discuss with reference to the contemporary international media environment?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "“Free and balanced flow of information is a myth.” Comment . Give reasons also with suitable examples?",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 37,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 37 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "2a18b6841988",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 04/Global Communication [comm-622(2013)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-07T01:29:04",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Fourth Semester- 2013\n2013\nSchool of Communication\nMA Communication\nCOMM 622\nGlobal Communication\n3 Hours\n50\nNote: Attempt All Questions from Sections A,B,C.\nSECTION A\n( Very Short Answer Type Questions to be answered in about 80-100 words )\n(20 marks ) Write in brief about : ( attempt any 5)\n1 Reuters\n2 Dan Brown\n3 Tension in Korean Peninsula\n4 Guantanamo Bay\n5 Syria Crisis\n6 Shahbag Movement\n7 Rohingya Muslims\n8 Cannes film festival\nSECTION B\n( Short Answer Type Questions to be answered in about 300-400 words. )\nAttempt any 2 (15 Marks)\n1 Discuss the course of events that took place after the attack on Sarabjit Singh in the Pakistani jail? What was the impact of this episode on Indo Pak relations?\n2 Explain the Sino Indian Crisis in light of recent border dispute? Did media play any role in resolving the conflict?\n3 Does New Media play any effective role in providing information and news to the “information poor” society.\nSECTION C\n( Long Answer type Questions to be answered in 600-700 words)\nAttempt any one 15 marks\n1 Do you think the report and recommendations of the Macbride Commission has any relevance today? Discuss with reference to the contemporary international media environment?\n2 “Free and balanced flow of information is a myth.” Comment . Give reasons also with suitable examples?"
+}

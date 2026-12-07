@@ -1,0 +1,156 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY DEHRADUN",
+  "exam_title": "Mid Semester Examination -2017",
+  "academic_year": null,
+  "school_department": "Department of English, School of Languages",
+  "program": "M.A. English, II Semester",
+  "course_code": "SLE 505",
+  "course_title": "British Novel-I",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt all questions from sections A, B and C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "Answer the following in about 25-30 words each:",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "How does Jane Austen describe Emma?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What are the major themes in Hard Times?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What is the labour movement started by Slack Bridge",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Who says \"I am Heathcliff.\"",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Answer the following questions in about 150-250 words each",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Discuss Miss Bates's character.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What are Mr. Knightley's views about Frank Churchill?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "How is Mrs. Sparsit's character important for the plot of Hard Times?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Discuss in brief the motif of double in Wuthering Heights.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Answer any two in about 750 words each:",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Discuss the gothic element in Wuthering Heights.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "Or",
+              "text": "Discuss the narrative technique in Wuthering Heights.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2.",
+          "text": "Throw a light on the social classes of Highbury.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "Or",
+              "text": "Compare and contrast Emma Woodhouse, Harriet Smith and Jane Fairfax.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3.",
+          "text": "Throw a light on Dickens's art of characterization with reference to Hard Times.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "Or",
+              "text": "Dickens has divided his work Hard Times into three books. Name these titles and discuss the appropriateness of each.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 925,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "1cd4e58abd6f",
+  "source_path": "01_Question_Papers (PYQs)/Department of English/M.A. English/Semester 02/British Novel-I [SLE 505].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-07T01:59:59",
+  "plain_text": "DOON UNIVERSITY DEHRADUN\nMid Semester Examination -2017\nDepartment of English, School of Languages\nM.A. English, II Semester\nSLE 505\nBritish Novel-I\n2 hours\n30\nNote: Attempt all questions from sections A, B and C.\nSECTION A\nAnswer the following in about 25-30 words each:\n1. How does Jane Austen describe Emma?\n2. What are the major themes in Hard Times?\n3. What is the labour movement started by Slack Bridge\n4. Who says \"I am Heathcliff.\"\nSection B\nAnswer the following questions in about 150-250 words each\n1. Discuss Miss Bates's character.\n2. What are Mr. Knightley's views about Frank Churchill?\n3. How is Mrs. Sparsit's character important for the plot of Hard Times?\n4. Discuss in brief the motif of double in Wuthering Heights.\nSection C\nAnswer any two in about 750 words each:\n1. Discuss the gothic element in Wuthering Heights.\nOr Discuss the narrative technique in Wuthering Heights.\n2. Throw a light on the social classes of Highbury.\nOr Compare and contrast Emma Woodhouse, Harriet Smith and Jane Fairfax.\n3. Throw a light on Dickens's art of characterization with reference to Hard Times.\nOr Dickens has divided his work Hard Times into three books. Name these titles and discuss the appropriateness of each."
+}
