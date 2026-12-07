@@ -1,3 +1,11 @@
 {
-  "requests": []
+  "requests": [
+    {
+      "path": "01_Question_Papers (PYQs)/Department of Mathematics/M.Sc- Integrated Mathematics/Semester 03/Application of Algebra [MAG-201].pdf",
+      "title": "Application of Algebra",
+      "votes": 1,
+      "requested_at": "2026-12-07T20:26:00",
+      "updated_at": "2026-12-07T20:26:00"
+    }
+  ]
 }
