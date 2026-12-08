@@ -1,0 +1,194 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2017",
+  "academic_year": null,
+  "school_department": "School of Environment & Natural Resources",
+  "program": "M.Sc. (EVS & NRM), IInd Semester",
+  "course_code": "EES – 618",
+  "course_title": "Analytical Techniques & Instrumentations",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A, B, C"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Short Answer Type Questions/ to be answered in about max 50 words).",
+      "instructions": "Attempt any Ten questions.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Complexometric Titration is a qualitative technique. (true/false)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "The conductivity is used to measure ............ in a water sample.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "............ is a classical analytical technique to detect the presence of certain elements, primarily metal ions, based on each element's characteristic emission spectrum.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is mean deviation?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "In complexometric titration, the EDTA is a ...........",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "What are buffers, give their classification.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Differentiate between accuracy and precision.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "What is the effect of dilution on specific conductance?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "List three advantages of modern analytical techniques over classical techniques.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "Write two environmental application of acid-base titration.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "11",
+          "text": "Give an example of personal error.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": "( Short Answer Type Questions to be answered in about 100 words).",
+      "instructions": "Attempt any FOUR questions.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Discuss the importance of qualitative and quantitative techniques with examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Write a note on Indicators, and their role in Acid –base titration, with examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Why conductivity is sensitive to temperature?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Calculate the mean and the standard deviation of the following set of analytical results: 15.67, 15.69, and 16.03 g.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Why multidented complexing agents are better?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C",
+      "subheading": "( Medium Answer Type Questions to be answered in about 150 words).",
+      "instructions": "Attempt any TWO questions.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Consider following titration reaction:\nH2SO4(analyte) + NaOH (titrant) → H2O (l) + Na2SO4 (aq)\nDraw a titration curve between solution pH and volume of NaOH added.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Classify different types of errors with examples and ways of their minimisation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain the application and procedure of Kjeldahl method.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "21-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "e62fb0bb5829",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 02/Analytical Techniques and Instrumentations [EES 618].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T22:39:59",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2017\nSchool of Environment & Natural Resources\nM.Sc. (EVS & NRM), IInd Semester\nEES – 618\nAnalytical Techniques & Instrumentations\n2 Hours\n30\nNote: Attempt All Questions from Sections A, B, C\nSECTION: A\n(Short Answer Type Questions/ to be answered in about max 50 words).\nAttempt any Ten questions.\n1 Complexometric Titration is a qualitative technique. (true/false)\n2 The conductivity is used to measure ............ in a water sample.\n3 ............ is a classical analytical technique to detect the presence of certain elements, primarily metal ions, based on each element's characteristic emission spectrum.\n4 What is mean deviation?\n5 In complexometric titration, the EDTA is a ...........\n6 What are buffers, give their classification.\n7 Differentiate between accuracy and precision.\n8 What is the effect of dilution on specific conductance?\n9 List three advantages of modern analytical techniques over classical techniques.\n10 Write two environmental application of acid-base titration.\n11 Give an example of personal error.\nSECTION : B\n( Short Answer Type Questions to be answered in about 100 words).\nAttempt any FOUR questions.\n1 Discuss the importance of qualitative and quantitative techniques with examples.\n2 Write a note on Indicators, and their role in Acid –base titration, with examples.\n3 Why conductivity is sensitive to temperature?\n4 Calculate the mean and the standard deviation of the following set of analytical results: 15.67, 15.69, and 16.03 g.\n5 Why multidented complexing agents are better?\nSECTION : C\n( Medium Answer Type Questions to be answered in about 150 words).\nAttempt any TWO questions.\n1 Consider following titration reaction:\nH2SO4(analyte) + NaOH (titrant) → H2O (l) + Na2SO4 (aq)\nDraw a titration curve between solution pH and volume of NaOH added.\n2 Classify different types of errors with examples and ways of their minimisation.\n3 Explain the application and procedure of Kjeldahl method."
+}

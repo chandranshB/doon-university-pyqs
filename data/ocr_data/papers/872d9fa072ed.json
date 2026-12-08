@@ -1,0 +1,187 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2016, Second Semester",
+  "academic_year": null,
+  "school_department": null,
+  "program": "M. Tech. (Environmental Science)",
+  "course_code": "EES – 516",
+  "course_title": "Environmental Impact Assessment",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section: A",
+      "subheading": "(Answer in about 25 words).",
+      "instructions": "Attempt ALL Questions (Marks: 1 x 10 = 10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Define EIA procedure.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Define sustainable development.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Write about Water Act, Forest Act.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What are the key elements in designing of an environmental impact assessment (EIA) system?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What are the key factors in implementation of EIA procedures?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Enlist any two projects that fall under Category A and Category B under Schedule 1 of EIA notification 2006.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "What are the major environmental issues in Asia and Pacific countries?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "What is outcome of screening procedure?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "What types of information, in general, pre-feasibility report (PFR) may contain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "Write about evolution of CPCB.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section: B",
+      "subheading": "(Answer in about 250 words).",
+      "instructions": "Attempt ALL Questions. (Marks: 3 x 4 = 12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Discuss the evolution and history of EIA mechanism in brief.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Describe the aim and objectives of EIA process. Also give in brief four main priorities for better EIA practice.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Comments on following (Any TWO):",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "State Appraisal Committee.",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "International environmental agreements relevant to EIA.",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "Various categories of developmental activities which requires EIA clearance.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "4",
+          "text": "Discuss the role of public hearing in EIA clearance in India.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section: C",
+      "subheading": "(Answer in about 1000 words)",
+      "instructions": "Attempt any ONE Question. (Marks: 1 x 8 = 8)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Describe the scoping and terms of reference (Tor) in detail under EIA clearance procedure.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Describe provisions and guideline as described in EIA notification 2006.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "20-3-2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "872d9fa072ed",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/M.Tech/Semester 02/Environmental Impact Assessment [EES-516].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T22:41:25",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2016, Second Semester\nM. Tech. (Environmental Science)\nEES – 516\nEnvironmental Impact Assessment\n2 Hours\n30\nSection: A\n(Answer in about 25 words).\nAttempt ALL Questions (Marks: 1 x 10 = 10)\n1 Define EIA procedure.\n2 Define sustainable development.\n3 Write about Water Act, Forest Act.\n4 What are the key elements in designing of an environmental impact assessment (EIA) system?\n5 What are the key factors in implementation of EIA procedures?\n6 Enlist any two projects that fall under Category A and Category B under Schedule 1 of EIA notification 2006.\n7 What are the major environmental issues in Asia and Pacific countries?\n8 What is outcome of screening procedure?\n9 What types of information, in general, pre-feasibility report (PFR) may contain.\n10 Write about evolution of CPCB.\nSection: B\n(Answer in about 250 words).\nAttempt ALL Questions. (Marks: 3 x 4 = 12)\n1 Discuss the evolution and history of EIA mechanism in brief.\n2 Describe the aim and objectives of EIA process. Also give in brief four main priorities for better EIA practice.\n3 Comments on following (Any TWO):\na. State Appraisal Committee.\nb. International environmental agreements relevant to EIA.\nb. Various categories of developmental activities which requires EIA clearance.\n4 Discuss the role of public hearing in EIA clearance in India.\nSection: C\n(Answer in about 1000 words)\nAttempt any ONE Question. (Marks: 1 x 8 = 8)\n1 Describe the scoping and terms of reference (Tor) in detail under EIA clearance procedure.\n2 Describe provisions and guideline as described in EIA notification 2006."
+}

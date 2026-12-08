@@ -1,0 +1,142 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Mid-Term Examination, 2014",
+  "academic_year": "2014",
+  "school_department": "School of Social Science",
+  "program": "M.A./M.sc Semester-I/7 (Economics)",
+  "course_code": "SSE/SSEI-510",
+  "course_title": "Advanced Microeconomics-I",
+  "time_allowed": "2hrs",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section - A",
+      "subheading": null,
+      "instructions": "Attempt all questions Marks:2x4 = 8",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "How can the situation of excess demand be tackled?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Describe Engel curve. Also discuss the shapes of Engel curve.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "Define Laspeyres Index and Paasche Index. Also write formula for both.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.4",
+          "text": "Write short note on nature of utility curve.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - B",
+      "subheading": null,
+      "instructions": "Attempt any two questions Marks:2x6=12",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Distinguish between Income consumption curve and Price consumption curve.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Compare Cardinal utility and Ordinal utility in relation to consumer's satisfaction condition.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "Write short note-on the-following:-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Income - leisure curve",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Price ceiling",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section - C",
+      "subheading": null,
+      "instructions": "Attempt any one question Marks:1x10 =10",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Separate the substitution effect and income effect from price effect for an increase in price of a normal good by using Slutsky Equation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Is a cash aid better than food subsidy? If yes, then explain.",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Examine the process of voluntary exchange by Indifference curve analysis?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "39321e91fbe9",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/M.A. Economics/Semester 01/Advanced Microeconomics-I [sse-510].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-08T22:54:30",
+  "plain_text": "Doon University, Dehradun\nMid-Term Examination, 2014\n2014\nSchool of Social Science\nM.A./M.sc Semester-I/7 (Economics)\nSSE/SSEI-510\nAdvanced Microeconomics-I\n2hrs\n30\nSection - A\nAttempt all questions Marks:2x4 = 8\nQ.1 How can the situation of excess demand be tackled?\nQ.2 Describe Engel curve. Also discuss the shapes of Engel curve.\nQ.3 Define Laspeyres Index and Paasche Index. Also write formula for both.\nQ.4 Write short note on nature of utility curve.\nSection - B\nAttempt any two questions Marks:2x6=12\nQ.1 Distinguish between Income consumption curve and Price consumption curve.\nQ.2 Compare Cardinal utility and Ordinal utility in relation to consumer's satisfaction condition.\nQ.3 Write short note-on the-following:-\n(a) Income - leisure curve\n(b) Price ceiling\nSection - C\nAttempt any one question Marks:1x10 =10\nQ.1 Separate the substitution effect and income effect from price effect for an increase in price of a normal good by using Slutsky Equation.\nQ.2\n(a) Is a cash aid better than food subsidy? If yes, then explain.\n(b) Examine the process of voluntary exchange by Indifference curve analysis?"
+}

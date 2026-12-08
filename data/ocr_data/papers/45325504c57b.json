@@ -1,0 +1,136 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Semester End Examination, December 2016",
+  "academic_year": null,
+  "school_department": "School of Management",
+  "program": "IMBA",
+  "course_code": "IMBA 105",
+  "course_title": "Business Communication",
+  "time_allowed": "3 hrs",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section – A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Why is communication important for good relationship and effective management?",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "What is difference between Hearing and Listening?",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "What does personal space signify in interpersonal communication at different levels?",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "What things should be kept in mind while preparing and appearing for an interview?",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Write a note on 7 C’s of effective communication.",
+          "marks": "6",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "“When you lack confidence in a situation, your body language will shout out to others that you are unsure of yourself”. Discuss some of the ways in which body language can betray lack of Confidence.",
+          "marks": "6",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Does our culture influence our interpretation of the behavior of those from other cultures? Give examples to support your answer.",
+          "marks": "6",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "“Good Business Etiquettes is a ticket to get all the doors open for you”. Elaborate highlighting the desired Business Etiquettes.",
+          "marks": "6",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "You are Sports Secretary of your University. Write a letter to sports goods supplier to send their price list and Catalogue.",
+          "marks": "6",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "As an HR manager, write a memo to an employee informing him of a cut in his salary.",
+          "marks": "6",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "As a General Manager of an organization, write an email to all the employees informing them about the meeting.",
+          "marks": "6",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "14/12/16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "45325504c57b",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 01/Business Communication [imba105].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-08T22:45:34",
+  "plain_text": "Doon University\nSemester End Examination, December 2016\nSchool of Management\nIMBA\nIMBA 105\nBusiness Communication\n3 hrs\n50\nSection – A\nQ1. Why is communication important for good relationship and effective management?\nQ2. What is difference between Hearing and Listening?\nQ3. What does personal space signify in interpersonal communication at different levels?\nQ4. What things should be kept in mind while preparing and appearing for an interview?\nSection – B\nQ1. Write a note on 7 C’s of effective communication.\nQ2. “When you lack confidence in a situation, your body language will shout out to others that you are unsure of yourself”. Discuss some of the ways in which body language can betray lack of Confidence.\nQ3. Does our culture influence our interpretation of the behavior of those from other cultures? Give examples to support your answer.\nQ4. “Good Business Etiquettes is a ticket to get all the doors open for you”. Elaborate highlighting the desired Business Etiquettes.\nSection – C\nQ1. You are Sports Secretary of your University. Write a letter to sports goods supplier to send their price list and Catalogue.\nQ2. As an HR manager, write a memo to an employee informing him of a cut in his salary.\nQ3. As a General Manager of an organization, write an email to all the employees informing them about the meeting."
+}

@@ -1,0 +1,52 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Term Examination, Fourth Semester, 2013",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated (German)",
+  "course_code": "SLG-206",
+  "course_title": "German to English Translation",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": "Übersetzen Sie den Text ins Englische.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Kinder\nYoga macht Kindern besonders viel Spaß, fördert die Konzentration und das Selbstbewusstsein. Die Kleinen und die Großen können körperliche, geistige und seelische Harmonie erfahren. Schritt für Schritt lernen Kinder dabei ihren Körper bewusst wahrzunehmen und erfahren den Unterschied zwischen Bewegung und Ruhe.\n\nJugendliche\nNicht nur für Kinder, sondern auch für Jugendliche bietet Yoga Vidya einen optimalen Rahmen in Seminaren für Jugendliche, um erste Erfahrungen mit Yoga, Atemübungen, Mantra-Singen und Meditation zu machen. Die Jugendlichen haben bei uns auch die Möglichkeit, die offenen Yogastunden zu besuchen. Dort bekommen sie die Herausforderungen, die sie brauchen und können sich in der Welt des Erwachsenseins orientieren und finden. Außerdem finden jeden Nachmittag verschiedene Vorträge, Angebote und Ausflüge statt, an denen auch Jugendliche herzlich eingeladen sind teilzunehmen. Gemeinsame Erlebnisse schaffen viel Raum für Begegnungen und Spaß.\nKinder und Jugendliche haben, sofern sie mit Yoga vertraut sind, die Gelegenheit auch an Seminaren und Yogastunden für Erwachsene teilzunehmen, insbesondere ab ca. 14 Jahren.\n\nKinder, die an Seminaren für Erwachsene teilnehmen oder Individualgast sind, zahlen bis 12 Jahren 50%, bis 16 Jahre 70%. Kinder im EZ/DZ mit Zusatzbett bezahlen den MZ-Preis.",
+          "marks": "30",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "1/4/2013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "899f6ccca0c7",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 04/German to English Translation [slg-206(2013)]_241.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T22:53:53",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Term Examination, Fourth Semester, 2013\nSchool of Languages\nM.A. Integrated (German)\nSLG-206\nGerman to English Translation\n2 Hours\n30\nÜbersetzen Sie den Text ins Englische.\n1 Kinder\nYoga macht Kindern besonders viel Spaß, fördert die Konzentration und das Selbstbewusstsein. Die Kleinen und die Großen können körperliche, geistige und seelische Harmonie erfahren. Schritt für Schritt lernen Kinder dabei ihren Körper bewusst wahrzunehmen und erfahren den Unterschied zwischen Bewegung und Ruhe.\n\nJugendliche\nNicht nur für Kinder, sondern auch für Jugendliche bietet Yoga Vidya einen optimalen Rahmen in Seminaren für Jugendliche, um erste Erfahrungen mit Yoga, Atemübungen, Mantra-Singen und Meditation zu machen. Die Jugendlichen haben bei uns auch die Möglichkeit, die offenen Yogastunden zu besuchen. Dort bekommen sie die Herausforderungen, die sie brauchen und können sich in der Welt des Erwachsenseins orientieren und finden. Außerdem finden jeden Nachmittag verschiedene Vorträge, Angebote und Ausflüge statt, an denen auch Jugendliche herzlich eingeladen sind teilzunehmen. Gemeinsame Erlebnisse schaffen viel Raum für Begegnungen und Spaß.\nKinder und Jugendliche haben, sofern sie mit Yoga vertraut sind, die Gelegenheit auch an Seminaren und Yogastunden für Erwachsene teilzunehmen, insbesondere ab ca. 14 Jahren.\n\nKinder, die an Seminaren für Erwachsene teilnehmen oder Individualgast sind, zahlen bis 12 Jahren 50%, bis 16 Jahre 70%. Kinder im EZ/DZ mit Zusatzbett bezahlen den MZ-Preis."
+}

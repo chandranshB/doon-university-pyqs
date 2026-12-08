@@ -1,0 +1,196 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Final Semester Examination, 2016",
+  "academic_year": null,
+  "school_department": "School of Social Sciences",
+  "program": "Msc Semester – VI (Economics)",
+  "course_code": "SSE - 655",
+  "course_title": "Regional Development and Regional Economics with special emphasis on Uttarakhand",
+  "time_allowed": "3hrs",
+  "max_marks": "50",
+  "general_instructions": [
+    "Section A consists of 10 questions of 2 marks each. All are compulsory.",
+    "Section B consists of 6 questions of 3 marks each. All are compulsory.",
+    "Section C consists of 3 questions of 6 marks each. Attempt any 2 out of them."
+  ],
+  "sections": [
+    {
+      "heading": "Section – A",
+      "subheading": null,
+      "instructions": "Briefly explain the following terms: (2x10=20marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Industrialisation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Micro and Small scale enterprises.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Commercial crops.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Hydro potential in Uttarakhand.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Role of technology in Uttarakhand.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Dairy farming.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "HDI",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Importance of fertility in regional development.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "GSDP.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "Importance of Regional Planning in Uttarakhand.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – B",
+      "subheading": null,
+      "instructions": "(6x3= 18 marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "State the features of tourism policies in the context of Uttarakhand. How do they differ from other states?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "State the challenges faced by public sector enterprises in Uttarakhand.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What are the factors affecting the agriculture performance in Uttarakhand?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What are the policy initiatives to improve the industrial sector in Uttarakhand?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "State the importance of tourism in Uttarakhand economy.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "What is poverty and how is it measured? What are the ways to tackle it?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – C",
+      "subheading": null,
+      "instructions": "(2x6 = 12marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain the different types of tourism in Uttarakhand and how employment can be created through tourism?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain the extent and pattern of industrialisation in Uttarakhand?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What role can government play in promoting agriculture in Uttarakhand?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "1-6-2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "daf222e474b0",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 06/Regional Development and Regional Economics with Special emphasis on Uttarakhand [sse-655].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-08T23:13:07",
+  "plain_text": "Doon University, Dehradun\nFinal Semester Examination, 2016\nSchool of Social Sciences\nMsc Semester – VI (Economics)\nSSE - 655\nRegional Development and Regional Economics with special emphasis on Uttarakhand\n3hrs\n50\nSection A consists of 10 questions of 2 marks each. All are compulsory.\nSection B consists of 6 questions of 3 marks each. All are compulsory.\nSection C consists of 3 questions of 6 marks each. Attempt any 2 out of them.\nSection – A\nBriefly explain the following terms: (2x10=20marks)\n1 Industrialisation.\n2 Micro and Small scale enterprises.\n3 Commercial crops.\n4 Hydro potential in Uttarakhand.\n5 Role of technology in Uttarakhand.\n6 Dairy farming.\n7 HDI\n8 Importance of fertility in regional development.\n9 GSDP.\n10 Importance of Regional Planning in Uttarakhand.\nSection – B\n(6x3= 18 marks)\n1 State the features of tourism policies in the context of Uttarakhand. How do they differ from other states?\n2 State the challenges faced by public sector enterprises in Uttarakhand.\n3 What are the factors affecting the agriculture performance in Uttarakhand?\n4 What are the policy initiatives to improve the industrial sector in Uttarakhand?\n5 State the importance of tourism in Uttarakhand economy.\n6 What is poverty and how is it measured? What are the ways to tackle it?\nSection – C\n(2x6 = 12marks)\n1 Explain the different types of tourism in Uttarakhand and how employment can be created through tourism?\n2 Explain the extent and pattern of industrialisation in Uttarakhand?\n3 What role can government play in promoting agriculture in Uttarakhand?"
+}

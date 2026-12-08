@@ -1,0 +1,175 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Fourth Semester, 2016-17",
+  "academic_year": "2016-17",
+  "school_department": "School of Physical Sciences",
+  "program": "5-Year (Integrated) MSc Program",
+  "course_code": "PHS-254",
+  "course_title": "Basic Instrumentation Skills",
+  "time_allowed": "2Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A, B, C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "(Marks: 10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "When a high resistance is connected in series with a galvanometer it becomes ______.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Sensitivity of a multimeter is given in ______.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "A cathode ray tube converts ______ signal into ______.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Explain the purpose of COM in digital multimeter.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "If the full scale deflection current of multimeter is of 50 μA, calculate its sensitivity.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "What is voltmeter? Elaborate the types of voltmeter.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Name the clips",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [],
+          "figures": [
+            {
+              "path": "data/ocr_data/figures/483ef80a47d2_p1_f1.jpg",
+              "caption": "Image of a coiled cable/clip"
+            },
+            {
+              "path": "data/ocr_data/figures/483ef80a47d2_p1_f2.jpg",
+              "caption": "Image of an alligator clip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(Marks: 10)",
+      "questions": [
+        {
+          "num": "8.",
+          "text": "What is electronic voltmeter? Explain through circuit diagram. What are its advantages?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9.",
+          "text": "How would you convert multimeter- as -ammeter and multimeter as ohmmeter? Elaborate in detail.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10.",
+          "text": "Write the short note on following:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Digital multimeter",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "VTVM",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "(Marks: 10)",
+      "questions": [
+        {
+          "num": "11.",
+          "text": "Explain the construction and working of cathode ray tube.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "12.",
+          "text": "Draw the block diagram of digital voltmeter with explanation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "13.",
+          "text": "It is required to convert a 5mA meter with 20 Ω internal resistances in to a 5A ammeter. Calculate the value of shunt resistance.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": true,
+  "diagram_notes": [
+    "Question 7 contains images of clips."
+  ],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "23/3/17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "483ef80a47d2",
+  "source_path": "01_Question_Papers (PYQs)/Department of Physics/M.Sc- Integrated Physics/Semester 04/Basic Instrumentation Skills [PHS 254].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T23:08:32",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Fourth Semester, 2016-17\n2016-17\nSchool of Physical Sciences\n5-Year (Integrated) MSc Program\nPHS-254\nBasic Instrumentation Skills\n2Hours\n30\nNote: Attempt All Questions from Sections A, B, C.\nSECTION: A\n(Marks: 10)\n1. When a high resistance is connected in series with a galvanometer it becomes ______.\n2. Sensitivity of a multimeter is given in ______.\n3. A cathode ray tube converts ______ signal into ______.\n4. Explain the purpose of COM in digital multimeter.\n5. If the full scale deflection current of multimeter is of 50 μA, calculate its sensitivity.\n6. What is voltmeter? Elaborate the types of voltmeter.\n7. Name the clips\nSECTION: B\n(Marks: 10)\n8. What is electronic voltmeter? Explain through circuit diagram. What are its advantages?\n9. How would you convert multimeter- as -ammeter and multimeter as ohmmeter? Elaborate in detail.\n10. Write the short note on following:\n(a) Digital multimeter\n(b) VTVM\nSECTION: C\n(Marks: 10)\n11. Explain the construction and working of cathode ray tube.\n12. Draw the block diagram of digital voltmeter with explanation.\n13. It is required to convert a 5mA meter with 20 Ω internal resistances in to a 5A ammeter. Calculate the value of shunt resistance."
+}

@@ -1,0 +1,136 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "END SEMESTER EXAMINATION DECEMBER 2016",
+  "academic_year": null,
+  "school_department": "SCHOOL OF MANAGEMENT",
+  "program": "IMBA-I SEMESTER",
+  "course_code": "IMBA-102",
+  "course_title": "Business economics-I",
+  "time_allowed": null,
+  "max_marks": null,
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Attempt all questions. (2 Marks each).",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "A) Define Economics. B) Define Business Economics.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "A) An Isoquant -is the least cost locus of input combinations that provide the same level of output. (true/false) B) All indirect costs are fixed and all direct costs are variable. (true/false)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "A) Economies of large scale operation mean that within certain limits average costs go down as the size of the firm grows (true/false). B) As consumption of coffee increases, its marginal utility to consumer: A) Remains constant B) Change proportionately C) Decreases D) Increases",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.4",
+          "text": "State the types of demand elasticity.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.5",
+          "text": "Explain Supply Schedule.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt all questions. (5 Marks each).",
+      "questions": [
+        {
+          "num": "Q.6",
+          "text": "Explain Law of Diminishing Marginal Utility and its effect on demand.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.7",
+          "text": "Distinguish between the following: A) Fixed cost and variable cost B) Average Cost and Marginal cost",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.8",
+          "text": "Write short notes on any two: A) Risk and uncertainty B) Time perspective C) Average variable cost D) Opportunity cost",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.9",
+          "text": "Explain the Supply function and its determinants.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Attempt all Questions. (10 Marks each.)",
+      "questions": [
+        {
+          "num": "Q.10",
+          "text": "What is demand forecasting? Describe various methods of demand forecasting.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.11",
+          "text": "Define production function. Explain the nature of production function and its uses for managerial decision making.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "16-12-16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 17,
+    "declared_max_marks": 0,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "66d4ec02532a",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 01/Business Economics-I [imba102].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T22:48:22",
+  "plain_text": "DOON UNIVERSITY\nEND SEMESTER EXAMINATION DECEMBER 2016\nSCHOOL OF MANAGEMENT\nIMBA-I SEMESTER\nIMBA-102\nBusiness economics-I\nSection A\nAttempt all questions. (2 Marks each).\nQ.1 A) Define Economics. B) Define Business Economics.\nQ.2 A) An Isoquant -is the least cost locus of input combinations that provide the same level of output. (true/false) B) All indirect costs are fixed and all direct costs are variable. (true/false)\nQ.3 A) Economies of large scale operation mean that within certain limits average costs go down as the size of the firm grows (true/false). B) As consumption of coffee increases, its marginal utility to consumer: A) Remains constant B) Change proportionately C) Decreases D) Increases\nQ.4 State the types of demand elasticity.\nQ.5 Explain Supply Schedule.\nSection B\nAttempt all questions. (5 Marks each).\nQ.6 Explain Law of Diminishing Marginal Utility and its effect on demand.\nQ.7 Distinguish between the following: A) Fixed cost and variable cost B) Average Cost and Marginal cost\nQ.8 Write short notes on any two: A) Risk and uncertainty B) Time perspective C) Average variable cost D) Opportunity cost\nQ.9 Explain the Supply function and its determinants.\nSection C\nAttempt all Questions. (10 Marks each.)\nQ.10 What is demand forecasting? Describe various methods of demand forecasting.\nQ.11 Define production function. Explain the nature of production function and its uses for managerial decision making."
+}

@@ -1,0 +1,215 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2016",
+  "academic_year": null,
+  "school_department": "School of Environment & Natural Resources (M.Sc.)",
+  "program": null,
+  "course_code": "ENR – 511",
+  "course_title": "Water Resource and their Management",
+  "time_allowed": "2Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A, B, C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": "( Short Answer Type Questions/ to be answered in about 25/50/75/150 words.",
+      "instructions": "Attempt any 10 Questions. (Marks: 1 x 10=10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What is ground water?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What is watershed?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What is meandering?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "What is gender?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "List out the functions of forest?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "List out the major types of forest in Himalaya?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "What is karst?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "What do you mean by community participation?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9.",
+          "text": "List out the major social issues of Himalaya?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10.",
+          "text": "What is zone of aeration?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "11.",
+          "text": "What is stream, why it is important in watershed?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "12.",
+          "text": "What is water Divide?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": "( Short Answer Type Questions to be answered in about 75/100/250 words.",
+      "instructions": "(Attempt any 5 Questions) (Marks: 2.5x 4=10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Define perched water table with sketch?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What do you mean by watershed prioritization?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What is erosion; explain hydraulic action, cavitations and abrasion?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "What are the key features guidelines of watershed management?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Explain in bullet the institutional arrangement at state level for watershed management?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "What do you mean role of Panchayat raj Institutions?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "What do you mean by convergence of resources?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C",
+      "subheading": "( Long Answer Type Questions to be answered in about 750 words.",
+      "instructions": "Attempt any two Questions. (Marks: 5x 2=10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Explain in detail the role of community in watershed management?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Why in Himalaya watershed management is important?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Explain in your own words the water scarcity, poverty, community and climate change?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "30-3-2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "52d8f7c9673c",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 02/Water Resources and their Management [enr-511].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-08T23:14:40",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2016\nSchool of Environment & Natural Resources (M.Sc.)\nENR – 511\nWater Resource and their Management\n2Hours\n30\nNote: Attempt All Questions from Sections A, B, C.\nSECTION : A\n( Short Answer Type Questions/ to be answered in about 25/50/75/150 words.\nAttempt any 10 Questions. (Marks: 1 x 10=10)\n1. What is ground water?\n2. What is watershed?\n3. What is meandering?\n4. What is gender?\n5. List out the functions of forest?\n6. List out the major types of forest in Himalaya?\n7. What is karst?\n8. What do you mean by community participation?\n9. List out the major social issues of Himalaya?\n10. What is zone of aeration?\n11. What is stream, why it is important in watershed?\n12. What is water Divide?\nSECTION : B\n( Short Answer Type Questions to be answered in about 75/100/250 words.\n(Attempt any 5 Questions) (Marks: 2.5x 4=10)\n1. Define perched water table with sketch?\n2. What do you mean by watershed prioritization?\n3. What is erosion; explain hydraulic action, cavitations and abrasion?\n4. What are the key features guidelines of watershed management?\n5. Explain in bullet the institutional arrangement at state level for watershed management?\n6. What do you mean role of Panchayat raj Institutions?\n7. What do you mean by convergence of resources?\nSECTION : C\n( Long Answer Type Questions to be answered in about 750 words.\nAttempt any two Questions. (Marks: 5x 2=10)\n1. Explain in detail the role of community in watershed management?\n2. Why in Himalaya watershed management is important?\n3. Explain in your own words the water scarcity, poverty, community and climate change?"
+}

@@ -1,0 +1,145 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2016 (Special Back Paper)",
+  "academic_year": null,
+  "school_department": "Department of Economics",
+  "program": "M.Sc. Fourth Semester",
+  "course_code": "SSEI- 222",
+  "course_title": "Econometrics II",
+  "time_allowed": "2 hrs.",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": null,
+      "instructions": "All questions are compulsory and carry equal marks. Answer TRUE or FALSE (Marks: 1x6=6)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "With the violation of the assumption of homoscedasticity, the estimates of the regression function will still be unbiased.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "A sure way of removing multicollinearity from the model is to drop variables that cause multicollinearity in the first place.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "By autocorrelation we mean that the residuals of a regression model are related with one or more of the regressors.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "If heteroscedasticity is detected, one can take corrective action such as using GLS regression or other technique.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Multicollinearity problem arises mostly in cross section data.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "In the simple linear regression model, the regression slope indicates by how many percent Y increases, given a one percent increase in X.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": null,
+      "instructions": "Answer any THREE. (Marks: 3x4=12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Define Durbin Watson d- statistics? What are the assumptions underlying the d-statistic.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Discuss the assumptions of the Linear Regression Model",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Discuss the Park Test for detecting heteroscedasticity.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Differentiate between Economic Model and Econometric Model.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C",
+      "subheading": null,
+      "instructions": "Answer any ONE. (Marks: 1x12=12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Assume a two variable linear regression model. Show what happens to the variance of the OLS estimators (for any one estimator) in the presence of heteroscedasticity. (the disturbance term follow all the other standard OLS assumptions).",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Define Multicollinearity. What are the consequences of the multicollinearity problem? How can multicollinearity be detected? Discuss.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "5/4/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "62e7d6bb1c7f",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 04/Econometric-II [ssei-222].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T22:29:34",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2016 (Special Back Paper)\nDepartment of Economics\nM.Sc. Fourth Semester\nSSEI- 222\nEconometrics II\n2 hrs.\n30\nNote: Attempt All Questions from Sections A,B,C.\nSECTION : A\nAll questions are compulsory and carry equal marks. Answer TRUE or FALSE (Marks: 1x6=6)\n1 With the violation of the assumption of homoscedasticity, the estimates of the regression function will still be unbiased.\n2 A sure way of removing multicollinearity from the model is to drop variables that cause multicollinearity in the first place.\n3 By autocorrelation we mean that the residuals of a regression model are related with one or more of the regressors.\n4 If heteroscedasticity is detected, one can take corrective action such as using GLS regression or other technique.\n5 Multicollinearity problem arises mostly in cross section data.\n6 In the simple linear regression model, the regression slope indicates by how many percent Y increases, given a one percent increase in X.\nSECTION : B\nAnswer any THREE. (Marks: 3x4=12)\n1 Define Durbin Watson d- statistics? What are the assumptions underlying the d-statistic.\n2 Discuss the assumptions of the Linear Regression Model\n3 Discuss the Park Test for detecting heteroscedasticity.\n4 Differentiate between Economic Model and Econometric Model.\nSECTION : C\nAnswer any ONE. (Marks: 1x12=12)\n1 Assume a two variable linear regression model. Show what happens to the variance of the OLS estimators (for any one estimator) in the presence of heteroscedasticity. (the disturbance term follow all the other standard OLS assumptions).\n2 Define Multicollinearity. What are the consequences of the multicollinearity problem? How can multicollinearity be detected? Discuss."
+}

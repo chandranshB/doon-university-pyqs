@@ -1,0 +1,122 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "MMS – 536 (SEM-4TH) INTERNATIONAL FINANCIAL MANANGENT Sessional -1st",
+  "academic_year": null,
+  "school_department": null,
+  "program": null,
+  "course_code": "MMS – 536",
+  "course_title": "INTERNATIONAL FINANCIAL MANANGENT",
+  "time_allowed": "02 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section -A",
+      "subheading": null,
+      "instructions": "(Attempt any four questions) 4*4=16",
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "What is Accounting Exposure? What is its significance in current scenario? How do we manage this exposure?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2",
+          "text": "Explain political risk in detail, also how a MNC would take decision on expansion of their business, comment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3",
+          "text": "Write Short notes on (any two)",
+          "marks": "2*2=4",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Instruments of foreign exchange market.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "International restructuring.",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Probabilistic distribution approach.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q4",
+          "text": "The changing international financial system poses new challenge for financial managers in developing countries.\" Elaborate.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q5",
+          "text": "An export company wants to raise capital from international markets. What are the basic considerations the firm should take into account while making this international investment decision? Explain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section-B",
+      "subheading": null,
+      "instructions": "(Attempt any two questions) 7*2=14",
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "Why did the International Monetary system move from a Fixed Exchange Rate System to a Floating Exchange Rate System? What has been its impact on economies of World:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2",
+          "text": "Explain the concept of Balance of Payments (BOP), and discuss the different accounts of BOP. Can a country run a current account deficit (surplus) indefinitely? Give reasons.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3",
+          "text": "Distinguish between 'Foreign direct investment' (FDI) and 'Portfolio Investment' and discuss the different strategies of portfolio investment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "06ef4adcf510",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 04/International Financial Management [mms-536].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T22:46:52",
+  "plain_text": "Doon University\nMMS – 536 (SEM-4TH) INTERNATIONAL FINANCIAL MANANGENT Sessional -1st\nMMS – 536\nINTERNATIONAL FINANCIAL MANANGENT\n02 Hours\n30\nSection -A\n(Attempt any four questions) 4*4=16\nQ1 What is Accounting Exposure? What is its significance in current scenario? How do we manage this exposure?\nQ2 Explain political risk in detail, also how a MNC would take decision on expansion of their business, comment.\nQ3 Write Short notes on (any two)\na) Instruments of foreign exchange market.\nb) International restructuring.\nc) Probabilistic distribution approach.\nQ4 The changing international financial system poses new challenge for financial managers in developing countries.\" Elaborate.\nQ5 An export company wants to raise capital from international markets. What are the basic considerations the firm should take into account while making this international investment decision? Explain.\nSection-B\n(Attempt any two questions) 7*2=14\nQ1 Why did the International Monetary system move from a Fixed Exchange Rate System to a Floating Exchange Rate System? What has been its impact on economies of World:\nQ2 Explain the concept of Balance of Payments (BOP), and discuss the different accounts of BOP. Can a country run a current account deficit (surplus) indefinitely? Give reasons.\nQ3 Distinguish between 'Foreign direct investment' (FDI) and 'Portfolio Investment' and discuss the different strategies of portfolio investment."
+}

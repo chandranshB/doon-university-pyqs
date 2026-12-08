@@ -1,0 +1,187 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2016",
+  "academic_year": null,
+  "school_department": "School of Environment & Natural Resources",
+  "program": "M.Sc. (EVS & NR), IInd Semester",
+  "course_code": "EES – 618",
+  "course_title": "Analytical Techniques & Instrumentations",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A ( Short Answer Type Questions/ to be answered in about max 50 words).",
+      "subheading": null,
+      "instructions": "Attempt any EIGHT questions. (Marks: 1.25 x 8 = 10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is the difference between Nephelometry and Turbidimetry ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Name any two classical qualitative techniques.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "How scattering is related to particle size in a solution?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is complexometric titration?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What is the difference between molar and equivalent conductance?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "What is the principle of Flame Photometry?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Draw a titration curve between a strong acid and weak base.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "What is potentiometry and what are its applications?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "Define Conductivity?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "List three advantages of modern analytical techniques over classical techniques.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B ( Short Answer Type Questions to be answered in about 100 words).",
+      "subheading": null,
+      "instructions": "Attempt any FOUR questions. (Marks: 2.5 x 4=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Differentiate between Reference and Indicator electrode.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What are the light sources used in UV-Vis spectrophotometers?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Write a note on Potentiometric titrations.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Explain Kjeldahl Analysis with reactions involved.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What are the different parameters which affect photometric measurements?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C ( Medium Answer Type Questions to be answered in about 150 words).",
+      "subheading": null,
+      "instructions": "Attempt any TWO questions. (Marks: 5 x 2=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Describe principle, instrumentation, and applications of UV Spectrophotometry.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain the principle, instrumentation and applications of potentiometry.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is Conductometry? Explain its principle, instrumentation and applications.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "1/04/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "1db39c8e0c3b",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 02/Analytical Techniques and Instrumentations [ees-618]_691.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T22:27:04",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2016\nSchool of Environment & Natural Resources\nM.Sc. (EVS & NR), IInd Semester\nEES – 618\nAnalytical Techniques & Instrumentations\n2 Hours\n30\nNote: Attempt All Questions from Sections A,B,C.\nSECTION : A ( Short Answer Type Questions/ to be answered in about max 50 words).\nAttempt any EIGHT questions. (Marks: 1.25 x 8 = 10)\n1 What is the difference between Nephelometry and Turbidimetry ?\n2 Name any two classical qualitative techniques.\n3 How scattering is related to particle size in a solution?\n4 What is complexometric titration?\n5 What is the difference between molar and equivalent conductance?\n6 What is the principle of Flame Photometry?\n7 Draw a titration curve between a strong acid and weak base.\n8 What is potentiometry and what are its applications?\n9 Define Conductivity?\n10 List three advantages of modern analytical techniques over classical techniques.\nSECTION : B ( Short Answer Type Questions to be answered in about 100 words).\nAttempt any FOUR questions. (Marks: 2.5 x 4=10)\n1 Differentiate between Reference and Indicator electrode.\n2 What are the light sources used in UV-Vis spectrophotometers?\n3 Write a note on Potentiometric titrations.\n4 Explain Kjeldahl Analysis with reactions involved.\n5 What are the different parameters which affect photometric measurements?\nSECTION : C ( Medium Answer Type Questions to be answered in about 150 words).\nAttempt any TWO questions. (Marks: 5 x 2=10)\n1 Describe principle, instrumentation, and applications of UV Spectrophotometry.\n2 Explain the principle, instrumentation and applications of potentiometry.\n3 What is Conductometry? Explain its principle, instrumentation and applications."
+}

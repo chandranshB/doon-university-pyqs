@@ -1,0 +1,120 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination, 2016",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated Spanish Semester VIII",
+  "course_code": "SLS-405",
+  "course_title": "Spanish Literature: Golden Age",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A and B"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "Attempt all Questions.",
+      "instructions": "(Marks: 2x5=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Escribe sobre los siguientes:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "Santa Teresa de Jesús",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "Renacimiento frente a Edad Media",
+              "marks": null
+            },
+            {
+              "label": "(iii)",
+              "text": "Erasmo",
+              "marks": null
+            },
+            {
+              "label": "(iv)",
+              "text": "La tendencia italianizante en la poesía renacentista",
+              "marks": null
+            },
+            {
+              "label": "(v)",
+              "text": "Fray Luis de León",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "Attempt all Questions.",
+      "instructions": "(Marks: 5x4=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Responde a cualquier cuatro de las siguientes preguntas:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "Señala el concepto de ‘el Otro’ en La Celestina y Romance del rey moro que perdió Alhama.",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "Identifica el siguiente texto y señala los rasgos renacentistas en ello:\nNEMOROSO\nCorrientes aguas puras, cristalinas,\nárboles que os estáis mirando en ellas,\nverde prado de fresca sombra lleno,\naves que aquí sembráis vuestras querellas,\nhiedra que por los árboles caminas,\ntorciendo el paso por su verde seno:\nyo me vi tan ajeno\ndel grave mal que siento\nque de puro contenido\ncon vuestra soledad me recreaba,\ndonde con dulce sueño reposaba,\no con el pensamiento discurría\npor donde no hallaba\nsino memorias llenas d'alegria;",
+              "marks": null
+            },
+            {
+              "label": "(iii)",
+              "text": "Identifica el siguiente texto y señala el uso del lenguaje figurativo en ello:\nEn una noche oscura,\ncon ansias, en amores inflamada\n¡oh dichosa ventura!,\nsalí sin ser notada\nestando ya mi casa sosegada.\nA oscuras y segura,\npor la secreta escala disfrazada,\n¡Oh dichosa ventura!,\na oscuras y en celada,\nestando ya mi casa sosegada.\nEn la noche dichosa,\nen secreto, que nadie me veía,\nni yo miraba cosa,\nsin otra luz y guía\nsino la que en el corazón ardía.\nAquésta me guiaba\nmás cierto que la luz del mediodía,\nadonde me esperaba,\nquien yo bien me sabía,\nen parte donde nadie aparecía.",
+              "marks": null
+            },
+            {
+              "label": "(iv)",
+              "text": "Escribe los rasgos medievales y renacentistas en la obra de Rojas La Celestina.",
+              "marks": null
+            },
+            {
+              "label": "(v)",
+              "text": "¿Cómo yuxtapone el interior del poeta con la belleza natural en la corriente ascético-mística? Se puede citar de los textos.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "6/4/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "1e20698a2ada",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 08/Spanish Literature_Golden Age [sls-405].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T22:45:16",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination, 2016\nSchool of Languages\nM.A. Integrated Spanish Semester VIII\nSLS-405\nSpanish Literature: Golden Age\n2 hours\n30\nNote: Attempt All Questions from Sections A and B\nSECTION: A\nAttempt all Questions.\n(Marks: 2x5=10)\n1 Escribe sobre los siguientes:\n(i) Santa Teresa de Jesús\n(ii) Renacimiento frente a Edad Media\n(iii) Erasmo\n(iv) La tendencia italianizante en la poesía renacentista\n(v) Fray Luis de León\nSECTION: B\nAttempt all Questions.\n(Marks: 5x4=20)\n1 Responde a cualquier cuatro de las siguientes preguntas:\n(i) Señala el concepto de ‘el Otro’ en La Celestina y Romance del rey moro que perdió Alhama.\n(ii) Identifica el siguiente texto y señala los rasgos renacentistas en ello:\nNEMOROSO\nCorrientes aguas puras, cristalinas,\nárboles que os estáis mirando en ellas,\nverde prado de fresca sombra lleno,\naves que aquí sembráis vuestras querellas,\nhiedra que por los árboles caminas,\ntorciendo el paso por su verde seno:\nyo me vi tan ajeno\ndel grave mal que siento\nque de puro contenido\ncon vuestra soledad me recreaba,\ndonde con dulce sueño reposaba,\no con el pensamiento discurría\npor donde no hallaba\nsino memorias llenas d'alegria;\n(iii) Identifica el siguiente texto y señala el uso del lenguaje figurativo en ello:\nEn una noche oscura,\ncon ansias, en amores inflamada\n¡oh dichosa ventura!,\nsalí sin ser notada\nestando ya mi casa sosegada.\nA oscuras y segura,\npor la secreta escala disfrazada,\n¡Oh dichosa ventura!,\na oscuras y en celada,\nestando ya mi casa sosegada.\nEn la noche dichosa,\nen secreto, que nadie me veía,\nni yo miraba cosa,\nsin otra luz y guía\nsino la que en el corazón ardía.\nAquésta me guiaba\nmás cierto que la luz del mediodía,\nadonde me esperaba,\nquien yo bien me sabía,\nen parte donde nadie aparecía.\n(iv) Escribe los rasgos medievales y renacentistas en la obra de Rojas La Celestina.\n(v) ¿Cómo yuxtapone el interior del poeta con la belleza natural en la corriente ascético-mística? Se puede citar de los textos."
+}

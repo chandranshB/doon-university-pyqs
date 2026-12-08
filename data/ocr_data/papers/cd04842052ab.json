@@ -1,0 +1,213 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid- term Examination, 2014, Semester V",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "MA Chinese",
+  "course_code": "SLC –304",
+  "course_title": "Composition",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt all Questions from Sections A,B and C."
+  ],
+  "sections": [
+    {
+      "heading": "Section A: Correct the following wrong sentences",
+      "subheading": null,
+      "instructions": "(Marks: 20*0.5=10 )",
+      "questions": [
+        {
+          "num": "1)",
+          "text": "我们做作业完成了。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "我不听见你的声音。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3)",
+          "text": "我们将见面早上八点钟在学校门口。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4)",
+          "text": "她是身材苗条的女孩。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5)",
+          "text": "印度的民间传统节日，还有旅游资源丰富的国家。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6)",
+          "text": "学校想给我们的环境很好。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7)",
+          "text": "虽然你学习再好，但是没有骄傲的理由。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8)",
+          "text": "玛莎穿着一件蓝色的风衣和一项黄色的帽子。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9)",
+          "text": "经过治疗，小明的病已经恢复了健康。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10)",
+          "text": "改革开放以来，在中国发生了很大的变化。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "11)",
+          "text": "听了老师的一番话，很受教育。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "12)",
+          "text": "作文写好以后，我们要学会把不正确的错别字改正过来。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "13)",
+          "text": "在劳动中，我们的双手弄脏了泥土。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "14)",
+          "text": "我今天上午看了一天的书。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "15)",
+          "text": "汉语对我特别感兴趣。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "16)",
+          "text": "这次到会的只有七十二人左右。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "17)",
+          "text": "他聚精会神地坐在那里，专心地听老师讲课。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "18)",
+          "text": "广场上挤满了许许多多数不清的人群。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "19)",
+          "text": "现在市场上商品的数量大大提高了。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "20)",
+          "text": "同学们都说，昨天的活动是愉快的一天。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt all questions",
+      "questions": [
+        {
+          "num": "Q 1.",
+          "text": "Write a passage about yourself or one person you are familiar with",
+          "marks": "(Marks: 1*10= 10)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Attempt all questions",
+      "questions": [
+        {
+          "num": "Q 2.",
+          "text": "Write a passage with the title 一件*** 的事 or write a passage about a Chinese movie you watched recently.",
+          "marks": "(Marks: 1*10=10)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "cd04842052ab",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 05/Composition [slc-304].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-08T22:51:07",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid- term Examination, 2014, Semester V\nSchool of Languages\nMA Chinese\nSLC –304\nComposition\n2 Hours\n30\nNote: Attempt all Questions from Sections A,B and C.\nSection A: Correct the following wrong sentences\n(Marks: 20*0.5=10 )\n1) 我们做作业完成了。\n2) 我不听见你的声音。\n3) 我们将见面早上八点钟在学校门口。\n4) 她是身材苗条的女孩。\n5) 印度的民间传统节日，还有旅游资源丰富的国家。\n6) 学校想给我们的环境很好。\n7) 虽然你学习再好，但是没有骄傲的理由。\n8) 玛莎穿着一件蓝色的风衣和一项黄色的帽子。\n9) 经过治疗，小明的病已经恢复了健康。\n10) 改革开放以来，在中国发生了很大的变化。\n11) 听了老师的一番话，很受教育。\n12) 作文写好以后，我们要学会把不正确的错别字改正过来。\n13) 在劳动中，我们的双手弄脏了泥土。\n14) 我今天上午看了一天的书。\n15) 汉语对我特别感兴趣。\n16) 这次到会的只有七十二人左右。\n17) 他聚精会神地坐在那里，专心地听老师讲课。\n18) 广场上挤满了许许多多数不清的人群。\n19) 现在市场上商品的数量大大提高了。\n20) 同学们都说，昨天的活动是愉快的一天。\nSection B\nAttempt all questions\nQ 1. Write a passage about yourself or one person you are familiar with\nSection C\nAttempt all questions\nQ 2. Write a passage with the title 一件*** 的事 or write a passage about a Chinese movie you watched recently."
+}

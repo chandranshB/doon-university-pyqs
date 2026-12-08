@@ -1,0 +1,211 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, 2016, First Semester",
+  "academic_year": "2016",
+  "school_department": "School of Environment & Natural Resources (M.Sc.)",
+  "program": "M.Sc.",
+  "course_code": "ENR - 521",
+  "course_title": "Earth and its process",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt All Questions from Sections A, B, C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": "( Short Answer Type Questions/ to be answered in about 25-50 words. Attempt any 10 Questions.)",
+      "instructions": "(Marks: 1x 10=10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What is contour and spot height?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What is sill and dyke?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What is placer deposit?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "What is tsunami?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "What is erosion?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "What is biologic zero?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "What is water discharge?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "What is stress and strain?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9.",
+          "text": "What is focus and epicentre in earth quake?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10.",
+          "text": "What do you mean by syncline and anticline?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "11.",
+          "text": "What do mean by Natural Hazard and its types?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": "( Short Answer Type Questions to be answered in about 75-100 words. (Attempt any 4 Questions))",
+      "instructions": "(Marks: 5 x 4=20)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What do you mean by in-situ and ex-situ soil and factors controlling its formation?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What do you mean by ground water and its types?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Define seismic waves with frequency and magnitude",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Define the perchcd water table with sketch",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "List out the salient features of drainage system?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "What is Dam, describe the types of dams",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "What do you mean by rate of mass movement?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C",
+      "subheading": "( Long Answer Type Questions to be answered in about 750 words. Attempt any two Questions.)",
+      "instructions": "(Marks: 10x 2=20)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Explain the formation of volcano and its types",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Explain the work of Atmosphere as a geological agency Or Explain the landslide based on activity",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "location": "header",
+      "printed_text": "Final Semester Examination, 2016,",
+      "corrected_text": "Final Semester Examination, 2016, First Semester",
+      "kind": "handwritten_override",
+      "likely_intent": "genuine_correction"
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "16-12-16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "minor_errata",
+    "score": 94,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [
+      "'Final Semester Examination, 2016,' corrected to 'Final Semester Examination, 2016, First Semester' in scan (header)"
+    ],
+    "warnings": []
+  },
+  "id": "f9e7c88b84a6",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 01/Earth and its Process [ENR 521].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-08T23:05:01",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, 2016, First Semester\n2016\nSchool of Environment & Natural Resources (M.Sc.)\nM.Sc.\nENR - 521\nEarth and its process\n3 Hours\n50\nAttempt All Questions from Sections A, B, C.\nSECTION : A\n( Short Answer Type Questions/ to be answered in about 25-50 words. Attempt any 10 Questions.)\n(Marks: 1x 10=10)\n1. What is contour and spot height?\n2. What is sill and dyke?\n3. What is placer deposit?\n4. What is tsunami?\n5. What is erosion?\n6. What is biologic zero?\n7. What is water discharge?\n8. What is stress and strain?\n9. What is focus and epicentre in earth quake?\n10. What do you mean by syncline and anticline?\n11. What do mean by Natural Hazard and its types?\nSECTION : B\n( Short Answer Type Questions to be answered in about 75-100 words. (Attempt any 4 Questions))\n(Marks: 5 x 4=20)\n1. What do you mean by in-situ and ex-situ soil and factors controlling its formation?\n2. What do you mean by ground water and its types?\n3. Define seismic waves with frequency and magnitude\n4. Define the perchcd water table with sketch\n5. List out the salient features of drainage system?\n6. What is Dam, describe the types of dams\n7. What do you mean by rate of mass movement?\nSECTION : C\n( Long Answer Type Questions to be answered in about 750 words. Attempt any two Questions.)\n(Marks: 10x 2=20)\n1. Explain the formation of volcano and its types\n2. Explain the work of Atmosphere as a geological agency Or Explain the landslide based on activity"
+}

@@ -1,0 +1,137 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Make Up Examination - 2014",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "Five-year Integrated M.A. Communication Programme- Semester I",
+  "course_code": "COMM: 103",
+  "course_title": "Basic Computer Application for Media",
+  "time_allowed": "2Hours",
+  "max_marks": "20",
+  "general_instructions": [
+    "Note: Attempt All Sections",
+    "The remaining 10 mark of evaluation is based upon the assignment to be submitted on the day of examination."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "(Short Answer Type Questions to be answered in about 50-100 words. Attempt any Four Questions) Marks 2 X 4 = 08 Marks",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Footnotes",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Endnotes",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Citations",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Internet",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Identify the Shortcuts commands such as",
+          "marks": "(1/2 mark each)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Cut",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Find",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Select all",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "Undo",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(Long Answer Type Questions to be answered in about 350 words. Attempt any Two Questions.) Marks 6 X 2 = 12 Marks",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Briefly describe the steps to insert a reference citation in a word document.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Briefly describe the e-mail etiquettes and identify the do's and don'ts in an email conversation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Why citations and references are vital to be included in any reflective note word document. Give suitable examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "What are the essential components and peripherals of any given computer machine? Briefly describe.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 20,
+    "declared_max_marks": 20,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "148b4eb37dfe",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 01/Basic Computer Application for Media [comm-103]_892.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-08T22:46:36",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Make Up Examination - 2014\nSchool of Communication\nFive-year Integrated M.A. Communication Programme- Semester I\nCOMM: 103\nBasic Computer Application for Media\n2Hours\n20\nNote: Attempt All Sections\nThe remaining 10 mark of evaluation is based upon the assignment to be submitted on the day of examination.\nSECTION: A\n(Short Answer Type Questions to be answered in about 50-100 words. Attempt any Four Questions) Marks 2 X 4 = 08 Marks\n1. Footnotes\n2. Endnotes\n3. Citations\n4. Internet\n5. Identify the Shortcuts commands such as\n(a) Cut\n(b) Find\n(c) Select all\n(d) Undo\nSECTION: B\n(Long Answer Type Questions to be answered in about 350 words. Attempt any Two Questions.) Marks 6 X 2 = 12 Marks\n1. Briefly describe the steps to insert a reference citation in a word document.\n2. Briefly describe the e-mail etiquettes and identify the do's and don'ts in an email conversation.\n3. Why citations and references are vital to be included in any reflective note word document. Give suitable examples.\n4. What are the essential components and peripherals of any given computer machine? Briefly describe."
+}

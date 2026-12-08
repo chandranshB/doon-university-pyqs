@@ -1,0 +1,108 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Third Semester; 2012",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated (German)",
+  "course_code": "SLG-204",
+  "course_title": "Introduction to German Literature",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "(Marks: 5 X 3 = 15)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Was ist der Handlungsort in der Kurzgeschichte Das Brot von Wolfgang Borchert?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Was ist das Missverständnis der Frau in der Kurzgeschichte Das Fenstertheater von Ilse Aichinger?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "„Der den Tod auf Hiroshima warf / Ging ins Kloster, läutet dort die Glocken.“ Wer wird hier mit „Der“ gemeint?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "(Marks: 10 X 2 = 20)\nBeantworten Sie beliebige zwei von den folgenden Fragen!",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Was verstehen Sie unter dem Begriff „Nachkriegsliteratur“ oder „Trümmerliteratur“?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Worum geht es in der Kurzgeschichte San Salvador von Peter Bichsel?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Wie wird die Hauptfigur der Kurzgeschichte Zentralbahnhof von dem Erzähler beschrieben?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "(Marks: 15 X 1 = 15)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Was sind die Merkmale einer Kurzgeschichte? Wählen Sie irgendeine Kurzgeschichte, die Sie im Unterricht gelesen haben, und zeigen Sie, wie der Text die Merkmale der Kurzgeschichte enthält! oder Interpretieren Sie den Inhalt von Heinrich Bölls Kurzgeschichte Anekdote zur Senkung der Arbeitsmoral!",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "10.12.2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "4d6cc1426a50",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 03/Introduction to German Literature [slg-204].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T22:55:54",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Third Semester; 2012\nSchool of Languages\nM.A. Integrated (German)\nSLG-204\nIntroduction to German Literature\n3 Hours\n50\nSection A\n(Marks: 5 X 3 = 15)\n1 Was ist der Handlungsort in der Kurzgeschichte Das Brot von Wolfgang Borchert?\n2 Was ist das Missverständnis der Frau in der Kurzgeschichte Das Fenstertheater von Ilse Aichinger?\n3 „Der den Tod auf Hiroshima warf / Ging ins Kloster, läutet dort die Glocken.“ Wer wird hier mit „Der“ gemeint?\nSection B\n(Marks: 10 X 2 = 20)\nBeantworten Sie beliebige zwei von den folgenden Fragen!\n1 Was verstehen Sie unter dem Begriff „Nachkriegsliteratur“ oder „Trümmerliteratur“?\n2 Worum geht es in der Kurzgeschichte San Salvador von Peter Bichsel?\n3 Wie wird die Hauptfigur der Kurzgeschichte Zentralbahnhof von dem Erzähler beschrieben?\nSection C\n(Marks: 15 X 1 = 15)\n1 Was sind die Merkmale einer Kurzgeschichte? Wählen Sie irgendeine Kurzgeschichte, die Sie im Unterricht gelesen haben, und zeigen Sie, wie der Text die Merkmale der Kurzgeschichte enthält! oder Interpretieren Sie den Inhalt von Heinrich Bölls Kurzgeschichte Anekdote zur Senkung der Arbeitsmoral!"
+}

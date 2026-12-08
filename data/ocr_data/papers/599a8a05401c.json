@@ -1,0 +1,156 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, 2016",
+  "academic_year": null,
+  "school_department": "School of Management",
+  "program": "MBA, Third Semester",
+  "course_code": "MMS-524",
+  "course_title": "Corporate Tax Planning",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt all questions."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A (Short Answer Type Questions/ to be answered in about max 200 words)",
+      "subheading": null,
+      "instructions": "Attempt all parts. All parts carry equal marks. (2*5=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Corporate Tax.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Valuation of Assets under Wealth tax",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Tax Deduction at Source (TDS)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Incidence of tax and residential status",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Exemptions and deductions",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B (Medium Answer Type Questions to be answered in about 350words)",
+      "subheading": null,
+      "instructions": "Attempt all parts. All parts carry equal marks. (5*4=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What factors should a firm keep in mind while tax planning for depreciation?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "How will you treat losses and unabsorbed items for tax purposes?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What are the salient features of service tax?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "As an individual (Salaried), how will you plan your taxes?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C (Long Answer Type Questions to be answered in about 500 words)",
+      "subheading": null,
+      "instructions": "Attempt any two. All parts carry equal marks. (10*2=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "An employee Mrs. Y would receive the following during financial year 20016-17 Salary@Rs. 40,000 P.M and bonus Rs. 40,000 His annual contribution to Provident Fund is Rs 60,000 and he has paid life insurance premium of Rs. 9,000. He has participated in the Unit Linked Insurance Plan and pays Rs. 2000 towards that. Compute his income from salary liable to deduction of tax at source and the amount of tax to be deducted.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Briefly examine the provisions relating to Pension and Payment of Gratuity.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Describe the salient features of Goods and Service Tax?",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "In what way does the tax planning help a business firm?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "9-12-16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "599a8a05401c",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 03/Corporate Tax Planning [mms524].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-08T23:09:52",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, 2016\nSchool of Management\nMBA, Third Semester\nMMS-524\nCorporate Tax Planning\n3Hours\n50\nNote: Attempt all questions.\nSECTION: A (Short Answer Type Questions/ to be answered in about max 200 words)\nAttempt all parts. All parts carry equal marks. (2*5=10)\n1 Corporate Tax.\n2 Valuation of Assets under Wealth tax\n3 Tax Deduction at Source (TDS)\n4 Incidence of tax and residential status\n5 Exemptions and deductions\nSECTION: B (Medium Answer Type Questions to be answered in about 350words)\nAttempt all parts. All parts carry equal marks. (5*4=20)\n1 What factors should a firm keep in mind while tax planning for depreciation?\n2 How will you treat losses and unabsorbed items for tax purposes?\n3 What are the salient features of service tax?\n4 As an individual (Salaried), how will you plan your taxes?\nSECTION: C (Long Answer Type Questions to be answered in about 500 words)\nAttempt any two. All parts carry equal marks. (10*2=20)\n1 An employee Mrs. Y would receive the following during financial year 20016-17 Salary@Rs. 40,000 P.M and bonus Rs. 40,000 His annual contribution to Provident Fund is Rs 60,000 and he has paid life insurance premium of Rs. 9,000. He has participated in the Unit Linked Insurance Plan and pays Rs. 2000 towards that. Compute his income from salary liable to deduction of tax at source and the amount of tax to be deducted.\n2 Briefly examine the provisions relating to Pension and Payment of Gratuity.\n3\n(a) Describe the salient features of Goods and Service Tax?\n(b) In what way does the tax planning help a business firm?"
+}

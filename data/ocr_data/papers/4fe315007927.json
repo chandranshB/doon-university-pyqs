@@ -1,0 +1,66 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Final-Term Examination, 2015",
+  "academic_year": null,
+  "school_department": "School of Social Science(Economics)",
+  "program": "M.Sc-IX Sem/ M.A-III Sem/ M.Phil-I Sem",
+  "course_code": "SSEI661/ SSE-690/SSER761",
+  "course_title": "Research Methodology",
+  "time_allowed": "3hrs",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section - C",
+      "subheading": null,
+      "instructions": "Attempt any two questions.",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Describe an example of each of the eight fallacies based on your own experience.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Explain briefly the review of literature and its objectives. Discuss the guidelines on how to proceed with the search.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "What are the tests recognized for evaluating overall reliability. Explain them with suitable example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "14-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "4fe315007927",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/M.A. Economics/Semester 03/Research Methodology [ssei-661].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-08T22:27:33",
+  "plain_text": "Doon University, Dehradun\nFinal-Term Examination, 2015\nSchool of Social Science(Economics)\nM.Sc-IX Sem/ M.A-III Sem/ M.Phil-I Sem\nSSEI661/ SSE-690/SSER761\nResearch Methodology\n3hrs\n50\nSection - C\nAttempt any two questions.\nQ.1 Describe an example of each of the eight fallacies based on your own experience.\nQ.2 Explain briefly the review of literature and its objectives. Discuss the guidelines on how to proceed with the search.\nQ.3 What are the tests recognized for evaluating overall reliability. Explain them with suitable example."
+}

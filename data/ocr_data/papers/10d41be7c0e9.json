@@ -1,0 +1,184 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Final Term Examination, 2016",
+  "academic_year": null,
+  "school_department": "School of Social Science",
+  "program": "M.Sc. Semester-IV (Economics)",
+  "course_code": "SSEI-223",
+  "course_title": "International Economics-II",
+  "time_allowed": "3hrs",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section - A",
+      "subheading": null,
+      "instructions": "Attempt all questions Marks:4*2=8",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Define Key Terms--",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Fixed and flexible exchange rate",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Depreciation or devaluation and Appreciation",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Average and Marginal propensity to import",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "Compound Tariff",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section - B",
+      "subheading": null,
+      "instructions": "Attempt any three questions Marks:3*6=18",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "How are exchange rates determined under the gold standard?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "What is Marshall-Lerner condition for",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "A stable foreign-exchange market",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "An unstable market",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "A depreciation to leave the nation’s balance of payment unchanged",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.3",
+          "text": "What is the theory of second best? Under what conditions is the formation of custom union more likely to lead to trade creation and increased welfare?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.4.",
+          "text": "What is meant by the absorption approach? In what way does the absorption approach integrate the automatic price and income adjustment mechanisms?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - C",
+      "subheading": null,
+      "instructions": "Attempt any two questions Marks:2*12=24",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "What is meant by dumping? What are the different types of dumping? Why is dumping undertaken? What conditions are required to make dumping possible?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Distinguish between:-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Preferential trade arrangements and free trade area",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Custom union and common market",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Economic integration and economic union",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "Trade creation and trade diversion",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.3",
+          "text": "Write a short note on:-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Purchasing power parity theory",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Foreign Trade multiplier",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24/5/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "10d41be7c0e9",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 04/International Economics-II [ssei-223]_702.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-08T22:49:27",
+  "plain_text": "Doon University, Dehradun\nFinal Term Examination, 2016\nSchool of Social Science\nM.Sc. Semester-IV (Economics)\nSSEI-223\nInternational Economics-II\n3hrs\n50\nSection - A\nAttempt all questions Marks:4*2=8\nQ.1 Define Key Terms--\n(a) Fixed and flexible exchange rate\n(b) Depreciation or devaluation and Appreciation\n(c) Average and Marginal propensity to import\n(d) Compound Tariff\nSection - B\nAttempt any three questions Marks:3*6=18\nQ.1 How are exchange rates determined under the gold standard?\nQ.2 What is Marshall-Lerner condition for\n(a) A stable foreign-exchange market\n(b) An unstable market\n(c) A depreciation to leave the nation’s balance of payment unchanged\nQ.3 What is the theory of second best? Under what conditions is the formation of custom union more likely to lead to trade creation and increased welfare?\nQ.4. What is meant by the absorption approach? In what way does the absorption approach integrate the automatic price and income adjustment mechanisms?\nSection - C\nAttempt any two questions Marks:2*12=24\nQ.1 What is meant by dumping? What are the different types of dumping? Why is dumping undertaken? What conditions are required to make dumping possible?\nQ.2 Distinguish between:-\n(a) Preferential trade arrangements and free trade area\n(b) Custom union and common market\n(c) Economic integration and economic union\n(d) Trade creation and trade diversion\nQ.3 Write a short note on:-\n(a) Purchasing power parity theory\n(b) Foreign Trade multiplier"
+}

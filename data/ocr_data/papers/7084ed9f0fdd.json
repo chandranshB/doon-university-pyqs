@@ -1,0 +1,152 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Term End Examination, 2015",
+  "academic_year": "2015",
+  "school_department": "School of Social Science",
+  "program": "M.Sc V semester (Economics)",
+  "course_code": "SSEI-659",
+  "course_title": "Financial Institutions and Market",
+  "time_allowed": "3hrs",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt all questions"
+  ],
+  "sections": [
+    {
+      "heading": "Section - A",
+      "subheading": null,
+      "instructions": "Attempt all questions. Marks: 2x5=10",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "What is the present value of $250 to be paid in two years if the interest rate is 15%?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "State the role of credit rating agencies in Indian financial market?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "What do you understand by financial crises?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "Briefly explain the determinants of asset demand?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q5.",
+          "text": "What is the real interest rate if the nominal interest rate is 8% and the expected inflation rate is 10% over the course of a year?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - B",
+      "subheading": null,
+      "instructions": "Attempt all questions. Marks: 4x4=16",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "A bond provides information about its par value, coupon interest rates and maturity date. Define each of these.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "How can economies-of-scale-help in explaining the existence of financial intermediaries?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "What steps should an international lender of last resort take to limit moral hazard?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "Briefly explain the liquidity premium theory.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - C",
+      "subheading": null,
+      "instructions": "Attempt all questions. Marks: 6x4=24",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "How can government fiscal imbalances lead to a financial crisis?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Why has non-interest income been growing as a source of bank operating income?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Why might inflation targeting increases support for the independence of the central bank to conduct the monetary policy?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "An important way in which the Federal Reserve decreases the money supply is by selling bonds to the public. Using a supply and demand analysis for bonds, show what effect this action has on interest rates?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "23-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "7084ed9f0fdd",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 05/Financial Institutions and Markets [ssei-659].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T22:37:58",
+  "plain_text": "Doon University, Dehradun\nTerm End Examination, 2015\n2015\nSchool of Social Science\nM.Sc V semester (Economics)\nSSEI-659\nFinancial Institutions and Market\n3hrs\n50\nAttempt all questions\nSection - A\nAttempt all questions. Marks: 2x5=10\nQ1. What is the present value of $250 to be paid in two years if the interest rate is 15%?\nQ2. State the role of credit rating agencies in Indian financial market?\nQ3. What do you understand by financial crises?\nQ4. Briefly explain the determinants of asset demand?\nQ5. What is the real interest rate if the nominal interest rate is 8% and the expected inflation rate is 10% over the course of a year?\nSection - B\nAttempt all questions. Marks: 4x4=16\nQ1. A bond provides information about its par value, coupon interest rates and maturity date. Define each of these.\nQ2. How can economies-of-scale-help in explaining the existence of financial intermediaries?\nQ3. What steps should an international lender of last resort take to limit moral hazard?\nQ4. Briefly explain the liquidity premium theory.\nSection - C\nAttempt all questions. Marks: 6x4=24\nQ1. How can government fiscal imbalances lead to a financial crisis?\nQ2. Why has non-interest income been growing as a source of bank operating income?\nQ3. Why might inflation targeting increases support for the independence of the central bank to conduct the monetary policy?\nQ4. An important way in which the Federal Reserve decreases the money supply is by selling bonds to the public. Using a supply and demand analysis for bonds, show what effect this action has on interest rates?"
+}

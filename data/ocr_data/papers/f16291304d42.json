@@ -1,0 +1,150 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Final Semester Examination, First Semester, 2015-16",
+  "academic_year": "2015-16",
+  "school_department": "Department of German Studies",
+  "program": "M.A. (German)",
+  "course_code": "SLG: 105",
+  "course_title": "India and Germany -I",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "(2X5=10 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Which is the highest Peak in Germany. How high is it?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Write the names of rivers of Germany. Which is the largest river of Europe that originates in Germany?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "When did Reunification of Germany takes place? Who was the Chancellor at that time?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What are the most famous food items of Germany. Name atleast four of them.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What is collation Government?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "(5X4= 20 Marks) (Answer any Four)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain the Geographical features of Germany.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "How is Literature an important part of any Culture/",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What does one mean by the carrying Capacity- of a tourist destination/",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Explain the Political System of Germany?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Explain the Social Security in Germany?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "(10X2= 20 Marks) (Answer any two)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain the Education System of Germany/",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Discuss any three salient feature of German Culture and show how these features are different from their Indian Counterparts.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain the three important Events that took place in Germany after Second World War?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "18-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "f16291304d42",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 01/India and Germany-I [slg-105].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-08T22:30:02",
+  "plain_text": "Doon University, Dehradun\nFinal Semester Examination, First Semester, 2015-16\n2015-16\nDepartment of German Studies\nM.A. (German)\nSLG: 105\nIndia and Germany -I\n3 Hours\n50\nSection A\n(2X5=10 Marks)\n1 Which is the highest Peak in Germany. How high is it?\n2 Write the names of rivers of Germany. Which is the largest river of Europe that originates in Germany?\n3 When did Reunification of Germany takes place? Who was the Chancellor at that time?\n4 What are the most famous food items of Germany. Name atleast four of them.\n5 What is collation Government?\nSection B\n(5X4= 20 Marks) (Answer any Four)\n1 Explain the Geographical features of Germany.\n2 How is Literature an important part of any Culture/\n3 What does one mean by the carrying Capacity- of a tourist destination/\n4 Explain the Political System of Germany?\n5 Explain the Social Security in Germany?\nSection C\n(10X2= 20 Marks) (Answer any two)\n1 Explain the Education System of Germany/\n2 Discuss any three salient feature of German Culture and show how these features are different from their Indian Counterparts.\n3 Explain the three important Events that took place in Germany after Second World War?"
+}

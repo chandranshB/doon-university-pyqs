@@ -1,0 +1,150 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Examination, Third Semester, 2015-16",
+  "academic_year": "2015-16",
+  "school_department": "School of Management",
+  "program": null,
+  "course_code": "MMS-530",
+  "course_title": "Training & Development",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Attempt any five questions in brief. (Marks: 5*4=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Differentiate between training and development.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Why is meant by transfer of training.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is adult learning?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What are the qualities of a good trainer?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "State two advantages of Simulation method of training.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "What are the challenges & opportunities in training?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "How can you measure effectiveness of training?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Attempt any three questions. (Marks: 10*3=30)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Mahindra Farm Equipments plans to carry out a need analysis for the training program of territory mangers of the company. The job involves ensuring adherence to the scheduled maintenance services through service dealerships to meet service revenue targets & timely service payment collections and establish service dealer network, send timely market intelligence and MIS reports to Head Quarters. Suggest any two techniques that can be used by the training manager to conduct a training need analysis.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is meant by Training Need Analysis? What are the steps involved in analyzing the training needs in any organization?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Write short notes on any two:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a",
+              "text": "Role Play",
+              "marks": null
+            },
+            {
+              "label": "b",
+              "text": "Case Study",
+              "marks": null
+            },
+            {
+              "label": "c",
+              "text": "Management Games",
+              "marks": null
+            },
+            {
+              "label": "d",
+              "text": "In-basket exercises",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "4",
+          "text": "Explain any one method of your choice used for evaluating training programmes in organisations.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "26-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "f8017cbe7d72",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 03/Training and Development [mms-530].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T22:49:49",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Examination, Third Semester, 2015-16\n2015-16\nSchool of Management\nMMS-530\nTraining & Development\n3 Hours\n50\nSECTION: A\nAttempt any five questions in brief. (Marks: 5*4=20)\n1 Differentiate between training and development.\n2 Why is meant by transfer of training.\n3 What is adult learning?\n4 What are the qualities of a good trainer?\n5 State two advantages of Simulation method of training.\n6 What are the challenges & opportunities in training?\n7 How can you measure effectiveness of training?\nSECTION: B\nAttempt any three questions. (Marks: 10*3=30)\n1 Mahindra Farm Equipments plans to carry out a need analysis for the training program of territory mangers of the company. The job involves ensuring adherence to the scheduled maintenance services through service dealerships to meet service revenue targets & timely service payment collections and establish service dealer network, send timely market intelligence and MIS reports to Head Quarters. Suggest any two techniques that can be used by the training manager to conduct a training need analysis.\n2 What is meant by Training Need Analysis? What are the steps involved in analyzing the training needs in any organization?\n3 Write short notes on any two:\na Role Play\nb Case Study\nc Management Games\nd In-basket exercises\n4 Explain any one method of your choice used for evaluating training programmes in organisations."
+}

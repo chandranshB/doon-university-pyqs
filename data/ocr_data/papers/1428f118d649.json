@@ -1,0 +1,122 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, First Semester, 2015",
+  "academic_year": "2015",
+  "school_department": "School of Communication",
+  "program": "M.A. Integrated Communication, 5 Years",
+  "course_code": "COMM-105",
+  "course_title": "Economic Development and Planning",
+  "time_allowed": "2Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "(Short Answer Type Questions to be answered in about 250 words. Attempt Any Five Questions. (Marks: 6X5=30)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What do you understand by disinvestment? Why it is being opposed by large section of our population.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "List the advantages and disadvantages of mixed economy.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Explain the concept of modernization and colonization.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Describe the impact of population explosion in India. What can be done to correct the dangerous levels of rising population?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Which infrastructure sector India should develop on priority and why? Give reasons.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "What is the importance of public sector in national development?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Write a short note on ‘NITI AYOG’.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(Long Answer Type Questions to be answered in about 500 words. Attempt Any Two Questions. (Marks: 10X2=20)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What do you understand by globalization? Explain its advantages and disadvantages.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Discuss the forms and consequences of British Colonial exploitation in India.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Explain the problems of Indian Economy.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "23-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "1428f118d649",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 01/Economic Development and Planning [comm-105]_1225.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-08T22:47:22",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, First Semester, 2015\n2015\nSchool of Communication\nM.A. Integrated Communication, 5 Years\nCOMM-105\nEconomic Development and Planning\n2Hours\n50\nSECTION: A\n(Short Answer Type Questions to be answered in about 250 words. Attempt Any Five Questions. (Marks: 6X5=30)\n1. What do you understand by disinvestment? Why it is being opposed by large section of our population.\n2. List the advantages and disadvantages of mixed economy.\n3. Explain the concept of modernization and colonization.\n4. Describe the impact of population explosion in India. What can be done to correct the dangerous levels of rising population?\n5. Which infrastructure sector India should develop on priority and why? Give reasons.\n6. What is the importance of public sector in national development?\n7. Write a short note on ‘NITI AYOG’.\nSECTION: B\n(Long Answer Type Questions to be answered in about 500 words. Attempt Any Two Questions. (Marks: 10X2=20)\n1. What do you understand by globalization? Explain its advantages and disadvantages.\n2. Discuss the forms and consequences of British Colonial exploitation in India.\n3. Explain the problems of Indian Economy."
+}

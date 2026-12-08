@@ -1,0 +1,172 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Final Examination Dec., 2016",
+  "academic_year": "2016",
+  "school_department": "School of Languages",
+  "program": "MA Integrated (Chinese, Japanese, French, Spanish, German)",
+  "course_code": "LEL-430",
+  "course_title": "India-China Relations Through History",
+  "time_allowed": "3 hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt all questions section from A,B and C"
+  ],
+  "sections": [
+    {
+      "heading": "Section – A",
+      "subheading": null,
+      "instructions": "Answer all questions (350 words)",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Discuss, Tagor's controversial visit to China (1924), in the light of Amartya Sen's article “Tagore and China” Also, mention, why liberals welcomed Tagore and radicals opposed.",
+          "marks": "1x10=10",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – B",
+      "subheading": null,
+      "instructions": "Answer all questions (350 words)",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Explain, How India and China are “Cultural Twins” of Trans Himalayan region?",
+          "marks": "1x10=10",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – C",
+      "subheading": null,
+      "instructions": "Answer all questions (75 words each)",
+      "questions": [
+        {
+          "num": "",
+          "text": "Write short notes",
+          "marks": "5x4=20",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Zheng He",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Sino-Indian relations beyond religion.",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Xuan Zang.",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Kumarjiva",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "1",
+          "text": "Write correct answer in your answer sheet",
+          "marks": "1x10=10",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A.",
+              "text": "Which Dynasty of China welcomed the first Indian Monk to Visit China?",
+              "marks": null
+            },
+            {
+              "label": "B.",
+              "text": "When Chang Qian, son in low of emperor Wu Di came to India?",
+              "marks": null
+            },
+            {
+              "label": "C.",
+              "text": "Which scholar of China translated Ramayana in Chinese?",
+              "marks": null
+            },
+            {
+              "label": "D.",
+              "text": "Who was “Yong Le”?",
+              "marks": null
+            },
+            {
+              "label": "E.",
+              "text": "Who was Marcopolo”?",
+              "marks": null
+            },
+            {
+              "label": "F.",
+              "text": "By birth Zheng He was a Muslim or Christian?",
+              "marks": null
+            },
+            {
+              "label": "G.",
+              "text": "Did Kumarjiva know Sanskrit or not?",
+              "marks": null
+            },
+            {
+              "label": "H.",
+              "text": "Which Emperor of China sent a mission to study boiling sugar?",
+              "marks": null
+            },
+            {
+              "label": "I.",
+              "text": "In which state of China, a Hindu temple was discovered?",
+              "marks": null
+            },
+            {
+              "label": "J.",
+              "text": "When, Indian Buddhist Monk called Vajara Bodhi Visited China?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "location": "header",
+      "printed_text": "November, 2016",
+      "corrected_text": "Dec., 2016",
+      "kind": "handwritten_override",
+      "likely_intent": "genuine_correction"
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "17-12-16",
+    "Dec."
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "minor_errata",
+    "score": 94,
+    "accounted_marks": 775,
+    "declared_max_marks": 50,
+    "header_errata": [
+      "'November, 2016' corrected to 'Dec., 2016' in scan (header)"
+    ],
+    "warnings": []
+  },
+  "id": "7839471c10de",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 03/India-China Relations Through History [LEL 430]_1049.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T23:12:41",
+  "plain_text": "Doon University, Dehradun\nFinal Examination Dec., 2016\n2016\nSchool of Languages\nMA Integrated (Chinese, Japanese, French, Spanish, German)\nLEL-430\nIndia-China Relations Through History\n3 hours\n50\nAttempt all questions section from A,B and C\nSection – A\nAnswer all questions (350 words)\nQ.1 Discuss, Tagor's controversial visit to China (1924), in the light of Amartya Sen's article “Tagore and China” Also, mention, why liberals welcomed Tagore and radicals opposed.\nSection – B\nAnswer all questions (350 words)\nQ.1 Explain, How India and China are “Cultural Twins” of Trans Himalayan region?\nSection – C\nAnswer all questions (75 words each)\nWrite short notes\n1. Zheng He\n2. Sino-Indian relations beyond religion.\n3. Xuan Zang.\n4. Kumarjiva\n1 Write correct answer in your answer sheet\nA. Which Dynasty of China welcomed the first Indian Monk to Visit China?\nB. When Chang Qian, son in low of emperor Wu Di came to India?\nC. Which scholar of China translated Ramayana in Chinese?\nD. Who was “Yong Le”?\nE. Who was Marcopolo”?\nF. By birth Zheng He was a Muslim or Christian?\nG. Did Kumarjiva know Sanskrit or not?\nH. Which Emperor of China sent a mission to study boiling sugar?\nI. In which state of China, a Hindu temple was discovered?\nJ. When, Indian Buddhist Monk called Vajara Bodhi Visited China?"
+}

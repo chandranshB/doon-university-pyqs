@@ -1,0 +1,129 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Term Examination, 2017",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "M.A. (Mass Communication)-2 Year",
+  "course_code": "COMM – 510",
+  "course_title": "Communication Research",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "(Short Answer Type Questions/ to be answered in about 25 words. Attempt any FIVE Questions. (Marks:2*5=10 )",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Define Operations Research.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain any one phase of Mass Media Research.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Define Fundamental Research.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Explain extraneous variables with example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Why is research important? Give two points.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "What is census?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(Short Answer Type Questions to be answered in about 75 words. Attempt any FOUR Questions. (Marks:5*4=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is Empiricist tradition or paradigm? Explain its significance in development of Mass Media Research.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain Communication Research and Media Research? Give one example each.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Why is ex post facto called so?-What is other name for such researches and what do these entail?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "‘All researches related to media and communication are Qualitative in nature?’ Do you agree/disagree? Give reasons.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Define Concept and Construct with the help of a research enquiry. .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "22-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "9e2f84853e4d",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 02/Communication Research [COMM 510].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T23:09:19",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Term Examination, 2017\nSchool of Communication\nM.A. (Mass Communication)-2 Year\nCOMM – 510\nCommunication Research\n2 Hours\n30\nSECTION: A\n(Short Answer Type Questions/ to be answered in about 25 words. Attempt any FIVE Questions. (Marks:2*5=10 )\n1 Define Operations Research.\n2 Explain any one phase of Mass Media Research.\n3 Define Fundamental Research.\n4 Explain extraneous variables with example.\n5 Why is research important? Give two points.\n6 What is census?\nSECTION: B\n(Short Answer Type Questions to be answered in about 75 words. Attempt any FOUR Questions. (Marks:5*4=20)\n1 What is Empiricist tradition or paradigm? Explain its significance in development of Mass Media Research.\n2 Explain Communication Research and Media Research? Give one example each.\n3 Why is ex post facto called so?-What is other name for such researches and what do these entail?\n4 ‘All researches related to media and communication are Qualitative in nature?’ Do you agree/disagree? Give reasons.\n5 Define Concept and Construct with the help of a research enquiry. ."
+}

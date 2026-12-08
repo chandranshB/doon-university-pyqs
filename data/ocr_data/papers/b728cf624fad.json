@@ -1,0 +1,143 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Final Examination, 2016",
+  "academic_year": null,
+  "school_department": "School of Social Science",
+  "program": "M.A. Semester-Ist, M.Sc Semester-VIIth",
+  "course_code": "SSE-510, SSEI-510",
+  "course_title": "Microeconomics-I, Advanced Microeconomics-I",
+  "time_allowed": "3hrs",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section - A",
+      "subheading": null,
+      "instructions": "Attempt All questions Marks:5*3=15",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Write short note on economic region of production.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Explain how demand theorem can be derived through revealed preference approach.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "Define price leadership and its types.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.4",
+          "text": "Explain Chamberlin's concept of excess capacity.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.5",
+          "text": "Differentiate between short run and long run expansion path.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - B",
+      "subheading": null,
+      "instructions": "Attempt Any Three questions Marks:3*5=15",
+      "questions": [
+        {
+          "num": "Q.6",
+          "text": "How equilibrium can be achieved when price adjustments and free entry take place under monopolistic competition market?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.7",
+          "text": "Differentiate between LAC in traditional and modern microeconomic theory.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.8",
+          "text": "Explain graphically cartels aiming at the sharing of the market.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.9",
+          "text": "How the perfectly competitive firm and industry reach equilibrium in the long run?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - C",
+      "subheading": null,
+      "instructions": "Attempt Any Two questions Marks:2*10=20",
+      "questions": [
+        {
+          "num": "Q.10",
+          "text": "How are changes in the standard of living or welfare measured through indifference curve analysis?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.11",
+          "text": "What do you understand by price discrimination? Show graphically the necessary conditions that are required to practice price discrimination?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.12",
+          "text": "State the form of Cobb-Douglas and CES production function which exhibits that iso-quant curves are negatively sloped.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "19/12/14"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "b728cf624fad",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/M.A. Economics/Semester 01/Microeconomics -I [SSE 510, SSEI 510].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T23:13:35",
+  "plain_text": "Doon University, Dehradun\nFinal Examination, 2016\nSchool of Social Science\nM.A. Semester-Ist, M.Sc Semester-VIIth\nSSE-510, SSEI-510\nMicroeconomics-I, Advanced Microeconomics-I\n3hrs\n50\nSection - A\nAttempt All questions Marks:5*3=15\nQ.1 Write short note on economic region of production.\nQ.2 Explain how demand theorem can be derived through revealed preference approach.\nQ.3 Define price leadership and its types.\nQ.4 Explain Chamberlin's concept of excess capacity.\nQ.5 Differentiate between short run and long run expansion path.\nSection - B\nAttempt Any Three questions Marks:3*5=15\nQ.6 How equilibrium can be achieved when price adjustments and free entry take place under monopolistic competition market?\nQ.7 Differentiate between LAC in traditional and modern microeconomic theory.\nQ.8 Explain graphically cartels aiming at the sharing of the market.\nQ.9 How the perfectly competitive firm and industry reach equilibrium in the long run?\nSection - C\nAttempt Any Two questions Marks:2*10=20\nQ.10 How are changes in the standard of living or welfare measured through indifference curve analysis?\nQ.11 What do you understand by price discrimination? Show graphically the necessary conditions that are required to practice price discrimination?\nQ.12 State the form of Cobb-Douglas and CES production function which exhibits that iso-quant curves are negatively sloped."
+}

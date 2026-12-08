@@ -1,0 +1,172 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Final Semester Examination, 2016",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "5 years Integrated M.A in Media & Communication Studies, Semester III",
+  "course_code": "COMM-202",
+  "course_title": "Communication for Development and Social Change",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A (Short Answer Type Questions/ to be answered in about max 25-50 words).",
+      "subheading": null,
+      "instructions": "Attempt all questions. (Marks: 2x5=10)",
+      "questions": [
+        {
+          "num": "I.",
+          "text": "Define Satellite Instructional Television Experiment (SITE)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "II.",
+          "text": "Explain Magic Multiplier approach of Development Communication.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "III.",
+          "text": "In Dependency theory, what are the Factors of Media need.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "IV.",
+          "text": "Define Innovator in Diffusion of Innovation approach.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "V.",
+          "text": "Explain the Types of needs in Dependency theory.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B (Short Answer Type Questions to be answered in about 150 words).",
+      "subheading": null,
+      "instructions": "Attempt all questions. (Marks: 5x4=20)",
+      "questions": [
+        {
+          "num": "I.",
+          "text": "Explain the importance of research in Development communication.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "II.",
+          "text": "Explain the Media Strategy for Swach Bharat Abhiyan or Make in India.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "III.",
+          "text": "Define Community Radio and its role in development.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "IV.",
+          "text": "Explain one of the following:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "•",
+              "text": "Dependency Theory",
+              "marks": null
+            },
+            {
+              "label": "•",
+              "text": "Modernization Theory",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C (Medium Answer Type Questions to be answered in about 300 words).",
+      "subheading": null,
+      "instructions": "Attempt any TWO questions. (Marks: 10X2=20)",
+      "questions": [
+        {
+          "num": "I.",
+          "text": "Explain-Media and Information technologies are not the backbone of Development communication.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "II.",
+          "text": "What is the difference between everyday communication and Development Communication?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "III.",
+          "text": "What were the results of Satellite Instructional Television Experiment (SITE)?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "IV.",
+          "text": "Explain any one of the following:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "•",
+              "text": "Kheda communication project",
+              "marks": null
+            },
+            {
+              "label": "•",
+              "text": "Jhabua development communication project",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "16/11/2018"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "0cca7dd6f02d",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 03/Communication for Development and Social Change [comm 202].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T22:28:02",
+  "plain_text": "Doon University\nFinal Semester Examination, 2016\nSchool of Communication\n5 years Integrated M.A in Media & Communication Studies, Semester III\nCOMM-202\nCommunication for Development and Social Change\n3 Hours\n50\nSECTION: A (Short Answer Type Questions/ to be answered in about max 25-50 words).\nAttempt all questions. (Marks: 2x5=10)\nI. Define Satellite Instructional Television Experiment (SITE)\nII. Explain Magic Multiplier approach of Development Communication.\nIII. In Dependency theory, what are the Factors of Media need.\nIV. Define Innovator in Diffusion of Innovation approach.\nV. Explain the Types of needs in Dependency theory.\nSECTION: B (Short Answer Type Questions to be answered in about 150 words).\nAttempt all questions. (Marks: 5x4=20)\nI. Explain the importance of research in Development communication.\nII. Explain the Media Strategy for Swach Bharat Abhiyan or Make in India.\nIII. Define Community Radio and its role in development.\nIV. Explain one of the following:\n• Dependency Theory\n• Modernization Theory\nSECTION: C (Medium Answer Type Questions to be answered in about 300 words).\nAttempt any TWO questions. (Marks: 10X2=20)\nI. Explain-Media and Information technologies are not the backbone of Development communication.\nII. What is the difference between everyday communication and Development Communication?\nIII. What were the results of Satellite Instructional Television Experiment (SITE)?\nIV. Explain any one of the following:\n• Kheda communication project\n• Jhabua development communication project"
+}

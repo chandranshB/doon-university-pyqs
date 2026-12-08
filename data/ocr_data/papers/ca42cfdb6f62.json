@@ -1,0 +1,152 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Second Semester, 2013",
+  "academic_year": null,
+  "school_department": "School of Environmental Science and Natural Resources",
+  "program": "MSc Environmental Science, EVS & NRM",
+  "course_code": "EES 556",
+  "course_title": "Environmental Economics",
+  "time_allowed": "3 hrs.",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": null,
+      "instructions": "All questions are compulsory and carry equal marks. (Marks: 5x2=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What do you mean by allocative efficiency?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "State the law of supply.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Define market failure.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "How does Marginal Social Cost differ from Marginal Private Cost?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Is it possible to eliminate pollution to 100 percent? Explain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": null,
+      "instructions": "Answer any FOUR. (Marks: 4x5=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain consumer surplus and producer surplus using suitable diagrams.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Define market demand for a private good. How does market demand for a public good differ from that of a private good? Explain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "How does positive externality differ from negative externality? Explain your answer with examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Define economic growth. How does economic growth differ from economic development? Explain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Define 'a common property resource. Explain how a common property resource differs from a public good. Give examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C",
+      "subheading": null,
+      "instructions": "Answer any TWO. (Marks: 2x10=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain in short the important aspects of sustainability in relation to the environment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Discuss the three stages of transformation in agriculture.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain the difference between competitive equilibrium and allocative efficient equilibrium. Use suitable economic models and diagrams to explain your answer.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "31-5-013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "ca42cfdb6f62",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 02/Environmental Economics [ees-556(2013)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-08T23:08:55",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Second Semester, 2013\nSchool of Environmental Science and Natural Resources\nMSc Environmental Science, EVS & NRM\nEES 556\nEnvironmental Economics\n3 hrs.\n50\nNote: Attempt All Questions from Sections A,B,C.\nSECTION : A\nAll questions are compulsory and carry equal marks. (Marks: 5x2=10)\n1 What do you mean by allocative efficiency?\n2 State the law of supply.\n3 Define market failure.\n4 How does Marginal Social Cost differ from Marginal Private Cost?\n5 Is it possible to eliminate pollution to 100 percent? Explain.\nSECTION : B\nAnswer any FOUR. (Marks: 4x5=20)\n1 Explain consumer surplus and producer surplus using suitable diagrams.\n2 Define market demand for a private good. How does market demand for a public good differ from that of a private good? Explain.\n3 How does positive externality differ from negative externality? Explain your answer with examples.\n4 Define economic growth. How does economic growth differ from economic development? Explain.\n5 Define 'a common property resource. Explain how a common property resource differs from a public good. Give examples.\nSECTION : C\nAnswer any TWO. (Marks: 2x10=20)\n1 Explain in short the important aspects of sustainability in relation to the environment.\n2 Discuss the three stages of transformation in agriculture.\n3 Explain the difference between competitive equilibrium and allocative efficient equilibrium. Use suitable economic models and diagrams to explain your answer."
+}

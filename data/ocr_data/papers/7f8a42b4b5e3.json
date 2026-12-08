@@ -1,0 +1,137 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Examination, Third Semester, 2016-17",
+  "academic_year": "2016-17",
+  "school_department": "School of Management",
+  "program": null,
+  "course_code": "MMS-530",
+  "course_title": "Training & Development",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "I",
+          "text": "Answer the following : Indicate True or False",
+          "marks": "(2*5=10 Marks)",
+          "table_markdown": "| Sr. | Questions |\n|-----|-----------|\n| (i) | Vestibule training utilizes equipment which closely resemble the actual ones used on the job. |\n| (ii) | The final step of the training and development process is to implement the program. |\n| (iii) | Learning a job by doing is apprenticeship training. |\n| (iv) | A disadvantage of computer-based training is its lack of employee motivation. |\n| (v) | Role Playing is used to change attitudes. |",
+          "subquestions": []
+        },
+        {
+          "num": "II",
+          "text": "Attempt all questions in brief.",
+          "marks": "(Marks: 5*4=20)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Define evaluation. Why is it essential to evaluate training?",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "What are the principles of evaluation?",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "What are the qualities of a good trainer?",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Budget for training is a significant factor to be considered in training. Why?",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "What are training aids?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "III",
+          "text": "Attempt any three questions.",
+          "marks": "(Marks: 10*2= 20)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Explain Case Study method of training in detail. What are its advantages and disadvantages?",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Explain any one method of your choice used for evaluating training programmes in organisations.",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Write short notes on any two:",
+              "marks": null,
+              "subquestions": [
+                {
+                  "label": "a)",
+                  "text": "Fishbowl Training",
+                  "marks": null
+                },
+                {
+                  "label": "b)",
+                  "text": "Conference method",
+                  "marks": null
+                },
+                {
+                  "label": "c)",
+                  "text": "Role play",
+                  "marks": null
+                },
+                {
+                  "label": "d)",
+                  "text": "Computer based training/e-training",
+                  "marks": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "19/11/18"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "7f8a42b4b5e3",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 03/Training and Development [mms 530].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-08T22:29:08",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Examination, Third Semester, 2016-17\n2016-17\nSchool of Management\nMMS-530\nTraining & Development\n3 Hours\n50\nSECTION: A\nI Answer the following : Indicate True or False\n| Sr. | Questions |\n|-----|-----------|\n| (i) | Vestibule training utilizes equipment which closely resemble the actual ones used on the job. |\n| (ii) | The final step of the training and development process is to implement the program. |\n| (iii) | Learning a job by doing is apprenticeship training. |\n| (iv) | A disadvantage of computer-based training is its lack of employee motivation. |\n| (v) | Role Playing is used to change attitudes. |\nII Attempt all questions in brief.\n1. Define evaluation. Why is it essential to evaluate training?\n2. What are the principles of evaluation?\n3. What are the qualities of a good trainer?\n4. Budget for training is a significant factor to be considered in training. Why?\n5. What are training aids?\nSECTION: B\nIII Attempt any three questions.\n1. Explain Case Study method of training in detail. What are its advantages and disadvantages?\n2. Explain any one method of your choice used for evaluating training programmes in organisations.\n3. Write short notes on any two:"
+}

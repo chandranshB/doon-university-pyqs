@@ -1,0 +1,110 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "END SEMESTER EXAMS, DECEMBER-2015",
+  "academic_year": null,
+  "school_department": "SCHOOL OF LANGUAGES, SOL-INTEGRATED COURSE (GERMAN, FRENCH, CHINESE, SPANISH, JAPANESE)",
+  "program": null,
+  "course_code": "SLE-110",
+  "course_title": "ADVANCED ENGLISH",
+  "time_allowed": "3 hrs",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section-A",
+      "subheading": null,
+      "instructions": "DO NOT USE MORE THAN 70 WORDS IN EACH OF YOUR ANSWER.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain the given terms with suitable examples from any poem:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Metaphor",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Similie",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Personification",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section-B",
+      "subheading": null,
+      "instructions": "DO NOT USE MORE THAN 150 WORDS IN EACH OF YOUR ANSWER.",
+      "questions": [
+        {
+          "num": "2",
+          "text": "Write a letter to the VC requesting him to sort out the problems of the hostel.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Write the critical appreciation of any poem.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section-C",
+      "subheading": null,
+      "instructions": "DO NOT USE MORE THAN 500 WORDS IN YOUR ANSWER.",
+      "questions": [
+        {
+          "num": "4",
+          "text": "What are the essential features of a critical appreciation of prose writing?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Write the critical appreciation of any novel you may have read.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 720,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "2951a37f79b9",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 02/Advanced English Course [sle-110].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-08T22:38:31",
+  "plain_text": "DOON UNIVERSITY\nEND SEMESTER EXAMS, DECEMBER-2015\nSCHOOL OF LANGUAGES, SOL-INTEGRATED COURSE (GERMAN, FRENCH, CHINESE, SPANISH, JAPANESE)\nSLE-110\nADVANCED ENGLISH\n3 hrs\n50\nSection-A\nDO NOT USE MORE THAN 70 WORDS IN EACH OF YOUR ANSWER.\n1 Explain the given terms with suitable examples from any poem:\na) Metaphor\nb) Similie\nc) Personification\nSection-B\nDO NOT USE MORE THAN 150 WORDS IN EACH OF YOUR ANSWER.\n2 Write a letter to the VC requesting him to sort out the problems of the hostel.\n3 Write the critical appreciation of any poem.\nSection-C\nDO NOT USE MORE THAN 500 WORDS IN YOUR ANSWER.\n4 What are the essential features of a critical appreciation of prose writing?\n5 Write the critical appreciation of any novel you may have read."
+}

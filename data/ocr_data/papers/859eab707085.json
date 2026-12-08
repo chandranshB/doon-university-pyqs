@@ -1,0 +1,183 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Second Semester, 2016",
+  "academic_year": null,
+  "school_department": "School of Environment and Natural Resources",
+  "program": "M.Sc. Environmental Science",
+  "course_code": "EES-556",
+  "course_title": "Society and Environmental Economics",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A, B, and C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Short Answer Type Questions/ to be answered in about 25-40 words. Attempt Any 6 Questions only).",
+      "instructions": "(Marks: 6X2=12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is the 'Behavioral Modernity'?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Define 'Regulative Norms'",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What are 'Continuation Variations' in Genetic Theory?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What major benchmarks did Organized Agriculture (8000-5000 BC) bring?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Define a 'Dyad' and its features.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Give at least 4 major Differentiations between Primary and Secondary Groups.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Define a 'Reference Group'",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Trace the 4 persistent postulates of Lamarckism",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "Trace some characteristics common to all Social Systems.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Short Answer Type Questions to be answered in about 150 -200 words. Attempt Any 2 Questions only).",
+      "instructions": "(Marks: 2X4.5=9)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write a note on the Concept of Social Mobility. Define possible Movement types.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is the role of Human Interaction in Social Systems? Mention Types of SI briefly.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Write a short note tracing differences between Cooperation and Competition.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Define Social Conformity and Social Deviance",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Long Answer Type Questions to be answered in about 750 words. Attempt Any 1 Question only).",
+      "instructions": "(Marks: 9X1=9)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write a Descriptive Essay on the Evolution of Human Cultural Practices and trace how Values and Norms enforce Conformity in Social Evolution.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Trace the Development of Evolutionary Biological Theories",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Trace the relationship between Social Groups, Social Organization and Socialization.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "location": "header",
+      "printed_text": "EES-572",
+      "corrected_text": "EES-556",
+      "kind": "handwritten_override",
+      "likely_intent": "genuine_correction"
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "5/4/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "minor_errata",
+    "score": 94,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [
+      "'EES-572' corrected to 'EES-556' in scan (header)"
+    ],
+    "warnings": []
+  },
+  "id": "859eab707085",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 02/Society and Environmental Economics [ees-556].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T23:06:35",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Second Semester, 2016\nSchool of Environment and Natural Resources\nM.Sc. Environmental Science\nEES-556\nSociety and Environmental Economics\n2 Hours\n30\nNote: Attempt All Questions from Sections A, B, and C.\nSECTION: A\n(Short Answer Type Questions/ to be answered in about 25-40 words. Attempt Any 6 Questions only).\n(Marks: 6X2=12)\n1 What is the 'Behavioral Modernity'?\n2 Define 'Regulative Norms'\n3 What are 'Continuation Variations' in Genetic Theory?\n4 What major benchmarks did Organized Agriculture (8000-5000 BC) bring?\n5 Define a 'Dyad' and its features.\n6 Give at least 4 major Differentiations between Primary and Secondary Groups.\n7 Define a 'Reference Group'\n8 Trace the 4 persistent postulates of Lamarckism\n9 Trace some characteristics common to all Social Systems.\nSECTION: B\n(Short Answer Type Questions to be answered in about 150 -200 words. Attempt Any 2 Questions only).\n(Marks: 2X4.5=9)\n1 Write a note on the Concept of Social Mobility. Define possible Movement types.\n2 What is the role of Human Interaction in Social Systems? Mention Types of SI briefly.\n3 Write a short note tracing differences between Cooperation and Competition.\n4 Define Social Conformity and Social Deviance\nSECTION: C\n(Long Answer Type Questions to be answered in about 750 words. Attempt Any 1 Question only).\n(Marks: 9X1=9)\n1 Write a Descriptive Essay on the Evolution of Human Cultural Practices and trace how Values and Norms enforce Conformity in Social Evolution.\n2 Trace the Development of Evolutionary Biological Theories\n3 Trace the relationship between Social Groups, Social Organization and Socialization."
+}

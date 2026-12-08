@@ -1,0 +1,157 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Examination, Second Semester, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Communication",
+  "program": "M.A Integrated Communication 5 Years",
+  "course_code": "COMM 154",
+  "course_title": "Media Laws and Ethics",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A (Short Answer Type Questions/ to be answered in about 50 words.",
+      "subheading": null,
+      "instructions": "Attempt Any Five Questions. (Marks:2X5=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What do you understand by plagiarism?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain briefly intellectual property right.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is self regulation?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Briefly describe sedition.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What is the role of ombudsman?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Explain the term public interest.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B (Short Answer Type Questions to be answered in about 250 words.",
+      "subheading": null,
+      "instructions": "Attempt Any Four Questions. (Marks:5X4=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Why is sting journalism contentious? Explain with the help of examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What do you understand by Media Trial?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Discuss the concept of copyright with help of controversy regarding photocopy of books.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Why representation of women in advertisements is opposed by feminists and civil society groups?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Explain the benefits and limitations of media self regulation?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C (Long Answer Type Questions to be answered in about 750 words.",
+      "subheading": null,
+      "instructions": "Attempt Any Two Questions. (Marks:10X2=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Do you agree with the basis on which freedom of speech and expression can be restrained in India? Share your thoughts.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain the internal and external pressure on journalists.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "'RTI has strengthened democracy in India'. Comment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "2/5/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "6ffeb6d9d3c5",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 02/Media Laws and Ethics [comm-154].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T22:46:05",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Examination, Second Semester, 2016\n2016\nSchool of Communication\nM.A Integrated Communication 5 Years\nCOMM 154\nMedia Laws and Ethics\n3Hours\n50\nSECTION: A (Short Answer Type Questions/ to be answered in about 50 words.\nAttempt Any Five Questions. (Marks:2X5=10)\n1 What do you understand by plagiarism?\n2 Explain briefly intellectual property right.\n3 What is self regulation?\n4 Briefly describe sedition.\n5 What is the role of ombudsman?\n6 Explain the term public interest.\nSECTION: B (Short Answer Type Questions to be answered in about 250 words.\nAttempt Any Four Questions. (Marks:5X4=20)\n1 Why is sting journalism contentious? Explain with the help of examples.\n2 What do you understand by Media Trial?\n3 Discuss the concept of copyright with help of controversy regarding photocopy of books.\n4 Why representation of women in advertisements is opposed by feminists and civil society groups?\n5 Explain the benefits and limitations of media self regulation?\nSECTION: C (Long Answer Type Questions to be answered in about 750 words.\nAttempt Any Two Questions. (Marks:10X2=20)\n1 Do you agree with the basis on which freedom of speech and expression can be restrained in India? Share your thoughts.\n2 Explain the internal and external pressure on journalists.\n3 'RTI has strengthened democracy in India'. Comment."
+}
