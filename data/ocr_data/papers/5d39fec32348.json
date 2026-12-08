@@ -1,0 +1,138 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Fourth Semester, 2017",
+  "academic_year": "2017",
+  "school_department": "School of Languages-Department of English",
+  "program": "M.A. English Fourth Semester",
+  "course_code": "SLE-514",
+  "course_title": "Indian Poetics",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A, B, C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Short Answer Type Questions/ to be answered in about 25-50 words.",
+      "instructions": "Attempt All Questions.) (Marks: 4)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Give the name of ten rupaks according to Sanskrit Drama.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Apart from the eight bhava and rasa as propounded by Bhartmuni in Natyashastra what are the other three.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Four types of Nayaks and Nayikas.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Give the name of three Malas.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Short Answer Type Questions to be answered in about 50-100words.",
+      "instructions": "Attempt All Questions.) (Marks: 12)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Nature of ananda-with the analogy of Shankuka-chitraturanganyaya.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Write a brief note on Abhinaya.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Write a brief note on Nataka.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "What are factors of rasavighna according to Abhinavbharati?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Long Answer Type Questions to be answered in about 750 words Attempt",
+      "instructions": "Any Two Questions.) (Marks: 14)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Explain in detail the philosophy of Abhinavagupta .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Discuss in detail the origin of drama or Natyaveda as given in first chapter of Natyashastra.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Elucidate the concept of sadharanikaran or generalization. Why is sadharanikaran or generalization necessary and what is its place in rasanubhuti or rasa-realisation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "20-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "5d39fec32348",
+  "source_path": "01_Question_Papers (PYQs)/Department of English/M.A. English/Semester 04/Indian Poetics [SLE 514].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-08T11:43:55",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Fourth Semester, 2017\n2017\nSchool of Languages-Department of English\nM.A. English Fourth Semester\nSLE-514\nIndian Poetics\n2 Hours\n30\nNote: Attempt All Questions from Sections A, B, C.\nSECTION: A\n(Short Answer Type Questions/ to be answered in about 25-50 words.\nAttempt All Questions.) (Marks: 4)\n1. Give the name of ten rupaks according to Sanskrit Drama.\n2. Apart from the eight bhava and rasa as propounded by Bhartmuni in Natyashastra what are the other three.\n3. Four types of Nayaks and Nayikas.\n4. Give the name of three Malas.\nSECTION: B\n(Short Answer Type Questions to be answered in about 50-100words.\nAttempt All Questions.) (Marks: 12)\n1. Nature of ananda-with the analogy of Shankuka-chitraturanganyaya.\n2. Write a brief note on Abhinaya.\n3. Write a brief note on Nataka.\n4. What are factors of rasavighna according to Abhinavbharati?\nSECTION: C\n(Long Answer Type Questions to be answered in about 750 words Attempt\nAny Two Questions.) (Marks: 14)\n1. Explain in detail the philosophy of Abhinavagupta .\n2. Discuss in detail the origin of drama or Natyaveda as given in first chapter of Natyashastra.\n3. Elucidate the concept of sadharanikaran or generalization. Why is sadharanikaran or generalization necessary and what is its place in rasanubhuti or rasa-realisation."
+}

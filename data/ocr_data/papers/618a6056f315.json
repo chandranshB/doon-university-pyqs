@@ -1,0 +1,133 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Third Semester, 2012",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "MA (Communication)",
+  "course_code": "COMM– 602",
+  "course_title": "Print Journalism",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A, B, C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Short Answer Type Questions to be answered in about 150 words)",
+      "instructions": "(Marks: 3x 3=9)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Headline is the heart of newspaper writing-How.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Write short notes on Art of interviewing.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "How do computer help in communication.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Short Answer Type Questions to be answered in about 250 words)",
+      "instructions": "(Marks: 5x5=25)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Explain why communication is an interdisciplinary area of study.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Discuss the development of media after independence in India.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Explain the essential qualities of the reporter and subeditor.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Analyse the importance of photographs in newspapers.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "What are the five main news of the day (today).",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Long Answer Type Questions to be answered in about 750 words)",
+      "instructions": "(Marks: 2.x 8=16)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Page makeup, layout design plays a vital role in arresting the readers’ interest. Explain the principles of page make up with suitable examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Discuss in detail ‘Why freedom of Press is necessary’ with the help of an example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "10/12/2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 36,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 36 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "618a6056f315",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 03/Print Journalism [comm-602].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T10:59:15",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Third Semester, 2012\nSchool of Communication\nMA (Communication)\nCOMM– 602\nPrint Journalism\n3 Hours\n50\nNote: Attempt All Questions from Sections A, B, C.\nSECTION: A\n(Short Answer Type Questions to be answered in about 150 words)\n(Marks: 3x 3=9)\n1. Headline is the heart of newspaper writing-How.\n2. Write short notes on Art of interviewing.\n3. How do computer help in communication.\nSECTION: B\n(Short Answer Type Questions to be answered in about 250 words)\n(Marks: 5x5=25)\n1. Explain why communication is an interdisciplinary area of study.\n2. Discuss the development of media after independence in India.\n3. Explain the essential qualities of the reporter and subeditor.\n4. Analyse the importance of photographs in newspapers.\n5. What are the five main news of the day (today).\nSECTION: C\n(Long Answer Type Questions to be answered in about 750 words)\n(Marks: 2.x 8=16)\n1. Page makeup, layout design plays a vital role in arresting the readers’ interest. Explain the principles of page make up with suitable examples.\n2. Discuss in detail ‘Why freedom of Press is necessary’ with the help of an example."
+}

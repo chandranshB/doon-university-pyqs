@@ -1,0 +1,136 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "Semester Final Examination, 2nd Semester, 2014",
+  "academic_year": null,
+  "school_department": "School of Management",
+  "program": "MBA 5 Year",
+  "course_code": "IMBA-203",
+  "course_title": "Corporate Legal Environment",
+  "time_allowed": "3 Hrs",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "( Short Answer-Type to be answered in about 50 words).",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Write short notes on any FIVE of the following :",
+          "marks": "(4x5=20)",
+          "subquestions": [
+            {
+              "label": "1-",
+              "text": "Define Cheque",
+              "marks": null
+            },
+            {
+              "label": "2-",
+              "text": "Distinguish between Negotiation and Assignment..",
+              "marks": null
+            },
+            {
+              "label": "3-",
+              "text": "Define LLP.",
+              "marks": null
+            },
+            {
+              "label": "4-",
+              "text": "Define Promissory Note.",
+              "marks": null
+            },
+            {
+              "label": "5-",
+              "text": "Distinguish between Executed and Executory Contracts?",
+              "marks": null
+            },
+            {
+              "label": "6-",
+              "text": "Define role of ROC",
+              "marks": null
+            },
+            {
+              "label": "7-",
+              "text": "Define Certificate of Incorporation",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "( Medium Answer Type to be answered in about 100-150 words). Attempt any 5 Questions (6x5=30)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Define Crossing of a Cheque. Explain its effects with examples.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Define Indian Contract Act and its various important aspects for business transactions?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "What is bill of exchange and how does it differ from Promissory Note?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "State the various forms of Companies possible under provisions of Companies Act.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q5.",
+          "text": "Who is an unpaid seller? Explain the rights and privileges of an unpaid seller under Sale of Goods Act?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q6.",
+          "text": "Explain the needs and importance of patents and copy rights under modern business scenario ?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q7.",
+          "text": "Explain Negotiable Instrument Act, 1881 and its major aspects & features.",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24/5/2014"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 80,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "9b145de17fec",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 02/Corporate Legal Environment [imba-203].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-08T11:21:25",
+  "plain_text": "DOON UNIVERSITY\nSemester Final Examination, 2nd Semester, 2014\nSchool of Management\nMBA 5 Year\nIMBA-203\nCorporate Legal Environment\n3 Hrs\n50\nSECTION: A\n( Short Answer-Type to be answered in about 50 words).\nQ1. Write short notes on any FIVE of the following :\n1- Define Cheque\n2- Distinguish between Negotiation and Assignment..\n3- Define LLP.\n4- Define Promissory Note.\n5- Distinguish between Executed and Executory Contracts?\n6- Define role of ROC\n7- Define Certificate of Incorporation\nSECTION: B\n( Medium Answer Type to be answered in about 100-150 words). Attempt any 5 Questions (6x5=30)\nQ1. Define Crossing of a Cheque. Explain its effects with examples.\nQ2. Define Indian Contract Act and its various important aspects for business transactions?\nQ3. What is bill of exchange and how does it differ from Promissory Note?\nQ4. State the various forms of Companies possible under provisions of Companies Act.\nQ5. Who is an unpaid seller? Explain the rights and privileges of an unpaid seller under Sale of Goods Act?\nQ6. Explain the needs and importance of patents and copy rights under modern business scenario ?\nQ7. Explain Negotiable Instrument Act, 1881 and its major aspects & features."
+}

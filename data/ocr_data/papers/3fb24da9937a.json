@@ -1,0 +1,148 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, First-Semester 2016",
+  "academic_year": null,
+  "school_department": "Department of Japanese Studies School of Languages",
+  "program": "M.A. Integrated Japanese",
+  "course_code": "SLJ - 105",
+  "course_title": "Introduction to Japan - I",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt All Questions from Sections A, B, C",
+    "Use Japanese terminology wherever possible."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(2 - 3 lines)",
+      "instructions": "(Total Marks 12)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Why is tsuru considered as a symbol of world peace?",
+          "marks": "(2)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Why Bonsai is considered an art?",
+          "marks": "(2)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "Explain any eight terms related to Housing in Japan?",
+          "marks": "(8*0.25=2)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q5.",
+          "text": "Explain any four terms related to Kimono (men or women)?",
+          "marks": "(4*0.5=2)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q6.",
+          "text": "Explain the following: Teishoku-ya, Momiji gari, Kadomatsu, Imojochu, Donburi, Bento, Seiza, Oshibori",
+          "marks": "(8*0.5=4)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(8-10 lines)",
+      "instructions": "(Total Marks 18)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Write a brief note about Japan?",
+          "marks": "(3)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Why and how is ‘coming of age day’ celebrated in Japan?",
+          "marks": "(1+2= 3)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Write a short note on Hanami? Why cherry-blossom holds a prominent position in Japanese culture?",
+          "marks": "(3+3=6)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "What is the significance of Obon festival in Japan? When and how it is celebrated?",
+          "marks": "(2+1+3=6)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(10-15 lines)",
+      "instructions": "(Total Marks 20)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Write a short note on Origami and its (eight) types. What are the six basic features to be considered while selecting paper?",
+          "marks": "(2+2+3=7)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Define Sumo and it’s any four characteristics? What are the divisions/ranking hierarchy in Sumo?",
+          "marks": "(2+2+4=8)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "When is Doll’s day celebrated in Japan? What is its significance and how it is,celebrated?",
+          "marks": "(1+1+3+5)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "6/12/16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Non-contiguous question sequence: skipped Q3."
+    ]
+  },
+  "id": "3fb24da9937a",
+  "source_path": "01_Question_Papers (PYQs)/Department of Japanese Studies/Semester 01/Introduction to Japan-I [SLJ 105].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-08T11:46:27",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, First-Semester 2016\nDepartment of Japanese Studies School of Languages\nM.A. Integrated Japanese\nSLJ - 105\nIntroduction to Japan - I\n3 Hours\n50\nAttempt All Questions from Sections A, B, C\nUse Japanese terminology wherever possible.\nSECTION: A\n(2 - 3 lines)\n(Total Marks 12)\nQ1. Why is tsuru considered as a symbol of world peace?\nQ2. Why Bonsai is considered an art?\nQ4. Explain any eight terms related to Housing in Japan?\nQ5. Explain any four terms related to Kimono (men or women)?\nQ6. Explain the following: Teishoku-ya, Momiji gari, Kadomatsu, Imojochu, Donburi, Bento, Seiza, Oshibori\nSECTION: B\n(8-10 lines)\n(Total Marks 18)\nQ1. Write a brief note about Japan?\nQ2. Why and how is ‘coming of age day’ celebrated in Japan?\nQ3. Write a short note on Hanami? Why cherry-blossom holds a prominent position in Japanese culture?\nQ4. What is the significance of Obon festival in Japan? When and how it is celebrated?\nSECTION: C\n(10-15 lines)\n(Total Marks 20)\nQ1. Write a short note on Origami and its (eight) types. What are the six basic features to be considered while selecting paper?\nQ2. Define Sumo and it’s any four characteristics? What are the divisions/ranking hierarchy in Sumo?\nQ3. When is Doll’s day celebrated in Japan? What is its significance and how it is,celebrated?"
+}

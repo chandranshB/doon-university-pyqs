@@ -1,0 +1,150 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Examination, Fifth Semester, 2015",
+  "academic_year": "2015",
+  "school_department": "School of Social Sciences",
+  "program": null,
+  "course_code": "SSEI 311",
+  "course_title": "INDIAN ECONOMY – I",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Attempt all Questions in this section (5x2=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What meaning of life expectancy according to WHO?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What do you mean by cropping pattern?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Differentiate between Urbanisation and Urban growth",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Differentiate between absolute poverty and relative poverty",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What are the components of secondary sector?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt all Questions in this section (5x4=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write the features of green revolution",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What are the causes of low productivity in Indian agriculture",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What are the causes of unsatisfactory industrial performance in 1990s",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What has been the adverse socio-economic consequences of green revolution",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "How does industrialization leads to modernization of the society",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Attempt any Two questions (2x10=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write a comparative note on the recommendations on poverty by Tendulkar are Rangarajan committees",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Examine the trends in industrial growth since independence",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Write a note on cropping pattern in India? What factors determine the crop pattern",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "17-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "729600beb51a",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 05/Indian Economy-I [ssei-311].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-08T11:18:38",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Examination, Fifth Semester, 2015\n2015\nSchool of Social Sciences\nSSEI 311\nINDIAN ECONOMY – I\n3Hours\n50\nSection A\nAttempt all Questions in this section (5x2=10)\n1 What meaning of life expectancy according to WHO?\n2 What do you mean by cropping pattern?\n3 Differentiate between Urbanisation and Urban growth\n4 Differentiate between absolute poverty and relative poverty\n5 What are the components of secondary sector?\nSection B\nAttempt all Questions in this section (5x4=20)\n1 Write the features of green revolution\n2 What are the causes of low productivity in Indian agriculture\n3 What are the causes of unsatisfactory industrial performance in 1990s\n4 What has been the adverse socio-economic consequences of green revolution\n5 How does industrialization leads to modernization of the society\nSection C\nAttempt any Two questions (2x10=20)\n1 Write a comparative note on the recommendations on poverty by Tendulkar are Rangarajan committees\n2 Examine the trends in industrial growth since independence\n3 Write a note on cropping pattern in India? What factors determine the crop pattern"
+}

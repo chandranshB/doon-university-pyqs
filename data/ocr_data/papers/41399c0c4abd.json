@@ -1,0 +1,122 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, Fifth Semester, 2015",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "M.A. Integrated Communication, 5 Years",
+  "course_code": "COMMM-302",
+  "course_title": "Media Organizations Structure and Functions",
+  "time_allowed": "2Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "(Short Answer Type Questions to be answered in about 250 words. Attempt Any Five Questions. (Marks: 6X5=30))",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Discuss the impact of emerging monopolistic tendencies in media industry.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "List the demands of journalist unions in India?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is the purpose of establishing first press commission? Discuss its major recommendations.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Discuss the role of reporters without borders?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Describe the role of input and output editor in news channels.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "What is the importance of ‘Principle of Balance’ in media organizations?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Write a short note on UNESCO.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(Long-Answer-Type-Questions-to-be-answered-in-about-500-words.—Attempt Any Two Questions. (Marks: 10X2=20))",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain advantages and disadvantages of Foreign Direct Investment in media sector in India?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What do you understand by government information system? Also explain its purpose and objective.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is traditional role of media in society? Do you think Indian media has served the interests of our nation well after the independence?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "41399c0c4abd",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 05/Media Organizations Structure and Functions [comm-302].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T11:41:27",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, Fifth Semester, 2015\nSchool of Communication\nM.A. Integrated Communication, 5 Years\nCOMMM-302\nMedia Organizations Structure and Functions\n2Hours\n50\nSECTION: A\n(Short Answer Type Questions to be answered in about 250 words. Attempt Any Five Questions. (Marks: 6X5=30))\n1 Discuss the impact of emerging monopolistic tendencies in media industry.\n2 List the demands of journalist unions in India?\n3 What is the purpose of establishing first press commission? Discuss its major recommendations.\n4 Discuss the role of reporters without borders?\n5 Describe the role of input and output editor in news channels.\n6 What is the importance of ‘Principle of Balance’ in media organizations?\n7 Write a short note on UNESCO.\nSECTION: B\n(Long-Answer-Type-Questions-to-be-answered-in-about-500-words.—Attempt Any Two Questions. (Marks: 10X2=20))\n1 Explain advantages and disadvantages of Foreign Direct Investment in media sector in India?\n2 What do you understand by government information system? Also explain its purpose and objective.\n3 What is traditional role of media in society? Do you think Indian media has served the interests of our nation well after the independence?"
+}

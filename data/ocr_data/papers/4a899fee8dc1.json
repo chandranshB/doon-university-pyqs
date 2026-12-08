@@ -1,0 +1,86 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Third Semester;2012",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "M.A Communication",
+  "course_code": "COMM-621",
+  "course_title": "Communication and Development",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What are the different phases of Communication programmes and campaigns? Are they mutually inclusive?Discuss -with examples.",
+          "marks": "12 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What are the indicators of ‘Development’? How do you see the role of communication for development? Elaborate in the present context with specific reference to India.",
+          "marks": "10 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Write short notes on the following(250 words each):",
+          "marks": "4 x 2= 08 Marks",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Community radio broadcasting in India.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Bottoms up approach to development.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "4.",
+          "text": "Activity relevant to the course— Assigned to the students. To be submitted at the time of the examination (20 Marks): Community radio broadcasting is gaining momentum in Uttarakhand. As of now, there are four community radio stations operating in different regions of the state. Through a case study, discuss the role and relevance of community broadcasting in development of village community in Uttarakhand.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "10/12/2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 30,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 30 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "4a899fee8dc1",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 03/Communication and Development [comm-621].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-08T11:42:08",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Third Semester;2012\nSchool of Communication\nM.A Communication\nCOMM-621\nCommunication and Development\n3 Hours\n50\n1. What are the different phases of Communication programmes and campaigns? Are they mutually inclusive?Discuss -with examples.\n2. What are the indicators of ‘Development’? How do you see the role of communication for development? Elaborate in the present context with specific reference to India.\n3. Write short notes on the following(250 words each):\na) Community radio broadcasting in India.\nb) Bottoms up approach to development.\n4. Activity relevant to the course— Assigned to the students. To be submitted at the time of the examination (20 Marks): Community radio broadcasting is gaining momentum in Uttarakhand. As of now, there are four community radio stations operating in different regions of the state. Through a case study, discuss the role and relevance of community broadcasting in development of village community in Uttarakhand."
+}

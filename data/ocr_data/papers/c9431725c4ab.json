@@ -1,0 +1,128 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Final-Term Examination, 2016",
+  "academic_year": null,
+  "school_department": "School of Management",
+  "program": "IMBA-3rd Semester",
+  "course_code": "IMBA-305",
+  "course_title": "Foundation of Research Methodology",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section-A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Compulsory question: Following information is obtained in a sample survey: State whether the two attributes i.e., condition of home & condition of child are independent. (Given- Chi-square @ 5% significance level = 5.99)",
+          "marks": "(16)",
+          "table_markdown": "| Condition of child | Condition of Home | | Total |\n|---|---|---|---|\n| | Clean | Dirty | |\n| Clean | 70 | 50 | 120 |\n| Fairly clean | 80 | 20 | 100 |\n| Dirty | 35 | 45 | 80 |\n| Total | 185 | 115 | 300 |",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section-B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.2",
+          "text": "Write short notes on any 4 (four):-",
+          "marks": "(2.5*4=10)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Type I & Type II error",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Significance of coding the data",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Probability Vs Non-probability sampling",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "One tailed & Two tailed test",
+              "marks": null
+            },
+            {
+              "label": "(e)",
+              "text": "Types of Research",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section- C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.3",
+          "text": "Attempt any 3:-",
+          "marks": "(8*3=24)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A.",
+              "text": "What is hypothesis? What are its types? What are the various ways of formulating hypothesis?",
+              "marks": null
+            },
+            {
+              "label": "B.",
+              "text": "Discuss and evaluate the methods of collecting data. Differentiate between them.",
+              "marks": null
+            },
+            {
+              "label": "C.",
+              "text": "From the following data compute mean, median and standard deviation",
+              "marks": null,
+              "table_markdown": "| Marks | 10-15 | 15-20 | 20-25 | 25-30 | 30-35 | 35-40 |\n|---|---|---|---|---|---|---|\n| No. of Schools | 4 | 5 | 9 | 15 | 10 | 7 |"
+            },
+            {
+              "label": "D.",
+              "text": "What is the process of constructing a good questionnaire? Write its essential characteristics also.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "5/12/16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "c9431725c4ab",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 03/Foundation of Research Methodology [imba 305].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T11:01:58",
+  "plain_text": "Doon University\nFinal-Term Examination, 2016\nSchool of Management\nIMBA-3rd Semester\nIMBA-305\nFoundation of Research Methodology\n3 Hours\n50\nSection-A\nQ.1 Compulsory question: Following information is obtained in a sample survey: State whether the two attributes i.e., condition of home & condition of child are independent. (Given- Chi-square @ 5% significance level = 5.99)\n| Condition of child | Condition of Home | | Total |\n|---|---|---|---|\n| | Clean | Dirty | |\n| Clean | 70 | 50 | 120 |\n| Fairly clean | 80 | 20 | 100 |\n| Dirty | 35 | 45 | 80 |\n| Total | 185 | 115 | 300 |\nSection-B\nQ.2 Write short notes on any 4 (four):-\n(a) Type I & Type II error\n(b) Significance of coding the data\n(c) Probability Vs Non-probability sampling\n(d) One tailed & Two tailed test\n(e) Types of Research\nSection- C\nQ.3 Attempt any 3:-\nA. What is hypothesis? What are its types? What are the various ways of formulating hypothesis?\nB. Discuss and evaluate the methods of collecting data. Differentiate between them.\nC. From the following data compute mean, median and standard deviation\nD. What is the process of constructing a good questionnaire? Write its essential characteristics also."
+}

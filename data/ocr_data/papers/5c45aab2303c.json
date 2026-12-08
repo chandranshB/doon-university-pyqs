@@ -1,0 +1,139 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, 2016",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated Spanish Semester IV",
+  "course_code": "LEL-440",
+  "course_title": "Hispanic World",
+  "time_allowed": "3 hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A and B"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Attempt all Questions. (Marks: 2x5=10)",
+      "questions": [
+        {
+          "num": "",
+          "text": "Answer the following:",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "Explain the term “Latin America”",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "What do you understand by the term “Latinoamericano” or “Latin”?",
+              "marks": null
+            },
+            {
+              "label": "(iii)",
+              "text": "By when did all the Spanish colonies in Latin America got Independence?",
+              "marks": null
+            },
+            {
+              "label": "(iv)",
+              "text": "Name the important events of 1492",
+              "marks": null
+            },
+            {
+              "label": "(v)",
+              "text": "What do you understand by the term “convivencia”?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Attempt all Questions. (Marks: 4x5=20)",
+      "questions": [
+        {
+          "num": "",
+          "text": "Answer the following:",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "Write a note on the Independence of Latin America",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "What were Bourbon Reforms and how did it affect the Creoles intentions?",
+              "marks": null
+            },
+            {
+              "label": "(iii)",
+              "text": "Comment on the quote from the movie Apocalypto directed by Mel Gibson, “A great civilization is not conquered from without until it is destroyed from within”",
+              "marks": null
+            },
+            {
+              "label": "(iv)",
+              "text": "In reference to the movie 1492- The Conquest of Paradise comment on the conquest of the New World by the Europeans.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "Attempt all Questions",
+      "questions": [
+        {
+          "num": "",
+          "text": "",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "(v)",
+              "text": "Justify the title of the Documentary “Guns, Germs and Steel: Conquest of Americas” withe reference to Latin American Conquest by the Europeans.",
+              "marks": null
+            },
+            {
+              "label": "(vi)",
+              "text": "Write a note on the Spanish Inquisition.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "16-12-16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 30,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 30 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "5c45aab2303c",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 04/Hispanic World [LEL 440].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T11:35:46",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, 2016\nSchool of Languages\nM.A. Integrated Spanish Semester IV\nLEL-440\nHispanic World\n3 hours\n50\nNote: Attempt All Questions from Sections A and B\nSECTION: A\nAttempt all Questions. (Marks: 2x5=10)\nAnswer the following:\n(i) Explain the term “Latin America”\n(ii) What do you understand by the term “Latinoamericano” or “Latin”?\n(iii) By when did all the Spanish colonies in Latin America got Independence?\n(iv) Name the important events of 1492\n(v) What do you understand by the term “convivencia”?\nSECTION: B\nAttempt all Questions. (Marks: 4x5=20)\nAnswer the following:\n(i) Write a note on the Independence of Latin America\n(ii) What were Bourbon Reforms and how did it affect the Creoles intentions?\n(iii) Comment on the quote from the movie Apocalypto directed by Mel Gibson, “A great civilization is not conquered from without until it is destroyed from within”\n(iv) In reference to the movie 1492- The Conquest of Paradise comment on the conquest of the New World by the Europeans.\nSECTION: C\nAttempt all Questions\n(v) Justify the title of the Documentary “Guns, Germs and Steel: Conquest of Americas” withe reference to Latin American Conquest by the Europeans.\n(vi) Write a note on the Spanish Inquisition."
+}

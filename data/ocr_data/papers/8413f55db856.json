@@ -1,0 +1,94 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Make-up Examination, November 2012",
+  "academic_year": "2012",
+  "school_department": "School of Communication",
+  "program": "2 yr M.A. Programme in Communication, 1st Semester",
+  "course_code": "Comm - 508",
+  "course_title": "VISUAL COMMUNICATION",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "PART 1: WRITTEN (Marks: 15)",
+      "subheading": null,
+      "instructions": "Time Allowed: 1 Hour\nNote: Attempt Questions from Sections A & B\nAttempt any THREE Questions.\nSECTION: A ( Short Answer Type Questions to be answered in about 75-100 words.)\n1. What is 'Camouflage'? Explain any two basic methods of Camouflage.\n2. Figure & Ground\n3. Define 'Colour' and comment briefly on the three basic properties of colour.\n4. Notan\n5. Write a brief note on implied motion.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is 'Camouflage'? Explain any two basic methods of Camouflage.",
+          "marks": "(Marks: 3x3=9)",
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Figure & Ground",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Define 'Colour' and comment briefly on the three basic properties of colour.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Notan",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Write a brief note on implied motion.",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "PART 2: PRACTICAL (Marks: 15)",
+      "subheading": null,
+      "instructions": "Time Allowed: 1 Hour\nAttempt any ONE Question.\nSize: 6x6 inches approx.\nMedium: oil pastels, poster/water colours, mixed media\nCreativity, neatness and harmony in design will be appreciated.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Design a symbolic visual/logo in colour by using any one or more alphabets of English, Hindi or any Indian language. The design can be Abstract, Geometrical or Decorative.",
+          "marks": "(Marks: 15)",
+          "subquestions": [],
+          "figures": [
+            {
+              "path": "data/ocr_data/figures/8413f55db856_p1_f1.jpg",
+              "caption": "Doon University Crest"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "27/11/12"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 37,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "8413f55db856",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 01/Visual Communication [comm-508(2012)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T11:33:47",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMake-up Examination, November 2012\n2012\nSchool of Communication\n2 yr M.A. Programme in Communication, 1st Semester\nComm - 508\nVISUAL COMMUNICATION\n2 Hours\n30\nPART 1: WRITTEN (Marks: 15)\nTime Allowed: 1 Hour\nNote: Attempt Questions from Sections A & B\nAttempt any THREE Questions.\nSECTION: A ( Short Answer Type Questions to be answered in about 75-100 words.)\n1. What is 'Camouflage'? Explain any two basic methods of Camouflage.\n2. Figure & Ground\n3. Define 'Colour' and comment briefly on the three basic properties of colour.\n4. Notan\n5. Write a brief note on implied motion.\n1 What is 'Camouflage'? Explain any two basic methods of Camouflage.\n2 Figure & Ground\n3 Define 'Colour' and comment briefly on the three basic properties of colour.\n4 Notan\n5 Write a brief note on implied motion.\nPART 2: PRACTICAL (Marks: 15)\nTime Allowed: 1 Hour\nAttempt any ONE Question.\nSize: 6x6 inches approx.\nMedium: oil pastels, poster/water colours, mixed media\nCreativity, neatness and harmony in design will be appreciated.\n1 Design a symbolic visual/logo in colour by using any one or more alphabets of English, Hindi or any Indian language. The design can be Abstract, Geometrical or Decorative."
+}

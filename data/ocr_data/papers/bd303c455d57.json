@@ -1,0 +1,150 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Second Semester, 2015-16",
+  "academic_year": "2015-16",
+  "school_department": "School of Social Sciences",
+  "program": "M.Sc. Economics (Sem. II)",
+  "course_code": "SSG-572 (II)",
+  "course_title": "Basics of Computer Applications II",
+  "time_allowed": "2 Hrs.",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "[1x6=6 Marks]",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is web designing? Which tools are used for this purpose?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is <body> tag? Is there any attribute associated with it? Explain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "How are colors coded in web designing? Explain on the basis of RGB color coding scheme.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is the range of integers stored in 2-byte integer data type? The 1st bit will be used for sign bit in this system.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "How many number of comparisons are required to search an element in sequential search?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Explain the <font> tag with associated attributes.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "[3x4=12 Marks]",
+      "questions": [
+        {
+          "num": "7",
+          "text": "Sort following data using selection sort algorithm: 7 -3 5 11 28 13",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Define <table> tag with proper attributes. How can a table with 2 rows and 2 columns can be created? Explain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "How can a hyperlink be created on a web page? Write the syntax using HTML tag for it. What is the role of hyperlink?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "What are the different headings used in HTML? Write down the tags for each of them.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C (Attempt any 2)",
+      "subheading": null,
+      "instructions": "[6x2=12 Marks]",
+      "questions": [
+        {
+          "num": "11",
+          "text": "How data can be sorted using MS Excel? Explain the steps to sort following data in ascending order of marks:",
+          "marks": null,
+          "table_markdown": "| Name | abc | ábc1 | abc2 | xyz | xyz1 | xyz2 |\n|---|---|---|---|---|---|---|\n| Marks | 30 | 35 | 24 | 36 | 65 | 44 |",
+          "subquestions": []
+        },
+        {
+          "num": "12",
+          "text": "Create a web page showing your home page including following data:\n• Personal details: Name, Date of Birth, ID, Contact Detail\n• Educational details: Class/Degree, School/Board, Marks/Grade\n• About yourself\nAlso include your photograph on the web page at the top. Give appropriate background color.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "13",
+          "text": "Explain how merge sort algorithm works on following data by showing intermediate steps\nx a n t q z g",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "5/4/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "bd303c455d57",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 02/Basics of Computer Applications-II [ssg-572 (2)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-08T11:19:58",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Second Semester, 2015-16\n2015-16\nSchool of Social Sciences\nM.Sc. Economics (Sem. II)\nSSG-572 (II)\nBasics of Computer Applications II\n2 Hrs.\n30\nSection A\n[1x6=6 Marks]\n1 What is web designing? Which tools are used for this purpose?\n2 What is <body> tag? Is there any attribute associated with it? Explain.\n3 How are colors coded in web designing? Explain on the basis of RGB color coding scheme.\n4 What is the range of integers stored in 2-byte integer data type? The 1st bit will be used for sign bit in this system.\n5 How many number of comparisons are required to search an element in sequential search?\n6 Explain the <font> tag with associated attributes.\nSection B\n[3x4=12 Marks]\n7 Sort following data using selection sort algorithm: 7 -3 5 11 28 13\n8 Define <table> tag with proper attributes. How can a table with 2 rows and 2 columns can be created? Explain.\n9 How can a hyperlink be created on a web page? Write the syntax using HTML tag for it. What is the role of hyperlink?\n10 What are the different headings used in HTML? Write down the tags for each of them.\nSection C (Attempt any 2)\n[6x2=12 Marks]\n11 How data can be sorted using MS Excel? Explain the steps to sort following data in ascending order of marks:\n| Name | abc | ábc1 | abc2 | xyz | xyz1 | xyz2 |\n|---|---|---|---|---|---|---|\n| Marks | 30 | 35 | 24 | 36 | 65 | 44 |\n12 Create a web page showing your home page including following data:\n• Personal details: Name, Date of Birth, ID, Contact Detail\n• Educational details: Class/Degree, School/Board, Marks/Grade\n• About yourself\nAlso include your photograph on the web page at the top. Give appropriate background color.\n13 Explain how merge sort algorithm works on following data by showing intermediate steps\nx a n t q z g"
+}

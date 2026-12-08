@@ -1,0 +1,101 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Second Semester, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Communication",
+  "program": "MA COMMUNICATION 2 Years",
+  "course_code": "COMM 150",
+  "course_title": "Indian Polity",
+  "time_allowed": "2Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "(Short Answer Type Questions to be answered in about 250 words. Attempt Any Four Questions. (Marks: 5X4=20)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Explain the differences between positive and negative rights.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What do you understand by universal adult franchise?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "How constitution has ensured creation of secular state in India.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Describe the ‘right to remedial measures’ in detail.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "What is preventive detention? Is it dangerous for democratic polity in India? Share your views.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(Long Answer Type Questions to be answered in about 750 words.) Attempt Any One Question. (Marks: 10X1=10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What do you understand by freedom of expression? When should state intervene to put limitations on it? Explain with the help of recent events.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What are fundamental duties? Should we make fundamental duties legally binding? Discuss.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "21/4/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "aeaf8dc4e190",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 02/Indian Polity [comm-150].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T11:38:17",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Second Semester, 2016\n2016\nSchool of Communication\nMA COMMUNICATION 2 Years\nCOMM 150\nIndian Polity\n2Hours\n30\nSECTION: A\n(Short Answer Type Questions to be answered in about 250 words. Attempt Any Four Questions. (Marks: 5X4=20)\n1. Explain the differences between positive and negative rights.\n2. What do you understand by universal adult franchise?\n3. How constitution has ensured creation of secular state in India.\n4. Describe the ‘right to remedial measures’ in detail.\n5. What is preventive detention? Is it dangerous for democratic polity in India? Share your views.\nSECTION: B\n(Long Answer Type Questions to be answered in about 750 words.) Attempt Any One Question. (Marks: 10X1=10)\n1. What do you understand by freedom of expression? When should state intervene to put limitations on it? Explain with the help of recent events.\n2. What are fundamental duties? Should we make fundamental duties legally binding? Discuss."
+}

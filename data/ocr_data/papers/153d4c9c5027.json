@@ -1,0 +1,140 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Third Semester, 2012",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "MA (Communication)",
+  "course_code": "COMM- 612",
+  "course_title": "Corporate Communication and Strategic Planning for PR",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt all Sections:"
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Attempt any ONE of the following (20 Marks)",
+      "questions": [
+        {
+          "num": "1)",
+          "text": "What do you understand by Corporate Communication ? Explain the working of a Corporate Communication Wing of an organization.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "Describe PR Planning . Discuss the Planning process including any two important tools used during the process .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt any ONE of the following (10 marks)",
+      "questions": [
+        {
+          "num": "1)",
+          "text": "Explain Integrated Marketing Communication (IMC) ,illustrating it with a diagram.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "Write about the ten most important points to be kept in mind . for a successful PR Campaign.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Write notes on any FOUR of the following ( 5 Marks each)",
+      "questions": [
+        {
+          "num": "1)",
+          "text": "Corporate Advertising",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "Newsletters/House Journals",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3)",
+          "text": "Any ONE case study of crisis management",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4)",
+          "text": "Annual Reports",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5)",
+          "text": "Logos",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6)",
+          "text": "Role of PR in building Corporate Image",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7)",
+          "text": "Important points for handling media in a crisis",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "10.12.2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 35,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 35 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "153d4c9c5027",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 03/Corporate Communication and Strategic Planning for PR [comm-612].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-08T11:44:41",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Third Semester, 2012\nSchool of Communication\nMA (Communication)\nCOMM- 612\nCorporate Communication and Strategic Planning for PR\n3 Hours\n50\nAttempt all Sections:\nSection A\nAttempt any ONE of the following (20 Marks)\n1) What do you understand by Corporate Communication ? Explain the working of a Corporate Communication Wing of an organization.\n2) Describe PR Planning . Discuss the Planning process including any two important tools used during the process .\nSection B\nAttempt any ONE of the following (10 marks)\n1) Explain Integrated Marketing Communication (IMC) ,illustrating it with a diagram.\n2) Write about the ten most important points to be kept in mind . for a successful PR Campaign.\nSection C\nWrite notes on any FOUR of the following ( 5 Marks each)\n1) Corporate Advertising\n2) Newsletters/House Journals\n3) Any ONE case study of crisis management\n4) Annual Reports\n5) Logos\n6) Role of PR in building Corporate Image\n7) Important points for handling media in a crisis"
+}

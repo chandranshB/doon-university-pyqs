@@ -1,0 +1,205 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Second Semester, 2013",
+  "academic_year": "2013",
+  "school_department": "School of Communication",
+  "program": "M.A. Communication (Integrated)",
+  "course_code": "COMM 150/Indian Polity",
+  "course_title": "Indian Polity",
+  "time_allowed": "2 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt Questions from All the Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": "( Short Answer Type Questions to be answered in about 25 words.)",
+      "instructions": "(Marks 1x10=10)",
+      "questions": [
+        {
+          "num": "",
+          "text": "Why were they in News recently ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "G. E. Vahanvati",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Vinod Chamoli",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Pawan Bansal",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Kapil Sibal",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "K.Siddaramaiah",
+              "marks": null
+            },
+            {
+              "label": "6.",
+              "text": "C.P.Joshi",
+              "marks": null
+            },
+            {
+              "label": "7.",
+              "text": "Ranjit Sinha",
+              "marks": null
+            },
+            {
+              "label": "8.",
+              "text": "Sarabjit Singh",
+              "marks": null
+            },
+            {
+              "label": "9.",
+              "text": "Ravuri Bharadwaja",
+              "marks": null
+            },
+            {
+              "label": "10.",
+              "text": "Vidya Balan",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": "( Short Answer Type Questions to be answered in about 50 words.)",
+      "instructions": "Write short notes on any five- (Marks:2 x 5=10)",
+      "questions": [
+        {
+          "num": "",
+          "text": "",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "IBIN",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "National Children Policy",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Article 356 of the Constitution",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Election Commission",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "Decentralisation",
+              "marks": null
+            },
+            {
+              "label": "6.",
+              "text": "RTI",
+              "marks": null
+            },
+            {
+              "label": "7.",
+              "text": "11th schedule of the Constitution",
+              "marks": null
+            },
+            {
+              "label": "8.",
+              "text": "Municipal Corporations",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": "Long Answer type question.",
+      "instructions": "Q3. Answer any three. ( approx. 500 words ) (Marks: 3 x10 =30)",
+      "questions": [
+        {
+          "num": "Q3.",
+          "text": "",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Write an essay on two decades of the Panchayati Raj institutions .",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Define Judicial Activism. Discuss with reference to the recent controversy over CBI.",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Corruption is the root cause of all the evils in Indian Polity and Society.Comment.Do you think the Lokpal will be able to eradicate Corruption?",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "What do you know about the constituent assembly? Write about the historical perspective of the constitution .",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "All India Services are the backbone of the parliamentary system of Democracy.Analyse critically.",
+              "marks": null
+            },
+            {
+              "label": "6.",
+              "text": "India should adopt the 2-party system instead of the Multi party system .Discuss.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "27-5013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "9d9f8768b612",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 02/Indian Polity [comm150(2013)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T11:18:12",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Second Semester, 2013\n2013\nSchool of Communication\nM.A. Communication (Integrated)\nCOMM 150/Indian Polity\nIndian Polity\n2 Hours\n50\nAttempt Questions from All the Sections A,B,C.\nSECTION : A\n( Short Answer Type Questions to be answered in about 25 words.)\n(Marks 1x10=10)\nWhy were they in News recently ?\n1. G. E. Vahanvati\n2. Vinod Chamoli\n3. Pawan Bansal\n4. Kapil Sibal\n5. K.Siddaramaiah\n6. C.P.Joshi\n7. Ranjit Sinha\n8. Sarabjit Singh\n9. Ravuri Bharadwaja\n10. Vidya Balan\nSECTION : B\n( Short Answer Type Questions to be answered in about 50 words.)\nWrite short notes on any five- (Marks:2 x 5=10)\n1. IBIN\n2. National Children Policy\n3. Article 356 of the Constitution\n4. Election Commission\n5. Decentralisation\n6. RTI\n7. 11th schedule of the Constitution\n8. Municipal Corporations\nSECTION C\nLong Answer type question.\nQ3. Answer any three. ( approx. 500 words ) (Marks: 3 x10 =30)\nQ3.\n1. Write an essay on two decades of the Panchayati Raj institutions .\n2. Define Judicial Activism. Discuss with reference to the recent controversy over CBI.\n3. Corruption is the root cause of all the evils in Indian Polity and Society.Comment.Do you think the Lokpal will be able to eradicate Corruption?\n4. What do you know about the constituent assembly? Write about the historical perspective of the constitution .\n5. All India Services are the backbone of the parliamentary system of Democracy.Analyse critically.\n6. India should adopt the 2-party system instead of the Multi party system .Discuss."
+}

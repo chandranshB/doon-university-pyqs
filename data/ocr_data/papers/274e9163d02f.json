@@ -1,0 +1,157 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Examination, Second Semester, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Communication",
+  "program": "M.A Integrated Communication 5 Years",
+  "course_code": "COMM 150",
+  "course_title": "Indian Polity",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "(Short Answer Type Questions to be answered in about 50 words. Attempt Any Five Questions. (Marks:2X5=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is uniform civil code?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is impeachment?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What do you understand by equality before law?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Explain the term veto power in the context of constitution.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Briefly explain types of ministers.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Explain the process of removal of CEC.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(Short Answer Type Questions to be answered in about 250 words. Attempt Any Four Questions. (Marks:5X4=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What do you understand by delimitation? What will be the long term consequences of delimitation on India?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain the process of election of President.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What are the differences between Fundamental Rights and Directive Principles of State Policies?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Describe the composition of Upper House and Lower House.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Write a short note on CAG.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "(Long Answer Type Questions to be answered in about 750 words. Attempt Any Two Questions. (Marks:10X2=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain the jurisdiction of Supreme Court of India.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What are the powers and functions of President of India?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain the processes of amendment in the constitution.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "2015/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "274e9163d02f",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 02/Indian Polity [comm-150].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T11:43:18",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Examination, Second Semester, 2016\n2016\nSchool of Communication\nM.A Integrated Communication 5 Years\nCOMM 150\nIndian Polity\n3Hours\n50\nSECTION: A\n(Short Answer Type Questions to be answered in about 50 words. Attempt Any Five Questions. (Marks:2X5=10)\n1 What is uniform civil code?\n2 What is impeachment?\n3 What do you understand by equality before law?\n4 Explain the term veto power in the context of constitution.\n5 Briefly explain types of ministers.\n6 Explain the process of removal of CEC.\nSECTION: B\n(Short Answer Type Questions to be answered in about 250 words. Attempt Any Four Questions. (Marks:5X4=20)\n1 What do you understand by delimitation? What will be the long term consequences of delimitation on India?\n2 Explain the process of election of President.\n3 What are the differences between Fundamental Rights and Directive Principles of State Policies?\n4 Describe the composition of Upper House and Lower House.\n5 Write a short note on CAG.\nSECTION: C\n(Long Answer Type Questions to be answered in about 750 words. Attempt Any Two Questions. (Marks:10X2=20)\n1 Explain the jurisdiction of Supreme Court of India.\n2 What are the powers and functions of President of India?\n3 Explain the processes of amendment in the constitution."
+}

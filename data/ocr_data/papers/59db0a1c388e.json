@@ -1,0 +1,87 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, 2015",
+  "academic_year": null,
+  "school_department": "Department of Spanish, School of Languages",
+  "program": "M.A. Integrated Spanish Semester IX",
+  "course_code": "SLS-504",
+  "course_title": "History of Ideas: Latin America & India",
+  "time_allowed": "3 hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Responde a cinco de las siguientes preguntas: (Marks: 5x10=50)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "¿Cuándo y por qué se incluyó ‘el Oriente’ en la expresión literaria latinoamericana?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Enrique Serrano en el prólogo del libro Flor de Loto por Juan Alfredo Pinto Saavedra dice: <<Asia produce una fascinación extrema, no sólo de exóticos paisajes y ritos sorprendentes, de comidas y olores seductores, de vestidos coloridos y de extraordinaria coordinación de movimientos. Produce la seducción, la magia, la antigua fascinación que se deriva de observar el mundo profusa y lentamente, como un ‘espectáculo’ infinito que se desenvuelve ante nuestros ojos, calladamente; el espectáculo mismo de la vida.>> Refleja sobre ello teniendo en cuenta los dos cuentos, Profanación en Khajuraho y Tetraedro del Flor de Loto.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Identifica ‘el Cosmopolitismo’ en el cuento El Ojo Silva.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Escribe sobre las dos Indias: la de Paz y la de Cortázar.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Elabora la imagen que nos presenta Severo Sarduy en su texto Benarés. Se puede apoyar la respuesta con comentarios/citas del texto.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Escribe sobre la relación de Victoria Ocampo con la India.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "19-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "59db0a1c388e",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 09/History of Ideas _ Latin America and India [sls-504].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-08T11:36:08",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, 2015\nDepartment of Spanish, School of Languages\nM.A. Integrated Spanish Semester IX\nSLS-504\nHistory of Ideas: Latin America & India\n3 hours\n50\nSECTION: A\nResponde a cinco de las siguientes preguntas: (Marks: 5x10=50)\n1 ¿Cuándo y por qué se incluyó ‘el Oriente’ en la expresión literaria latinoamericana?\n2 Enrique Serrano en el prólogo del libro Flor de Loto por Juan Alfredo Pinto Saavedra dice: <<Asia produce una fascinación extrema, no sólo de exóticos paisajes y ritos sorprendentes, de comidas y olores seductores, de vestidos coloridos y de extraordinaria coordinación de movimientos. Produce la seducción, la magia, la antigua fascinación que se deriva de observar el mundo profusa y lentamente, como un ‘espectáculo’ infinito que se desenvuelve ante nuestros ojos, calladamente; el espectáculo mismo de la vida.>> Refleja sobre ello teniendo en cuenta los dos cuentos, Profanación en Khajuraho y Tetraedro del Flor de Loto.\n3 Identifica ‘el Cosmopolitismo’ en el cuento El Ojo Silva.\n4 Escribe sobre las dos Indias: la de Paz y la de Cortázar.\n5 Elabora la imagen que nos presenta Severo Sarduy en su texto Benarés. Se puede apoyar la respuesta con comentarios/citas del texto.\n6 Escribe sobre la relación de Victoria Ocampo con la India."
+}

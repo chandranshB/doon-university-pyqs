@@ -1,0 +1,129 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, May-June, 2016",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "2-Years M.A. Communication",
+  "course_code": "COMMM-501",
+  "course_title": "Theories and Models of Mass Communication",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A (Short length answers)",
+      "subheading": null,
+      "instructions": "Attempt any three questions. Each question carries 5 marks. (Marks: 5X3=15)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write a brief note on Hutchins Report.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Name at least six persons who propounded different normative theories of press.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Write a brief note on democratisation theory of press.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Explain Harold Lasswell's model of communication through a diagram.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What do you understand by technological determinism?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B (Medium length answers)",
+      "subheading": null,
+      "instructions": "(Attempt any two questions. Each question carries 10 marks. (Marks: 10X2=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Hermeneutic theory, simply put, is the art of interpreting the text. Explain",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Normative theories are more concerned about the ownership of the media and who controls the press or media in the country. Discuss",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "“The media in a socialist society should be used as a tool to ’socialize’ the people”. Discuss with a special reference to Soviet Media Theory.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C (Long Answer)",
+      "subheading": null,
+      "instructions": "Attempt only one question. The question carries 12 marks. (Marks: 15X1=15)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Post-Positivists believed that the social world does have more variations than the physical world. Write a critical note on post positivist theory of communication in the context of this statement.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Critical Theory must meet three criteria of being explanatory, practical and normative while questioning the status quo and inequalities in society. Comment with a particular reference to Frankfurt School.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "25/5/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "85f354735ffd",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 04/Theories and Models of Mass Communication [comm-501].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-08T10:58:50",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, May-June, 2016\nSchool of Communication\n2-Years M.A. Communication\nCOMMM-501\nTheories and Models of Mass Communication\n3Hours\n50\nSECTION: A (Short length answers)\nAttempt any three questions. Each question carries 5 marks. (Marks: 5X3=15)\n1 Write a brief note on Hutchins Report.\n2 Name at least six persons who propounded different normative theories of press.\n3 Write a brief note on democratisation theory of press.\n4 Explain Harold Lasswell's model of communication through a diagram.\n5 What do you understand by technological determinism?\nSECTION: B (Medium length answers)\n(Attempt any two questions. Each question carries 10 marks. (Marks: 10X2=20)\n1 Hermeneutic theory, simply put, is the art of interpreting the text. Explain\n2 Normative theories are more concerned about the ownership of the media and who controls the press or media in the country. Discuss\n3 “The media in a socialist society should be used as a tool to ’socialize’ the people”. Discuss with a special reference to Soviet Media Theory.\nSECTION: C (Long Answer)\nAttempt only one question. The question carries 12 marks. (Marks: 15X1=15)\n1 Post-Positivists believed that the social world does have more variations than the physical world. Write a critical note on post positivist theory of communication in the context of this statement.\n2 Critical Theory must meet three criteria of being explanatory, practical and normative while questioning the status quo and inequalities in society. Comment with a particular reference to Frankfurt School."
+}

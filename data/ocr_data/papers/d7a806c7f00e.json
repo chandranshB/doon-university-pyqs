@@ -1,0 +1,115 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, First Semester, 2015",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "M.A. Communication, 2 Years",
+  "course_code": "COMM-518",
+  "course_title": "Political Economy of India",
+  "time_allowed": "2 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Short Answer Type Questions to be answered in about 250 words. Attempt Any Five Questions. (Marks: 6X5=30)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain the reasons behind ‘Politicization of Crime’ and ‘Criminalization of Politics’.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "How political mobilization on the basis of caste has affected politics in India? Suggest ways to eradicate caste system.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Discuss the federal features of Indian Constitution.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is national Integration and why it is important?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Describe the major issues impeding the development of India?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "What do you understand by women empowerment?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Long Answer Type Questions to be answered in about 500 words. Attempt Any Two Questions. (Marks.:10X2=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What do you understand by the concept of base and superstructure? Explain the relations between the two in the Indian context.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Describe the linkages between growth, development and happiness?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Discuss the major events which shaped the destiny and the direction of India in last 60 years.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "d7a806c7f00e",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 01/Political Economy of India [comm-518]_1231.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-08T11:38:46",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, First Semester, 2015\nSchool of Communication\nM.A. Communication, 2 Years\nCOMM-518\nPolitical Economy of India\n2 Hours\n50\nSECTION: A\nShort Answer Type Questions to be answered in about 250 words. Attempt Any Five Questions. (Marks: 6X5=30)\n1 Explain the reasons behind ‘Politicization of Crime’ and ‘Criminalization of Politics’.\n2 How political mobilization on the basis of caste has affected politics in India? Suggest ways to eradicate caste system.\n3 Discuss the federal features of Indian Constitution.\n4 What is national Integration and why it is important?\n5 Describe the major issues impeding the development of India?\n6 What do you understand by women empowerment?\nSECTION: B\nLong Answer Type Questions to be answered in about 500 words. Attempt Any Two Questions. (Marks.:10X2=20)\n1 What do you understand by the concept of base and superstructure? Explain the relations between the two in the Indian context.\n2 Describe the linkages between growth, development and happiness?\n3 Discuss the major events which shaped the destiny and the direction of India in last 60 years."
+}

@@ -1,0 +1,120 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "END TERM EXAMINATION, DECEMBER-2015, SCHOOL OF SOCIAL SCIENCES",
+  "academic_year": "DECEMBER-2015",
+  "school_department": "SCHOOL OF SOCIAL SCIENCES",
+  "program": "M.Sc. ECONOMICS INTEGRATED COURSE",
+  "course_code": "SSG 571",
+  "course_title": "ENGLISH LANGUAGE LITERATURE AND APPLICATIONS",
+  "time_allowed": "3hrs",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section – A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain the following grammatical terms in 25 words with suitable examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "proper noun",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "prepositions",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "auxiliary verbs",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "past perfect continuous tense",
+              "marks": null
+            },
+            {
+              "label": "e)",
+              "text": "colon",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section-B",
+      "subheading": null,
+      "instructions": "Do not use more than 150 words in any answer pertaining to this section.",
+      "questions": [
+        {
+          "num": "2",
+          "text": "Write a letter to the education minister mentioning your suggestions to improve the educational processes in higher level education system of the Indian Universities.",
+          "marks": "8m",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Write the critical appreciation of any poem selected from your text.",
+          "marks": "7m",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section-C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "4",
+          "text": "Mention the importance of an individual’s personality during an interview. Can the personality of a candidate be formed in a short period of time? Explain.",
+          "marks": "10m",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "If you were founding your own company, what kind of candidates would you select and how would you select them? (Mention the process).",
+          "marks": "15m",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "22.12.2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 175,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "ce8b4322d376",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 01/English Language,Literature and Applications [ssg-571].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-08T11:00:31",
+  "plain_text": "DOON UNIVERSITY\nEND TERM EXAMINATION, DECEMBER-2015, SCHOOL OF SOCIAL SCIENCES\nDECEMBER-2015\nSCHOOL OF SOCIAL SCIENCES\nM.Sc. ECONOMICS INTEGRATED COURSE\nSSG 571\nENGLISH LANGUAGE LITERATURE AND APPLICATIONS\n3hrs\n50\nSection – A\n1 Explain the following grammatical terms in 25 words with suitable examples.\na) proper noun\nb) prepositions\nc) auxiliary verbs\nd) past perfect continuous tense\ne) colon\nSection-B\nDo not use more than 150 words in any answer pertaining to this section.\n2 Write a letter to the education minister mentioning your suggestions to improve the educational processes in higher level education system of the Indian Universities.\n3 Write the critical appreciation of any poem selected from your text.\nSection-C\n4 Mention the importance of an individual’s personality during an interview. Can the personality of a candidate be formed in a short period of time? Explain.\n5 If you were founding your own company, what kind of candidates would you select and how would you select them? (Mention the process)."
+}

@@ -1,0 +1,147 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Examination, Second Semester, 2014",
+  "academic_year": "2014",
+  "school_department": "SCHOOL OF LANGUAGES",
+  "program": "MA Integrated (Chinese, Spanish, German, Japanese)",
+  "course_code": "LGN - 402",
+  "course_title": "India Since 1947 - II",
+  "time_allowed": "3 hour",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt all Questions from Section A, B, and C"
+  ],
+  "sections": [
+    {
+      "heading": "Section-A",
+      "subheading": null,
+      "instructions": "(Attempt all Questions) (350 words)",
+      "questions": [
+        {
+          "num": "Q.1.",
+          "text": "Discuss how Indian Democracy is struggling from one Party System to Multi Party System?",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section- B",
+      "subheading": null,
+      "instructions": "(Attempt all Questions) (350 words)",
+      "questions": [
+        {
+          "num": "Q. 1.",
+          "text": "Explain The Political Parties of Tamilnadu, Andhra Pradesh, Assam and West Bengal.",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q. 2.",
+          "text": "Discuss Tagora, (Gurudaeve) is a cultural Icon of Modern India.",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section-C: -",
+      "subheading": null,
+      "instructions": "Attempt all Questions (350 words)",
+      "questions": [
+        {
+          "num": "Q. 1.",
+          "text": "Explain, how the Indian Women are struggling since Independence to achieve the Gender equality",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q. 2.",
+          "text": "Write correct answer in your answer sheet",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Which thinker, in Modern India for the first time spoke against the Sati Pratha?",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Which year was opened a first School for girls in Calcutta?",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "In 1910, who married a widow in West Bengal?",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Who said “I have brought the Indian women out of kitchen, it is up to you to see that they don’t go back?",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "Which Political Party launched the programme called Operation Barga in West Bengal?",
+              "marks": null
+            },
+            {
+              "label": "6.",
+              "text": "Which country did not accept the Two Nation Theory India or Pakistan?",
+              "marks": null
+            },
+            {
+              "label": "7.",
+              "text": "Who was the first women Chief Minister in Post Independent India?",
+              "marks": null
+            },
+            {
+              "label": "8.",
+              "text": "Who laid the foundation of National Conference in Jammu & Kashmir?",
+              "marks": null
+            },
+            {
+              "label": "9.",
+              "text": "Which are the two main Ruling Parties of India?",
+              "marks": null
+            },
+            {
+              "label": "10.",
+              "text": "Which year was formed the government by the Janta Party at the Centre and who was the Prime Minister?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "29/5/2014"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 1050,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "a6ac9533849f",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 02/India since 1947- II [LGN-402(2014)]_31.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T11:40:29",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Examination, Second Semester, 2014\n2014\nSCHOOL OF LANGUAGES\nMA Integrated (Chinese, Spanish, German, Japanese)\nLGN - 402\nIndia Since 1947 - II\n3 hour\n50\nAttempt all Questions from Section A, B, and C\nSection-A\n(Attempt all Questions) (350 words)\nQ.1. Discuss how Indian Democracy is struggling from one Party System to Multi Party System?\nSection- B\n(Attempt all Questions) (350 words)\nQ. 1. Explain The Political Parties of Tamilnadu, Andhra Pradesh, Assam and West Bengal.\nQ. 2. Discuss Tagora, (Gurudaeve) is a cultural Icon of Modern India.\nSection-C: -\nAttempt all Questions (350 words)\nQ. 1. Explain, how the Indian Women are struggling since Independence to achieve the Gender equality\nQ. 2. Write correct answer in your answer sheet\n1. Which thinker, in Modern India for the first time spoke against the Sati Pratha?\n2. Which year was opened a first School for girls in Calcutta?\n3. In 1910, who married a widow in West Bengal?\n4. Who said “I have brought the Indian women out of kitchen, it is up to you to see that they don’t go back?\n5. Which Political Party launched the programme called Operation Barga in West Bengal?\n6. Which country did not accept the Two Nation Theory India or Pakistan?\n7. Who was the first women Chief Minister in Post Independent India?\n8. Who laid the foundation of National Conference in Jammu & Kashmir?\n9. Which are the two main Ruling Parties of India?\n10. Which year was formed the government by the Janta Party at the Centre and who was the Prime Minister?"
+}

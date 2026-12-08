@@ -1,0 +1,152 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Mid-Semester 2017",
+  "academic_year": null,
+  "school_department": "School of Environment & Natural Resources (SENR)",
+  "program": "M.Tech. IInd Sem",
+  "course_code": "ETC - 597",
+  "course_title": "Environmental System Analysis and Modelling",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A : Answer any FIVE of the followings.",
+      "subheading": null,
+      "instructions": "(2 Marks each)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Describe different conditions of atmospheric stability. Explain mixing height and ventilation coefficient.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is plume rise? How can it be estimated?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is the difference between Lagrangian and Eulerian frame of reference? Describe their applications with examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Explain Line and Area source dispersion model.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "How does the Low pressure system and High pressure system affect Boundary layer height? Explain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "How does the pressure vary with altitude? Explain and obtain the hypsometric equation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "What is potential temperature? How does it relate to atmospheric stability?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B : Answer any FOUR of the following:",
+      "subheading": null,
+      "instructions": "(5 Marks each)",
+      "questions": [
+        {
+          "num": "8",
+          "text": "Explain with a neat diagram what the point-source Gaussian Plume model is. What is the significance of Gaussian dispersion coefficients \\(\\sigma_y\\) and \\(\\sigma_z\\)?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "What is boundary layer height? How is the boundary layer formed? Explain different layers of boundary layer. Which are the dominant forces in boundary layer worth to be considered?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "What is equation of state for an ideal gas? How does it get modified in the presence of water vapour? Explain virtual temperature in this context.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "11",
+          "text": "Which are the fundamental forces governing the dynamics of the atmosphere? Derive an expression for the pressure gradient force.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "12",
+          "text": "What is continuity equation of air? Show that continuity equation is given by \\(\\frac{\\partial N}{\\partial t} + \\nabla . (vN) = 0\\) where \\(N\\) is the no. concentration of gas molecules. Other symbols have their usual meaning.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "13",
+          "text": "Discuss the aerosol transport and effect over Himalayan region.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "14",
+          "text": "Describe any one air quality model based on either Lagrangian frame of reference or Eulerian frame of reference.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "22-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 7,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 7 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "39b2e6e5cb4f",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/M.Tech/Semester 02/Environmental System Analysis and Modelling [ETC 597].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T11:44:24",
+  "plain_text": "Doon University\nMid-Semester 2017\nSchool of Environment & Natural Resources (SENR)\nM.Tech. IInd Sem\nETC - 597\nEnvironmental System Analysis and Modelling\n2 hours\n30\nSection A : Answer any FIVE of the followings.\n(2 Marks each)\n1 Describe different conditions of atmospheric stability. Explain mixing height and ventilation coefficient.\n2 What is plume rise? How can it be estimated?\n3 What is the difference between Lagrangian and Eulerian frame of reference? Describe their applications with examples.\n4 Explain Line and Area source dispersion model.\n5 How does the Low pressure system and High pressure system affect Boundary layer height? Explain.\n6 How does the pressure vary with altitude? Explain and obtain the hypsometric equation.\n7 What is potential temperature? How does it relate to atmospheric stability?\nSection B : Answer any FOUR of the following:\n(5 Marks each)\n8 Explain with a neat diagram what the point-source Gaussian Plume model is. What is the significance of Gaussian dispersion coefficients \\(\\sigma_y\\) and \\(\\sigma_z\\)?\n9 What is boundary layer height? How is the boundary layer formed? Explain different layers of boundary layer. Which are the dominant forces in boundary layer worth to be considered?\n10 What is equation of state for an ideal gas? How does it get modified in the presence of water vapour? Explain virtual temperature in this context.\n11 Which are the fundamental forces governing the dynamics of the atmosphere? Derive an expression for the pressure gradient force.\n12 What is continuity equation of air? Show that continuity equation is given by \\(\\frac{\\partial N}{\\partial t} + \\nabla . (vN) = 0\\) where \\(N\\) is the no. concentration of gas molecules. Other symbols have their usual meaning.\n13 Discuss the aerosol transport and effect over Himalayan region.\n14 Describe any one air quality model based on either Lagrangian frame of reference or Eulerian frame of reference."
+}

@@ -1,0 +1,94 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "MID SEMESTER EXAMINATION, Second Semester",
+  "academic_year": null,
+  "school_department": "Department of German Studies, SCHOOL OF LANGUAGES",
+  "program": "M.A. Integrated German",
+  "course_code": "110",
+  "course_title": "India and Germany since 1947 - II",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "(5X6=30 Mark) (Answer any Six)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "How can we say that SME's are the backbone of German Economy",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "\"Made in Germany\" is a quality seal after second world war. Explain it with certain Examples",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Describe the role of Germany in Automotive manufacturing",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Which is the oldest University of Germany. What is the role of \"DFG\" in higher Studies in Germany",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Write a short note on Scholarships offered by Germany for Foreign students",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "What is Max Planck Society",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Describe the role of Leibnitz Gemienchaft and Helmholtz Assiociation in the field of Research",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "22-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "2ddb13944173",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 02/India and Germany Since 1947-II [SLG 110].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T11:45:12",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMID SEMESTER EXAMINATION, Second Semester\nDepartment of German Studies, SCHOOL OF LANGUAGES\nM.A. Integrated German\n110\nIndia and Germany since 1947 - II\n2 Hours\n30\nSection A\n(5X6=30 Mark) (Answer any Six)\n1 How can we say that SME's are the backbone of German Economy\n2 \"Made in Germany\" is a quality seal after second world war. Explain it with certain Examples\n3 Describe the role of Germany in Automotive manufacturing\n4 Which is the oldest University of Germany. What is the role of \"DFG\" in higher Studies in Germany\n5 Write a short note on Scholarships offered by Germany for Foreign students\n6 What is Max Planck Society\n7 Describe the role of Leibnitz Gemienchaft and Helmholtz Assiociation in the field of Research"
+}

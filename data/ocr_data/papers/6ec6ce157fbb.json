@@ -1,0 +1,123 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination - 2014",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "Five-year Integrated M.A. Communication Programme- Semester I",
+  "course_code": "COMM: 103",
+  "course_title": "Basic Computer Application for Media",
+  "time_allowed": "2Hours",
+  "max_marks": "20",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A and B",
+    "The remaining 10 mark of evaluation is based upon the assignment to be submitted on the day of examination."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Short Answer Type Questions to be answered in about 150 words. Attempt any Five Questions)",
+      "instructions": "Marks 2 X 4 = 08 Marks",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Hardware",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Endnotes",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Citations",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Internet",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Software",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Operating System",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Long Answer Type Questions to be answered in about 350 words. Attempt any Two Questions.)",
+      "instructions": "Marks 6 X 2 = 12 Marks",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Why endnotes and citations are important in any word document?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Briefly describe the e-mail etiquettes and identify the do's and don'ts in an email conversation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "How important it is include one's communication address in an email correspondence?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What are the essential components of any given computer machine? Briefly describe.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 20,
+    "declared_max_marks": 20,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "6ec6ce157fbb",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 01/Basic Computer Application for Media [comm-103].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-08T11:02:36",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination - 2014\nSchool of Communication\nFive-year Integrated M.A. Communication Programme- Semester I\nCOMM: 103\nBasic Computer Application for Media\n2Hours\n20\nNote: Attempt All Questions from Sections A and B\nThe remaining 10 mark of evaluation is based upon the assignment to be submitted on the day of examination.\nSECTION: A\n(Short Answer Type Questions to be answered in about 150 words. Attempt any Five Questions)\nMarks 2 X 4 = 08 Marks\n1 Hardware\n2 Endnotes\n3 Citations\n4 Internet\n5 Software\n6 Operating System\nSECTION: B\n(Long Answer Type Questions to be answered in about 350 words. Attempt any Two Questions.)\nMarks 6 X 2 = 12 Marks\n1 Why endnotes and citations are important in any word document?\n2 Briefly describe the e-mail etiquettes and identify the do's and don'ts in an email conversation.\n3 How important it is include one's communication address in an email correspondence?\n4 What are the essential components of any given computer machine? Briefly describe."
+}

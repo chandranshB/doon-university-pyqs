@@ -1,0 +1,159 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Final-Term Examination, 2016",
+  "academic_year": null,
+  "school_department": "School of Social Science",
+  "program": "M.A Semester-2nd (Economics), M.Sc Semester-8th",
+  "course_code": "SSE-530,SSEI520",
+  "course_title": "Microeconomics-II/ Advanced Microeconomics-II",
+  "time_allowed": "3hrs",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section - A",
+      "subheading": null,
+      "instructions": "Attempt all questions Marks:5*3 = 15",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Write short note on :-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Coase Theorem and Free Rider problem",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Manager’s utility function and Owner’s utility function",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Class struggle and Reserved Army",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "Marginal Conditions for economic efficiency",
+              "marks": null
+            },
+            {
+              "label": "(e)",
+              "text": "Coefficient of sensitivity of income distribution",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section - B",
+      "subheading": null,
+      "instructions": "Attempt any three questions Marks:3*5 =15",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "How equilibrium position of a manager can be achieved under Williamson managerial theory of a firm?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Differentiate between managerial constraints and financial constraints as discussed by Marris in his growth maximization model.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "Explain briefly kinked demand curve model.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.4",
+          "text": "How social welfare can be maximized?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.5",
+          "text": "How factor price can be determined when",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Monopsony in factor market and perfect competition in product market.",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Monopsony in factor market and monopoly in product market.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section - C",
+      "subheading": null,
+      "instructions": "Attempt any two questions Marks:2*10 =20",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Define Externalities and Public Good? How the existence of these two lead to economic inefficiencies?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Discuss briefly Compensation Criterion? How Scitovsky’ Double criterion is different from this criterion?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "Explain the Kalecki’s theory of Income Distribution.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "31/5/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "8de6e9ff79f9",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 08/Microeconomics-II_ Advanced Microeconomics-II [ssei-520].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-08T11:34:20",
+  "plain_text": "Doon University, Dehradun\nFinal-Term Examination, 2016\nSchool of Social Science\nM.A Semester-2nd (Economics), M.Sc Semester-8th\nSSE-530,SSEI520\nMicroeconomics-II/ Advanced Microeconomics-II\n3hrs\n50\nSection - A\nAttempt all questions Marks:5*3 = 15\nQ.1 Write short note on :-\n(a) Coase Theorem and Free Rider problem\n(b) Manager’s utility function and Owner’s utility function\n(c) Class struggle and Reserved Army\n(d) Marginal Conditions for economic efficiency\n(e) Coefficient of sensitivity of income distribution\nSection - B\nAttempt any three questions Marks:3*5 =15\nQ.1 How equilibrium position of a manager can be achieved under Williamson managerial theory of a firm?\nQ.2 Differentiate between managerial constraints and financial constraints as discussed by Marris in his growth maximization model.\nQ.3 Explain briefly kinked demand curve model.\nQ.4 How social welfare can be maximized?\nQ.5 How factor price can be determined when\n(a) Monopsony in factor market and perfect competition in product market.\n(b) Monopsony in factor market and monopoly in product market.\nSection - C\nAttempt any two questions Marks:2*10 =20\nQ.1 Define Externalities and Public Good? How the existence of these two lead to economic inefficiencies?\nQ.2 Discuss briefly Compensation Criterion? How Scitovsky’ Double criterion is different from this criterion?\nQ.3 Explain the Kalecki’s theory of Income Distribution."
+}
