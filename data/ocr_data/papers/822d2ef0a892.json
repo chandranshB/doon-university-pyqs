@@ -1,0 +1,92 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Exam – 2016, Semester - VI",
+  "academic_year": null,
+  "school_department": null,
+  "program": null,
+  "course_code": "SLJ-306",
+  "course_title": "Advanced Japanese Text II",
+  "time_allowed": "10 – 12 AM",
+  "max_marks": "30",
+  "general_instructions": [
+    "All questions are compulsory."
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "以下に書かれた漢字の読み方と意味を書きなさい。\n冗談、同級生、親指、駄目、口癖、喧嘩、乱暴者、模様、銀貨、苦情、馬鹿、随分、雲泥、卑怯、綺麗、挨拶、天麩羅、喧伝、勿論、出家",
+          "marks": "10",
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "質問に答えなさい。",
+          "marks": "12",
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "「親譲りの無鉄砲で子供のときから損ばかりしている。」この文章の意味を例を挙げながら説明しなさい。",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "ぜんちないくばはどんな僧侶でしたか。",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "「人間の心にはお互いに矛盾した二つの感情がある。」この文章の意味を説明しなさい。",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.3",
+          "text": "英語で翻訳しなさい。",
+          "marks": "8",
+          "subquestions": [
+            {
+              "label": "①",
+              "text": "母が病気で死ぬ二三日前台所で宙返りをしてへっついの角であばら骨を打って大いに痛かった。母が大層怒って、お前のようなものの顔は見たくないというから、親類へ泊まりに行っていた。するととうとう死んだという知らせが来た。そう早く死ぬとは思わなかった。そんな大病なら、もう少しおとなしくすればよかったと思って帰って来た。そうしたら例の兄がおれを親不孝だ、おれのためにおっかさんが早く死んだんだと言った。悔しかったら、兄の横面を張って大変叱られた。",
+              "marks": null
+            },
+            {
+              "label": "②",
+              "text": "学問は生来どれもこれも好きでない。ことに語学とか文学とかいうものはまっぴら御免だ。新体詩などと来ては二十行あるうちで一行もわからない。どうせ嫌いなものなら何をやっても同じことだと思ったが、幸い物理学校の前を通りかかったら生徒募集の広告が出ていたから、なにも縁だと思って規則書をもらってすぐ入学の手続きをしてしまった。卒業してから八日目に校長が呼びにきたから、何か用だろうと思って出かけたら、四国辺のある中学校で数学の教師がいる。",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "2/4/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "822d2ef0a892",
+  "source_path": "01_Question_Papers (PYQs)/Department of Japanese Studies/Semester 06/Advanced Japanese Texts-II [slj-306].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T00:26:17",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Exam – 2016, Semester - VI\nSLJ-306\nAdvanced Japanese Text II\n10 – 12 AM\n30\nAll questions are compulsory.\nQ.1 以下に書かれた漢字の読み方と意味を書きなさい。\n冗談、同級生、親指、駄目、口癖、喧嘩、乱暴者、模様、銀貨、苦情、馬鹿、随分、雲泥、卑怯、綺麗、挨拶、天麩羅、喧伝、勿論、出家\nQ.2 質問に答えなさい。\n1. 「親譲りの無鉄砲で子供のときから損ばかりしている。」この文章の意味を例を挙げながら説明しなさい。\n2. ぜんちないくばはどんな僧侶でしたか。\n3. 「人間の心にはお互いに矛盾した二つの感情がある。」この文章の意味を説明しなさい。\nQ.3 英語で翻訳しなさい。\n① 母が病気で死ぬ二三日前台所で宙返りをしてへっついの角であばら骨を打って大いに痛かった。母が大層怒って、お前のようなものの顔は見たくないというから、親類へ泊まりに行っていた。するととうとう死んだという知らせが来た。そう早く死ぬとは思わなかった。そんな大病なら、もう少しおとなしくすればよかったと思って帰って来た。そうしたら例の兄がおれを親不孝だ、おれのためにおっかさんが早く死んだんだと言った。悔しかったら、兄の横面を張って大変叱られた。\n② 学問は生来どれもこれも好きでない。ことに語学とか文学とかいうものはまっぴら御免だ。新体詩などと来ては二十行あるうちで一行もわからない。どうせ嫌いなものなら何をやっても同じことだと思ったが、幸い物理学校の前を通りかかったら生徒募集の広告が出ていたから、なにも縁だと思って規則書をもらってすぐ入学の手続きをしてしまった。卒業してから八日目に校長が呼びにきたから、何か用だろうと思って出かけたら、四国辺のある中学校で数学の教師がいる。"
+}

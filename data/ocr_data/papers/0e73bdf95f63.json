@@ -1,0 +1,137 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "Make-up Exam",
+  "academic_year": "2014",
+  "school_department": "SCHOOL OF LANGUAGE",
+  "program": "MA INTEGRATED CHINESE, SPANISH, FRENCH, JAPANESE",
+  "course_code": "SLE-110",
+  "course_title": "ADVANCED ENGLISH",
+  "time_allowed": "2Hrs",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section – A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Complete the following sentences",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a",
+              "text": "A noun is used as a subject when it ________________.",
+              "marks": null
+            },
+            {
+              "label": "b",
+              "text": "An adjective_____________ the noun.",
+              "marks": null
+            },
+            {
+              "label": "c",
+              "text": "Verbs tell us about the ________________.",
+              "marks": null
+            },
+            {
+              "label": "d",
+              "text": "Pronouns mostly replace ________________ nouns.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "text": "Make sentences with the prefixes and suffixes and the original words before the prefix or suffix has been attached.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "i",
+              "text": "dis + able(verb) = disable (adverb)",
+              "marks": null
+            },
+            {
+              "label": "ii",
+              "text": "tender(adjective)+ness=tenderness(noun)",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section – B",
+      "subheading": null,
+      "instructions": "10m",
+      "questions": [
+        {
+          "num": "3",
+          "text": "Write a letter to your HOD explaining why you cannot appear in your mid-term exams and request for being allowed to appear for a back paper before the final exams. Provide evidence for your absence.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Write a letter to your faculty to introduce certain classes to strengthen the comprehensive ability of students for a certain language course since the present number of classes is not enough to get the required understanding of the subject.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – C",
+      "subheading": null,
+      "instructions": "12m",
+      "questions": [
+        {
+          "num": "5",
+          "text": "Write your own interpretation of the following lines;",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "i",
+              "text": "Streets run into streets, into streets.",
+              "marks": null
+            },
+            {
+              "label": "ii",
+              "text": "Fair is foul and foul fair",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 22,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 22 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "0e73bdf95f63",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 01/Advanced English [sle-110]_912.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T00:03:28",
+  "plain_text": "DOON UNIVERSITY\nMake-up Exam\n2014\nSCHOOL OF LANGUAGE\nMA INTEGRATED CHINESE, SPANISH, FRENCH, JAPANESE\nSLE-110\nADVANCED ENGLISH\n2Hrs\n30\nSection – A\n1 Complete the following sentences\na A noun is used as a subject when it ________________.\nb An adjective_____________ the noun.\nc Verbs tell us about the ________________.\nd Pronouns mostly replace ________________ nouns.\n2 Make sentences with the prefixes and suffixes and the original words before the prefix or suffix has been attached.\ni dis + able(verb) = disable (adverb)\nii tender(adjective)+ness=tenderness(noun)\nSection – B\n10m\n3 Write a letter to your HOD explaining why you cannot appear in your mid-term exams and request for being allowed to appear for a back paper before the final exams. Provide evidence for your absence.\n4 Write a letter to your faculty to introduce certain classes to strengthen the comprehensive ability of students for a certain language course since the present number of classes is not enough to get the required understanding of the subject.\nSection – C\n12m\n5 Write your own interpretation of the following lines;\ni Streets run into streets, into streets.\nii Fair is foul and foul fair"
+}

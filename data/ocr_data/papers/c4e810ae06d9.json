@@ -1,0 +1,215 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2016",
+  "academic_year": null,
+  "school_department": "School of Environment & Natural Resources (M.Sc.)",
+  "program": null,
+  "course_code": "EES – 555",
+  "course_title": "Hazard Risk Analysis and Management",
+  "time_allowed": "2Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A, B, C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": "( Short Answer Type Questions/ to be answered in about 25/50/75/150 words.",
+      "instructions": "Attempt any 10 Questions. (Marks: 1 x 10=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Define hazard?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Define cloud burst?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Define; NDMA, NIDM, SDMA, DDMAP?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is disaster?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What is vulnerability?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "What is ICS?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "List out the causes of deforestation?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Why Himalaya is fragile?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "Define risk in disaster management?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "What is NDRF, why it is formed?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "11",
+          "text": "What do you mean by task force?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "12",
+          "text": "What is golden hour?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": "( Short Answer Type Questions to be answered in about 75/100/250 words.",
+      "instructions": "(Attempt any 4 Questions) (Marks: 2.5x 4=15)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What do you mean by span of control?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Describe vulnerability factors",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What do you mean by communication, coordination and networking?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What do you mean by Administrative Divisions; in district?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Describe salient features –DM Act?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Make a proper diagram of Disaster management Continuum?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "What do you mean by 5 primary ICS management functions?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C",
+      "subheading": "( Long Answer Type Questions to be answered in about 750 words.",
+      "instructions": "Attempt any 2 Questions. (Marks: 5x 2=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain 7 desk systems in bullets?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain in your words; paradigm shift in disaster management?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "How many vulnerabilities can be there in Himalaya, explain in your own words?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "4-4-2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 35,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "c4e810ae06d9",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 02/Hazard Risk Analysis and Management [ees-555].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T00:39:02",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2016\nSchool of Environment & Natural Resources (M.Sc.)\nEES – 555\nHazard Risk Analysis and Management\n2Hours\n30\nNote: Attempt All Questions from Sections A, B, C.\nSECTION : A\n( Short Answer Type Questions/ to be answered in about 25/50/75/150 words.\nAttempt any 10 Questions. (Marks: 1 x 10=10)\n1 Define hazard?\n2 Define cloud burst?\n3 Define; NDMA, NIDM, SDMA, DDMAP?\n4 What is disaster?\n5 What is vulnerability?\n6 What is ICS?\n7 List out the causes of deforestation?\n8 Why Himalaya is fragile?\n9 Define risk in disaster management?\n10 What is NDRF, why it is formed?\n11 What do you mean by task force?\n12 What is golden hour?\nSECTION : B\n( Short Answer Type Questions to be answered in about 75/100/250 words.\n(Attempt any 4 Questions) (Marks: 2.5x 4=15)\n1 What do you mean by span of control?\n2 Describe vulnerability factors\n3 What do you mean by communication, coordination and networking?\n4 What do you mean by Administrative Divisions; in district?\n5 Describe salient features –DM Act?\n6 Make a proper diagram of Disaster management Continuum?\n7 What do you mean by 5 primary ICS management functions?\nSECTION : C\n( Long Answer Type Questions to be answered in about 750 words.\nAttempt any 2 Questions. (Marks: 5x 2=10)\n1 Explain 7 desk systems in bullets?\n2 Explain in your words; paradigm shift in disaster management?\n3 How many vulnerabilities can be there in Himalaya, explain in your own words?"
+}

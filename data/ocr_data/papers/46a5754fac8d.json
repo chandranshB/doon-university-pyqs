@@ -1,0 +1,143 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, IMBA- Fifth Semester, 2016-17",
+  "academic_year": "2016-17",
+  "school_department": "School of Management",
+  "program": "IMBA",
+  "course_code": "IMBA 501",
+  "course_title": "Corporate Public Relations",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": null,
+      "instructions": "(Attempt all Questions) (Marks: 3x5=15)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Press Release",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "In-house Journal",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Press Conference",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Patent & Trademark",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "SHG",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": null,
+      "instructions": "(Attempt any Three Questions) (Marks: 5x3=15)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain the process Model of Public Relations in detail.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Define Advertising Agency and its types with examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "State various tools of Public Relations, each with suitable examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "State importance of Public Relations in a Competitive Marketing Environment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C",
+      "subheading": null,
+      "instructions": "(Attempt any Two Questions) (Marks: 10x2=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain the govt. structure of Public Relations in India. Mention important govt. agencies involved in PR.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain the ethical side of public relations and its importance for various stakeholders involved in the process of PR.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Corporate Imaging is a buzz word these days. Explain its importance in building brand equity and market share.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "7-12-16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "46a5754fac8d",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 05/Corporate Public Relations [imba 501].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T00:16:33",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, IMBA- Fifth Semester, 2016-17\n2016-17\nSchool of Management\nIMBA\nIMBA 501\nCorporate Public Relations\n3 Hours\n50\nSECTION : A\n(Attempt all Questions) (Marks: 3x5=15)\n1 Press Release\n2 In-house Journal\n3 Press Conference\n4 Patent & Trademark\n5 SHG\nSECTION : B\n(Attempt any Three Questions) (Marks: 5x3=15)\n1 Explain the process Model of Public Relations in detail.\n2 Define Advertising Agency and its types with examples.\n3 State various tools of Public Relations, each with suitable examples.\n4 State importance of Public Relations in a Competitive Marketing Environment.\nSECTION : C\n(Attempt any Two Questions) (Marks: 10x2=20)\n1 Explain the govt. structure of Public Relations in India. Mention important govt. agencies involved in PR.\n2 Explain the ethical side of public relations and its importance for various stakeholders involved in the process of PR.\n3 Corporate Imaging is a buzz word these days. Explain its importance in building brand equity and market share."
+}

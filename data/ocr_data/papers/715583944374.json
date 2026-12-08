@@ -1,0 +1,201 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "Semester Examination, Second Semester, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Chinese Language",
+  "program": null,
+  "course_code": "SLC - 109",
+  "course_title": "WRITING CHINESE",
+  "time_allowed": "2Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt questions from all 3sections"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION-A",
+      "subheading": null,
+      "instructions": "Translate the following sentences into Chinese (2*4=8)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "In Dehradun February is warmer than January. As March approaches the temperature increases.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "China and india not only have similarities in season but also have similarities in weather.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "This weekend I will read the history of china's reform and opening up,in future I want to research on reform and opening up.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Her homeland Pohri is famous for its scenic views, I want to spend a holiday at a summer resort there.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": null,
+      "subheading": "Translate the following sentences into English",
+      "instructions": "(2*4=8)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "结婚五年后他和他的爱人离婚了。他们的朋友们，父亲-母亲都很着急。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "辛苦，麻烦都过去了，我们马上就要努力地工作。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "春节的时候我们听过两个小提琴协作区。很好听啊!一个同学也没不喜欢。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "他打工的那一个旅行社很好。他们安排最好的导游。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION-B",
+      "subheading": null,
+      "instructions": "REWRITE THE SENTENCES AS PER DIRECTION ( any 3 ) (1*3=3)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "老师进了教室学生们都站起来了",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "所有的朋友们都忘了我的生日",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "快要考试了，他每天都认真地学习",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "他学习汉语学得很好，我也学习但是学得不错",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": null,
+      "subheading": "CORRECT THE SENTENCES",
+      "instructions": "(1*3=3)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "她唱的非常好的哥儿每天",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "明天我又来大学找他",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "现在我跟一起父母在 Dehradun 住",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION-C",
+      "subheading": null,
+      "instructions": "Write a short note on the following topic (any one) (1*8=8)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "今年的寒假",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "我的日记",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "31/03/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "715583944374",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 02/Writing Chinese [slc-109(31.3.2016)]_370.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-08T00:38:30",
+  "plain_text": "DOON UNIVERSITY\nSemester Examination, Second Semester, 2016\n2016\nSchool of Chinese Language\nSLC - 109\nWRITING CHINESE\n2Hours\n30\nAttempt questions from all 3sections\nSECTION-A\nTranslate the following sentences into Chinese (2*4=8)\n1. In Dehradun February is warmer than January. As March approaches the temperature increases.\n2. China and india not only have similarities in season but also have similarities in weather.\n3. This weekend I will read the history of china's reform and opening up,in future I want to research on reform and opening up.\n4. Her homeland Pohri is famous for its scenic views, I want to spend a holiday at a summer resort there.\nTranslate the following sentences into English\n(2*4=8)\n1. 结婚五年后他和他的爱人离婚了。他们的朋友们，父亲-母亲都很着急。\n2. 辛苦，麻烦都过去了，我们马上就要努力地工作。\n3. 春节的时候我们听过两个小提琴协作区。很好听啊!一个同学也没不喜欢。\n4. 他打工的那一个旅行社很好。他们安排最好的导游。\nSECTION-B\nREWRITE THE SENTENCES AS PER DIRECTION ( any 3 ) (1*3=3)\n1. 老师进了教室学生们都站起来了\n2. 所有的朋友们都忘了我的生日\n3. 快要考试了，他每天都认真地学习\n4. 他学习汉语学得很好，我也学习但是学得不错\nCORRECT THE SENTENCES\n(1*3=3)\n1. 她唱的非常好的哥儿每天\n2. 明天我又来大学找他\n3. 现在我跟一起父母在 Dehradun 住\nSECTION-C\nWrite a short note on the following topic (any one) (1*8=8)\n1. 今年的寒假\n2. 我的日记\n3."
+}

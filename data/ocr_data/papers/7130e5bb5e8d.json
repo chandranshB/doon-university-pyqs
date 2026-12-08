@@ -1,0 +1,108 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, 2015",
+  "academic_year": null,
+  "school_department": "Department of Spanish Studies, School of Languages",
+  "program": "M.A. Integrated Semester IX",
+  "course_code": "SLS-502",
+  "course_title": "Latin American Literature: I (Focus on 19th Century)",
+  "time_allowed": "3 hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Escribe sobre los siguientes temas: (Marks: 5x4=20)",
+      "questions": [
+        {
+          "num": "(i)",
+          "text": "Tradiciones peruanas.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(ii)",
+          "text": "La aportación de Andrés Bello en la literatura romántica latinoamericana.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(iii)",
+          "text": "La relación entre la independencia y la literatura en la América Latina.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(iv)",
+          "text": "Manuel González Prada.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Responde a las tres de las siguientes preguntas: (Marks: 10x3=30)",
+      "questions": [
+        {
+          "num": "(i)",
+          "text": "¿Cuál es la tesis propuesta en Nuestra América por José Martí?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(ii)",
+          "text": "¿Cómo se trata de la dicotomía entre la civilización y la barbarie en las obras de los autores románticos: Esteban Echeverría, Domingo Faustino Sarmiento y José Mármol?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(iii)",
+          "text": "¿Cómo es el modernismo latinoamericano el movimiento finisecular? Identifica las tendencias modernistas en el cuento El Rey Burgués de Azul por Rubén Darío.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(iv)",
+          "text": "Se dice que la novela Aves sin Nido es un libro étnico y de protesta. Refleja.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "16/12/2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "7130e5bb5e8d",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 09/Latin American Literature( Focus on 19th Century) [sls-502].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T00:21:28",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, 2015\nDepartment of Spanish Studies, School of Languages\nM.A. Integrated Semester IX\nSLS-502\nLatin American Literature: I (Focus on 19th Century)\n3 hours\n50\nSECTION: A\nEscribe sobre los siguientes temas: (Marks: 5x4=20)\n(i) Tradiciones peruanas.\n(ii) La aportación de Andrés Bello en la literatura romántica latinoamericana.\n(iii) La relación entre la independencia y la literatura en la América Latina.\n(iv) Manuel González Prada.\nSECTION: B\nResponde a las tres de las siguientes preguntas: (Marks: 10x3=30)\n(i) ¿Cuál es la tesis propuesta en Nuestra América por José Martí?\n(ii) ¿Cómo se trata de la dicotomía entre la civilización y la barbarie en las obras de los autores románticos: Esteban Echeverría, Domingo Faustino Sarmiento y José Mármol?\n(iii) ¿Cómo es el modernismo latinoamericano el movimiento finisecular? Identifica las tendencias modernistas en el cuento El Rey Burgués de Azul por Rubén Darío.\n(iv) Se dice que la novela Aves sin Nido es un libro étnico y de protesta. Refleja."
+}

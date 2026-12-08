@@ -1,0 +1,120 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Mid-Term Examination, 2014",
+  "academic_year": null,
+  "school_department": "School of Social Science",
+  "program": "M.Sc. Semester –III (Economics)",
+  "course_code": "SSEI-212",
+  "course_title": "International Economics",
+  "time_allowed": "2hrs",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section - A",
+      "subheading": null,
+      "instructions": "Attempt all questions Marks:2x4 = 8",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Describe the following:-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Community indifference curve",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Production indifference curve",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Capital- labour ratio",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "Equilibrium condition under autarky",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section - B",
+      "subheading": null,
+      "instructions": "Attempt any two questions Marks:2x6 =12",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Write short note on Price ratio curve.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Examine briefly the disadvantages of international trade?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "How offer curve can be obtained from various hypothetical relative price ratios at which trade take place?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - C",
+      "subheading": null,
+      "instructions": "Attempt any one question Marks:1x10 =10",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Distinguish between Inter-regional trade and International trade. Give arguments against a separate theory of International trade.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Difference in absolute costs is the basis of International trade. Discuss with the help of a suitable diagram.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "edf9cb364886",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 03/International Economics [ssei-212].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-08T00:26:45",
+  "plain_text": "Doon University, Dehradun\nMid-Term Examination, 2014\nSchool of Social Science\nM.Sc. Semester –III (Economics)\nSSEI-212\nInternational Economics\n2hrs\n30\nSection - A\nAttempt all questions Marks:2x4 = 8\nQ.1 Describe the following:-\n(a) Community indifference curve\n(b) Production indifference curve\n(c) Capital- labour ratio\n(d) Equilibrium condition under autarky\nSection - B\nAttempt any two questions Marks:2x6 =12\nQ.1 Write short note on Price ratio curve.\nQ.2 Examine briefly the disadvantages of international trade?\nQ.3 How offer curve can be obtained from various hypothetical relative price ratios at which trade take place?\nSection - C\nAttempt any one question Marks:1x10 =10\nQ.1 Distinguish between Inter-regional trade and International trade. Give arguments against a separate theory of International trade.\nQ.2 Difference in absolute costs is the basis of International trade. Discuss with the help of a suitable diagram."
+}

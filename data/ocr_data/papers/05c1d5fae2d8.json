@@ -1,0 +1,163 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Final Examination, 2016",
+  "academic_year": null,
+  "school_department": "School of Social Science(Economics)",
+  "program": "M.Sc-IX Sem/ M.A-III Sem/ M.Phil-I Sem",
+  "course_code": "SSEI661/ SSE661/SSER761",
+  "course_title": "Research Methodology",
+  "time_allowed": "3hrs",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section - A",
+      "subheading": null,
+      "instructions": "Attempt All questions Marks:5*3=15",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Define the following terms:-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Sampling frame",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Statistics and parameters",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Researchable problem and problematic situation",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "Induction and deduction method",
+              "marks": null
+            },
+            {
+              "label": "(e)",
+              "text": "Conclusions and findings",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section - B",
+      "subheading": null,
+      "instructions": "Attempt Any Three questions. Marks:3*5=15",
+      "questions": [
+        {
+          "num": "Q.2",
+          "text": "Describe various types of qualitative hypotheses.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "How will you decide that the knowledge obtained is reliable or not?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.4",
+          "text": "“Inspite of the sophistication achieved in computer technology, one should not forget that basically computers are machines that only compute, they do not think.” Comment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.5",
+          "text": "How literature review can help the researcher in the research?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - C",
+      "subheading": null,
+      "instructions": "Attempt Any Two questions. Marks:2*10=20",
+      "questions": [
+        {
+          "num": "Q.6",
+          "text": "",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Why is it important to define research problem appropriately?",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "“The task of defining the research problem is often follows a sequential pattern.”Explain.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.7",
+          "text": "Briefly describe the different steps involved in a problem-solving process.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.8",
+          "text": "Differentiate the following—",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Popular report and technical report",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "Applied research and Fundamental research",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "17-1-2018"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "05c1d5fae2d8",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 09/Research Methodology [SSEI 661, SSE 661, SSER 761].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-08T00:40:33",
+  "plain_text": "Doon University, Dehradun\nFinal Examination, 2016\nSchool of Social Science(Economics)\nM.Sc-IX Sem/ M.A-III Sem/ M.Phil-I Sem\nSSEI661/ SSE661/SSER761\nResearch Methodology\n3hrs\n50\nSection - A\nAttempt All questions Marks:5*3=15\nQ.1 Define the following terms:-\n(a) Sampling frame\n(b) Statistics and parameters\n(c) Researchable problem and problematic situation\n(d) Induction and deduction method\n(e) Conclusions and findings\nSection - B\nAttempt Any Three questions. Marks:3*5=15\nQ.2 Describe various types of qualitative hypotheses.\nQ.3 How will you decide that the knowledge obtained is reliable or not?\nQ.4 “Inspite of the sophistication achieved in computer technology, one should not forget that basically computers are machines that only compute, they do not think.” Comment.\nQ.5 How literature review can help the researcher in the research?\nSection - C\nAttempt Any Two questions. Marks:2*10=20\nQ.6\na. Why is it important to define research problem appropriately?\nb. “The task of defining the research problem is often follows a sequential pattern.”Explain.\nQ.7 Briefly describe the different steps involved in a problem-solving process.\nQ.8 Differentiate the following—\na. Popular report and technical report\nb. Applied research and Fundamental research"
+}

@@ -1,0 +1,117 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Final Examination, First Semester, 2015",
+  "academic_year": "2015",
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated (Chinese)",
+  "course_code": "SLC – 105",
+  "course_title": "Introduction to China (Antiquity to 1840)",
+  "time_allowed": "3 hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt all Questions from Section A, B and C"
+  ],
+  "sections": [
+    {
+      "heading": "Section – A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Explain, the history of Tang Dynasty; also discuss about the two eminent poets of Tang era. (LiBai and Dufu)? (250 words)",
+          "marks": "(Marks 10x1=10)",
+          "table_markdown": null,
+          "subquestions": null
+        }
+      ]
+    },
+    {
+      "heading": "Section – B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Discuss, Mongols were brave and hardy people: How Mongols influenced the Chinese Society? (250 words)",
+          "marks": "(Marks 10x1=10)",
+          "table_markdown": null,
+          "subquestions": null
+        },
+        {
+          "num": "Q.2",
+          "text": "Write about the Ming Dynasty, how orphan turned Emperor, called Zhu drove back to the Mongols? (250 words)",
+          "marks": "(Marks 10x1=10)",
+          "table_markdown": null,
+          "subquestions": null
+        }
+      ]
+    },
+    {
+      "heading": "Section – C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Discuss the Economic, Social and Political situation of the Qing Dynasty; (1644-1911) Also explain the causes of Opium War (1840-42) in short. (250 words)",
+          "marks": "(Marks 10x1=10)",
+          "table_markdown": null,
+          "subquestions": null
+        },
+        {
+          "num": "Q.2",
+          "text": "Write short notes on the following topics (75 words)",
+          "marks": "(Marks 2.5x4=10)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Confucius",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "Qin Shihuang di",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "Three Kingdoms",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "Land, Language and people of China.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "19-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "04574da9b98e",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 01/Introduction to China(Antiquity to 1840) [slc-105]_1119.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T00:25:28",
+  "plain_text": "Doon University, Dehradun\nFinal Examination, First Semester, 2015\n2015\nSchool of Languages\nM.A. Integrated (Chinese)\nSLC – 105\nIntroduction to China (Antiquity to 1840)\n3 hours\n50\nAttempt all Questions from Section A, B and C\nSection – A\nQ.1 Explain, the history of Tang Dynasty; also discuss about the two eminent poets of Tang era. (LiBai and Dufu)? (250 words)\nSection – B\nQ.1 Discuss, Mongols were brave and hardy people: How Mongols influenced the Chinese Society? (250 words)\nQ.2 Write about the Ming Dynasty, how orphan turned Emperor, called Zhu drove back to the Mongols? (250 words)\nSection – C\nQ.1 Discuss the Economic, Social and Political situation of the Qing Dynasty; (1644-1911) Also explain the causes of Opium War (1840-42) in short. (250 words)\nQ.2 Write short notes on the following topics (75 words)\na. Confucius\nb. Qin Shihuang di\nc. Three Kingdoms\nd. Land, Language and people of China."
+}

@@ -1,0 +1,133 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, First Semester, 2012",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "MA (Communication)",
+  "course_code": "COMM 518",
+  "course_title": "Political Economy",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A ( Very Short Answer Type Questions to be answered in about 50-100 words )",
+      "subheading": null,
+      "instructions": "(Marks: 10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Why were they in news recently?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Arvind Kejriwal",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Barack Obama",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Unmukt Chand",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Sebastian Vettel",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "Vinod Rai",
+              "marks": null
+            },
+            {
+              "label": "6.",
+              "text": "Yash Chopra",
+              "marks": null
+            },
+            {
+              "label": "7.",
+              "text": "Irom Sharmila",
+              "marks": null
+            },
+            {
+              "label": "8.",
+              "text": "Salman Khursheed",
+              "marks": null
+            },
+            {
+              "label": "9.",
+              "text": "Jaipal Reddy",
+              "marks": null
+            },
+            {
+              "label": "10.",
+              "text": "BS Yediyurappa",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B ( Short Answer Type Questions to be answered in about 250-300 words.)",
+      "subheading": null,
+      "instructions": "Attempt any 2 (Marks: 20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Describe the Political Economy of Development in India during the last ten years?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What do you mean by corporatization of politics? Do you think the term is relevant in Indian context? Why or Why not?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "The blanket Coverage of Bal Thackeray's death and funeral by some TV channels sparked a debate. What were the issues and justification? Give your comments.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 12,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 12 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "f98c2cc11222",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 01/Political Economy [comm-518].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T00:20:26",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, First Semester, 2012\nSchool of Communication\nMA (Communication)\nCOMM 518\nPolitical Economy\n3 Hours\n50\nNote: Attempt All Questions from Sections A,B,C.\nSECTION A ( Very Short Answer Type Questions to be answered in about 50-100 words )\n(Marks: 10)\n1 Why were they in news recently?\n1. Arvind Kejriwal\n2. Barack Obama\n3. Unmukt Chand\n4. Sebastian Vettel\n5. Vinod Rai\n6. Yash Chopra\n7. Irom Sharmila\n8. Salman Khursheed\n9. Jaipal Reddy\n10. BS Yediyurappa\nSECTION B ( Short Answer Type Questions to be answered in about 250-300 words.)\nAttempt any 2 (Marks: 20)\n1 Describe the Political Economy of Development in India during the last ten years?\n2 What do you mean by corporatization of politics? Do you think the term is relevant in Indian context? Why or Why not?\n3 The blanket Coverage of Bal Thackeray's death and funeral by some TV channels sparked a debate. What were the issues and justification? Give your comments."
+}

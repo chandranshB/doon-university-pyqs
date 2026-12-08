@@ -1,0 +1,140 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Semester Final Examination, Third Semester, 2012",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "M.A. (Communication )",
+  "course_code": "COMM-611",
+  "course_title": "Public Relations Management",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt all Sections:"
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Attempt any ONE of the following (20 Marks)",
+      "questions": [
+        {
+          "num": "1)",
+          "text": "“ Media Relations is the lifeblood of Public Relations.” Justify this by discussing in detail the guidelines for successful media relations.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "“Managing Events is crucial to PR management” . Elaborate by writing about classification of events and describing how to organize them.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt any ONE of the following (10 marks)",
+      "questions": [
+        {
+          "num": "1)",
+          "text": "Discuss the importance of Speeches as a powerful medium for Public Relations.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "Discuss Press Conference as one of the most significant aspects of Media Relations.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Write notes on any FOUR of the following (5 Marks each)",
+      "questions": [
+        {
+          "num": "1)",
+          "text": "The TARES Principles",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "Exhibition as a PR Tool",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3)",
+          "text": "Sponsorship",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4)",
+          "text": "Primary and Secondary research",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5)",
+          "text": "Propaganda",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6)",
+          "text": "Any Four Publics of PR",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7)",
+          "text": "PR and Persuasion",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "18/12/2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 35,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 35 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "8dd922a62f64",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 03/Public Relations Management [comm-611].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-08T00:18:53",
+  "plain_text": "Doon University, Dehradun\nSemester Final Examination, Third Semester, 2012\nSchool of Communication\nM.A. (Communication )\nCOMM-611\nPublic Relations Management\n3 Hours\n50\nAttempt all Sections:\nSection A\nAttempt any ONE of the following (20 Marks)\n1) “ Media Relations is the lifeblood of Public Relations.” Justify this by discussing in detail the guidelines for successful media relations.\n2) “Managing Events is crucial to PR management” . Elaborate by writing about classification of events and describing how to organize them.\nSection B\nAttempt any ONE of the following (10 marks)\n1) Discuss the importance of Speeches as a powerful medium for Public Relations.\n2) Discuss Press Conference as one of the most significant aspects of Media Relations.\nSection C\nWrite notes on any FOUR of the following (5 Marks each)\n1) The TARES Principles\n2) Exhibition as a PR Tool\n3) Sponsorship\n4) Primary and Secondary research\n5) Propaganda\n6) Any Four Publics of PR\n7) PR and Persuasion"
+}

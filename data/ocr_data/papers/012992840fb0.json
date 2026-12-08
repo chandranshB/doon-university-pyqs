@@ -1,0 +1,136 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Third Semester, 2014",
+  "academic_year": null,
+  "school_department": "School of Social Sciences",
+  "program": "M.A. (Economics)",
+  "course_code": "SSE-658",
+  "course_title": "Public Policy : Theory and Practice",
+  "time_allowed": "2Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt required Questions from Sections A, B, and C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Short Answer Type Questions/ to be answered in about 25 words. Attempt Any 5 Questions only).",
+      "instructions": "(Marks: 5X1=5)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Define a Lobby",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is a Regulated Market?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Define Liberalism.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Define a State and Governance.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What is Citizenship? Is it a modern phenomenon?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "What is Knowledge Transfer?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "State an acceptable definition of Institutions.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Short Answer Type Questions to be answered in about 200 words. Attempt Any 2 Questions only).",
+      "instructions": "(Marks: 2X5=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Define Public Policy and its contents.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Enumerate the Agents involved in the Policy Cycle.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Write a short note on Political Socialization.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Long Answer Type Questions to be answered in about 750 words. Attempt Any 1 Question only.",
+      "instructions": "(Marks 1X 15=15)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Succinctly state the attributes of a good Policy-Making-Process.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "012992840fb0",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/M.A. Economics/Semester 03/Public Policy - Theory and Practice [sse-658].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T00:29:26",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Third Semester, 2014\nSchool of Social Sciences\nM.A. (Economics)\nSSE-658\nPublic Policy : Theory and Practice\n2Hours\n30\nNote: Attempt required Questions from Sections A, B, and C.\nSECTION: A\n(Short Answer Type Questions/ to be answered in about 25 words. Attempt Any 5 Questions only).\n(Marks: 5X1=5)\n1 Define a Lobby\n2 What is a Regulated Market?\n3 Define Liberalism.\n4 Define a State and Governance.\n5 What is Citizenship? Is it a modern phenomenon?\n6 What is Knowledge Transfer?\n7 State an acceptable definition of Institutions.\nSECTION: B\n(Short Answer Type Questions to be answered in about 200 words. Attempt Any 2 Questions only).\n(Marks: 2X5=10)\n1 Define Public Policy and its contents.\n2 Enumerate the Agents involved in the Policy Cycle.\n3 Write a short note on Political Socialization.\nSECTION: C\n(Long Answer Type Questions to be answered in about 750 words. Attempt Any 1 Question only.\n(Marks 1X 15=15)\n1 Succinctly state the attributes of a good Policy-Making-Process."
+}

@@ -1,0 +1,180 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Main Examination, IVth Semester, 2014",
+  "academic_year": null,
+  "school_department": "School of Management",
+  "program": "(MBA-2 years)",
+  "course_code": "MMS 538",
+  "course_title": "Banking and Financial Services",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A and B."
+  ],
+  "sections": [
+    {
+      "heading": "Section A: State True/False with reason (not more than 40 worlds).",
+      "subheading": null,
+      "instructions": "(2x10=20 marks)",
+      "questions": [
+        {
+          "num": "a)",
+          "text": "Mutual Fund is a pool of money belonging to various investors.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "b)",
+          "text": "The purpose of issuing different types of Rules and Regulation by SEBI is to bring monetary gains to the investors.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "c)",
+          "text": "National Stock Exchange has been established by SEBI.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "d)",
+          "text": "In the on-line trading system at the National Stock Exchange, the balda system has been formalized.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "e)",
+          "text": "Credit rating is an authoritative guarantee regarding the credit position of a person.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "f)",
+          "text": "A venture capital firm deals with a new, risky and untested product.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "g)",
+          "text": "All NBFCs operating in India must be registered with SEBI.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "h)",
+          "text": "Securitization and Factoring are two sides of the same coin.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "i)",
+          "text": "In India, all types of short-term financing from banks must be secured.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "j)",
+          "text": "Commercial Papers can be issued only if minimum credit rating is procured by the issuer company.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B: Attempt any six question all carrying equal marks.",
+      "subheading": null,
+      "instructions": "(5x6=30 marks)",
+      "questions": [
+        {
+          "num": "a)",
+          "text": "Explain Different types of NBFC.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "b)",
+          "text": "Write a short note on the different types of bond.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "c)",
+          "text": "Write a short note on the procedure and guidelines of KYC.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "d)",
+          "text": "Explain different types of interest rate.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "e)",
+          "text": "Write a short note on the different type of money market instruments.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "f)",
+          "text": "What is interest rate risk? Explain its impact on investment decision.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "g)",
+          "text": "Explain Keynesian theory of money.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "h)",
+          "text": "Write a short note on the principles of lending.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "23/5/2014"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "6a10658f1aac",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 04/Banking and Financial Services [MMS-538(2014)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-08T00:16:54",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMain Examination, IVth Semester, 2014\nSchool of Management\n(MBA-2 years)\nMMS 538\nBanking and Financial Services\n3 Hours\n50\nNote: Attempt All Questions from Sections A and B.\nSection A: State True/False with reason (not more than 40 worlds).\n(2x10=20 marks)\na) Mutual Fund is a pool of money belonging to various investors.\nb) The purpose of issuing different types of Rules and Regulation by SEBI is to bring monetary gains to the investors.\nc) National Stock Exchange has been established by SEBI.\nd) In the on-line trading system at the National Stock Exchange, the balda system has been formalized.\ne) Credit rating is an authoritative guarantee regarding the credit position of a person.\nf) A venture capital firm deals with a new, risky and untested product.\ng) All NBFCs operating in India must be registered with SEBI.\nh) Securitization and Factoring are two sides of the same coin.\ni) In India, all types of short-term financing from banks must be secured.\nj) Commercial Papers can be issued only if minimum credit rating is procured by the issuer company.\nSection B: Attempt any six question all carrying equal marks.\n(5x6=30 marks)\na) Explain Different types of NBFC.\nb) Write a short note on the different types of bond.\nc) Write a short note on the procedure and guidelines of KYC.\nd) Explain different types of interest rate.\ne) Write a short note on the different type of money market instruments.\nf) What is interest rate risk? Explain its impact on investment decision.\ng) Explain Keynesian theory of money.\nh) Write a short note on the principles of lending."
+}

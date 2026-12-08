@@ -1,0 +1,138 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Second Semester, 2017",
+  "academic_year": null,
+  "school_department": "School of Languages-Department of English",
+  "program": "M.A. English Second Semester",
+  "course_code": "SLE-506",
+  "course_title": "British Drama II",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A, B, C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "(Short Answer Type Questions/ to be answered in about 25-50 words. Attempt All Questions.) (Marks: 4)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "An enemy of the people was adapted by which author?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Name Osborne's first play.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "How does Rosencrantz and Guildenstern attempt to uncover the roots of Hamlet's strange behaviour?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Name the pioneer of the Theatre of Absurd.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(Short Answer Type Questions to be answered in about 50-100words. Attempt All Questions.) (Marks: 12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Role of language in Endgame?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "A note on similarity between Jimmy Porter and John Osborne",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Significance of the title in Rosencrantz and Guildenstern are Dead.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Write a brief note on Stockman as “an enemy” in An enemy of the people?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "(Long Answer Type Questions to be answered in about 750 words Attempt Any Two Questions.) (Marks: 14)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write a brief note on Theatre of Absurd.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Discuss what might be the ‘essence of human existence’ with reference to Endgame.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain the “Angry Young Man Movement” in Look Back in Anger.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "28-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 825,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "512457091d6e",
+  "source_path": "01_Question_Papers (PYQs)/Department of English/M.A. English/Semester 02/British Drama II [SLE 506].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-08T00:24:59",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Second Semester, 2017\nSchool of Languages-Department of English\nM.A. English Second Semester\nSLE-506\nBritish Drama II\n2 Hours\n30\nNote: Attempt All Questions from Sections A, B, C.\nSECTION: A\n(Short Answer Type Questions/ to be answered in about 25-50 words. Attempt All Questions.) (Marks: 4)\n1 An enemy of the people was adapted by which author?\n2 Name Osborne's first play.\n3 How does Rosencrantz and Guildenstern attempt to uncover the roots of Hamlet's strange behaviour?\n4 Name the pioneer of the Theatre of Absurd.\nSECTION: B\n(Short Answer Type Questions to be answered in about 50-100words. Attempt All Questions.) (Marks: 12)\n1 Role of language in Endgame?\n2 A note on similarity between Jimmy Porter and John Osborne\n3 Significance of the title in Rosencrantz and Guildenstern are Dead.\n4 Write a brief note on Stockman as “an enemy” in An enemy of the people?\nSECTION: C\n(Long Answer Type Questions to be answered in about 750 words Attempt Any Two Questions.) (Marks: 14)\n1 Write a brief note on Theatre of Absurd.\n2 Discuss what might be the ‘essence of human existence’ with reference to Endgame.\n3 Explain the “Angry Young Man Movement” in Look Back in Anger."
+}

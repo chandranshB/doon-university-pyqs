@@ -1,0 +1,136 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Fourth Semester-2013",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated, Spanish",
+  "course_code": "SLS 210",
+  "course_title": "Latin American History and Culture",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section – A",
+      "subheading": null,
+      "instructions": "Answer the questions in around 150 words (2x5=10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What was the flotilla system?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What is Grito de Dolores?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What is common between Mexico’s EZLN, Brazil’s MST and Peru’s Sendero Luminoso?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "What is populismo?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Why is Mexican revolution referred to as a series of smaller revolutions?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section- B",
+      "subheading": null,
+      "instructions": "Answer the questions in 250-300 words. (4x5=20)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "How were the Bolivian and the Guatemalan revolutions, in the early 1950s, similar and how were they different?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Throw some light on the US intervention in Latin America through your knowledge of the Latin American history since the nineteenth century till today.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Talk about the huge debt that Latin America went through during the second half of the 20th century and the ways in which it tried to recuperate. Did it help?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Which two revolutions of the 20th Century were successful? Write about them.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION – C",
+      "subheading": null,
+      "instructions": "Answer the questions in between 500-750 words. (10x2=20)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What were the various reforms that the Bourbons made in their overseas Spanish empire? What were the repercussions of these reforms?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What effect did the Great Depression of 1929 have on Latin American economy? What change did it bring about? Discuss in detail.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "3-6-013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "f9e948d8a1f7",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 04/Latin American History and Culture [sls-210(2013)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-08T00:29:01",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Fourth Semester-2013\nSchool of Languages\nM.A. Integrated, Spanish\nSLS 210\nLatin American History and Culture\n3 Hours\n50\nSection – A\nAnswer the questions in around 150 words (2x5=10)\n1. What was the flotilla system?\n2. What is Grito de Dolores?\n3. What is common between Mexico’s EZLN, Brazil’s MST and Peru’s Sendero Luminoso?\n4. What is populismo?\n5. Why is Mexican revolution referred to as a series of smaller revolutions?\nSection- B\nAnswer the questions in 250-300 words. (4x5=20)\n1. How were the Bolivian and the Guatemalan revolutions, in the early 1950s, similar and how were they different?\n2. Throw some light on the US intervention in Latin America through your knowledge of the Latin American history since the nineteenth century till today.\n3. Talk about the huge debt that Latin America went through during the second half of the 20th century and the ways in which it tried to recuperate. Did it help?\n4. Which two revolutions of the 20th Century were successful? Write about them.\nSECTION – C\nAnswer the questions in between 500-750 words. (10x2=20)\n1. What were the various reforms that the Bourbons made in their overseas Spanish empire? What were the repercussions of these reforms?\n2. What effect did the Great Depression of 1929 have on Latin American economy? What change did it bring about? Discuss in detail."
+}

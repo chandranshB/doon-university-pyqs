@@ -1,0 +1,136 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Second Semester, 2017",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "M.A Integrated Communication 5 Years",
+  "course_code": "COMM 150",
+  "course_title": "Indian Polity",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Short Answer Type Questions/ to be answered in about 50 words.",
+      "instructions": "Attempt Any Five Questions. (Marks:2X5=10) Write a short note on",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Untouchability?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Equality before law?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Sovereignty?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Forced labour?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Secularism?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Discrimination?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Short Answer Type Questions to be answered in about 250 words.",
+      "instructions": "Attempt Any two Questions. (Marks:5X2=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain the emergency provisions of the Constitution.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "“Will it be appropriate to implement Uniform Civil Code in India without any delay?” Argue.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Discuss the significance of fundamental duties.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Long Answer Type Questions to be answered in about 750 words.",
+      "instructions": "Attempt Any One Questions. (Marks:10X1=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What do you understand by delimitation? What will be the long-term consequences of delimitation in Uttarakhand?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain the procedures of amendment in the constitution?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "23/3/2017"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "2a6ef439b765",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 02/Indian Polity [COMM 150].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T00:05:22",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Second Semester, 2017\nSchool of Communication\nM.A Integrated Communication 5 Years\nCOMM 150\nIndian Polity\n2 Hours\n30\nSECTION: A\n(Short Answer Type Questions/ to be answered in about 50 words.\nAttempt Any Five Questions. (Marks:2X5=10) Write a short note on\n1 Untouchability?\n2 Equality before law?\n3 Sovereignty?\n4 Forced labour?\n5 Secularism?\n6 Discrimination?\nSECTION: B\n(Short Answer Type Questions to be answered in about 250 words.\nAttempt Any two Questions. (Marks:5X2=10)\n1 Explain the emergency provisions of the Constitution.\n2 “Will it be appropriate to implement Uniform Civil Code in India without any delay?” Argue.\n3 Discuss the significance of fundamental duties.\nSECTION: C\n(Long Answer Type Questions to be answered in about 750 words.\nAttempt Any One Questions. (Marks:10X1=10)\n1 What do you understand by delimitation? What will be the long-term consequences of delimitation in Uttarakhand?\n2 Explain the procedures of amendment in the constitution?"
+}

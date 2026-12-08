@@ -1,0 +1,150 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Examination, First Semester, 2015",
+  "academic_year": "2015",
+  "school_department": "School of Social Sciences",
+  "program": null,
+  "course_code": "SSEI-111",
+  "course_title": "Macroeconomics-I",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Attempt all Questions in this section (5x2=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is the difference between CPI and GDP Deflator",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What do you mean by Seigniorage? What is inflation tax",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain fisher effect",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is job separation and job finding?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What is frictional and structural unemployment?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt all Questions in this section (5x4=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain functions of money",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain different costs of expected inflation",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Determine equation for the rate of unemployment",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "If 3 percent of employed lose their job each month and 25 percent of unemployed find a job each month find the rate of unemployment",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What are net capital outflow and trade balance? How are they related?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Attempt any Two question. (2x10=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain different measures of money? What are the different ways to control the quantity of money by monetary authority?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "If a small economy increases the defense spending what happens to saving, investment, trade balance, interest rate and exchange rate? Explain with diagram.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain with diagram how the expansionary fiscal policy in a large economy effects the trade balance in the small economy",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "21-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "338544ae7382",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 01/Macroeconomics-I [ssei-111]_1273.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-08T00:25:49",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Examination, First Semester, 2015\n2015\nSchool of Social Sciences\nSSEI-111\nMacroeconomics-I\n3 Hours\n50\nSection A\nAttempt all Questions in this section (5x2=10)\n1 What is the difference between CPI and GDP Deflator\n2 What do you mean by Seigniorage? What is inflation tax\n3 Explain fisher effect\n4 What is job separation and job finding?\n5 What is frictional and structural unemployment?\nSection B\nAttempt all Questions in this section (5x4=20)\n1 Explain functions of money\n2 Explain different costs of expected inflation\n3 Determine equation for the rate of unemployment\n4 If 3 percent of employed lose their job each month and 25 percent of unemployed find a job each month find the rate of unemployment\n5 What are net capital outflow and trade balance? How are they related?\nSection C\nAttempt any Two question. (2x10=20)\n1 Explain different measures of money? What are the different ways to control the quantity of money by monetary authority?\n2 If a small economy increases the defense spending what happens to saving, investment, trade balance, interest rate and exchange rate? Explain with diagram.\n3 Explain with diagram how the expansionary fiscal policy in a large economy effects the trade balance in the small economy"
+}

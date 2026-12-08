@@ -1,0 +1,166 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Mid Term Examination March, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Languages",
+  "program": "MA Integrated (Chinese, Japanese, French, Spanish, and German)",
+  "course_code": "LGN-402 India Since 1947-II",
+  "course_title": null,
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt all questions section from A,B and C"
+  ],
+  "sections": [
+    {
+      "heading": "Section - A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1.",
+          "text": "Discuss, India’s Freedom Struggle in detail highlighting the role of Mahatma Gandhi.",
+          "marks": "(300 words)\n(Marks 1x8=8)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1.",
+          "text": "Discuss, the Indian Constitution in detail: also, mention that who was the Chairman of the Drafting Committee of the Constitution.",
+          "marks": "(300 words)\n(Marks 1x6=6)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1.",
+          "text": "Explain, Jawahar Lal Nehru was the architect of Modern India.",
+          "marks": "(300 words)\n(Marks 1x6=6)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2.",
+          "text": "Write the correct answer in your answer sheet.",
+          "marks": "(Marks 1x10=10)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Which year was implemented the Indian Constitution?",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "Who was the Chairman of the Drafting Committee of Indian Constitution?",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "Which Countries’ Constitution heavily influenced Indian Constitution?",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "Which Political Institution has the authority to amend the Indian Constitution?",
+              "marks": null
+            },
+            {
+              "label": "e.",
+              "text": "Which year the Indian Independence Act was passed by the British Parliament?",
+              "marks": null
+            },
+            {
+              "label": "f.",
+              "text": "Which year Nehru said “Our democracy is a tender plant”?",
+              "marks": null
+            },
+            {
+              "label": "g.",
+              "text": "Nehru wanted to build socialism through Parliamentary system or Communist Revolution?",
+              "marks": null
+            },
+            {
+              "label": "h.",
+              "text": "Which year Nehru said “any reversal of democratic methods might lead to disruption and violence”.",
+              "marks": null
+            },
+            {
+              "label": "i.",
+              "text": "Who along with Nehru laid the foundation of Non-Alignment Movement (NAM)?",
+              "marks": null
+            },
+            {
+              "label": "j.",
+              "text": "Who told Nehru that if 300 million Chinese died in nuclear war, another 300 million Chinese would survive?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "location": "header",
+      "printed_text": "5/4/2016",
+      "corrected_text": "5/4/2016",
+      "kind": "handwritten_override",
+      "likely_intent": "genuine_correction"
+    },
+    {
+      "location": "marks",
+      "printed_text": "(Marks 1x8=8)",
+      "corrected_text": "(Marks 1x8=8)",
+      "kind": "handwritten_override",
+      "likely_intent": "genuine_correction"
+    },
+    {
+      "location": "marks",
+      "printed_text": "(Marks 1x6=6)",
+      "corrected_text": "(Marks 1x6=6)",
+      "kind": "handwritten_override",
+      "likely_intent": "genuine_correction"
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "5/4/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "minor_errata",
+    "score": 94,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [
+      "'5/4/2016' corrected to '5/4/2016' in scan (header)",
+      "'(Marks 1x8=8)' corrected to '(Marks 1x8=8)' in scan (marks)",
+      "'(Marks 1x6=6)' corrected to '(Marks 1x6=6)' in scan (marks)"
+    ],
+    "warnings": []
+  },
+  "id": "994f4d846e07",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 02/India Since 1947-II [lgn-402]_595.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T00:15:02",
+  "plain_text": "Doon University, Dehradun\nMid Term Examination March, 2016\n2016\nSchool of Languages\nMA Integrated (Chinese, Japanese, French, Spanish, and German)\nLGN-402 India Since 1947-II\n2 hours\n30\nAttempt all questions section from A,B and C\nSection - A\nQ.1. Discuss, India’s Freedom Struggle in detail highlighting the role of Mahatma Gandhi.\nSection - B\nQ.1. Discuss, the Indian Constitution in detail: also, mention that who was the Chairman of the Drafting Committee of the Constitution.\nSection - C\nQ.1. Explain, Jawahar Lal Nehru was the architect of Modern India.\nQ.2. Write the correct answer in your answer sheet.\na. Which year was implemented the Indian Constitution?\nb. Who was the Chairman of the Drafting Committee of Indian Constitution?\nc. Which Countries’ Constitution heavily influenced Indian Constitution?\nd. Which Political Institution has the authority to amend the Indian Constitution?\ne. Which year the Indian Independence Act was passed by the British Parliament?\nf. Which year Nehru said “Our democracy is a tender plant”?\ng. Nehru wanted to build socialism through Parliamentary system or Communist Revolution?\nh. Which year Nehru said “any reversal of democratic methods might lead to disruption and violence”.\ni. Who along with Nehru laid the foundation of Non-Alignment Movement (NAM)?\nj. Who told Nehru that if 300 million Chinese died in nuclear war, another 300 million Chinese would survive?"
+}

@@ -1,0 +1,130 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Final Examination Dec., 2016",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "MA Integrated (Chinese)",
+  "course_code": "SLC-105",
+  "course_title": "Introduction to China (Antiquity to 1840)",
+  "time_allowed": "3 hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt all questions section from A,B and C"
+  ],
+  "sections": [
+    {
+      "heading": "Section – A",
+      "subheading": null,
+      "instructions": "Answer all questions (300 words)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain the history of Tang Dynasty; also discuss about the two eminent poets of Tang era (Li Bai Du Fu)",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – B",
+      "subheading": null,
+      "instructions": "Answer all questions (300 words)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Discuss the Yuan Dynasty. How the arrival of Mongols influenced the Chinese society",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Write about the Ming Dynasty. How orphan turned Emperor, called Zhu drove back to the Mongols.",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – C",
+      "subheading": null,
+      "instructions": "Answer all questions (300 words each)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Discuss the economic, social and political situation of the Qing Dynasty. (1644-1911)",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Write the correct answer in your Answer sheet",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A",
+              "text": "Who said “The river is like a Boat and people are like a water”?",
+              "marks": null
+            },
+            {
+              "label": "B",
+              "text": "What was the period of Song Dynasty?",
+              "marks": null
+            },
+            {
+              "label": "C",
+              "text": "Who was Temajun?",
+              "marks": null
+            },
+            {
+              "label": "D",
+              "text": "Which Dynasty Kublakhan belonged to?",
+              "marks": null
+            },
+            {
+              "label": "E",
+              "text": "Which was the last Dynasty of China?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "location": "header",
+      "printed_text": null,
+      "corrected_text": "Dec.",
+      "kind": "handwritten_override",
+      "likely_intent": "genuine_correction"
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "10/12/16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 900,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "bbbcc76e68a5",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 01/Introduction to China(Antiquity to 1840) [SLC 105]_939.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-08T00:18:37",
+  "plain_text": "Doon University, Dehradun\nFinal Examination Dec., 2016\nSchool of Languages\nMA Integrated (Chinese)\nSLC-105\nIntroduction to China (Antiquity to 1840)\n3 hours\n50\nAttempt all questions section from A,B and C\nSection – A\nAnswer all questions (300 words)\n1 Explain the history of Tang Dynasty; also discuss about the two eminent poets of Tang era (Li Bai Du Fu)\nSection – B\nAnswer all questions (300 words)\n1 Discuss the Yuan Dynasty. How the arrival of Mongols influenced the Chinese society\n2 Write about the Ming Dynasty. How orphan turned Emperor, called Zhu drove back to the Mongols.\nSection – C\nAnswer all questions (300 words each)\n1 Discuss the economic, social and political situation of the Qing Dynasty. (1644-1911)\n2 Write the correct answer in your Answer sheet\nA Who said “The river is like a Boat and people are like a water”?\nB What was the period of Song Dynasty?\nC Who was Temajun?\nD Which Dynasty Kublakhan belonged to?\nE Which was the last Dynasty of China?"
+}

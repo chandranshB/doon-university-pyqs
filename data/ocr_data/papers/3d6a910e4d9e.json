@@ -1,0 +1,124 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Ninth Semester, 2014",
+  "academic_year": "2014",
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated (Spanish)",
+  "course_code": "SLS –502",
+  "course_title": "Spanish Literature I- Enlightenment, Romanticism and Realism",
+  "time_allowed": "2Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C.",
+    "Answers are to be written in Spanish."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Identifica el autor, el periodo, el movimiento y el género de las siguientes obras literarias y explica por qué son textos representativos del periodo/movimiento/género a los que pertenecen. [No más de 100 palabras]",
+          "marks": "2.5x 4 =10",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Don Álvaro o la fuerza del sino",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "El casarse pronto y mal",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "El si de las niñas",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "El estudiante de Salamanca",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": "Responde a UNO [1] en no más de 200 palabras.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "¿Qué tipo de literatura defiende/rechaza La Poética de Luzán?",
+          "marks": "4",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "¿En qué manera se diferencian y en qué manera se parecen un hombre ilustrado a/y un hombre romántico?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Escribe un ensayo de no más de 500 palabras sobre los siguientes temas enfocando en la literatura y la historia de España",
+          "marks": "8 x 2=16",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "La Ilustración y El Neoclasicismo (Hay que incluir el Contexto histórico; Las obras, los géneros y los autores importantes)",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "El Romanticismo (Hay que incluir el Contexto histórico; Los Rasgos generales del Romanticismo, las obras, los géneros y los autores importantes)",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24/9/2014"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 27,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 27 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "3d6a910e4d9e",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 09/Spanish Literature I - Enlightment, Romanticism and Realism [sls-502(2014)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-08T00:22:35",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Ninth Semester, 2014\n2014\nSchool of Languages\nM.A. Integrated (Spanish)\nSLS –502\nSpanish Literature I- Enlightenment, Romanticism and Realism\n2Hours\n30\nNote: Attempt All Questions from Sections A,B,C.\nAnswers are to be written in Spanish.\nSECTION A\n1 Identifica el autor, el periodo, el movimiento y el género de las siguientes obras literarias y explica por qué son textos representativos del periodo/movimiento/género a los que pertenecen. [No más de 100 palabras]\n1. Don Álvaro o la fuerza del sino\n2. El casarse pronto y mal\n3. El si de las niñas\n4. El estudiante de Salamanca\nSECTION B\nResponde a UNO [1] en no más de 200 palabras.\n1 ¿Qué tipo de literatura defiende/rechaza La Poética de Luzán?\n2 ¿En qué manera se diferencian y en qué manera se parecen un hombre ilustrado a/y un hombre romántico?\nSECTION C\n1 Escribe un ensayo de no más de 500 palabras sobre los siguientes temas enfocando en la literatura y la historia de España\n1. La Ilustración y El Neoclasicismo (Hay que incluir el Contexto histórico; Las obras, los géneros y los autores importantes)\n2. El Romanticismo (Hay que incluir el Contexto histórico; Los Rasgos generales del Romanticismo, las obras, los géneros y los autores importantes)"
+}
