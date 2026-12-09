@@ -1,0 +1,117 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, December 2016",
+  "academic_year": "Third Semester (2015- 17)",
+  "school_department": "School of Media & Communication Studies (SoMCS)",
+  "program": "M.A in Media & Communication Studies",
+  "course_code": "COMM-621",
+  "course_title": "Communication and Development.",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Answer all questions"
+  ],
+  "sections": [
+    {
+      "heading": "Section- A",
+      "subheading": null,
+      "instructions": "(3x5 = 15 marks)\nWrite short notes on the following (approx. 150 words each):",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Defining ‘Development communication’ or ‘Communication for development’.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Participatory Rural Appraisal.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Social Marketing.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Media for development.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "UNESCO.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section- B",
+      "subheading": null,
+      "instructions": "(10x2 = 20 marks)\nAnswer the following questions (approx. 500 words):",
+      "questions": [
+        {
+          "num": "6",
+          "text": "“Community Radio is an alternative or other voice”. Discuss this statement and explain the role and relevance of community radio for development.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Discuss the experiences and experiments with regard to use of print and television media since independence for development and social change in India.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section- C",
+      "subheading": null,
+      "instructions": "(15 marks)\nAnswer the following question (approx. 800 words):",
+      "questions": [
+        {
+          "num": "8",
+          "text": "Discuss with a relevant example the different stages of a development communication programme and campaign over some heath or social issue.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "16-12-16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "f15db1ee1fec",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 03/Communication and Development [comm 621].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-09T07:58:35",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, December 2016\nThird Semester (2015- 17)\nSchool of Media & Communication Studies (SoMCS)\nM.A in Media & Communication Studies\nCOMM-621\nCommunication and Development.\n3 Hours\n50\nAnswer all questions\nSection- A\n(3x5 = 15 marks)\nWrite short notes on the following (approx. 150 words each):\n1 Defining ‘Development communication’ or ‘Communication for development’.\n2 Participatory Rural Appraisal.\n3 Social Marketing.\n4 Media for development.\n5 UNESCO.\nSection- B\n(10x2 = 20 marks)\nAnswer the following questions (approx. 500 words):\n6 “Community Radio is an alternative or other voice”. Discuss this statement and explain the role and relevance of community radio for development.\n7 Discuss the experiences and experiments with regard to use of print and television media since independence for development and social change in India.\nSection- C\n(15 marks)\nAnswer the following question (approx. 800 words):\n8 Discuss with a relevant example the different stages of a development communication programme and campaign over some heath or social issue."
+}

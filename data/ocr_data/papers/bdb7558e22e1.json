@@ -1,0 +1,120 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "End Semester Examination, Third Semester, 2015",
+  "academic_year": null,
+  "school_department": "School of Environment & Natural Resources",
+  "program": "M.Sc. Environmental Sciences (with specialization in Natural Resource Management)",
+  "course_code": "ENR- 553",
+  "course_title": "Restoration Ecology",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A & B"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Short Answer Type Questions to be answered in about 50 words)",
+      "instructions": "Attempt all questions. (Marks: 2X5=10)",
+      "questions": [
+        {
+          "num": "a",
+          "text": "What is Reintroduction?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "b",
+          "text": "What is Eradication?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "c",
+          "text": "What is Protection?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "d",
+          "text": "What is Reclamation?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "e",
+          "text": "What are Soil conditioners?",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": "Long Type Questions. Attempt any Four",
+      "instructions": "(Marks: 10X 4=40)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write an essay on the restoration mechanisms of degraded soils",
+          "marks": "10",
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Write in specific how to enhance productivity of wastelands in the plains, thawed zones in the revering areas and deglaciated areas in the high hills.",
+          "marks": "10",
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain the importance of quality planting materials and nurseries in eco-restoration of degraded forests",
+          "marks": "10",
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Describe policy perspectives of ecological restoration",
+          "marks": "10",
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Write a paragraph on community participation in ecological restoration",
+          "marks": "10",
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Write in brief on at least two success stories of ecological restoration in India",
+          "marks": "10",
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "21-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "bdb7558e22e1",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 03/Restoration Ecology [enr-553]_1215.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-09T07:16:53",
+  "plain_text": "Doon University\nEnd Semester Examination, Third Semester, 2015\nSchool of Environment & Natural Resources\nM.Sc. Environmental Sciences (with specialization in Natural Resource Management)\nENR- 553\nRestoration Ecology\n3 Hours\n50\nNote: Attempt All Questions from Sections A & B\nSECTION: A\n(Short Answer Type Questions to be answered in about 50 words)\nAttempt all questions. (Marks: 2X5=10)\na What is Reintroduction?\nb What is Eradication?\nc What is Protection?\nd What is Reclamation?\ne What are Soil conditioners?\nSECTION B\nLong Type Questions. Attempt any Four\n(Marks: 10X 4=40)\n1 Write an essay on the restoration mechanisms of degraded soils\n2 Write in specific how to enhance productivity of wastelands in the plains, thawed zones in the revering areas and deglaciated areas in the high hills.\n3 Explain the importance of quality planting materials and nurseries in eco-restoration of degraded forests\n4 Describe policy perspectives of ecological restoration\n5 Write a paragraph on community participation in ecological restoration\n6 Write in brief on at least two success stories of ecological restoration in India"
+}

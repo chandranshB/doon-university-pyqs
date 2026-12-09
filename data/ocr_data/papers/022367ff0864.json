@@ -1,0 +1,229 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Exam , 2016, (Second Semester)",
+  "academic_year": null,
+  "school_department": null,
+  "program": null,
+  "course_code": "SLG-106",
+  "course_title": "Everyday German Language and Culture-II",
+  "time_allowed": "2 Hrs",
+  "max_marks": "30",
+  "general_instructions": [
+    "Alle Fragen sind obligatorisch."
+  ],
+  "sections": [
+    {
+      "heading": "Bereich A:",
+      "subheading": null,
+      "instructions": "Punkt: 12",
+      "questions": [
+        {
+          "num": "A1",
+          "text": "Eigenschaften. Finden Sie das richtige Wort für jeden Satz.",
+          "marks": "(5 )",
+          "table_markdown": "| arrogant | desorganisiert | finanziell | |\n| konfus | kreativ | künstlerisch | motiviert |\n| nervös | ungeduldig | unzufrieden | |",
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Ich habe viel Motivation; ich bin _______",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Ich glaube, dass ich besser als alle anderen bin; ich bin _______",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Meine Projekte sind immer neu und originell; ich bin sehr _______",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Morgen habe ich ein Interview; heute bin ich sehr _______",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "Nichts ist hier in Ordnung -- alles ist _______",
+              "marks": null
+            },
+            {
+              "label": "6.",
+              "text": "Ich habe viel Geld; _______ bin ich in einer guten Situation",
+              "marks": null
+            },
+            {
+              "label": "7.",
+              "text": "Ich kann nicht gut warten; ich bin _______",
+              "marks": null
+            },
+            {
+              "label": "8.",
+              "text": "Ich bin mit meiner Arbeit nicht glücklich; ich bin _______",
+              "marks": null
+            },
+            {
+              "label": "9.",
+              "text": "Ich kann es nicht verstehen, es ist sehr kompliziert; ich bin _______",
+              "marks": null
+            },
+            {
+              "label": "10.",
+              "text": "Ich kann gut malen, und bin auch musikalisch; ich bin sehr _______",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "A2",
+          "text": "Schreiben Sie sechs Themen und ihre Fachleute( Z.B. Tierheilkunde: Tierarzt)",
+          "marks": "( 3 )",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "A3",
+          "text": "School leaving certificate in germany known as: _______",
+          "marks": "(1)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "A4",
+          "text": "Ein anderer Name von Himmelfahrtstag ist: _______",
+          "marks": "(1)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "A5",
+          "text": "_______ ist ein Symboltoll für Ostern.",
+          "marks": "(1)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "A6",
+          "text": "Kita steht für _______",
+          "marks": "(1)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Bereich B:",
+      "subheading": null,
+      "instructions": "Punkt: 15",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Wie sagen Sie folgende Etiketten auf deutsch?",
+          "marks": "( 3 )",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A.",
+              "text": "What is happening?",
+              "marks": null
+            },
+            {
+              "label": "B.",
+              "text": "Pleased to meet you.",
+              "marks": null
+            },
+            {
+              "label": "C.",
+              "text": "Thank God!",
+              "marks": null
+            },
+            {
+              "label": "D.",
+              "text": "Not at all!!",
+              "marks": null
+            },
+            {
+              "label": "E.",
+              "text": "I do not mind!",
+              "marks": null
+            },
+            {
+              "label": "F.",
+              "text": "Get well soon!",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "text": "Bilden Sie die Präteritumsform! Ein Kaufmann macht einmal eine Reise. Er steigt in einer Kleinstadt aus, den er will dort seinen Freund treffen. In einem Hotel mietet er ein Zimmer und geht dann in die Wohnung des Freundes. Die Freunde sitzen lange zusammen und erzählen. Spät in der Nacht geht der Kaufmann in sein Hotel zurück. Die Straßen der Stadt sind sehr dunkel, und er kann nur schwer seinen Weg finden. Niemand ist auf der Straße. Plötzlich hört er Schritte. Ein Mann kommt eilig um die Ecke einer Seitenstraße und stößt mit dem Kaufmann zusammen. Der Mann sagt eine Entschuldigung und eilt weiter.",
+          "marks": "(8)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Possessivpronomen",
+          "marks": "(4)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A.",
+              "text": "Herr Breuer nimmt ______ Koffer und verlässt den Bahnhof .",
+              "marks": null
+            },
+            {
+              "label": "B.",
+              "text": "Herr Breuer hilft sein__ Frau. Er nimmt auch ____Koffer.",
+              "marks": null
+            },
+            {
+              "label": "C.",
+              "text": "Richard raucht nicht. Zigaretten schaden ____Gesundheit.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Bereich C:",
+      "subheading": null,
+      "instructions": "Punkt( 3)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Just imagine, that You have celebrated birthday-party of one of your classmates or friends, recently. Describe it in German within a small paragraph.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "20-3-2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "022367ff0864",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 02/Everyday German Language and Culture-II [slg-106]_622.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-09T07:37:11",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Exam , 2016, (Second Semester)\nSLG-106\nEveryday German Language and Culture-II\n2 Hrs\n30\nAlle Fragen sind obligatorisch.\nBereich A:\nPunkt: 12\nA1 Eigenschaften. Finden Sie das richtige Wort für jeden Satz.\n| arrogant | desorganisiert | finanziell | |\n| konfus | kreativ | künstlerisch | motiviert |\n| nervös | ungeduldig | unzufrieden | |\n1. Ich habe viel Motivation; ich bin _______\n2. Ich glaube, dass ich besser als alle anderen bin; ich bin _______\n3. Meine Projekte sind immer neu und originell; ich bin sehr _______\n4. Morgen habe ich ein Interview; heute bin ich sehr _______\n5. Nichts ist hier in Ordnung -- alles ist _______\n6. Ich habe viel Geld; _______ bin ich in einer guten Situation\n7. Ich kann nicht gut warten; ich bin _______\n8. Ich bin mit meiner Arbeit nicht glücklich; ich bin _______\n9. Ich kann es nicht verstehen, es ist sehr kompliziert; ich bin _______\n10. Ich kann gut malen, und bin auch musikalisch; ich bin sehr _______\nA2 Schreiben Sie sechs Themen und ihre Fachleute( Z.B. Tierheilkunde: Tierarzt)\nA3 School leaving certificate in germany known as: _______\nA4 Ein anderer Name von Himmelfahrtstag ist: _______\nA5 _______ ist ein Symboltoll für Ostern.\nA6 Kita steht für _______\nBereich B:\nPunkt: 15\n1 Wie sagen Sie folgende Etiketten auf deutsch?\nA. What is happening?\nB. Pleased to meet you.\nC. Thank God!\nD. Not at all!!\nE. I do not mind!\nF. Get well soon!\n2 Bilden Sie die Präteritumsform! Ein Kaufmann macht einmal eine Reise. Er steigt in einer Kleinstadt aus, den er will dort seinen Freund treffen. In einem Hotel mietet er ein Zimmer und geht dann in die Wohnung des Freundes. Die Freunde sitzen lange zusammen und erzählen. Spät in der Nacht geht der Kaufmann in sein Hotel zurück. Die Straßen der Stadt sind sehr dunkel, und er kann nur schwer seinen Weg finden. Niemand ist auf der Straße. Plötzlich hört er Schritte. Ein Mann kommt eilig um die Ecke einer Seitenstraße und stößt mit dem Kaufmann zusammen. Der Mann sagt eine Entschuldigung und eilt weiter.\n3 Possessivpronomen\nA. Herr Breuer nimmt ______ Koffer und verlässt den Bahnhof .\nB. Herr Breuer hilft sein__ Frau. Er nimmt auch ____Koffer.\nC. Richard raucht nicht. Zigaretten schaden ____Gesundheit.\nBereich C:\nPunkt( 3)\n1 Just imagine, that You have celebrated birthday-party of one of your classmates or friends, recently. Describe it in German within a small paragraph."
+}

@@ -1,0 +1,152 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Examination, M. Sc Fifth, Tenth, M.A. Third Semester 2016",
+  "academic_year": "2016",
+  "school_department": "School of Social Sciences",
+  "program": null,
+  "course_code": "SSIE 369",
+  "course_title": "LABOUR ECONOMICS",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A and B and two from Section C."
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Attempt all Questions. (5x2=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What do you understand by Reservation wage?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What do you mean by scale effect?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Why long run demand curve for labour is more elastic than short run demand curve.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What do you understand by marginal rate of technical substitution?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What do you understand by elasticity of substitution?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt all Questions. (5x4=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain why labour supply curve is backward bending",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What do you mean by labour supply elasticity? Is it positive or negative and why?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Prove that that slope of isocost is ratio of input prices.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Explain the impact of immigration on the labour market in long run.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What are isoquants? Give similarity and difference between substitution and scale effect",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Attempt any two questions. (2x10=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What happens to hours of work when the wage rate falls? Decompose the change in hours of work into income and substitution effect.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What do you understand by substitution effect? Show how the effect of wage cut encourages the firm to readjust its input mix by decomposing the impact into substitution and scale effect.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Prove that profit maximizing firms will use the combination of labour and capital that equates the ratio of marginal products to the ratio of input prices.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "12/12/16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "ab7761c1381f",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 05/Labour Economics [SSEI 369].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-09T07:41:10",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Examination, M. Sc Fifth, Tenth, M.A. Third Semester 2016\n2016\nSchool of Social Sciences\nSSIE 369\nLABOUR ECONOMICS\n3 Hours\n50\nNote: Attempt All Questions from Sections A and B and two from Section C.\nSection A\nAttempt all Questions. (5x2=10)\n1 What do you understand by Reservation wage?\n2 What do you mean by scale effect?\n3 Why long run demand curve for labour is more elastic than short run demand curve.\n4 What do you understand by marginal rate of technical substitution?\n5 What do you understand by elasticity of substitution?\nSection B\nAttempt all Questions. (5x4=20)\n1 Explain why labour supply curve is backward bending\n2 What do you mean by labour supply elasticity? Is it positive or negative and why?\n3 Prove that that slope of isocost is ratio of input prices.\n4 Explain the impact of immigration on the labour market in long run.\n5 What are isoquants? Give similarity and difference between substitution and scale effect\nSection C\nAttempt any two questions. (2x10=20)\n1 What happens to hours of work when the wage rate falls? Decompose the change in hours of work into income and substitution effect.\n2 What do you understand by substitution effect? Show how the effect of wage cut encourages the firm to readjust its input mix by decomposing the impact into substitution and scale effect.\n3 Prove that profit maximizing firms will use the combination of labour and capital that equates the ratio of marginal products to the ratio of input prices."
+}

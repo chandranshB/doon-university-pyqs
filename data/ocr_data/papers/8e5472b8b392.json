@@ -1,0 +1,173 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Mid-Term Examination, Third Semester; 2012",
+  "academic_year": null,
+  "school_department": "School of Social Science",
+  "program": "M.SC. Integrated (Economics)",
+  "course_code": "SSE-244",
+  "course_title": "Public Economics",
+  "time_allowed": "2hrs",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION - A",
+      "subheading": null,
+      "instructions": "Identify whether the following statements are true or false",
+      "questions": [
+        {
+          "num": "a",
+          "text": "Freedom of enterprises exists in all mode of production",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "b",
+          "text": "Laissez-faire State exists in feudal mode of production",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "c",
+          "text": "Feudal lords encourage technological progress",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "d",
+          "text": "Hot money movement characterise Fordist capitalism",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "e",
+          "text": "Neoliberal mode of production means a highly regulated economy",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – B",
+      "subheading": null,
+      "instructions": "Which mode of production would you associate the following.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Perfectly elastic demand curve facing the firm",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Absence of division of labour",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Specialisation in the economy",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Assembly line production",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Wage labour",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Flexible work hours",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Freely floating exchange rate",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Hot money movement",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "Regulatory state",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "Corporate form of union less organisation",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - C",
+      "subheading": null,
+      "instructions": "Attempt any three questions (300-words)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "\"History of change is one of emergence of contradictions and then resolutions ...every system carries within itself the seed of its own destruction\". Explain.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What are the basic features of capitalist mode of production? What kind of superstructure was necessitated by it?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Enumerate the various phases of evolution of the capitalist mode of production. Explain the role of state in these phases.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Bring out the feature of monopoly capitalism. Why did it give rise to neo-liberal mode of production?",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "15/9/12 2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 300,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "8e5472b8b392",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 03/Public Economics [sse-244(III)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-09T07:57:23",
+  "plain_text": "Doon University, Dehradun\nMid-Term Examination, Third Semester; 2012\nSchool of Social Science\nM.SC. Integrated (Economics)\nSSE-244\nPublic Economics\n2hrs\n30\nSECTION - A\nIdentify whether the following statements are true or false\na Freedom of enterprises exists in all mode of production\nb Laissez-faire State exists in feudal mode of production\nc Feudal lords encourage technological progress\nd Hot money movement characterise Fordist capitalism\ne Neoliberal mode of production means a highly regulated economy\nSection – B\nWhich mode of production would you associate the following.\n1 Perfectly elastic demand curve facing the firm\n2 Absence of division of labour\n3 Specialisation in the economy\n4 Assembly line production\n5 Wage labour\n6 Flexible work hours\n7 Freely floating exchange rate\n8 Hot money movement\n9 Regulatory state\n10 Corporate form of union less organisation\nSection - C\nAttempt any three questions (300-words)\n1 \"History of change is one of emergence of contradictions and then resolutions ...every system carries within itself the seed of its own destruction\". Explain.\n2 What are the basic features of capitalist mode of production? What kind of superstructure was necessitated by it?\n3 Enumerate the various phases of evolution of the capitalist mode of production. Explain the role of state in these phases.\n4 Bring out the feature of monopoly capitalism. Why did it give rise to neo-liberal mode of production?"
+}

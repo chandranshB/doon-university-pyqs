@@ -1,0 +1,148 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Term Examination, Fourth Semester-2013",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated, Spanish",
+  "course_code": "SLS 210",
+  "course_title": "Latin American History and Culture",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section - A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Match the following\n1. José de San Martín a. Gran Colombia\n2. Simon Bolivar b. Haitian revolution\n3. Toissant Lóverture c. Grito de Dolores\n4. Vicente Guerrero d. 1817 Argentina independence\n5. Miguel Hidalgo e. Plan de Igual",
+          "marks": "(5)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Identify if true or false.",
+          "marks": "(1x5=5)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1",
+              "text": "Discovery of new knowledge was not the goal of early Latin American Universities.",
+              "marks": null
+            },
+            {
+              "label": "2",
+              "text": "Cuzco was the capital of the Inca Empire.",
+              "marks": null
+            },
+            {
+              "label": "3",
+              "text": "Through a lot of violence and bloody war, Brazil gained independence.",
+              "marks": null
+            },
+            {
+              "label": "4",
+              "text": "The first city to be found under Hispanic America before 1600 is Tenochtitlan or Mexico City.",
+              "marks": null
+            },
+            {
+              "label": "5",
+              "text": "The Italians carry the title of being the introducers of African slavery in the world.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section- B",
+      "subheading": null,
+      "instructions": "Answer the questions in 150- 200 words. (2x5=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Why were the Portuguese the principal sea faring empire in the fifteenth century?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What was the flotilla system?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is Grito de Dolores?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What were the two causes of the beginning of independence movements in Latin America?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What was the effect of the Haitian Revolution on the elite- creoles of Latin America?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION – C",
+      "subheading": null,
+      "instructions": "Answer the questions in not less than 450 words. (5x2=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is caudillo rule? Why was it the call of the hour (meaning- needed by the society at that time)? Give example of any one Caudillo leader to describe how usually this kind of rule was marked by complete lack of democratic procedure.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What were the various reforms that the Bourbons made in their overseas Spanish empire?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "5.4.2013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "dc49b4677ffe",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 04/Latin American History and Culture [sls-210(2013)]_553.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-09T08:00:28",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Term Examination, Fourth Semester-2013\nSchool of Languages\nM.A. Integrated, Spanish\nSLS 210\nLatin American History and Culture\n2 Hours\n30\nSection - A\n1 Match the following\n1. José de San Martín a. Gran Colombia\n2. Simon Bolivar b. Haitian revolution\n3. Toissant Lóverture c. Grito de Dolores\n4. Vicente Guerrero d. 1817 Argentina independence\n5. Miguel Hidalgo e. Plan de Igual\n2 Identify if true or false.\n1 Discovery of new knowledge was not the goal of early Latin American Universities.\n2 Cuzco was the capital of the Inca Empire.\n3 Through a lot of violence and bloody war, Brazil gained independence.\n4 The first city to be found under Hispanic America before 1600 is Tenochtitlan or Mexico City.\n5 The Italians carry the title of being the introducers of African slavery in the world.\nSection- B\nAnswer the questions in 150- 200 words. (2x5=10)\n1 Why were the Portuguese the principal sea faring empire in the fifteenth century?\n2 What was the flotilla system?\n3 What is Grito de Dolores?\n4 What were the two causes of the beginning of independence movements in Latin America?\n5 What was the effect of the Haitian Revolution on the elite- creoles of Latin America?\nSECTION – C\nAnswer the questions in not less than 450 words. (5x2=10)\n1 What is caudillo rule? Why was it the call of the hour (meaning- needed by the society at that time)? Give example of any one Caudillo leader to describe how usually this kind of rule was marked by complete lack of democratic procedure.\n2 What were the various reforms that the Bourbons made in their overseas Spanish empire?"
+}

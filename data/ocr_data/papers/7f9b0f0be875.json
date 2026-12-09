@@ -1,0 +1,144 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "Final Sem. Examination, 2014, School of Management",
+  "academic_year": "2014",
+  "school_department": "School of Management",
+  "program": "MBA Third Semester",
+  "course_code": "527",
+  "course_title": "Retail & Distribution Management",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": null,
+      "instructions": "( Medium Answer Type Questions) Attempt all Questions. (Marks:2x6=12)",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Explain any six of the following retail concepts:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Mark-up",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Mark-Down",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Stock to Sales Ratio",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Planned BOM Inventory",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "Stock Turnover Rate",
+              "marks": null
+            },
+            {
+              "label": "6.",
+              "text": "BOM Stock",
+              "marks": null
+            },
+            {
+              "label": "7.",
+              "text": "Net Sales",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": null,
+      "instructions": "( Medium Answer Type Questions) Attempt any 2 Questions. (Marks:6x4=24)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Explain the various types of Wholesalers and their functions?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Explain how Sales Promotion is different from Advertising?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Explain Merchandising in detail and explain important inventory related terms.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Explain channel conflicts and its types.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C",
+      "subheading": null,
+      "instructions": "(Long Answer Type Questions) Attempt all Questions. (Marks=7x2 =14)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Explain the various formats prevailing in Indian scenario for Retail Segment? Quote suitable examples of respective brands for each format you mention",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Define Consumer & Trade sale Promotion. Discuss the various tools for Sales Promotion with suitable examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "14/12/16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "7f9b0f0be875",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 03/Retail and Distribution Management [imba527].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-09T07:53:33",
+  "plain_text": "DOON UNIVERSITY\nFinal Sem. Examination, 2014, School of Management\n2014\nSchool of Management\nMBA Third Semester\n527\nRetail & Distribution Management\n3 Hours\n50\nSECTION : A\n( Medium Answer Type Questions) Attempt all Questions. (Marks:2x6=12)\nQ.1 Explain any six of the following retail concepts:\n1. Mark-up\n2. Mark-Down\n3. Stock to Sales Ratio\n4. Planned BOM Inventory\n5. Stock Turnover Rate\n6. BOM Stock\n7. Net Sales\nSECTION : B\n( Medium Answer Type Questions) Attempt any 2 Questions. (Marks:6x4=24)\n1. Explain the various types of Wholesalers and their functions?\n2. Explain how Sales Promotion is different from Advertising?\n3. Explain Merchandising in detail and explain important inventory related terms.\n4. Explain channel conflicts and its types.\nSECTION : C\n(Long Answer Type Questions) Attempt all Questions. (Marks=7x2 =14)\n1. Explain the various formats prevailing in Indian scenario for Retail Segment? Quote suitable examples of respective brands for each format you mention\n2. Define Consumer & Trade sale Promotion. Discuss the various tools for Sales Promotion with suitable examples."
+}

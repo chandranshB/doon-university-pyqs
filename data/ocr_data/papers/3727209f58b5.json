@@ -1,0 +1,63 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination 2016",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated Japanese, Fifth semester",
+  "course_code": "SLJ 302",
+  "course_title": "Advanced Text I",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Section A, B and C."
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": "翻訳しなさい。",
+      "instructions": "(Marks: 3*7=21)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "① その法と云うのは、ただ、湯で鼻を茹でて、その鼻を人に踏ませると云う、極めて簡単なものであった。\n湯は寺の湯屋で、毎日沸かしている。そこで弟子の僧は、指も入れられないような熱い湯を、すぐに提に入れて、湯屋から汲んで来た。しかしじかにこの提へ鼻を入れるとなると、湯気に吹かれて顔を火傷する惧がある。そこで折敷へ穴をあけて、それを提の蓋にして、その穴から鼻を湯の中へ入れる事にした。鼻だけはこの熱い湯の中へ浸しても、少しも熱くないのである。しばらくすると弟子の僧が云った。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "② 内供は慌てて鼻へ手をやった。手にさわるものは、昨夜の短い鼻ではない。\n上唇の上から顎の下まで、五六寸あまりもぶら下っている、昔の長い鼻である。内供は鼻が一夜の中に、また元の通り長くなったのを知った。そうしてそれと同時に、鼻が短くなった時と同じような、はれぼしたい心もちが、どこからともなく帰って来るのを感じた。\n——こうなれば、もう誰も嘲るものはないにちがいない。\n内供は心の中でこう自分に囑いた。長い鼻をあけ方の秋風にぶらつかせながら。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "10/12/16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 21,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 21 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "3727209f58b5",
+  "source_path": "01_Question_Papers (PYQs)/Department of Japanese Studies/Semester 05/Advanced Text I [SLJ 302].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-09T07:15:09",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination 2016\nSchool of Languages\nM.A. Integrated Japanese, Fifth semester\nSLJ 302\nAdvanced Text I\n3 Hours\n50\nNote: Attempt All Questions from Section A, B and C.\nSection A\n翻訳しなさい。\n(Marks: 3*7=21)\n1 ① その法と云うのは、ただ、湯で鼻を茹でて、その鼻を人に踏ませると云う、極めて簡単なものであった。\n湯は寺の湯屋で、毎日沸かしている。そこで弟子の僧は、指も入れられないような熱い湯を、すぐに提に入れて、湯屋から汲んで来た。しかしじかにこの提へ鼻を入れるとなると、湯気に吹かれて顔を火傷する惧がある。そこで折敷へ穴をあけて、それを提の蓋にして、その穴から鼻を湯の中へ入れる事にした。鼻だけはこの熱い湯の中へ浸しても、少しも熱くないのである。しばらくすると弟子の僧が云った。\n2 ② 内供は慌てて鼻へ手をやった。手にさわるものは、昨夜の短い鼻ではない。\n上唇の上から顎の下まで、五六寸あまりもぶら下っている、昔の長い鼻である。内供は鼻が一夜の中に、また元の通り長くなったのを知った。そうしてそれと同時に、鼻が短くなった時と同じような、はれぼしたい心もちが、どこからともなく帰って来るのを感じた。\n——こうなれば、もう誰も嘲るものはないにちがいない。\n内供は心の中でこう自分に囑いた。長い鼻をあけ方の秋風にぶらつかせながら。"
+}

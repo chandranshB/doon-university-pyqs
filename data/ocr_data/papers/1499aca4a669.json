@@ -1,0 +1,143 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Tenth Semester, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Languages",
+  "program": "M.A. (5 years integrated) in German",
+  "course_code": "SLG-505",
+  "course_title": "Introduction to Philosophy – II",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": "(1X5=5)",
+      "instructions": "Beantworten Sie alle Fragen in einem Satz.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Wie lautet die Devise des chinesischen Meisters Mo Tse, welche die Gedankenwelt des Jeremy Bentham beeinflusste?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Was ist der allgemeine Charakter der Hegelschen Philosophie?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Wie heißt der idealistische Philosoph, der die Natur vor den Geist setzt?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "„Was für eine Philosophie man wählt, hängt davon ab, was für ein Mensch man ist.“ Von wem ist diese Aussage?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Wie heißen die drei Stufen, in denen nach Hegel die Philosophie aufgebaut ist?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": "(5X3=15)",
+      "instructions": "Beantworten Sie beliebige drei der folgenden Fragen.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Was ist und von wem ist die Wissenschaftslehre?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Welche Bedeutung hat die Kunst für Schelling und seine Philosophie?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Welche drei Gedanken treffen in John Stuart Mill zusammen? Gehen Sie kurz darauf ein.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Was ist der absolute Geist? Wo steht er im Vergleich zum subjektiven und objektiven Geist?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Welche Bedeutung hat das Wort aufheben bzw. aufgehoben in Hegelscher Philosophie? Erklären Sie dieses Wort in seinem Zusammenhang.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": "(10X1=10)",
+      "instructions": "Beantworten Sie von den folgenden ywei irgendeine Frage Ihrer Wahl.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Von welchen drei Stadien ist bei Auguste Comte die Rede? Erläutern Sie diese Stadien einigermaßen in Ihren eigenen Worten.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "In welchem Verhältnis stehen Geschichte und Philosophie bei Hegel? Beschreiben Sie dieses Verhältnis einigermaßen in Ihren eigenen Worten.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "4-4-2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "1499aca4a669",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 10/Introduction to Philosophy [slg-505].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-09T07:47:05",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Tenth Semester, 2016\n2016\nSchool of Languages\nM.A. (5 years integrated) in German\nSLG-505\nIntroduction to Philosophy – II\n2 hours\n30\nSection A\n(1X5=5)\nBeantworten Sie alle Fragen in einem Satz.\n1 Wie lautet die Devise des chinesischen Meisters Mo Tse, welche die Gedankenwelt des Jeremy Bentham beeinflusste?\n2 Was ist der allgemeine Charakter der Hegelschen Philosophie?\n3 Wie heißt der idealistische Philosoph, der die Natur vor den Geist setzt?\n4 „Was für eine Philosophie man wählt, hängt davon ab, was für ein Mensch man ist.“ Von wem ist diese Aussage?\n5 Wie heißen die drei Stufen, in denen nach Hegel die Philosophie aufgebaut ist?\nSection B\n(5X3=15)\nBeantworten Sie beliebige drei der folgenden Fragen.\n1 Was ist und von wem ist die Wissenschaftslehre?\n2 Welche Bedeutung hat die Kunst für Schelling und seine Philosophie?\n3 Welche drei Gedanken treffen in John Stuart Mill zusammen? Gehen Sie kurz darauf ein.\n4 Was ist der absolute Geist? Wo steht er im Vergleich zum subjektiven und objektiven Geist?\n5 Welche Bedeutung hat das Wort aufheben bzw. aufgehoben in Hegelscher Philosophie? Erklären Sie dieses Wort in seinem Zusammenhang.\nSection C\n(10X1=10)\nBeantworten Sie von den folgenden ywei irgendeine Frage Ihrer Wahl.\n1 Von welchen drei Stadien ist bei Auguste Comte die Rede? Erläutern Sie diese Stadien einigermaßen in Ihren eigenen Worten.\n2 In welchem Verhältnis stehen Geschichte und Philosophie bei Hegel? Beschreiben Sie dieses Verhältnis einigermaßen in Ihren eigenen Worten."
+}

@@ -1,0 +1,167 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, First Semester, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Communication",
+  "program": "M.A Integrated Communication 5 Years",
+  "course_code": "COMM 105",
+  "course_title": "Economic, Development and Planning",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Time Allowed: 3Hours",
+    "Maximum Marks: 50"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "Write a short note on",
+      "instructions": "Attempt Any Five Questions.",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Inflation?",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Trade deficit?",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "FDI?",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "CRR?",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Strategic Industries?",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "BOP?",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Non-Tariff Barriers",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "Short Answer Type Questions to be answered in about 250 words.",
+      "instructions": "Attempt Any Four Questions.",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What are the reasons of expansion of public sector undertakings in India?",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Explain the functions of World Trade Organization?",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Describe Vodafone tax controversy.",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "What do you understand by Nehruvian concept of ‘socialistic pattern of society’?",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Write a short note on ‘food security in India’.",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "Long Answer Type Questions to be answered in about 750 words.",
+      "instructions": "Attempt Any Two Questions.",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Discuss the impact of demonetization on economy?",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What do you understand by Sensex? Explain its functioning.",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Why India could not become a developed country yet? Explain the barriers in our progress in detail.",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "14112/16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 69,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "dfd9c704d230",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 01/Economic,Development and Planning [comm 105].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-09T07:39:51",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, First Semester, 2016\n2016\nSchool of Communication\nM.A Integrated Communication 5 Years\nCOMM 105\nEconomic, Development and Planning\n3Hours\n50\nTime Allowed: 3Hours\nMaximum Marks: 50\nSECTION: A\nWrite a short note on\nAttempt Any Five Questions.\n1. Inflation?\n2. Trade deficit?\n3. FDI?\n4. CRR?\n5. Strategic Industries?\n6. BOP?\n7. Non-Tariff Barriers\nSECTION: B\nShort Answer Type Questions to be answered in about 250 words.\nAttempt Any Four Questions.\n1. What are the reasons of expansion of public sector undertakings in India?\n2. Explain the functions of World Trade Organization?\n3. Describe Vodafone tax controversy.\n4. What do you understand by Nehruvian concept of ‘socialistic pattern of society’?\n5. Write a short note on ‘food security in India’.\nSECTION: C\nLong Answer Type Questions to be answered in about 750 words.\nAttempt Any Two Questions.\n1. Discuss the impact of demonetization on economy?\n2. What do you understand by Sensex? Explain its functioning.\n3. Why India could not become a developed country yet? Explain the barriers in our progress in detail."
+}

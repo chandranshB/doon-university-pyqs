@@ -1,0 +1,117 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Examination, Fifth Semester, 2014",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "M.A. (5 Years Integrated) Communication",
+  "course_code": "COMMM – 301",
+  "course_title": "Contemporary Issues & Mass Media",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A, B & C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "(Marks: 6x4=24)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Introduce your topic stretching the problem you raised in the study.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "How does the problem of your study counts as a contemporary issue. Explain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What literatures have you consulted for your study, name them.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What solutions have you designed for the raised problem.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What results or conclusion you draw from the study.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Discuss the impact of your study on the society.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(Marks: 4x5=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "How has Media played its role, in the exaggeration of the issue or did a balance repoting, in any FOUR of the following issues. (500-750 words)",
+          "marks": null,
+          "table_markdown": "| India 2050 | FTII controversy | Vyapam case | Naxalite issue |\n| --- | --- | --- | --- |\n| Food Adulteration | Environment and Wildlife Degradation | Intolerance | FDI in Media, |\n| Child Begging | ISIS issue | Rise of You Tube culture in India | Dadri case |\n| Capital Punishment | Net security | Reservation in India | Uniform Civil code |",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": "(Marks: 1x6=6)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Given the background of ongoing tussle on Intolerance, lots have been said and projected by the Media. Write a note on ‘The changing Role of the News Media in Contemporary India’.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "18-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "e42af6334354",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 05/Contemporary Issues and Mass Media [comm-301].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-09T07:12:14",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Examination, Fifth Semester, 2014\nSchool of Communication\nM.A. (5 Years Integrated) Communication\nCOMMM – 301\nContemporary Issues & Mass Media\n3 Hours\n50\nNote: Attempt All Questions from Sections A, B & C.\nSECTION: A\n(Marks: 6x4=24)\n1 Introduce your topic stretching the problem you raised in the study.\n2 How does the problem of your study counts as a contemporary issue. Explain.\n3 What literatures have you consulted for your study, name them.\n4 What solutions have you designed for the raised problem.\n5 What results or conclusion you draw from the study.\n6 Discuss the impact of your study on the society.\nSECTION: B\n(Marks: 4x5=20)\n1 How has Media played its role, in the exaggeration of the issue or did a balance repoting, in any FOUR of the following issues. (500-750 words)\n| India 2050 | FTII controversy | Vyapam case | Naxalite issue |\n| --- | --- | --- | --- |\n| Food Adulteration | Environment and Wildlife Degradation | Intolerance | FDI in Media, |\n| Child Begging | ISIS issue | Rise of You Tube culture in India | Dadri case |\n| Capital Punishment | Net security | Reservation in India | Uniform Civil code |\nSECTION C\n(Marks: 1x6=6)\n1 Given the background of ongoing tussle on Intolerance, lots have been said and projected by the Media. Write a note on ‘The changing Role of the News Media in Contemporary India’."
+}

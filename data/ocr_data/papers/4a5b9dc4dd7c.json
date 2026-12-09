@@ -1,0 +1,138 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Mid-Term Examination, Fifth Semester, 2014",
+  "academic_year": null,
+  "school_department": "SCHOOL OF LANGUAGES",
+  "program": "MA Integrated (Chinese)",
+  "course_code": "LEL – 432",
+  "course_title": "Modern Chinese Literature",
+  "time_allowed": "2 hour",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt all Questions from Section A,B, and C"
+  ],
+  "sections": [
+    {
+      "heading": "Section – A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Explain, the debate, “Literature is only for the sake of literature, or literature must serve a social purpose.",
+          "marks": "(300 words) (Marks: 7x1= 7)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Discuss, Lu Xun’s “life and work” shows that he was tireless radical writer of Modern China.",
+          "marks": "(300 words) (Marks: 7x1= 7)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Analyse, How Lu Xun’s story “A Mad Man’s Diary” criticises China’s centuries old “Man-eating” culture?",
+          "marks": "(250 words) (Marks: 6x1= 6)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Write correct answer in your answer sheet",
+          "marks": "(Marks: 1x10= 10)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Which year Lu Xun was born and which province he belonged to?",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "What was Lu Xun’s real name?",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Which book influenced Lu Xun’s mind?",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Which year Lu Xun was given scholarship to study in Japan?",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "How many years stayed Lu Xun in Japan?",
+              "marks": null
+            },
+            {
+              "label": "6.",
+              "text": "The outcome of the 1911 Revolution disappointed Lu Xun or encouraged him?",
+              "marks": null
+            },
+            {
+              "label": "7.",
+              "text": "Which year Lu Xun Joined the “Anti Qing” movement?",
+              "marks": null
+            },
+            {
+              "label": "8.",
+              "text": "Lu Xun supported the May Fourth movement or opposed it?",
+              "marks": null
+            },
+            {
+              "label": "9.",
+              "text": "Which magazine published Lu Xun’s story “Madman’s Diary”?",
+              "marks": null
+            },
+            {
+              "label": "10.",
+              "text": "What was the title of Lu Xun’s First story collection?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "4a5b9dc4dd7c",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 05/Modern Chinese Literature [lel-432(2014)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-09T07:13:28",
+  "plain_text": "Doon University, Dehradun\nMid-Term Examination, Fifth Semester, 2014\nSCHOOL OF LANGUAGES\nMA Integrated (Chinese)\nLEL – 432\nModern Chinese Literature\n2 hour\n30\nAttempt all Questions from Section A,B, and C\nSection – A\nQ.1 Explain, the debate, “Literature is only for the sake of literature, or literature must serve a social purpose.\nSection – B\nQ.1 Discuss, Lu Xun’s “life and work” shows that he was tireless radical writer of Modern China.\nSection – C\nQ.1 Analyse, How Lu Xun’s story “A Mad Man’s Diary” criticises China’s centuries old “Man-eating” culture?\nQ.2 Write correct answer in your answer sheet\n1. Which year Lu Xun was born and which province he belonged to?\n2. What was Lu Xun’s real name?\n3. Which book influenced Lu Xun’s mind?\n4. Which year Lu Xun was given scholarship to study in Japan?\n5. How many years stayed Lu Xun in Japan?\n6. The outcome of the 1911 Revolution disappointed Lu Xun or encouraged him?\n7. Which year Lu Xun Joined the “Anti Qing” movement?\n8. Lu Xun supported the May Fourth movement or opposed it?\n9. Which magazine published Lu Xun’s story “Madman’s Diary”?\n10. What was the title of Lu Xun’s First story collection?"
+}

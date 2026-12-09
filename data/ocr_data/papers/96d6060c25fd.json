@@ -1,0 +1,122 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, First Semester, 2015",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "M.A. Integrated Communication, 5 Years",
+  "course_code": "COMM-104",
+  "course_title": "Development of Media",
+  "time_allowed": "2 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Short Answer Type Questions to be answered in about 250 words. Attempt Any Five Questions. (Marks: 6X5=30)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Discuss the role of press in independence movement.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain the reasons of expansion of newspaper industry in past two decades.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Discuss the changing role of news media in contemporary society.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Explain the relevance of folk media? Why it should be conserved?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Describe the prospects and problems of press in India.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Why English and vernacular language press had different approach towards British colonialism in pre independent India. Give reasons.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Write a short note on ‘Historical Legacy of the Tribune’.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Long Answer Type Questions to be answered in about 500 words. Attempt Any Two Questions. (Marks: 10X2=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Discuss the contribution of Raja Ram Mohan Roy to the Indian journalism.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is the role of media in society? Do you think Indian media has served the interests of our nation well after the independence?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Discuss the problems of Indian Film Industry.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "14-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "96d6060c25fd",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 01/Development of Media [comm-104].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-09T07:45:47",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, First Semester, 2015\nSchool of Communication\nM.A. Integrated Communication, 5 Years\nCOMM-104\nDevelopment of Media\n2 Hours\n50\nSECTION: A\nShort Answer Type Questions to be answered in about 250 words. Attempt Any Five Questions. (Marks: 6X5=30)\n1 Discuss the role of press in independence movement.\n2 Explain the reasons of expansion of newspaper industry in past two decades.\n3 Discuss the changing role of news media in contemporary society.\n4 Explain the relevance of folk media? Why it should be conserved?\n5 Describe the prospects and problems of press in India.\n6 Why English and vernacular language press had different approach towards British colonialism in pre independent India. Give reasons.\n7 Write a short note on ‘Historical Legacy of the Tribune’.\nSECTION: B\nLong Answer Type Questions to be answered in about 500 words. Attempt Any Two Questions. (Marks: 10X2=20)\n1 Discuss the contribution of Raja Ram Mohan Roy to the Indian journalism.\n2 What is the role of media in society? Do you think Indian media has served the interests of our nation well after the independence?\n3 Discuss the problems of Indian Film Industry."
+}

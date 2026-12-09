@@ -1,0 +1,143 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Third Semester, 2014",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "5 years Integrated MA Programme",
+  "course_code": "COMM-200",
+  "course_title": "Social System and Structure",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: The question paper is divided into three sections. Please read the instructions carefully for each section."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": "(Very Short Answer-Type Questions to be answered in about 25-50 words)",
+      "instructions": "Write short notes on any six of the following- (Marks: 1x 6=6)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Macro and micro perspectives",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Varna",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Jati",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Hypergamy",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Exogamy",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Tali",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Developmental Cycle",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": "(Short Answer-Type Questions to be answered in about 100-200 words)",
+      "instructions": "Answer any two of the following- (Marks: 2x6=12)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Explain the Jajmani system prevalent in the Indian society with examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Identify the chief characteristics of an ‘urban’ settlement. How have they been redefined?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Trace the evolution of villages in the Indian social system.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": "(Long Answer Type Questions to be answered in about 500-700 words)",
+      "instructions": "Attempt any one of the following- (Marks: 12x1=12)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What are the three major paradigms of Sociology?-Explain with examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Outline the six major racial types as discussed in the categorization of B.S. Guha.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "08a5323b17c7",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 03/Social System and Structure [comm-200].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-09T07:51:34",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Third Semester, 2014\nSchool of Communication\n5 years Integrated MA Programme\nCOMM-200\nSocial System and Structure\n2 Hours\n30\nNote: The question paper is divided into three sections. Please read the instructions carefully for each section.\nSECTION A\n(Very Short Answer-Type Questions to be answered in about 25-50 words)\nWrite short notes on any six of the following- (Marks: 1x 6=6)\n1. Macro and micro perspectives\n2. Varna\n3. Jati\n4. Hypergamy\n5. Exogamy\n6. Tali\n7. Developmental Cycle\nSECTION B\n(Short Answer-Type Questions to be answered in about 100-200 words)\nAnswer any two of the following- (Marks: 2x6=12)\n1. Explain the Jajmani system prevalent in the Indian society with examples.\n2. Identify the chief characteristics of an ‘urban’ settlement. How have they been redefined?\n3. Trace the evolution of villages in the Indian social system.\nSECTION C\n(Long Answer Type Questions to be answered in about 500-700 words)\nAttempt any one of the following- (Marks: 12x1=12)\n1. What are the three major paradigms of Sociology?-Explain with examples.\n2. Outline the six major racial types as discussed in the categorization of B.S. Guha."
+}

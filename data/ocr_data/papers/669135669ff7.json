@@ -1,0 +1,136 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "First Semester Make Up Examination, 2014",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "MA Integrated Chinese/Spanish/German/French/Japanese",
+  "course_code": "LGN-401",
+  "course_title": "India Since 1947",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A & Section B & any two questions from Section C"
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Attempt all questions (5*2=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Define Demographic-Transition.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Define Scarcity",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What do you understand by problem of choice?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "How do you define a phenomenon which meets the present generation needs without compromising the future generation?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Two reasons behind population growth ______ & ______",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt any 4 questions (3*4=12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain PPC.(use diagram )",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is the difference between a developed & underdeveloped economy.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Differentiate between birth rate & death rate. How would you define the difference between the two?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Differentiate between economic growth & economic development.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Attempt any 1 question (1*10=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Put some light on the condition of Indian economy at the time of Independence. Elaborate the points.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Do you think our government takes necessary steps to increase social welfare in our economy? What other steps can be suggested to increase economic well being of our country?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 32,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "669135669ff7",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 01/India Since 1947 [lgn-401]_907.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-09T07:57:46",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFirst Semester Make Up Examination, 2014\nSchool of Languages\nMA Integrated Chinese/Spanish/German/French/Japanese\nLGN-401\nIndia Since 1947\n2 Hours\n30\nNote: Attempt All Questions from Sections A & Section B & any two questions from Section C\nSection A\nAttempt all questions (5*2=10)\n1 Define Demographic-Transition.\n2 Define Scarcity\n3 What do you understand by problem of choice?\n4 How do you define a phenomenon which meets the present generation needs without compromising the future generation?\n5 Two reasons behind population growth ______ & ______\nSection B\nAttempt any 4 questions (3*4=12)\n1 Explain PPC.(use diagram )\n2 What is the difference between a developed & underdeveloped economy.\n3 Differentiate between birth rate & death rate. How would you define the difference between the two?\n4 Differentiate between economic growth & economic development.\nSection C\nAttempt any 1 question (1*10=10)\n1 Put some light on the condition of Indian economy at the time of Independence. Elaborate the points.\n2 Do you think our government takes necessary steps to increase social welfare in our economy? What other steps can be suggested to increase economic well being of our country?"
+}

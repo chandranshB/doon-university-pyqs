@@ -1,0 +1,171 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "First Semester Examination, 2014",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "MA Integrated Chinese/Spanish/German/French/Japanese",
+  "course_code": "LGN-401",
+  "course_title": "India Since 1947",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A & Section B & any two questions from Section C"
+  ],
+  "sections": [
+    {
+      "heading": "Section A (Attempt all questions)",
+      "subheading": null,
+      "instructions": "(1*6=8)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Economic growth is a __________ phenomenon. (Quantitative/Qualitative/both qualitative & quantitative).",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "The term used to defined shortage is __________.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "The diagrammatic representation of defining economic problems for any economy is shown by __________.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "The phenomenon which meets the present generation needs without compromising the future generation to meet their needs is called as __________",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "The statistical study of human population is termed as __________ which means __________.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Two reasons behind population growth __________ & __________.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B (Attempt any 4 questions)",
+      "subheading": null,
+      "instructions": "(3*4=12)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What defines the ‘problem of choice’ in any economy? Why does it arise?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Differentiate between developed & underdeveloped economy.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "According to your perception, what are the changes that took place in our economy, over a period of time, have benefitted the country’s economic well being?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Differentiate between economic growth & economic development.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Explain the following:-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Birth rate",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Death rate",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Mortality rate",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Population growth",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section C (Attempt any 1 question)",
+      "subheading": null,
+      "instructions": "(1*10=10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Describe the characteristics of the Indian economy at the eve of Independence.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Do you think that the government is taking enough steps to bring out development in an economy? How? Suppose you are a member of the planning body, what measures do you suggest as a member f Planning body?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "684c5b3b84df",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 01/India Since 1947 [lgn-401(2014)]_572.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-09T07:18:38",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFirst Semester Examination, 2014\nSchool of Languages\nMA Integrated Chinese/Spanish/German/French/Japanese\nLGN-401\nIndia Since 1947\n2 Hours\n30\nNote: Attempt All Questions from Sections A & Section B & any two questions from Section C\nSection A (Attempt all questions)\n(1*6=8)\n1. Economic growth is a __________ phenomenon. (Quantitative/Qualitative/both qualitative & quantitative).\n2. The term used to defined shortage is __________.\n3. The diagrammatic representation of defining economic problems for any economy is shown by __________.\n4. The phenomenon which meets the present generation needs without compromising the future generation to meet their needs is called as __________\n5. The statistical study of human population is termed as __________ which means __________.\n6. Two reasons behind population growth __________ & __________.\nSection B (Attempt any 4 questions)\n(3*4=12)\n1. What defines the ‘problem of choice’ in any economy? Why does it arise?\n2. Differentiate between developed & underdeveloped economy.\n3. According to your perception, what are the changes that took place in our economy, over a period of time, have benefitted the country’s economic well being?\n4. Differentiate between economic growth & economic development.\n5. Explain the following:-\na) Birth rate\nb) Death rate\nc) Mortality rate\nd) Population growth\nSection C (Attempt any 1 question)\n(1*10=10)\n1. Describe the characteristics of the Indian economy at the eve of Independence.\n2. Do you think that the government is taking enough steps to bring out development in an economy? How? Suppose you are a member of the planning body, what measures do you suggest as a member f Planning body?"
+}

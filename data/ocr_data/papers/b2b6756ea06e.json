@@ -1,0 +1,157 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Question Paper: End-Semester Examination",
+  "academic_year": "Sep 2015 – Dec 2015",
+  "school_department": "School of Environment and Natural Resources",
+  "program": "Ph.D. Environmental Science (First Semester)",
+  "course_code": "EES-710",
+  "course_title": "Research Methodology",
+  "time_allowed": "3:00 Hrs",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Give answers to any FIVE questions: (Marks: 2 x 5 = 10)",
+      "questions": [
+        {
+          "num": "(i)",
+          "text": "What are the common errors in defining a research problem?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(ii)",
+          "text": "Draw a flow diagram of overall research process.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(iii)",
+          "text": "What is a problem tree?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(iv)",
+          "text": "Define “h-index” and “Journal Impact Factor”",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(v)",
+          "text": "What is SCI?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(vi)",
+          "text": "What is LFA?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Give answers to any FOUR questions: (Marks: 5 x 4 = 20)",
+      "questions": [
+        {
+          "num": "(a)",
+          "text": "What is research method and research methodology? How they are different to each other? Explain with proper examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(b)",
+          "text": "Describe the process of communication of scientific results in scientific Journal.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(c)",
+          "text": "Explain the processes involved in conceptual framework development using biodiversity as an example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(d)",
+          "text": "List the advantages and disadvantages of LFA technique in project formulation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(e)",
+          "text": "What is research design? What is the need for research design? List the features of a good design.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Give answer to any TWO question: (Marks: 10 x 2 = 20)",
+      "questions": [
+        {
+          "num": "(1)",
+          "text": "Define Priority? Describe the steps involved in research priority setting.",
+          "marks": "(Marks: 2 + 8)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(2)",
+          "text": "Discuss the various steps involved in designing questionnaires.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(3)",
+          "text": "What is research problem? Why it is necessary to define a research problem? Write a paragraph on time management to enable competitiveness in R & D.",
+          "marks": "(Marks: 2 + 2 + 6)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "22-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "b2b6756ea06e",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 01/Research Methodology [ees-710].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-09T07:17:28",
+  "plain_text": "Doon University\nQuestion Paper: End-Semester Examination\nSep 2015 – Dec 2015\nSchool of Environment and Natural Resources\nPh.D. Environmental Science (First Semester)\nEES-710\nResearch Methodology\n3:00 Hrs\n50\nSection A\nGive answers to any FIVE questions: (Marks: 2 x 5 = 10)\n(i) What are the common errors in defining a research problem?\n(ii) Draw a flow diagram of overall research process.\n(iii) What is a problem tree?\n(iv) Define “h-index” and “Journal Impact Factor”\n(v) What is SCI?\n(vi) What is LFA?\nSection B\nGive answers to any FOUR questions: (Marks: 5 x 4 = 20)\n(a) What is research method and research methodology? How they are different to each other? Explain with proper examples.\n(b) Describe the process of communication of scientific results in scientific Journal.\n(c) Explain the processes involved in conceptual framework development using biodiversity as an example.\n(d) List the advantages and disadvantages of LFA technique in project formulation.\n(e) What is research design? What is the need for research design? List the features of a good design.\nSection C\nGive answer to any TWO question: (Marks: 10 x 2 = 20)\n(1) Define Priority? Describe the steps involved in research priority setting.\n(2) Discuss the various steps involved in designing questionnaires.\n(3) What is research problem? Why it is necessary to define a research problem? Write a paragraph on time management to enable competitiveness in R & D."
+}

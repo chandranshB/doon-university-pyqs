@@ -1,0 +1,129 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, December 2016",
+  "academic_year": "Third Semester (2015- 17)",
+  "school_department": "School of Media & Communication Studies",
+  "program": "M.A in Media & Communication Studies",
+  "course_code": "COMM-622",
+  "course_title": "Global Communication.",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Answer the questions as per instructions for different sections."
+  ],
+  "sections": [
+    {
+      "heading": "Section-A",
+      "subheading": null,
+      "instructions": "(2x5 = 10 marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write short notes on the following (approx. 100 words each):",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "I.",
+              "text": "Digital activism.",
+              "marks": null
+            },
+            {
+              "label": "II.",
+              "text": "Conglomerate media ownership.",
+              "marks": null
+            },
+            {
+              "label": "III.",
+              "text": "NWICO.",
+              "marks": null
+            },
+            {
+              "label": "IV.",
+              "text": "Media Dependency Theory.",
+              "marks": null
+            },
+            {
+              "label": "V.",
+              "text": "Hegemony.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section-B",
+      "subheading": null,
+      "instructions": "(08x2 = 16 marks) Answer the following questions (approx. 500 words each):",
+      "questions": [
+        {
+          "num": "2",
+          "text": "What is public diplomacy? Explain with suitable examples different strategies of public diplomacy to shape global opinion.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Write an essay on “Media Imperialism”.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section-C",
+      "subheading": null,
+      "instructions": "(12x2 = 24 marks) Answer any two of the following questions (approx. 800 words each):",
+      "questions": [
+        {
+          "num": "4",
+          "text": "What is structural imperialism? Explain it with examples in Indian as well as American context.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Explain Indian Diaspora. How Indian Diaspora help to strengthen India's soft power? Discuss.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Define propaganda theory. Discuss different techniques of propaganda with suitable example(s).",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "17-12-16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "a00b7cb7725b",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 03/Global Communication [comm 622].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-09T07:53:00",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, December 2016\nThird Semester (2015- 17)\nSchool of Media & Communication Studies\nM.A in Media & Communication Studies\nCOMM-622\nGlobal Communication.\n3 Hours\n50\nAnswer the questions as per instructions for different sections.\nSection-A\n(2x5 = 10 marks)\n1 Write short notes on the following (approx. 100 words each):\nI. Digital activism.\nII. Conglomerate media ownership.\nIII. NWICO.\nIV. Media Dependency Theory.\nV. Hegemony.\nSection-B\n(08x2 = 16 marks) Answer the following questions (approx. 500 words each):\n2 What is public diplomacy? Explain with suitable examples different strategies of public diplomacy to shape global opinion.\n3 Write an essay on “Media Imperialism”.\nSection-C\n(12x2 = 24 marks) Answer any two of the following questions (approx. 800 words each):\n4 What is structural imperialism? Explain it with examples in Indian as well as American context.\n5 Explain Indian Diaspora. How Indian Diaspora help to strengthen India's soft power? Discuss.\n6 Define propaganda theory. Discuss different techniques of propaganda with suitable example(s)."
+}

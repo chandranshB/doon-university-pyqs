@@ -1,0 +1,147 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Final Term Examination, 2015",
+  "academic_year": null,
+  "school_department": "School of Social Science",
+  "program": "M.Sc. Semester-IIIrd (Economics)",
+  "course_code": "SSEI-212",
+  "course_title": "International Economics-I",
+  "time_allowed": "3hrs",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section - A",
+      "subheading": null,
+      "instructions": "Attempt all questions Marks: 4x3 = 12",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Write short note on:-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Give main assumptions of Ohlin's theory of trade.",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Haberler-Opportunity Cost",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Forward and Backward linkages",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "Factor Endowment",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section - B",
+      "subheading": null,
+      "instructions": "Attempt any three questions. Marks: 3x6 = 18",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "What reasons did Prebisch, Singer and Myrdal give for their belief that the commodity terms of trade of developing nations have tendency to deteriorate over time?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Explain how do factors like growth, reciprocal demand and technology influence the terms of trade.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "What is meant by disequilibrium in balance of payment? Explain main causes of adverse balance of payment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.4",
+          "text": "What does the factor-price equalization theorem postulate?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - C",
+      "subheading": null,
+      "instructions": "Attempt any two questions. Marks: 2x10 = 20",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Discuss the impact of international trade on economic growth. Also discuss the position of trade and growth in underdeveloped economies according to Prof. Myrdal and Prof. M.P.Todaro.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Write short note on the following:-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Various Terms of trade",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Factor Intensity Reversal",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.3",
+          "text": "Discuss briefly the rise and fall of the Bretton Wood System.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "22-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "61dfc68824b6",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 03/International Economics-I [ssei-212].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-09T07:42:25",
+  "plain_text": "Doon University, Dehradun\nFinal Term Examination, 2015\nSchool of Social Science\nM.Sc. Semester-IIIrd (Economics)\nSSEI-212\nInternational Economics-I\n3hrs\n50\nSection - A\nAttempt all questions Marks: 4x3 = 12\nQ.1 Write short note on:-\n(a) Give main assumptions of Ohlin's theory of trade.\n(b) Haberler-Opportunity Cost\n(c) Forward and Backward linkages\n(d) Factor Endowment\nSection - B\nAttempt any three questions. Marks: 3x6 = 18\nQ.1 What reasons did Prebisch, Singer and Myrdal give for their belief that the commodity terms of trade of developing nations have tendency to deteriorate over time?\nQ.2 Explain how do factors like growth, reciprocal demand and technology influence the terms of trade.\nQ.3 What is meant by disequilibrium in balance of payment? Explain main causes of adverse balance of payment.\nQ.4 What does the factor-price equalization theorem postulate?\nSection - C\nAttempt any two questions. Marks: 2x10 = 20\nQ.1 Discuss the impact of international trade on economic growth. Also discuss the position of trade and growth in underdeveloped economies according to Prof. Myrdal and Prof. M.P.Todaro.\nQ.2 Write short note on the following:-\n(a) Various Terms of trade\n(b) Factor Intensity Reversal\nQ.3 Discuss briefly the rise and fall of the Bretton Wood System."
+}

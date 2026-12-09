@@ -1,0 +1,213 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2017, Semester IV",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A Integrated (Chinese)",
+  "course_code": "SLC 209",
+  "course_title": "Introduction to Chinese Culture – II",
+  "time_allowed": "1 Hour",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section: A 填空，请选择 10 个。",
+      "subheading": null,
+      "instructions": "(Marks: 10X1=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "兵马俑的出土轰动了世界，西方人称兵马俑______。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "开辟丝绸之路的是____时期的外交家______。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "性是____的家族的称号。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "兵马俑是一支____品。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "孔子是____时期的思想家。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "记载孔子教育和教学方法的古代书籍是______。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "敦煌石窟是____、____、____结合位一体的艺术，其中最著名的是______。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "玄奘沿着丝绸之路来印度取经的故事就是有名的______。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "性起源于____社会。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "孔子说：“三人行，______”。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "11",
+          "text": "______是世界上最早取丝织锦的国家。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "12",
+          "text": "继承孔子思想的人是______。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section :B 回答问题，请选择 5 个。",
+      "subheading": null,
+      "instructions": "(Marks: 5X2=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "中国的姓氏可以分为多种？对每一种提个例子。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "中国四大发明中除了造纸和火药以外还有哪些？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "丝绸之路是什么？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "中国著名的四大石窟是哪些？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "兵马俑目前挖掘了多少个俑坑？这些坑里挖掘了什么东西？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "孔子“仁”的思想主要有哪些方面的内容？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "中国人的姓名有什么特点？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section: C 回答问题，请选择 2 个。",
+      "subheading": null,
+      "instructions": "(Marks: 2X5=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "谈一谈姓氏的来源主要有几种？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "举例子说兵马俑的主要艺术特色。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "谈一谈孔子的教育思想。你认为她的教育思想对今天的教学还有一定的意义？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "20-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "a65ac0d39bd0",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 04/Introduction to Chinese Culture-II [SLC 209]_1379.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-09T07:43:42",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2017, Semester IV\nSchool of Languages\nM.A Integrated (Chinese)\nSLC 209\nIntroduction to Chinese Culture – II\n1 Hour\n30\nSection: A 填空，请选择 10 个。\n(Marks: 10X1=10)\n1 兵马俑的出土轰动了世界，西方人称兵马俑______。\n2 开辟丝绸之路的是____时期的外交家______。\n3 性是____的家族的称号。\n4 兵马俑是一支____品。\n5 孔子是____时期的思想家。\n6 记载孔子教育和教学方法的古代书籍是______。\n7 敦煌石窟是____、____、____结合位一体的艺术，其中最著名的是______。\n8 玄奘沿着丝绸之路来印度取经的故事就是有名的______。\n9 性起源于____社会。\n10 孔子说：“三人行，______”。\n11 ______是世界上最早取丝织锦的国家。\n12 继承孔子思想的人是______。\nSection :B 回答问题，请选择 5 个。\n(Marks: 5X2=10)\n1 中国的姓氏可以分为多种？对每一种提个例子。\n2 中国四大发明中除了造纸和火药以外还有哪些？\n3 丝绸之路是什么？\n4 中国著名的四大石窟是哪些？\n5 兵马俑目前挖掘了多少个俑坑？这些坑里挖掘了什么东西？\n6 孔子“仁”的思想主要有哪些方面的内容？\n7 中国人的姓名有什么特点？\nSection: C 回答问题，请选择 2 个。\n(Marks: 2X5=10)\n1 谈一谈姓氏的来源主要有几种？\n2 举例子说兵马俑的主要艺术特色。\n3 谈一谈孔子的教育思想。你认为她的教育思想对今天的教学还有一定的意义？"
+}

@@ -1,0 +1,124 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Second Semester, 2015-16",
+  "academic_year": "2015-16",
+  "school_department": "Department of Physics, School of Physical Sciences",
+  "program": "M.Sc. Physics 2 Years programme",
+  "course_code": "PHC-455",
+  "course_title": "Mathematical and Computational Physics",
+  "time_allowed": "2Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Attempt All Questions. (Marks:1.5 X 4 =6)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write down the types of errors in computation. Explain with the examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Give examples of subroutines and function calls in a function. Write down their significance in programming.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Write down a program to interchange the values of two numbers.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Prepare a program to calculate the factorial of an integer using a “do-loop”.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Attempt All Questions. (Marks: 4 X 3=12)",
+      "questions": [
+        {
+          "num": "5",
+          "text": "Write down a program to sort a list of 5 integers.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "A particle with mass m = 2500kg is revolving around another mass M = 5e100 kg. Write down a program to find out the escape velocity of this system. Then prepare a table of 30 positions of the smaller particle revolving around the heavier particle in a circle with the velocity of half of escape velocity.(The gravitational constant is 6.674 e-11 m³kg⁻¹s⁻². Pi = 355 / 113)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Find out the root of the equation 5 sin(x) - 4 = 0 using Newton Raphson method.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C Attempt All Questions.",
+      "subheading": null,
+      "instructions": "(Marks: 6X 2=12)",
+      "questions": [
+        {
+          "num": "8",
+          "text": "Write down the mathematical theorems required to apply the root finding method using the bisection method. Find out the root of the function 3x + 5 = 0 upto the accuracy of 0.001.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "Write down the method of Newton Raphson for the root finding. Derive the error term and the convergence rate for this. Show and explain the conditions where the method fails.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "1/04/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "711dfee7c9f8",
+  "source_path": "01_Question_Papers (PYQs)/Department of Physics/M.Sc- Integrated Physics/Semester 02/Mathematical and Computational Physics [phc-455].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-09T07:49:06",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Second Semester, 2015-16\n2015-16\nDepartment of Physics, School of Physical Sciences\nM.Sc. Physics 2 Years programme\nPHC-455\nMathematical and Computational Physics\n2Hours\n30\nNote: Attempt All Questions from Sections A,B,C.\nSECTION: A\nAttempt All Questions. (Marks:1.5 X 4 =6)\n1 Write down the types of errors in computation. Explain with the examples.\n2 Give examples of subroutines and function calls in a function. Write down their significance in programming.\n3 Write down a program to interchange the values of two numbers.\n4 Prepare a program to calculate the factorial of an integer using a “do-loop”.\nSECTION: B\nAttempt All Questions. (Marks: 4 X 3=12)\n5 Write down a program to sort a list of 5 integers.\n6 A particle with mass m = 2500kg is revolving around another mass M = 5e100 kg. Write down a program to find out the escape velocity of this system. Then prepare a table of 30 positions of the smaller particle revolving around the heavier particle in a circle with the velocity of half of escape velocity.(The gravitational constant is 6.674 e-11 m³kg⁻¹s⁻². Pi = 355 / 113)\n7 Find out the root of the equation 5 sin(x) - 4 = 0 using Newton Raphson method.\nSECTION: C Attempt All Questions.\n(Marks: 6X 2=12)\n8 Write down the mathematical theorems required to apply the root finding method using the bisection method. Find out the root of the function 3x + 5 = 0 upto the accuracy of 0.001.\n9 Write down the method of Newton Raphson for the root finding. Derive the error term and the convergence rate for this. Show and explain the conditions where the method fails."
+}

@@ -1,0 +1,122 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Final Examination, Fourth Semester, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Languages",
+  "program": "M. A. Integrated (Chinese, Spanish, German, French, Japanese)",
+  "course_code": "LEL – 431",
+  "course_title": "Sino-Indian Relations through History – II",
+  "time_allowed": "3hour",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt all Questions from Section A, B, and C"
+  ],
+  "sections": [
+    {
+      "heading": "Section – A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Explain, Rajeev Gandhi's visit (December 1988) and A.B. Vajpayee's visit to China (June 2003) Improved Sino-Indian Relations",
+          "marks": "1x10=10",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "While Explaining, the two deferent Economics system of India and China, Discuss the Economic Relations of India and China.",
+          "marks": "1x10=10",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Discuss, how Post-Mao cultural relations between Indian and China are prospering year by year?",
+          "marks": "1x10=10",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "In your view, China is a “friend or foe or rival”? Keeping in mind that China is an emerging global power, what measures would you suggest to improve relations with China.",
+          "marks": "1x10=10",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Write correct answer in your answer sheet.",
+          "marks": "2x5=10",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "How many times Chinese Premier Zhou Enlai visited India to solve Border dispute?",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Which year Pakistan settled its Border dispute with China?",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "What was the attitude of China during the Indo-Pak Kargil war?",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Who was Mohammed Ali Bogra?",
+              "marks": null
+            },
+            {
+              "label": "e)",
+              "text": "Which year Chinese President Jiang Zemin visited India?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "4/6/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "60fed3ede03a",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 04/Sino-Indian Relations through History-II [lel-431].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-09T07:48:42",
+  "plain_text": "Doon University, Dehradun\nFinal Examination, Fourth Semester, 2016\n2016\nSchool of Languages\nM. A. Integrated (Chinese, Spanish, German, French, Japanese)\nLEL – 431\nSino-Indian Relations through History – II\n3hour\n50\nAttempt all Questions from Section A, B, and C\nSection – A\nQ.1 Explain, Rajeev Gandhi's visit (December 1988) and A.B. Vajpayee's visit to China (June 2003) Improved Sino-Indian Relations\nSection – B\nQ.1 While Explaining, the two deferent Economics system of India and China, Discuss the Economic Relations of India and China.\nQ.2 Discuss, how Post-Mao cultural relations between Indian and China are prospering year by year?\nSection – C\nQ.1 In your view, China is a “friend or foe or rival”? Keeping in mind that China is an emerging global power, what measures would you suggest to improve relations with China.\nQ.2 Write correct answer in your answer sheet.\na) How many times Chinese Premier Zhou Enlai visited India to solve Border dispute?\nb) Which year Pakistan settled its Border dispute with China?\nc) What was the attitude of China during the Indo-Pak Kargil war?\nd) Who was Mohammed Ali Bogra?\ne) Which year Chinese President Jiang Zemin visited India?"
+}

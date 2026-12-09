@@ -1,0 +1,158 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Final Examination Dec, 2016",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "MA Integrated (Chinese)",
+  "course_code": "Course(38)-432",
+  "course_title": "Modern Chinese Literature",
+  "time_allowed": "3 hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt all questions section from A,B and C"
+  ],
+  "sections": [
+    {
+      "heading": "Section – A",
+      "subheading": null,
+      "instructions": "Answer all questions (400 words) .",
+      "questions": [
+        {
+          "num": "Q.1.",
+          "text": "Discuss, Lu Xun picked up his characters from street and voiced them. Luxan's characters were read and discussed throughout China.",
+          "marks": "(Marks10x1=10)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – B",
+      "subheading": null,
+      "instructions": "Answer all questions (400 words).",
+      "questions": [
+        {
+          "num": "Q.1.",
+          "text": "Analyse, how Luxun's Story “A Mad Man's diary speaks against The Man eating” culture.",
+          "marks": "(Marks 10x1=10)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2.",
+          "text": "Analyse, Lu Xun's Story “the true Story of AhQ;” in your view AhQ is a positive character or negative or both.",
+          "marks": "(Marks 10x1=10)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – C",
+      "subheading": null,
+      "instructions": "Answer all questions (400 words each)",
+      "questions": [
+        {
+          "num": "Q.1.",
+          "text": "Discuss, while making a portrait of Kong Yi Ji, Lu Xun Spoke against “Confucius”",
+          "marks": "(Marks 10x1=10)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2.",
+          "text": "Write correct answer in your answer sheet",
+          "marks": "(Marks 1x10=10)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Which year, Lu Xun accepted the professorship at Xiamen University?",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Whether “AhQ” is torn between submission and revolt?",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Which year, Lu Xun founded the magazine “the torrent”?",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Which province Lu Xun belonged to?",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "Who says “Save the Children”?",
+              "marks": null
+            },
+            {
+              "label": "6.",
+              "text": "Whose statement is this; “Kong Yi Je may be dead”?",
+              "marks": null
+            },
+            {
+              "label": "7.",
+              "text": "Who suffers from “Spiritual victory”?",
+              "marks": null
+            },
+            {
+              "label": "8.",
+              "text": "Which was AhQ's native “Village”?",
+              "marks": null
+            },
+            {
+              "label": "9.",
+              "text": "In WeiJiang village “Who does odd job for others”?",
+              "marks": null
+            },
+            {
+              "label": "10.",
+              "text": "AhQ is happy or not with the outcome of 1911 Revolution?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "location": "header",
+      "printed_text": "March",
+      "corrected_text": "Dec",
+      "kind": "handwritten_override",
+      "likely_intent": "genuine_correction"
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "12/12/16",
+    "(L1L)"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "minor_errata",
+    "score": 94,
+    "accounted_marks": 1200,
+    "declared_max_marks": 50,
+    "header_errata": [
+      "'March' corrected to 'Dec' in scan (header)"
+    ],
+    "warnings": []
+  },
+  "id": "10ae8ae0c0cf",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 03/Modern Chinese Literature [LEL 432]_1050.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-09T07:46:31",
+  "plain_text": "Doon University, Dehradun\nFinal Examination Dec, 2016\nSchool of Languages\nMA Integrated (Chinese)\nCourse(38)-432\nModern Chinese Literature\n3 hours\n50\nAttempt all questions section from A,B and C\nSection – A\nAnswer all questions (400 words) .\nQ.1. Discuss, Lu Xun picked up his characters from street and voiced them. Luxan's characters were read and discussed throughout China.\nSection – B\nAnswer all questions (400 words).\nQ.1. Analyse, how Luxun's Story “A Mad Man's diary speaks against The Man eating” culture.\nQ.2. Analyse, Lu Xun's Story “the true Story of AhQ;” in your view AhQ is a positive character or negative or both.\nSection – C\nAnswer all questions (400 words each)\nQ.1. Discuss, while making a portrait of Kong Yi Ji, Lu Xun Spoke against “Confucius”\nQ.2. Write correct answer in your answer sheet\n1. Which year, Lu Xun accepted the professorship at Xiamen University?\n2. Whether “AhQ” is torn between submission and revolt?\n3. Which year, Lu Xun founded the magazine “the torrent”?\n4. Which province Lu Xun belonged to?\n5. Who says “Save the Children”?\n6. Whose statement is this; “Kong Yi Je may be dead”?\n7. Who suffers from “Spiritual victory”?\n8. Which was AhQ's native “Village”?\n9. In WeiJiang village “Who does odd job for others”?\n10. AhQ is happy or not with the outcome of 1911 Revolution?"
+}

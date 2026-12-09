@@ -1,0 +1,141 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Final-Term Examination, 2015",
+  "academic_year": null,
+  "school_department": "School of Social Science",
+  "program": "M.A Semester-Ist (Economics), M.Sc Semester-7th",
+  "course_code": "SSE-510,SSEI510",
+  "course_title": "Microeconomics-I/ Advanced Microeconomics-I",
+  "time_allowed": "3hrs",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section - A",
+      "subheading": null,
+      "instructions": "Attempt all questions Marks:5x3 = 15",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Write short note on :-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Substitution Effect",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Barometric Price Leadership",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "law of Equi-Marginal",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "Conditions for market equilibrium",
+              "marks": null
+            },
+            {
+              "label": "(e)",
+              "text": "Value Paradox",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section - B",
+      "subheading": null,
+      "instructions": "Attempt any three questions. Marks:3x5 =15",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "\"Tangency between indifference curve and price line is an expression of the proportionality between marginal utilities and price.\" Explain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "What is cartel? Explain how a cartel determines price and output under it?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "How does a monopolist maximize profits?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.4",
+          "text": "Briefly explain Modern theory of cost.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - C",
+      "subheading": null,
+      "instructions": "Attempt any two questions Marks:2x10 =20",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Distinguish price leadership of a dominant firm from price leadership of a low cost firm in an oligopoly industry.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "How equilibrium can be determined with free entry of new firms and with price competition under monopolistic market.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "What is Cobb- Douglas production function? Give its properties with proof?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "15-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "0ea2359fc346",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/M.A. Economics/Semester 01/Microeconomics-I_ Advanced Microeconomics-I [sse-510].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-09T07:17:56",
+  "plain_text": "Doon University, Dehradun\nFinal-Term Examination, 2015\nSchool of Social Science\nM.A Semester-Ist (Economics), M.Sc Semester-7th\nSSE-510,SSEI510\nMicroeconomics-I/ Advanced Microeconomics-I\n3hrs\n50\nSection - A\nAttempt all questions Marks:5x3 = 15\nQ.1 Write short note on :-\n(a) Substitution Effect\n(b) Barometric Price Leadership\n(c) law of Equi-Marginal\n(d) Conditions for market equilibrium\n(e) Value Paradox\nSection - B\nAttempt any three questions. Marks:3x5 =15\nQ.1 \"Tangency between indifference curve and price line is an expression of the proportionality between marginal utilities and price.\" Explain.\nQ.2 What is cartel? Explain how a cartel determines price and output under it?\nQ.3 How does a monopolist maximize profits?\nQ.4 Briefly explain Modern theory of cost.\nSection - C\nAttempt any two questions Marks:2x10 =20\nQ.1 Distinguish price leadership of a dominant firm from price leadership of a low cost firm in an oligopoly industry.\nQ.2 How equilibrium can be determined with free entry of new firms and with price competition under monopolistic market.\nQ.3 What is Cobb- Douglas production function? Give its properties with proof?"
+}

@@ -1,0 +1,110 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Third Semester, 2012",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "M.A. Communication",
+  "course_code": "COMMM-623",
+  "course_title": "Media Technologies & Public Policies",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt questions from both sections, A and B."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "Attempt any FOUR questions. Each question is to be answered in about 400 words. (Marks: 5 x 4 = 20) Write short notes on the following. Explain with examples wherever appropriate.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "“Adaptation” and “exaptation” with reference to media technology.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "“Media policy” vs “information policy”.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Media and “public interest”.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Democracy and policy-making.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Broadcast “self-regulation” in India.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": "Attempt any TWO Question. To be answered in about 1,200 words. (Marks: 15 x 2 = 30)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Discuss recent debates/controversies/developments in internet-related policies in India.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Discuss the use/misuse/abuse of the Supreme Court’s 1995 “airwaves” judgement with reference to the requirements of democracy.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Propose the outlines of a comprehensive policy framework for convergent media in India. State the normative basis of your choices for all three aspects, namely structure, infrastructure and content.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "13/12/2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "4d9aa63feaab",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 03/Media Technologies and Public Policies [comm-623].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-09T07:54:07",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Third Semester, 2012\nSchool of Communication\nM.A. Communication\nCOMMM-623\nMedia Technologies & Public Policies\n3 Hours\n50\nNote: Attempt questions from both sections, A and B.\nSECTION A\nAttempt any FOUR questions. Each question is to be answered in about 400 words. (Marks: 5 x 4 = 20) Write short notes on the following. Explain with examples wherever appropriate.\n1 “Adaptation” and “exaptation” with reference to media technology.\n2 “Media policy” vs “information policy”.\n3 Media and “public interest”.\n4 Democracy and policy-making.\n5 Broadcast “self-regulation” in India.\nSECTION C\nAttempt any TWO Question. To be answered in about 1,200 words. (Marks: 15 x 2 = 30)\n1 Discuss recent debates/controversies/developments in internet-related policies in India.\n2 Discuss the use/misuse/abuse of the Supreme Court’s 1995 “airwaves” judgement with reference to the requirements of democracy.\n3 Propose the outlines of a comprehensive policy framework for convergent media in India. State the normative basis of your choices for all three aspects, namely structure, infrastructure and content."
+}

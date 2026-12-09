@@ -1,0 +1,157 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Final-Term Examination, 2015",
+  "academic_year": null,
+  "school_department": "School of Social Science",
+  "program": "M.A Semester-IIIrd (Economics)",
+  "course_code": "SSE652",
+  "course_title": "International Trade and International Finance",
+  "time_allowed": "3hrs",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section - A",
+      "subheading": null,
+      "instructions": "Attempt all questions Marks:5x3 = 15",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Write short note on :-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Commodity terms of trade and Income terms of trade",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Dumping",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Offer curves",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "Expenditure switching and Expenditure changing policy",
+              "marks": null
+            },
+            {
+              "label": "(e)",
+              "text": "Conditions for Stability of foreign exchange market",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section - B",
+      "subheading": null,
+      "instructions": "Attempt any three questions. Marks:3x5 =15",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "How can we measure the change.in the welfare of the nation as a result of growth and trade when nation is too small to affect relative commodity prices?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Explain how Leontief paradox leads to rejection of the H-O (Heckscher-Ohlin) theorem?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "What is meant by trade creation? What is welfare effects will a trade-creating customs union have on member nations and rest of the world?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.4",
+          "text": "Compare partial equilibrium effect of a tariff and a quota on trade.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - C",
+      "subheading": null,
+      "instructions": "Attempt any two questions. Marks:2x10 =20",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "What is meant by production and consumption being pro-trade, antitrade or neutral? Explain these terms with the help of suitable diagrams?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Write short note on any two",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Rybczynski Theorem",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Immisering Growth",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Optimum Tariff",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.3",
+          "text": "Which policy is more effective under fixed exchange rate system? How it works in this system?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "19-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "32773e0eda66",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/M.A. Economics/Semester 03/International Trade and International Finance [sse-652].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-09T07:58:09",
+  "plain_text": "Doon University, Dehradun\nFinal-Term Examination, 2015\nSchool of Social Science\nM.A Semester-IIIrd (Economics)\nSSE652\nInternational Trade and International Finance\n3hrs\n50\nSection - A\nAttempt all questions Marks:5x3 = 15\nQ.1 Write short note on :-\n(a) Commodity terms of trade and Income terms of trade\n(b) Dumping\n(c) Offer curves\n(d) Expenditure switching and Expenditure changing policy\n(e) Conditions for Stability of foreign exchange market\nSection - B\nAttempt any three questions. Marks:3x5 =15\nQ.1 How can we measure the change.in the welfare of the nation as a result of growth and trade when nation is too small to affect relative commodity prices?\nQ.2 Explain how Leontief paradox leads to rejection of the H-O (Heckscher-Ohlin) theorem?\nQ.3 What is meant by trade creation? What is welfare effects will a trade-creating customs union have on member nations and rest of the world?\nQ.4 Compare partial equilibrium effect of a tariff and a quota on trade.\nSection - C\nAttempt any two questions. Marks:2x10 =20\nQ.1 What is meant by production and consumption being pro-trade, antitrade or neutral? Explain these terms with the help of suitable diagrams?\nQ.2 Write short note on any two\n(a) Rybczynski Theorem\n(b) Immisering Growth\n(c) Optimum Tariff\nQ.3 Which policy is more effective under fixed exchange rate system? How it works in this system?"
+}

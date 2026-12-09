@@ -1,0 +1,80 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, First Semester, 2015",
+  "academic_year": "2015",
+  "school_department": "Department of Chemistry, School of Physical Sciences",
+  "program": "M.Sc. Integrated Chemistry 5 Years",
+  "course_code": "CYC-101 Lab",
+  "course_title": "Inorganic Chemistry-I Lab",
+  "time_allowed": "10 Minutes",
+  "max_marks": "05",
+  "general_instructions": [
+    "Note: Attempt All Questions."
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1)",
+          "text": "Which compound is formed by potassium ferricyanide during a redox titration in which it is used as an external indicator? Write the name and molecular formula of compound?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "What is the equation for law of chemical equivalence?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3)",
+          "text": "What is the equivalent weight of KMnO4?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4)",
+          "text": "What is the equivalent weight of H2SO4?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5)",
+          "text": "What is the equivalent weight of Ferrous Ammonium Sulphate?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 5,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "690cdf8f7712",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chemistry/M.Sc- Integrated/Semester 01/Lab(Inorganic Chemistry-I Lab) [cyc-101]_1251.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-09T07:43:01",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, First Semester, 2015\n2015\nDepartment of Chemistry, School of Physical Sciences\nM.Sc. Integrated Chemistry 5 Years\nCYC-101 Lab\nInorganic Chemistry-I Lab\n10 Minutes\n05\nNote: Attempt All Questions.\n1) Which compound is formed by potassium ferricyanide during a redox titration in which it is used as an external indicator? Write the name and molecular formula of compound?\n2) What is the equation for law of chemical equivalence?\n3) What is the equivalent weight of KMnO4?\n4) What is the equivalent weight of H2SO4?\n5) What is the equivalent weight of Ferrous Ammonium Sulphate?"
+}

@@ -1,0 +1,143 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Eighth Semester, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Languages",
+  "program": "M.A. (5 years integrated) in German",
+  "course_code": "SLG-405",
+  "course_title": "Introduction to Theory of Literature – II",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A (1X5=5)",
+      "subheading": null,
+      "instructions": "Beantworten Sie alle Fragen.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Wer ist der Verfasser von Cours de linguistique générale?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Wie heißt das berühmteste Werk von Wilhelm Dilthey?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Wer gilt als der Begründer der strukturalen Anthropologie?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Worauf bezieht sich der Begriff Struktur – auf empirische Wirklichkeit oder auf konstruierte Modelle?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Welches für die Hermeneutik maßgebende Werk wurde von Hans Georg Gadamer geschrieben?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B (5X3=15)",
+      "subheading": null,
+      "instructions": "Beantworten Sie beliebige drei der folgenden Fragen.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Wie funktioniert nach Claude Lévi Strauss der menschliche Geist?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Wie versteht Gadamer den Zusammenhang von Geisteswissenschaften und Leben?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Welchen Stellenwert hat der ‚hermeneutischen Zirkel‘ des Verstehens in der Hermeneutik?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Welche Rolle spielt die Geschichte in der Hermeneutik? In welchem Verhältnis stehen die beiden zueinander?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Wie war Roman Jakobson eine Integrationsfigur zwischen den verschiedenen linguistischen Schulen, die von Saussures Theorie maßgeblich beeinflusst wurden?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C (10X1=10)",
+      "subheading": null,
+      "instructions": "Beantworten Sie von den folgenden zwei irgendeine Frage Ihrer Wahl.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "An welche anthropologischen Voraussetzungen ist die Möglichkeit des Verstehens fremder Individualitäten geknüpft?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Beschreiben Sie den Zusammenhang von innerem Erleben, Lebensäußerung und Interpretation, d.h. Verstehen.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "4- 4-2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "0e8d8c5d9dda",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 08/Introduction to Theory of Literature-II [slg-405].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-09T07:44:55",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Eighth Semester, 2016\n2016\nSchool of Languages\nM.A. (5 years integrated) in German\nSLG-405\nIntroduction to Theory of Literature – II\n2 hours\n30\nSection A (1X5=5)\nBeantworten Sie alle Fragen.\n1 Wer ist der Verfasser von Cours de linguistique générale?\n2 Wie heißt das berühmteste Werk von Wilhelm Dilthey?\n3 Wer gilt als der Begründer der strukturalen Anthropologie?\n4 Worauf bezieht sich der Begriff Struktur – auf empirische Wirklichkeit oder auf konstruierte Modelle?\n5 Welches für die Hermeneutik maßgebende Werk wurde von Hans Georg Gadamer geschrieben?\nSection B (5X3=15)\nBeantworten Sie beliebige drei der folgenden Fragen.\n1 Wie funktioniert nach Claude Lévi Strauss der menschliche Geist?\n2 Wie versteht Gadamer den Zusammenhang von Geisteswissenschaften und Leben?\n3 Welchen Stellenwert hat der ‚hermeneutischen Zirkel‘ des Verstehens in der Hermeneutik?\n4 Welche Rolle spielt die Geschichte in der Hermeneutik? In welchem Verhältnis stehen die beiden zueinander?\n5 Wie war Roman Jakobson eine Integrationsfigur zwischen den verschiedenen linguistischen Schulen, die von Saussures Theorie maßgeblich beeinflusst wurden?\nSection C (10X1=10)\nBeantworten Sie von den folgenden zwei irgendeine Frage Ihrer Wahl.\n1 An welche anthropologischen Voraussetzungen ist die Möglichkeit des Verstehens fremder Individualitäten geknüpft?\n2 Beschreiben Sie den Zusammenhang von innerem Erleben, Lebensäußerung und Interpretation, d.h. Verstehen."
+}

@@ -1,0 +1,154 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Semester Final Examination, Second Semester, 2013",
+  "academic_year": null,
+  "school_department": "School of Social Science",
+  "program": "M.Sc. (Economics)",
+  "course_code": "SSE-151/SSE-146",
+  "course_title": "Macroeconomics-II",
+  "time_allowed": "3 hrs",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section - A",
+      "subheading": null,
+      "instructions": "Attempt all questions Marks: 2x5=10",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "“The size of the multiplier varies directly with the size of the marginal propensity to consume.” Elaborate.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Define Golden Rule level of capital? Why might an economic policymaker choose this level?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "According to Keynes, what are the main determinants of income and employment in an economy?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.4",
+          "text": "What do you mean by neutrality of money?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.5",
+          "text": "Illustrate the difference between frictional and structural unemployment with a suitable example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - B",
+      "subheading": null,
+      "instructions": "Attempt all questions. Marks:5x4=20",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Distinguish between built in stabilizers and discretionary fiscal policy.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "“Keynesian Theory of effective demand is the heart of the modern macroeconomic analysis.” Discuss.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "Examine the effects in a small open economy of a fiscal expansion on income and trade balance under",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "A floating exchange rate",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "A fixed exchange rate",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.4",
+          "text": "“Policy should be conducted by rules.”Justify the statement .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - C",
+      "subheading": null,
+      "instructions": "Attempt any two questions Marks:10x2=20",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Explain and illustrate the process of income propagation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Discuss the main objectives and instruments of monetary policy. How monetarist’s views differ from economist’s views regarding rules for monetary policy?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "In the Solow model, how does the saving rate, technological progress and the rate of population growth affect the steady-state level of income?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "B1-5-013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "f2a14e6f159e",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 02/Macroeconomics-II [sse-151(2013)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-09T07:55:13",
+  "plain_text": "Doon University, Dehradun\nSemester Final Examination, Second Semester, 2013\nSchool of Social Science\nM.Sc. (Economics)\nSSE-151/SSE-146\nMacroeconomics-II\n3 hrs\n50\nSection - A\nAttempt all questions Marks: 2x5=10\nQ.1 “The size of the multiplier varies directly with the size of the marginal propensity to consume.” Elaborate.\nQ.2 Define Golden Rule level of capital? Why might an economic policymaker choose this level?\nQ.3 According to Keynes, what are the main determinants of income and employment in an economy?\nQ.4 What do you mean by neutrality of money?\nQ.5 Illustrate the difference between frictional and structural unemployment with a suitable example.\nSection - B\nAttempt all questions. Marks:5x4=20\nQ.1 Distinguish between built in stabilizers and discretionary fiscal policy.\nQ.2 “Keynesian Theory of effective demand is the heart of the modern macroeconomic analysis.” Discuss.\nQ.3 Examine the effects in a small open economy of a fiscal expansion on income and trade balance under\na. A floating exchange rate\nb. A fixed exchange rate\nQ.4 “Policy should be conducted by rules.”Justify the statement .\nSection - C\nAttempt any two questions Marks:10x2=20\nQ.1 Explain and illustrate the process of income propagation.\nQ.2 Discuss the main objectives and instruments of monetary policy. How monetarist’s views differ from economist’s views regarding rules for monetary policy?\nQ.3 In the Solow model, how does the saving rate, technological progress and the rate of population growth affect the steady-state level of income?"
+}
