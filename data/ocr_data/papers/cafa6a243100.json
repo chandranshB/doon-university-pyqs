@@ -1,0 +1,214 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Second Semester, 2016-17",
+  "academic_year": "2016-17",
+  "school_department": "School of Physical Sciences",
+  "program": "Integrated M.Sc. Mathematics",
+  "course_code": "MAC-151",
+  "course_title": "Real Analysis",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt all six questions in Section A. Each question carries 1 marks."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Very Short Answer Type Questions)",
+      "instructions": "(Marks: 6X1=6)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Define the following terms:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Compact set",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Bounded sequence",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "text": "Prove that if x is a limit point of A and A ⊂ B, then x is also a limit point of B.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "The set of irrational numbers is uncountable.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Find the l.u.b. and g.l.b. if they exist, of the following two sets:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "A = {(-1)^n n : n ∈ N}",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "B = {1 + 1/n : n ∈ N}",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "5",
+          "text": "The union of two closed sets is a closed set.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "If the sequence < a_n > converges to l, then the sequence < a_n > converges to |l|.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Short Answer Type Questions)",
+      "instructions": "(Marks: 4X3=12)",
+      "questions": [
+        {
+          "num": "7",
+          "text": "Prove that the set of real numbers x such that 0 ≤ x ≤ 1 is not countable.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "A is open iff A = A^o, where A is any subset of R.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "Prove that between two different rational numbers, there lie an infinite number of rational numbers.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "Show that lim_{n->∞} (1+2+3+...+n)/n^2 = 1/2.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "11",
+          "text": "Prove that a sequence < a_n > is bounded if and only if there exists a positive real number M such that |a_n| ≤ M ∀ n ∈ N.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Long Answer Type Questions)",
+      "instructions": "(Marks: 2X6=12)",
+      "questions": [
+        {
+          "num": "12",
+          "text": null,
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "(A ∪ B)' = A' ∪ B'",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Prove that √3 is not a rational number.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "13",
+          "text": null,
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Show that |a + b| = |a| + |b| iff ab < 0.",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Prove that every convergent sequence has a unique limit.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "14",
+          "text": null,
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Prove that a set A is closed if and only if A = Ā.",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Every monotonically increasing sequence which is bounded above converge to its least upper bound.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "20-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "cafa6a243100",
+  "source_path": "01_Question_Papers (PYQs)/Department of Mathematics/M.Sc- Integrated Mathematics/Semester 02/Real Analysis [MAC 151].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-09T22:44:07",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Second Semester, 2016-17\n2016-17\nSchool of Physical Sciences\nIntegrated M.Sc. Mathematics\nMAC-151\nReal Analysis\n2 Hours\n30\nAttempt all six questions in Section A. Each question carries 1 marks.\nSECTION: A\n(Very Short Answer Type Questions)\n(Marks: 6X1=6)\n1 Define the following terms:\n(a) Compact set\n(b) Bounded sequence\n2 Prove that if x is a limit point of A and A ⊂ B, then x is also a limit point of B.\n3 The set of irrational numbers is uncountable.\n4 Find the l.u.b. and g.l.b. if they exist, of the following two sets:\n(a) A = {(-1)^n n : n ∈ N}\n(b) B = {1 + 1/n : n ∈ N}\n5 The union of two closed sets is a closed set.\n6 If the sequence < a_n > converges to l, then the sequence < a_n > converges to |l|.\nSECTION: B\n(Short Answer Type Questions)\n(Marks: 4X3=12)\n7 Prove that the set of real numbers x such that 0 ≤ x ≤ 1 is not countable.\n8 A is open iff A = A^o, where A is any subset of R.\n9 Prove that between two different rational numbers, there lie an infinite number of rational numbers.\n10 Show that lim_{n->∞} (1+2+3+...+n)/n^2 = 1/2.\n11 Prove that a sequence < a_n > is bounded if and only if there exists a positive real number M such that |a_n| ≤ M ∀ n ∈ N.\nSECTION: C\n(Long Answer Type Questions)\n(Marks: 2X6=12)\n12 None\n(a) (A ∪ B)' = A' ∪ B'\n(b) Prove that √3 is not a rational number.\n13 None\n(a) Show that |a + b| = |a| + |b| iff ab < 0.\n(b) Prove that every convergent sequence has a unique limit.\n14 None\n(a) Prove that a set A is closed if and only if A = Ā.\n(b) Every monotonically increasing sequence which is bounded above converge to its least upper bound."
+}

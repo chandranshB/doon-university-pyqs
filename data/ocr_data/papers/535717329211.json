@@ -1,0 +1,145 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, II Semester 2013",
+  "academic_year": null,
+  "school_department": "School of Social Sciences",
+  "program": "M.A Economics",
+  "course_code": "SSE-533",
+  "course_title": "Environmental Economics",
+  "time_allowed": "3 hrs.",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": null,
+      "instructions": "All questions are compulsory and carry equal marks. (Marks: 5x2=10).",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Define environmental Kuznet's curve.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "If x is the units consumed of a private good and e is the environmental quality, express the well being of an individual i. Give the mathematical expression for the well being of the i-th individual.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "State the Coase Theorem.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Define total economic value of a public good.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "If there are 100 firms producing a pollution generating product, is it possible to reduce pollution through bargaining between the polluter and the victim without government intervention? Explain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": null,
+      "instructions": "Answer any FOUR. (Marks: 4x5=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Differentiate between circular flow model and material balance model.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "How does the market demand for a public good differ from that of a private good? Graphically explain your answer.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Discuss the Hedonic pricing approach to measuring environmental benefits.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "When was the National Environmental Policy Act passed? Discuss the basic objectives of NEPA.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Define common property resource. Explain how a common property resource differs from a public good. Give examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C",
+      "subheading": null,
+      "instructions": "Answer any TWO. (Marks: 2x10=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What do you mean by sustainable development? How is sustainable development related to the environment? Explain how an economy’s GDP can be corrected for environmental protection.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What do you mean by risk assessment? Discuss the various steps in risk assessment process for environmental protection.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "6-6-13"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "535717329211",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 02/Environmental Economics [sse-533(2013)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-09T22:59:23",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, II Semester 2013\nSchool of Social Sciences\nM.A Economics\nSSE-533\nEnvironmental Economics\n3 hrs.\n50\nNote: Attempt All Questions from Sections A,B,C.\nSECTION : A\nAll questions are compulsory and carry equal marks. (Marks: 5x2=10).\n1 Define environmental Kuznet's curve.\n2 If x is the units consumed of a private good and e is the environmental quality, express the well being of an individual i. Give the mathematical expression for the well being of the i-th individual.\n3 State the Coase Theorem.\n4 Define total economic value of a public good.\n5 If there are 100 firms producing a pollution generating product, is it possible to reduce pollution through bargaining between the polluter and the victim without government intervention? Explain.\nSECTION : B\nAnswer any FOUR. (Marks: 4x5=20)\n1 Differentiate between circular flow model and material balance model.\n2 How does the market demand for a public good differ from that of a private good? Graphically explain your answer.\n3 Discuss the Hedonic pricing approach to measuring environmental benefits.\n4 When was the National Environmental Policy Act passed? Discuss the basic objectives of NEPA.\n5 Define common property resource. Explain how a common property resource differs from a public good. Give examples.\nSECTION : C\nAnswer any TWO. (Marks: 2x10=20)\n1 What do you mean by sustainable development? How is sustainable development related to the environment? Explain how an economy’s GDP can be corrected for environmental protection.\n2 What do you mean by risk assessment? Discuss the various steps in risk assessment process for environmental protection."
+}

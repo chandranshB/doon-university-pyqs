@@ -1,0 +1,122 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, Third Semester, 2015",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "M.A. Communication, 2 Years",
+  "course_code": "COMM-624",
+  "course_title": "Politics and Communication",
+  "time_allowed": "2Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "(Short Answer Type Questions to be answered in about 250 words. Attempt Any Five Questions. (Marks: 6X5=30)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is ideal discourse? Explain the role of communication in shaping it.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "“Creation of welfare state leads to establishment of inefficient and incompetent economy/society.” Comment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Why neo-liberalism is essential for establishment of democracy in nation states. Discuss.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What are the differences between episodic and thematic framing?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What do you understand by mediated citizenship? Critically examine the role of media in mediation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Explain the concept of cultural approach. How it can be applied to examine the mediated communication.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "What is ritual-view of communication? Explain with examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(Long Answer Type Questions to be answered in about 500 words. Attempt Any Two Questions. (Marks: 10X2=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain the limitations of media as an instrument of democracy. While answering this question use theoretical structures developed by Thomas E. Patterson.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is political communication? How the emergence of new media is affecting it?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain the characteristics of ideal democracy and examine the role of media in shaping it.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "18-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "00b1fbfb3978",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 03/Politics and Communication [comm-624]_1240.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-09T22:29:18",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, Third Semester, 2015\nSchool of Communication\nM.A. Communication, 2 Years\nCOMM-624\nPolitics and Communication\n2Hours\n50\nSECTION: A\n(Short Answer Type Questions to be answered in about 250 words. Attempt Any Five Questions. (Marks: 6X5=30)\n1 What is ideal discourse? Explain the role of communication in shaping it.\n2 “Creation of welfare state leads to establishment of inefficient and incompetent economy/society.” Comment.\n3 Why neo-liberalism is essential for establishment of democracy in nation states. Discuss.\n4 What are the differences between episodic and thematic framing?\n5 What do you understand by mediated citizenship? Critically examine the role of media in mediation.\n6 Explain the concept of cultural approach. How it can be applied to examine the mediated communication.\n7 What is ritual-view of communication? Explain with examples.\nSECTION: B\n(Long Answer Type Questions to be answered in about 500 words. Attempt Any Two Questions. (Marks: 10X2=20)\n1 Explain the limitations of media as an instrument of democracy. While answering this question use theoretical structures developed by Thomas E. Patterson.\n2 What is political communication? How the emergence of new media is affecting it?\n3 Explain the characteristics of ideal democracy and examine the role of media in shaping it."
+}

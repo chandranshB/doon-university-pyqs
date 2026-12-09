@@ -1,0 +1,228 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADOON",
+  "exam_title": "Semester Examination, First Semester",
+  "academic_year": "2015",
+  "school_department": "School of Chinese Language",
+  "program": null,
+  "course_code": "SLC - 104",
+  "course_title": "WRITING CHINESE",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt questions from all 3sections"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION-A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Arrange the following sentences",
+          "marks": "1*6=6",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "早上 我 每天 八点 起床 半",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "感兴趣 特别 我 以前 中国 来 就 书法 对",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "爱好 谈谈 大家 自己 请 的",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "东边 什么 银行 地方 是 ？",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "老师 太极拳 教 下星期 体育",
+              "marks": null
+            },
+            {
+              "label": "6.",
+              "text": "照片 张 这 全家 是 的 我",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "text": "Make sentences with the following words (Any 8)",
+          "marks": "1*8=8",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "手机",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "马马虎虎",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "对不起",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "办公室",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "怎么样",
+              "marks": null
+            },
+            {
+              "label": "6.",
+              "text": "当然",
+              "marks": null
+            },
+            {
+              "label": "7.",
+              "text": "银行",
+              "marks": null
+            },
+            {
+              "label": "8.",
+              "text": "录音",
+              "marks": null
+            },
+            {
+              "label": "9.",
+              "text": "课文",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION-B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Translate the following sentences into Chinese (Any 8)",
+          "marks": "2*8=16",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "The bank is at the west side of the library.",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "The museum and the garden is not very far from my home.",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Do you have class everyday morning?",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Tomorrow at what time the students of third year will start out?",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "He told me, “I want a blue jacket”.",
+              "marks": null
+            },
+            {
+              "label": "6.",
+              "text": "Did you understand what teacher has told?",
+              "marks": null
+            },
+            {
+              "label": "7.",
+              "text": "I have 24classmates and 4 teachers.",
+              "marks": null
+            },
+            {
+              "label": "8.",
+              "text": "I want to go to Delhi with the university delegation to work as an interpreter.",
+              "marks": null
+            },
+            {
+              "label": "9.",
+              "text": "Saturday where did you go for your lunch?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION-C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write a short notes on the following topics (In Chinese) (Any 2)",
+          "marks": "2*10=20",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "我的最好朋友",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "都安大学",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "学习汉语",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "14-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "76a3d2921055",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 01/Writing Chinese [slc-104]_1118.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-09T22:56:39",
+  "plain_text": "DOON UNIVERSITY, DEHRADOON\nSemester Examination, First Semester\n2015\nSchool of Chinese Language\nSLC - 104\nWRITING CHINESE\n3Hours\n50\nNote: Attempt questions from all 3sections\nSECTION-A\n1 Arrange the following sentences\n1. 早上 我 每天 八点 起床 半\n2. 感兴趣 特别 我 以前 中国 来 就 书法 对\n3. 爱好 谈谈 大家 自己 请 的\n4. 东边 什么 银行 地方 是 ？\n5. 老师 太极拳 教 下星期 体育\n6. 照片 张 这 全家 是 的 我\n2 Make sentences with the following words (Any 8)\n1. 手机\n2. 马马虎虎\n3. 对不起\n4. 办公室\n5. 怎么样\n6. 当然\n7. 银行\n8. 录音\n9. 课文\nSECTION-B\n1 Translate the following sentences into Chinese (Any 8)\n1. The bank is at the west side of the library.\n2. The museum and the garden is not very far from my home.\n3. Do you have class everyday morning?\n4. Tomorrow at what time the students of third year will start out?\n5. He told me, “I want a blue jacket”.\n6. Did you understand what teacher has told?\n7. I have 24classmates and 4 teachers.\n8. I want to go to Delhi with the university delegation to work as an interpreter.\n9. Saturday where did you go for your lunch?\nSECTION-C\n1 Write a short notes on the following topics (In Chinese) (Any 2)\n1. 我的最好朋友\n2. 都安大学\n3. 学习汉语"
+}

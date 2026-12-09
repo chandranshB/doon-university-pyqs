@@ -1,0 +1,129 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Make Up Examination - 2014",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "Five-year Integrated M.A. Communication Programme- Semester I",
+  "course_code": "COMM: 105",
+  "course_title": "Economic Development and Planning",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Sections"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Short Answer Type Questions to be answered in about 200 words. Attempt any Five Questions. Marks 3 X 5 = 15 Marks",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Human Development Index",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Sustainable Development",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Income Inequality",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Social Indicators",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Structural developments",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Welfare",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Inclusive growth",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Long Answer Type Questions to be answered in about 750 words. Attempt any Two Questions. Marks 7.5 X 2 = 15 Marks",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Identify and briefly describe the factors taken in consideration in the measurement of human development index.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What are plan holidays? Identify the ‘Two’ plan holidays periods in the history of Five year plans in India.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Planning commission plays an important role in studying the requirements of any given nation’s development strategy and agenda. How far do you agree with the recent decision of abolishing it will help in development and growth in India?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Define Prof. Amartya Sen’s concept of “Human Capabilities”. Chiefly identify and describe its criticism.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "b0967c61b96a",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 01/Economic Development and Planning [comm-105]_894.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-09T22:39:00",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Make Up Examination - 2014\nSchool of Communication\nFive-year Integrated M.A. Communication Programme- Semester I\nCOMM: 105\nEconomic Development and Planning\n2 Hours\n30\nNote: Attempt All Sections\nSECTION: A\nShort Answer Type Questions to be answered in about 200 words. Attempt any Five Questions. Marks 3 X 5 = 15 Marks\n1 Human Development Index\n2 Sustainable Development\n3 Income Inequality\n4 Social Indicators\n5 Structural developments\n6 Welfare\n7 Inclusive growth\nSECTION: B\nLong Answer Type Questions to be answered in about 750 words. Attempt any Two Questions. Marks 7.5 X 2 = 15 Marks\n1 Identify and briefly describe the factors taken in consideration in the measurement of human development index.\n2 What are plan holidays? Identify the ‘Two’ plan holidays periods in the history of Five year plans in India.\n3 Planning commission plays an important role in studying the requirements of any given nation’s development strategy and agenda. How far do you agree with the recent decision of abolishing it will help in development and growth in India?\n4 Define Prof. Amartya Sen’s concept of “Human Capabilities”. Chiefly identify and describe its criticism."
+}

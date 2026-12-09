@@ -1,0 +1,117 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, July- December, 2015",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "Ph.D. in Communication",
+  "course_code": "COMM-652",
+  "course_title": "Communication Theory and Concept.",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Answer all questions"
+  ],
+  "sections": [
+    {
+      "heading": "Section- A",
+      "subheading": null,
+      "instructions": "(3x5= 15 marks) Write short notes on the following (approx. 200 words each):",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Gramsci's perspective on culture and communication.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Baudrillard -- Simulacra and Simulations.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Émile Durkheim's contribution to sociology of mass communication.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Encoding-Decoding by Stuart Hall.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "C.Wright Mills's contribution to mass communication.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section- B",
+      "subheading": null,
+      "instructions": "(10x2= 20 marks) Answer the following questions (approx. 600 words each):",
+      "questions": [
+        {
+          "num": "6.",
+          "text": "What is the ‘ritual model’ of communication? How is it different from ‘transmission model’ of communication? Discuss with examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "What do you know about the Indian philosophy of communication? How is it different from Western-model? Discuss with relevant examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section- C",
+      "subheading": null,
+      "instructions": "(15 marks) Answer the following question (approx. 800 words):",
+      "questions": [
+        {
+          "num": "8.",
+          "text": "Discuss with relevant examples “communication and culture” in today’s globalized world. Where do you find India in this discourse? Elaborate.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "10a8b569c845",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 01/Communication Theory and Concept [comm-652].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-09T22:29:39",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, July- December, 2015\nSchool of Communication\nPh.D. in Communication\nCOMM-652\nCommunication Theory and Concept.\n3 Hours\n50\nAnswer all questions\nSection- A\n(3x5= 15 marks) Write short notes on the following (approx. 200 words each):\n1. Gramsci's perspective on culture and communication.\n2. Baudrillard -- Simulacra and Simulations.\n3. Émile Durkheim's contribution to sociology of mass communication.\n4. Encoding-Decoding by Stuart Hall.\n5. C.Wright Mills's contribution to mass communication.\nSection- B\n(10x2= 20 marks) Answer the following questions (approx. 600 words each):\n6. What is the ‘ritual model’ of communication? How is it different from ‘transmission model’ of communication? Discuss with examples.\n7. What do you know about the Indian philosophy of communication? How is it different from Western-model? Discuss with relevant examples.\nSection- C\n(15 marks) Answer the following question (approx. 800 words):\n8. Discuss with relevant examples “communication and culture” in today’s globalized world. Where do you find India in this discourse? Elaborate."
+}

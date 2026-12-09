@@ -1,0 +1,179 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "Mid Semester Examination, 2016-2017",
+  "academic_year": "2016-2017",
+  "school_department": "School of Physical Sciences",
+  "program": "M.Sc.(Mathematics)IV-Semester",
+  "course_code": "MAS-251",
+  "course_title": "Graph Theory",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt all questions from Section A, any four questions from Section B and any two questions from Section C."
+  ],
+  "sections": [
+    {
+      "heading": "Section: A",
+      "subheading": "(6/5 x 5 = 6 Marks)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "(1)",
+          "text": "Check the following graphs for isomorphism.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(2)",
+          "text": "With appropriate examples explain the terms, trail, path, circuit and cycle.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(3)",
+          "text": "Show that a regular k-graph need not be complete graph.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(4)",
+          "text": "Find the ring sum, G1 ⊕ G2 of following graphs:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(2)",
+          "text": "Explain the Euler's solution of Königsberg Bridge Problem.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(3)",
+          "text": "In a simple graph, G = (V, E) there holds the formula",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "",
+              "text": "∑_{v∈V} deg(v) = 2|E|.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "(4)",
+          "text": "Write the isomorphism f under which following two graphs are isomorphic",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [],
+          "figures": [
+            {
+              "path": "data/ocr_data/figures/4153fcfe18fb_p1_f2.jpg",
+              "caption": "Graphs G1 and G2 for ring sum"
+            },
+            {
+              "path": "data/ocr_data/figures/4153fcfe18fb_p1_f3.jpg",
+              "caption": "Two graphs for isomorphism check (right side)"
+            }
+          ]
+        },
+        {
+          "num": "(5)",
+          "text": "Prove that if a graph has exactly two vertices of odd degree, then there must be a path joining them.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section: B",
+      "subheading": "(3 x 4 = 12 Marks)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "(1)",
+          "text": "Prove that the maximum number of edges in a simple graph is n(n - 1)/2, where n is the number of vertices.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section: C",
+      "subheading": "(6 x 2 = 12 Marks)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "(1)",
+          "text": "Prove that if every vertex of a graph G has degree at least 2, then G contains a cycle.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [],
+          "figures": [
+            {
+              "path": "data/ocr_data/figures/4153fcfe18fb_p1_f1.jpg",
+              "caption": "Two graphs for isomorphism check"
+            }
+          ]
+        },
+        {
+          "num": "(2)",
+          "text": "Discuss the graph isomorphism. Check whether the following graphs are isomorphic.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(3)",
+          "text": "Show that the number of odd degree vertices in a simple graph is even.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [],
+          "figures": [
+            {
+              "path": "data/ocr_data/figures/4153fcfe18fb_p1_f4.jpg",
+              "caption": "Graphs G1 and G2 for isomorphism check"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": true,
+  "diagram_notes": [
+    "Graphs for isomorphism check in Section A Q1",
+    "Graphs for ring sum in Section A Q4",
+    "Graphs for isomorphism check in Section A Q4 (right side)",
+    "Graphs G1 and G2 in Section B Q4",
+    "Graphs G1 and G2 in Section C Q2"
+  ],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "4153fcfe18fb",
+  "source_path": "01_Question_Papers (PYQs)/Department of Mathematics/M.Sc- Integrated Mathematics/Semester 04/Graph Theory [MAS 251].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-09T23:11:06",
+  "plain_text": "DOON UNIVERSITY\nMid Semester Examination, 2016-2017\n2016-2017\nSchool of Physical Sciences\nM.Sc.(Mathematics)IV-Semester\nMAS-251\nGraph Theory\n2 Hours\n30\nAttempt all questions from Section A, any four questions from Section B and any two questions from Section C.\nSection: A\n(6/5 x 5 = 6 Marks)\n(1) Check the following graphs for isomorphism.\n(2) With appropriate examples explain the terms, trail, path, circuit and cycle.\n(3) Show that a regular k-graph need not be complete graph.\n(4) Find the ring sum, G1 ⊕ G2 of following graphs:\n(2) Explain the Euler's solution of Königsberg Bridge Problem.\n(3) In a simple graph, G = (V, E) there holds the formula\n∑_{v∈V} deg(v) = 2|E|.\n(4) Write the isomorphism f under which following two graphs are isomorphic\n(5) Prove that if a graph has exactly two vertices of odd degree, then there must be a path joining them.\nSection: B\n(3 x 4 = 12 Marks)\n(1) Prove that the maximum number of edges in a simple graph is n(n - 1)/2, where n is the number of vertices.\nSection: C\n(6 x 2 = 12 Marks)\n(1) Prove that if every vertex of a graph G has degree at least 2, then G contains a cycle.\n(2) Discuss the graph isomorphism. Check whether the following graphs are isomorphic.\n(3) Show that the number of odd degree vertices in a simple graph is even."
+}

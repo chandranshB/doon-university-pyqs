@@ -1,0 +1,127 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Term Examination, 2015",
+  "academic_year": "2015",
+  "school_department": "School of Languages",
+  "program": "M.A.integrated Semester-V",
+  "course_code": "SLS 304",
+  "course_title": "Contemporary Spain",
+  "time_allowed": "3 hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Attempt all 5 questions. (2x5=10)",
+      "questions": [
+        {
+          "num": "I.",
+          "text": "Explique los términos siguientes en no más que 50 palabras.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "El Frente Popular",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "Enrique Tierno Galván",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "La Movida",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "Plan de Estabilización",
+              "marks": null
+            },
+            {
+              "label": "e.",
+              "text": "El Tratado de Maastricht",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Attempt any 5 questions.(200 words) (5x4=20)",
+      "questions": [
+        {
+          "num": "a.",
+          "text": "¿Cuáles fueron las razones principales de la Guerra Civil Española?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "b.",
+          "text": "¿De todas las reformas traídos por la Segunda República cual era lo más polémico?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "c.",
+          "text": "¿Qué ventajas supuso para España la entrada en la CEE?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "d.",
+          "text": "¿Cómo fue la situación de España en el año 1982 cuando PSOE llegó al poder?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "e.",
+          "text": "¿Cuáles son los sectores claves de la economía española?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "f.",
+          "text": "Escribir brevemente sobre la participación de España en la invasión de Irak. ¿Cómo afectó la opinión pública española?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 30,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 30 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "dbc6270c448d",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 05/Contemporary Spain [sls-304]_1301.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-09T22:57:11",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Term Examination, 2015\n2015\nSchool of Languages\nM.A.integrated Semester-V\nSLS 304\nContemporary Spain\n3 hours\n50\nSECTION: A\nAttempt all 5 questions. (2x5=10)\nI. Explique los términos siguientes en no más que 50 palabras.\na. El Frente Popular\nb. Enrique Tierno Galván\nc. La Movida\nd. Plan de Estabilización\ne. El Tratado de Maastricht\nSECTION: B\nAttempt any 5 questions.(200 words) (5x4=20)\na. ¿Cuáles fueron las razones principales de la Guerra Civil Española?\nb. ¿De todas las reformas traídos por la Segunda República cual era lo más polémico?\nc. ¿Qué ventajas supuso para España la entrada en la CEE?\nd. ¿Cómo fue la situación de España en el año 1982 cuando PSOE llegó al poder?\ne. ¿Cuáles son los sectores claves de la economía española?\nf. Escribir brevemente sobre la participación de España en la invasión de Irak. ¿Cómo afectó la opinión pública española?"
+}

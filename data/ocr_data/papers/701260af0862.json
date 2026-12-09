@@ -1,0 +1,199 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Second Semester, Mid Semester Examination, 2017",
+  "academic_year": null,
+  "school_department": "M. Sc. School of Environment & Natural Resources",
+  "program": null,
+  "course_code": "ENR – 514",
+  "course_title": "GEOMATICS",
+  "time_allowed": "3 Hour",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A, B, C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": null,
+      "instructions": "Short Answer Type Questions. Attempt any 5 Questions. (Marks: 5x 2=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is pixel?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Describe- map elements.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is the difference between rocket and satellite?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Define raster and vector data?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What do you mean by FCC and DN value?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Define types of scale?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "What do you mean by resolution in Remote sensing?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Give correct definitions of Remote-Sensing-and-GIS",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Attempt any 4 questions (Marks: 4x3=12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is electromagnetic spectrum define with diagram?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is map how it helps in surveying?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Define contour, spot height, north arrow?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Define longitude, latitude, central meridian?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What is GPS how it helps in GIS?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Define the principle of remote sensing with required diagram?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Define electromagnetic radiation with required diagram?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Long Answer Type Questions to be answered in about 750 words.",
+      "instructions": "Attempt any two Questions. (Marks: 2 x 4 = 8)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Why Remote sensing is useful in NRM, develop the relation among GIS, GPS &RS? Or What do you mean by spatial and non-spatial data how it can be converted for analysis?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Define digitizing errors and how they can be fixed? Or Explain raster to vector conversion with all editing and building topology?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "location": "header",
+      "printed_text": "M. Sc.",
+      "corrected_text": "M. Sc.",
+      "kind": "handwritten_override",
+      "likely_intent": "genuine_correction"
+    },
+    {
+      "location": "marks",
+      "printed_text": "4",
+      "corrected_text": null,
+      "kind": "obscured",
+      "likely_intent": "possible_tampering"
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "28-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "suspicious_tampering",
+    "score": 45,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [
+      "'M. Sc.' corrected to 'M. Sc.' in scan (header)"
+    ],
+    "warnings": [
+      "Possible tampering or obscured marks: '4' (obscured)."
+    ]
+  },
+  "id": "701260af0862",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 02/Geomatics [ENR 514].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-09T22:42:36",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSecond Semester, Mid Semester Examination, 2017\nM. Sc. School of Environment & Natural Resources\nENR – 514\nGEOMATICS\n3 Hour\n30\nNote: Attempt All Questions from Sections A, B, C.\nSECTION : A\nShort Answer Type Questions. Attempt any 5 Questions. (Marks: 5x 2=10)\n1 What is pixel?\n2 Describe- map elements.\n3 What is the difference between rocket and satellite?\n4 Define raster and vector data?\n5 What do you mean by FCC and DN value?\n6 Define types of scale?\n7 What do you mean by resolution in Remote sensing?\n8 Give correct definitions of Remote-Sensing-and-GIS\nSECTION: B\nAttempt any 4 questions (Marks: 4x3=12)\n1 What is electromagnetic spectrum define with diagram?\n2 What is map how it helps in surveying?\n3 Define contour, spot height, north arrow?\n4 Define longitude, latitude, central meridian?\n5 What is GPS how it helps in GIS?\n6 Define the principle of remote sensing with required diagram?\n7 Define electromagnetic radiation with required diagram?\nSECTION: C\n(Long Answer Type Questions to be answered in about 750 words.\nAttempt any two Questions. (Marks: 2 x 4 = 8)\n1 Why Remote sensing is useful in NRM, develop the relation among GIS, GPS &RS? Or What do you mean by spatial and non-spatial data how it can be converted for analysis?\n2 Define digitizing errors and how they can be fixed? Or Explain raster to vector conversion with all editing and building topology?"
+}

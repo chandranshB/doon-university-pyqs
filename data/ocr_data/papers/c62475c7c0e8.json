@@ -1,0 +1,236 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Mid Semester Examination, Second Semester, 2016",
+  "academic_year": null,
+  "school_department": "School of Environment & Natural Resources",
+  "program": "M.Sc. (Environmental Studies)",
+  "course_code": "EES-627",
+  "course_title": "Environmental Microbiology & Biotechnology",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt all questions from Sections A, B, C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Short Answer Type Questions to be answered in about 50 words)",
+      "instructions": "Attempt any TEN Questions. (Marks: 1X10=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is the bacterial heredity material?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What do you understand by the term genetically engineered microorganism?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Describe the term saprophytes.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What are obligate autotrophs?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What is transduction?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Describe the role of Edward Jenner in Microbiology.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Who is the father of Microbiology?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "What do you understand by the Sterilization?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "Describe the term Streptococcus.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "Explain “Germ Theory of Diseases.”",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "11",
+          "text": "What is the Mycoplasma?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "12",
+          "text": "Describe the term mesophiles.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Short Answer Type Questions to be answered in about 250 words)",
+      "instructions": "Attempt any FIVE Questions. (Marks: 2X5=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Describe the freshwater environment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain the different growth phases in bacterial life cycle.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What are differences between gram positive and gram negative bacteria?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What are the differences between autotrophy and heterotrophy?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Describe the different types of media used for bacterial growth.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "What are the Bacteriophages?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Write short notes on",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Solid media",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Transformation",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "cell membrane",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "pleomorphic",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "8",
+          "text": "Describe the Air microbiology.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Long Answer Type Questions to be answered in about 750 words)",
+      "instructions": "Attempt any ONE Question. (Marks: 10X1=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What are the genetically engineered microorganisms? Describe the various factors affected the genetically engineered microorganism.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "OR",
+          "text": "Describe the cell structure of bacteria.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "30.3.2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "c62475c7c0e8",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 02/Environmental Microbiology and Biotechnology [ees-627].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-09T22:31:40",
+  "plain_text": "Doon University\nMid Semester Examination, Second Semester, 2016\nSchool of Environment & Natural Resources\nM.Sc. (Environmental Studies)\nEES-627\nEnvironmental Microbiology & Biotechnology\n2 Hours\n30\nNote: Attempt all questions from Sections A, B, C.\nSECTION: A\n(Short Answer Type Questions to be answered in about 50 words)\nAttempt any TEN Questions. (Marks: 1X10=10)\n1 What is the bacterial heredity material?\n2 What do you understand by the term genetically engineered microorganism?\n3 Describe the term saprophytes.\n4 What are obligate autotrophs?\n5 What is transduction?\n6 Describe the role of Edward Jenner in Microbiology.\n7 Who is the father of Microbiology?\n8 What do you understand by the Sterilization?\n9 Describe the term Streptococcus.\n10 Explain “Germ Theory of Diseases.”\n11 What is the Mycoplasma?\n12 Describe the term mesophiles.\nSECTION: B\n(Short Answer Type Questions to be answered in about 250 words)\nAttempt any FIVE Questions. (Marks: 2X5=10)\n1 Describe the freshwater environment.\n2 Explain the different growth phases in bacterial life cycle.\n3 What are differences between gram positive and gram negative bacteria?\n4 What are the differences between autotrophy and heterotrophy?\n5 Describe the different types of media used for bacterial growth.\n6 What are the Bacteriophages?\n7 Write short notes on\na) Solid media\nb) Transformation\nc) cell membrane\nd) pleomorphic\n8 Describe the Air microbiology.\nSECTION: C\n(Long Answer Type Questions to be answered in about 750 words)\nAttempt any ONE Question. (Marks: 10X1=10)\n1 What are the genetically engineered microorganisms? Describe the various factors affected the genetically engineered microorganism.\nOR Describe the cell structure of bacteria."
+}

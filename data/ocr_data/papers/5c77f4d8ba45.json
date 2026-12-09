@@ -1,0 +1,164 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, 2016",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "M.A. (Mass Communication)-2 Year",
+  "course_code": "COMM 510",
+  "course_title": "Communication Research",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A (Very Short Answer Type Questions to be answered in about 25 words.)",
+      "subheading": null,
+      "instructions": "Attempt any FIVE Questions. (Marks: 2*5=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain ‘Extended Focus Groups’.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Define Extraneous Variable.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is Bibliography?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Explain Survey with the help of an example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Who is a respondent?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "What is Control Group?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B (Short Answer Type Questions to be answered in about 75 words.)",
+      "subheading": null,
+      "instructions": "Attempt any FOUR Questions. (Marks: 4*5=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What do you mean by ‘Editing of data’ in research?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is inductive and deductive analysis? What do you mean by ‘Operationalizing Concepts’?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Describe Snow Ball Sampling. Give 2 examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What are the various phases of Mass Media Research? Explain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What is overt participant observation? Give an example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "What is a Research Report? Detail its contents.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C (Long Answer Type Questions to be answered in about 750 words.)",
+      "subheading": null,
+      "instructions": "Attempt any ONE Question. (Marks: 20*1=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Calculate the mean, mode and median for the following data",
+          "marks": null,
+          "table_markdown": "| X | 7 | 6 | 12 | 2 | 9 | 10 | 11 | 4 | 8 |\n|---|---|---|---|---|---|---|---|---|---|\n| F | 2 | 3 | 2 | 5 | 6 | 4 | 8 | 3 | 1 |",
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What do you mean by content analysis? Give an elaborate example to explain the Content Analysis in case of a Film/ Newspaper.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is Case Study method in Research? Underscore its importance in Mass Communication Research.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "3-8-16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "5c77f4d8ba45",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 04/Communication Research [comm-510].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-09T23:15:30",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, 2016\nSchool of Communication\nM.A. (Mass Communication)-2 Year\nCOMM 510\nCommunication Research\n3 Hours\n50\nSECTION: A (Very Short Answer Type Questions to be answered in about 25 words.)\nAttempt any FIVE Questions. (Marks: 2*5=10)\n1 Explain ‘Extended Focus Groups’.\n2 Define Extraneous Variable.\n3 What is Bibliography?\n4 Explain Survey with the help of an example.\n5 Who is a respondent?\n6 What is Control Group?\nSECTION: B (Short Answer Type Questions to be answered in about 75 words.)\nAttempt any FOUR Questions. (Marks: 4*5=20)\n1 What do you mean by ‘Editing of data’ in research?\n2 What is inductive and deductive analysis? What do you mean by ‘Operationalizing Concepts’?\n3 Describe Snow Ball Sampling. Give 2 examples.\n4 What are the various phases of Mass Media Research? Explain.\n5 What is overt participant observation? Give an example.\n6 What is a Research Report? Detail its contents.\nSECTION: C (Long Answer Type Questions to be answered in about 750 words.)\nAttempt any ONE Question. (Marks: 20*1=20)\n1 Calculate the mean, mode and median for the following data\n| X | 7 | 6 | 12 | 2 | 9 | 10 | 11 | 4 | 8 |\n|---|---|---|---|---|---|---|---|---|---|\n| F | 2 | 3 | 2 | 5 | 6 | 4 | 8 | 3 | 1 |\n2 What do you mean by content analysis? Give an elaborate example to explain the Content Analysis in case of a Film/ Newspaper.\n3 What is Case Study method in Research? Underscore its importance in Mass Communication Research."
+}

@@ -1,0 +1,143 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Semester Examination, First Semester ,2012",
+  "academic_year": null,
+  "school_department": "School of Social Sciences",
+  "program": "M.Sc. (Economics)",
+  "course_code": "SSE(I)- 150",
+  "course_title": "Statistical Package for Economists",
+  "time_allowed": "2 Hrs.",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A. Explain the following",
+      "subheading": null,
+      "instructions": "(Marks: 2x10=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "How to find incorrectly entered data with SPSS.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "How to identify Missing Values.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Why is missing data a problem and how to identify if missing values are random or non random.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is listwise and pairwise deletion while treating missing values with SPSS.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What are outliers.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "How to identify outliers with SPSS.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "How to deal with outliers during variable study.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Differentiate between continuous and categorical variables.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "Differentiate between descriptive and inferential statistics.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "What do you mean by compositing variables?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "(Marks: 10x3=30)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Describe in detail how to enter data in SPSS (Data Editor). Write the steps to import an excel and text file in SPSS. What are the extension of SPSS output window file and data editor file?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Describe in detail the process of doing descriptive analysis on SPSS (i.e. mean median, interquartile range , outliers, missing values, 5% trimmed mean.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Describe in detail graphical analysis and representation of data in SPSS.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "16/10/2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "c4bbba9397c3",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 01/Statistical Package for Economists [sse(1)-150].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-09T23:11:25",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Semester Examination, First Semester ,2012\nSchool of Social Sciences\nM.Sc. (Economics)\nSSE(I)- 150\nStatistical Package for Economists\n2 Hrs.\n50\nSection A. Explain the following\n(Marks: 2x10=20)\n1 How to find incorrectly entered data with SPSS.\n2 How to identify Missing Values.\n3 Why is missing data a problem and how to identify if missing values are random or non random.\n4 What is listwise and pairwise deletion while treating missing values with SPSS.\n5 What are outliers.\n6 How to identify outliers with SPSS.\n7 How to deal with outliers during variable study.\n8 Differentiate between continuous and categorical variables.\n9 Differentiate between descriptive and inferential statistics.\n10 What do you mean by compositing variables?\nSection B\n(Marks: 10x3=30)\n1 Describe in detail how to enter data in SPSS (Data Editor). Write the steps to import an excel and text file in SPSS. What are the extension of SPSS output window file and data editor file?\n2 Describe in detail the process of doing descriptive analysis on SPSS (i.e. mean median, interquartile range , outliers, missing values, 5% trimmed mean.\n3 Describe in detail graphical analysis and representation of data in SPSS."
+}

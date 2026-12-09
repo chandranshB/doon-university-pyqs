@@ -1,0 +1,119 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Mid-Term Examination, 2014",
+  "academic_year": null,
+  "school_department": "School of Social Science",
+  "program": "MSc. Semester-IV(Economics)",
+  "course_code": "SSEI-659",
+  "course_title": "Financial Institutions & Financial Market",
+  "time_allowed": "2hrs",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section - A",
+      "subheading": null,
+      "instructions": "Attempt all questions Marks:2x4 = 8",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "When interest rate rise, how might businesses and consumers change their economic behavior?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "How does the Financial Institutions play a crucial role in improving the efficiency of the economy?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "What is meant by Financial Market?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.4",
+          "text": "Distinguish between Contractual Saving Institutions and Depository Institutions.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - B",
+      "subheading": null,
+      "instructions": "Attempt all questions Marks:2x5 =10",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "\"Stock Market is a place where people can get rich or poor -quickly\". Elaborate.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "How does the Mutual Funds channelize their resources?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - C",
+      "subheading": null,
+      "instructions": "Attempt all questions Marks:2x6 =12",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Why Financial Markets are important to the health of the economy?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "\"Because corporation do not actually raise any funds in secondary markets, they are less important to the economy than primary markets\". Comment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "OR",
+              "text": "Discuss some of the manifestations of the internationalization of World Capital Markets.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "69b9ca98be23",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 04/Financial Institutions and Markets [ssei-659].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-09T23:14:23",
+  "plain_text": "Doon University, Dehradun\nMid-Term Examination, 2014\nSchool of Social Science\nMSc. Semester-IV(Economics)\nSSEI-659\nFinancial Institutions & Financial Market\n2hrs\n30\nSection - A\nAttempt all questions Marks:2x4 = 8\nQ.1 When interest rate rise, how might businesses and consumers change their economic behavior?\nQ.2 How does the Financial Institutions play a crucial role in improving the efficiency of the economy?\nQ.3 What is meant by Financial Market?\nQ.4 Distinguish between Contractual Saving Institutions and Depository Institutions.\nSection - B\nAttempt all questions Marks:2x5 =10\nQ.1 \"Stock Market is a place where people can get rich or poor -quickly\". Elaborate.\nQ.2 How does the Mutual Funds channelize their resources?\nSection - C\nAttempt all questions Marks:2x6 =12\nQ.1 Why Financial Markets are important to the health of the economy?\nQ.2 \"Because corporation do not actually raise any funds in secondary markets, they are less important to the economy than primary markets\". Comment.\nOR Discuss some of the manifestations of the internationalization of World Capital Markets."
+}

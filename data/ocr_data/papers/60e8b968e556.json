@@ -1,0 +1,125 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Sixth Semester, 2016",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "M.A. Communication (Integrated)",
+  "course_code": "COMM– 350",
+  "course_title": "Communication Production (PRINT)",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions"
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "EDIT/REWRITE THE FOLLOWING COPY\n\nDelhi no more the most polluted city in the world, says WHO report\n\nNEW DELHI: Delhi is not the most polluted city in the world any more, according to the World Health Organisation's (WHO) urban air quality database released on Thursday.\n\nIn fact, it now ranks 11th among 3,000 cities in 103 countries in terms of PM 2.5 (fine, particulate pollution) and 25th in terms of PM 10 (coarse pollution particles) levels. This is though a considerable improvement since 2014 when Delhi was ranked the most polluted city in terms of PM 2.5 levels, WHO had monitored only 1600 cities last time. This time 1400 more cities have been included in the database.",
+          "marks": "Maximum Marks: 10",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Rewrite the headlines",
+          "marks": "Maximum Marks: 4x3=12",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1",
+              "text": "One killed, two injured in road mishap",
+              "marks": null
+            },
+            {
+              "label": "2",
+              "text": "Medium intensity quakes jolt Manipur, Gujarat",
+              "marks": null
+            },
+            {
+              "label": "3",
+              "text": "Hry govt reinstates IPS officer suspended after Jat stir",
+              "marks": null
+            },
+            {
+              "label": "4",
+              "text": "'Media's role important in eliminating TB from India'",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3",
+          "text": "Translate the following headlines",
+          "marks": "Maximum Marks: 7x4=28",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1",
+              "text": "Maha declares drought in 29,000 villages",
+              "marks": null
+            },
+            {
+              "label": "2",
+              "text": "Instruct wards to call off hunger strike: JNU to parents",
+              "marks": null
+            },
+            {
+              "label": "3",
+              "text": "DMK did little for Tamil Nadu's welfare: Jaya",
+              "marks": null
+            },
+            {
+              "label": "4",
+              "text": "Barmer sizzles at 44.9 deg C; Kota records 44.8 deg C",
+              "marks": null
+            },
+            {
+              "label": "5",
+              "text": "Air India introduces self check-in facility at 26 airports",
+              "marks": null
+            },
+            {
+              "label": "6",
+              "text": "Uddhav Thackeray discharged from hospital",
+              "marks": null
+            },
+            {
+              "label": "7",
+              "text": "One killed, 9 injured in mishap",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "25/5/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "60e8b968e556",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 06/Communication Production(PRINT) [comm-350].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-09T22:59:02",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Sixth Semester, 2016\nSchool of Communication\nM.A. Communication (Integrated)\nCOMM– 350\nCommunication Production (PRINT)\n3 Hours\n50\nNote: Attempt All Questions\n1 EDIT/REWRITE THE FOLLOWING COPY\n\nDelhi no more the most polluted city in the world, says WHO report\n\nNEW DELHI: Delhi is not the most polluted city in the world any more, according to the World Health Organisation's (WHO) urban air quality database released on Thursday.\n\nIn fact, it now ranks 11th among 3,000 cities in 103 countries in terms of PM 2.5 (fine, particulate pollution) and 25th in terms of PM 10 (coarse pollution particles) levels. This is though a considerable improvement since 2014 when Delhi was ranked the most polluted city in terms of PM 2.5 levels, WHO had monitored only 1600 cities last time. This time 1400 more cities have been included in the database.\n2 Rewrite the headlines\n1 One killed, two injured in road mishap\n2 Medium intensity quakes jolt Manipur, Gujarat\n3 Hry govt reinstates IPS officer suspended after Jat stir\n4 'Media's role important in eliminating TB from India'\n3 Translate the following headlines\n1 Maha declares drought in 29,000 villages\n2 Instruct wards to call off hunger strike: JNU to parents\n3 DMK did little for Tamil Nadu's welfare: Jaya\n4 Barmer sizzles at 44.9 deg C; Kota records 44.8 deg C\n5 Air India introduces self check-in facility at 26 airports\n6 Uddhav Thackeray discharged from hospital\n7 One killed, 9 injured in mishap"
+}

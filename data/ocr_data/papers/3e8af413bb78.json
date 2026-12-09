@@ -1,0 +1,159 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, 2015",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "2 years MA Communication 1st sem",
+  "course_code": "COMM: 517",
+  "course_title": "Media policies, Laws, Regulations & Ethics",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "(Very Short Answer Type Questions/ to be answered in about 75-100 words. Attempt any THREE Questions. Question no. 4 is compulsory. (Marks 15)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What do you understand by ‘Intellectual Property Right’?",
+          "marks": "(3 marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Explain the term ‘Ombudsman’.",
+          "marks": "(3 marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Discuss the term parliamentary privileges.",
+          "marks": "(3 marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Write Short notes on any two-",
+          "marks": "(9 marks)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Plagiarism",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "Citizen journalism",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "Law of Obscenity",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "PIL",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(Short Answer Type Questions to be answered in about 200-250 words. Attempt any FOUR Questions. (Marks 5x4=20)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Discuss the brief history of Press laws in India.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Explain the Working Journalist and Other Employees Act 1955.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What are the key features of copyright?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Describe the contempt of court Act, 1971, with its limitation also.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "How is the ‘Secret’ has been classified in Official Secret Act.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C",
+      "subheading": null,
+      "instructions": "( Long Answer Type Questions to be answered in about 500 words. Attempt any ONE Questions. (Marks: 15x 1=15)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Explain the ‘Law of Defamation’ in details? Also mention the defences of Defamation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Explain (with reference to Indian Constitution) the problematic Line between the Right to Information Act 2005 and the Official Secret Act 1923.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "21.12.2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 110,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "3e8af413bb78",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 01/Media Policies,Laws,Regulatios and Ethics [comm-517].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-09T23:11:51",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, 2015\nSchool of Communication\n2 years MA Communication 1st sem\nCOMM: 517\nMedia policies, Laws, Regulations & Ethics\n3 Hours\n50\nNote: Attempt All Questions from Sections A,B,C.\nSECTION: A\n(Very Short Answer Type Questions/ to be answered in about 75-100 words. Attempt any THREE Questions. Question no. 4 is compulsory. (Marks 15)\n1. What do you understand by ‘Intellectual Property Right’?\n2. Explain the term ‘Ombudsman’.\n3. Discuss the term parliamentary privileges.\n4. Write Short notes on any two-\na. Plagiarism\nb. Citizen journalism\nc. Law of Obscenity\nd. PIL\nSECTION: B\n(Short Answer Type Questions to be answered in about 200-250 words. Attempt any FOUR Questions. (Marks 5x4=20)\n1. Discuss the brief history of Press laws in India.\n2. Explain the Working Journalist and Other Employees Act 1955.\n3. What are the key features of copyright?\n4. Describe the contempt of court Act, 1971, with its limitation also.\n5. How is the ‘Secret’ has been classified in Official Secret Act.\nSECTION : C\n( Long Answer Type Questions to be answered in about 500 words. Attempt any ONE Questions. (Marks: 15x 1=15)\n1. Explain the ‘Law of Defamation’ in details? Also mention the defences of Defamation.\n2. Explain (with reference to Indian Constitution) the problematic Line between the Right to Information Act 2005 and the Official Secret Act 1923."
+}

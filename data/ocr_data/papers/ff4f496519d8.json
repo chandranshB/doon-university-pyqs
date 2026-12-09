@@ -1,0 +1,269 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination, Second Semester, 2016",
+  "academic_year": null,
+  "school_department": "School of Management",
+  "program": null,
+  "course_code": "IMBA 605",
+  "course_title": "Small Business Management",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "Choose the right answer: (7*3=21Marks)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "When purchasing a franchise, the entrepreneur is the",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Franchisee",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "Franchisor",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "Business broker",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "Franchised individual",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2.",
+          "text": "Which of the following is not a unique aspect to purchase an existing business?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Locating a business to purchase",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "Developing a plan for the business",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "a deal to acquire exactly what you want from the operation",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "Analyze the liquidity ratios",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3.",
+          "text": "What is one reason why franchising is so widespread?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "the distance to the old business is shorter",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "the franchisor can offer a standard, well-known product, which is produced by a consistent, well-tested product",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "the individual looking to purchase the franchise should identify the franchisor in a different country",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "the person considering a franchise should examine that franchisor as though the potential franchisee were to purchase the business.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "4.",
+          "text": "A company or individual who pays for the legal right to use the product, service, or format of another is called:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Franchisee",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "Franchisor",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "Franchising",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "Lunatic",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "5.",
+          "text": "Which type of franchise has considerable freedom and autonomy?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Business Format Franchising",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "Product franchisee",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "Manufacturing",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "All of the above",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "6.",
+          "text": "The process of transferring leadership to next generation is called:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Power sharing",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "Succession",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "Community service",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "Career path",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "7.",
+          "text": "Family business has a unique set of problems because:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "the success of a family and the success of a business are based on different criteria",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "family members have different goals",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "family members usually prefer to work for a large corporation",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "All of the above",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": "Attempt any ONE question: (Marks: 1*9=9)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What do you mean by family business? What are the conflicts/obstacles in family business? How can they be successful?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What is franchise? What are the advantages and disadvantages of franchise business?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What is meant by Entrepreneurial Integrity? Explain how .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "4-4-2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "ff4f496519d8",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 02/Small Business Management [imba-605].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-09T23:12:54",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination, Second Semester, 2016\nSchool of Management\nIMBA 605\nSmall Business Management\n2 Hours\n30\nSECTION A\nChoose the right answer: (7*3=21Marks)\n1. When purchasing a franchise, the entrepreneur is the\na. Franchisee\nb. Franchisor\nc. Business broker\nd. Franchised individual\n2. Which of the following is not a unique aspect to purchase an existing business?\na. Locating a business to purchase\nb. Developing a plan for the business\nc. a deal to acquire exactly what you want from the operation\nd. Analyze the liquidity ratios\n3. What is one reason why franchising is so widespread?\na. the distance to the old business is shorter\nb. the franchisor can offer a standard, well-known product, which is produced by a consistent, well-tested product\nc. the individual looking to purchase the franchise should identify the franchisor in a different country\nd. the person considering a franchise should examine that franchisor as though the potential franchisee were to purchase the business.\n4. A company or individual who pays for the legal right to use the product, service, or format of another is called:\na. Franchisee\nb. Franchisor\nc. Franchising\nd. Lunatic\n5. Which type of franchise has considerable freedom and autonomy?\na. Business Format Franchising\nb. Product franchisee\nc. Manufacturing\nd. All of the above\n6. The process of transferring leadership to next generation is called:\na. Power sharing\nb. Succession\nc. Community service\nd. Career path\n7. Family business has a unique set of problems because:\na. the success of a family and the success of a business are based on different criteria\nb. family members have different goals\nc. family members usually prefer to work for a large corporation\nd. All of the above\nSECTION B\nAttempt any ONE question: (Marks: 1*9=9)\n1. What do you mean by family business? What are the conflicts/obstacles in family business? How can they be successful?\n2. What is franchise? What are the advantages and disadvantages of franchise business?\n3. What is meant by Entrepreneurial Integrity? Explain how ."
+}

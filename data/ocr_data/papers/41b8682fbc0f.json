@@ -1,0 +1,205 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Midterm Exam- First Semester, 2014",
+  "academic_year": null,
+  "school_department": null,
+  "program": "M.Tech (Environmental Technology)",
+  "course_code": "ETC – 590",
+  "course_title": "Remote Sensing & GIS Application in Environmental Management",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "(14 Marks)",
+      "questions": [
+        {
+          "num": "a)",
+          "text": "Define: (Write in short, Any 10)",
+          "marks": "(10x1= 10 Marks)",
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Reflectance",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Radiance",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Pushbroom-sensor",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Whiskbroom sensor",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "Wein's Displacement Law",
+              "marks": null
+            },
+            {
+              "label": "6.",
+              "text": "Swath",
+              "marks": null
+            },
+            {
+              "label": "7.",
+              "text": "Emissivity",
+              "marks": null
+            },
+            {
+              "label": "8.",
+              "text": "Trilateration",
+              "marks": null
+            },
+            {
+              "label": "9.",
+              "text": "What is the wavelength ranges of Thermal IR?",
+              "marks": null
+            },
+            {
+              "label": "10.",
+              "text": "How Kinetic Temperature is related to Radiant Temperature?",
+              "marks": null
+            },
+            {
+              "label": "11.",
+              "text": "Differentiate Active and Passive Sensor.",
+              "marks": null
+            },
+            {
+              "label": "12.",
+              "text": "How many segments are there in a GNSS system? Name them.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "b)",
+          "text": "True/False. Correct if false showing/ stating the reason.",
+          "marks": "(4X1=4Marks)",
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Thermal-inertia-of-object-A-is-greater-than-object-B.—Object-A-will-show-more-fluctuation in temperature (T/F).",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Radiance is used in spectral signature (T/F).",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "QZSS is of China(T/F).",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Geo stationary orbit is usually preferred for Remote Sensing Satellites (T/F).",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section B (Any 4)",
+      "subheading": null,
+      "instructions": "(4X2=8 Marks)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What is the primary differences among non-selective, Rayleigh, and Mie scattering.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What is Resolution and what are its types?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Draw and explain the Thermal Signature of water, soil, vegetation and metals.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Draw and explain the spectral reflectance curve for water, vegetation and dry soil. What all can be inferred with it?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Explain how ranging is done in GNSS. How many satellites are required for it?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Differentiate between Across Track & Along Track Sensors.",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C (Explain Any 2)",
+      "subheading": null,
+      "instructions": "(2x4=8 Marks)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What are geometric and radiometric errors? Explain their types.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What is Electromagnetic spectrum? What are atmospheric windows?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Explain DGPS, Errors in GNSS and Advantages of GNSS.",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "41b8682fbc0f",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/M.Tech/Semester 01/Remote Sensing and Gis Application and Environmental Management [etc-590].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-09T22:41:12",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMidterm Exam- First Semester, 2014\nM.Tech (Environmental Technology)\nETC – 590\nRemote Sensing & GIS Application in Environmental Management\n2 Hours\n30\nSection A\n(14 Marks)\na) Define: (Write in short, Any 10)\n1. Reflectance\n2. Radiance\n3. Pushbroom-sensor\n4. Whiskbroom sensor\n5. Wein's Displacement Law\n6. Swath\n7. Emissivity\n8. Trilateration\n9. What is the wavelength ranges of Thermal IR?\n10. How Kinetic Temperature is related to Radiant Temperature?\n11. Differentiate Active and Passive Sensor.\n12. How many segments are there in a GNSS system? Name them.\nb) True/False. Correct if false showing/ stating the reason.\n1. Thermal-inertia-of-object-A-is-greater-than-object-B.—Object-A-will-show-more-fluctuation in temperature (T/F).\n2. Radiance is used in spectral signature (T/F).\n3. QZSS is of China(T/F).\n4. Geo stationary orbit is usually preferred for Remote Sensing Satellites (T/F).\nSection B (Any 4)\n(4X2=8 Marks)\n1. What is the primary differences among non-selective, Rayleigh, and Mie scattering.\n2. What is Resolution and what are its types?\n3. Draw and explain the Thermal Signature of water, soil, vegetation and metals.\n4. Draw and explain the spectral reflectance curve for water, vegetation and dry soil. What all can be inferred with it?\n5. Explain how ranging is done in GNSS. How many satellites are required for it?\n6. Differentiate between Across Track & Along Track Sensors.\nSection C (Explain Any 2)\n(2x4=8 Marks)\n1. What are geometric and radiometric errors? Explain their types.\n2. What is Electromagnetic spectrum? What are atmospheric windows?\n3. Explain DGPS, Errors in GNSS and Advantages of GNSS."
+}

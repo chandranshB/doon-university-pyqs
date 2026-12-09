@@ -1,0 +1,105 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination 2017",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated Japanese (8th semester)",
+  "course_code": "SLJ 406",
+  "course_title": "Survey of Japanese Literature",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Section A, B and C."
+  ],
+  "sections": [
+    {
+      "heading": "Section A:",
+      "subheading": "質問に答えなさい。",
+      "instructions": "点：1 0 * 1 = 1 0",
+      "questions": [
+        {
+          "num": "1",
+          "text": "作家と作品を選んでください。",
+          "marks": null,
+          "table_markdown": "| 舞姫 | 有島武雄 |\n| --- | --- |\n| 破壊 | 夏目漱石 |\n| 浮雲 | 志賀直哉 |\n| 浦固 | 森鴎外 |\n| 金色夜叉 | 尾崎紅葉 |\n| 吾輩は猫である | 田山花袋 |\n| 或る女 | 二葉亭四迷 |\n| 城の崎にて | 島崎藤村 |\n| 地獄変 | 永井荷風 |\n| 腕くらべ | 芥川龍之介 |",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B:",
+      "subheading": "質問に答えなさい。（２００字-２５０字）",
+      "instructions": "点：4 * 2 = 8",
+      "questions": [
+        {
+          "num": "2",
+          "text": "城の崎にての主人公は死についてどう思っていたか。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "どうして主人公はジムの絵の具を見て羨ましくなったか。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C:",
+      "subheading": null,
+      "instructions": "質問に答えなさい。(100字-150字) 点：4 * 3 = 12",
+      "questions": [
+        {
+          "num": "4",
+          "text": "明治文学の特徴について書きなさい。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "自分が大好きな明治時代の有名な作家について書きなさい。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "つぼうちょうしょうように書かれた小説真髄の目的は何だったか。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "21-3-17"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 21,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 21 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "02b1319303ef",
+  "source_path": "01_Question_Papers (PYQs)/Department of Japanese Studies/Semester 08/Survey of Japanese Literature [SLJ 406].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-09T22:55:27",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination 2017\nSchool of Languages\nM.A. Integrated Japanese (8th semester)\nSLJ 406\nSurvey of Japanese Literature\n2 Hours\n30\nNote: Attempt All Questions from Section A, B and C.\nSection A:\n質問に答えなさい。\n点：1 0 * 1 = 1 0\n1 作家と作品を選んでください。\n| 舞姫 | 有島武雄 |\n| --- | --- |\n| 破壊 | 夏目漱石 |\n| 浮雲 | 志賀直哉 |\n| 浦固 | 森鴎外 |\n| 金色夜叉 | 尾崎紅葉 |\n| 吾輩は猫である | 田山花袋 |\n| 或る女 | 二葉亭四迷 |\n| 城の崎にて | 島崎藤村 |\n| 地獄変 | 永井荷風 |\n| 腕くらべ | 芥川龍之介 |\nSection B:\n質問に答えなさい。（２００字-２５０字）\n点：4 * 2 = 8\n2 城の崎にての主人公は死についてどう思っていたか。\n3 どうして主人公はジムの絵の具を見て羨ましくなったか。\nSection C:\n質問に答えなさい。(100字-150字) 点：4 * 3 = 12\n4 明治文学の特徴について書きなさい。\n5 自分が大好きな明治時代の有名な作家について書きなさい。\n6 つぼうちょうしょうように書かれた小説真髄の目的は何だったか。"
+}

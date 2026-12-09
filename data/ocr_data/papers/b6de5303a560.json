@@ -1,0 +1,179 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination , Second Semester,2013",
+  "academic_year": null,
+  "school_department": "School of Environment and Natural Resources",
+  "program": "MSc. Environmental Science (Environmental Studies)",
+  "course_code": "EES-513",
+  "course_title": "Aquatic Environment",
+  "time_allowed": "2:00 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt Questions from all sections :A,B,C"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A (Short answerType Questions ) Attempt all (Marks : 6 x1=6)",
+      "subheading": null,
+      "instructions": "Attempt all (Marks : 6 x1=6)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "What is water pollution ? Define the sources of water pollution.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Define wetlands and their importance .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Differentiate them : marine ecology and marine biology.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "Describe briefly the anaerobic treatment of waste water.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q5.",
+          "text": "What are the main function of lakes or ponds.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q6.",
+          "text": "How mountain ponds are formed?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B (Short answerType Questions ) Attempt any four (Marks : 4 x3 =12)",
+      "subheading": null,
+      "instructions": "Attempt any four (Marks : 4 x3 =12)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "What is eutrophication ? What are the major effects of eutrophication and how we can control it?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Discuss the physical and chemical characteristics of sea water .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "What is Oceanography ? Discuss the various branches of oceanography.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "Explain them",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "hydrological cycle",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "nitrogen cycle",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q5.",
+          "text": "Discuss the layers of lakes separated by density gradient.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C (Long answerType Questions ) Attempt any two (Marks : 2 x6=12)",
+      "subheading": null,
+      "instructions": "Attempt any two (Marks : 2 x6=12)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Give an account of the structure and function of marine ecosystem.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "What is chemical oceanography? Briefly describe the important aspect of chemical oceanography.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Write note on :",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Coral reefs",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Secondary treatment of waste water",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "b6de5303a560",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 02/Aquatic Environment [ees-513(2013)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-09T22:38:06",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination , Second Semester,2013\nSchool of Environment and Natural Resources\nMSc. Environmental Science (Environmental Studies)\nEES-513\nAquatic Environment\n2:00 hours\n30\nNote: Attempt Questions from all sections :A,B,C\nSECTION : A (Short answerType Questions ) Attempt all (Marks : 6 x1=6)\nAttempt all (Marks : 6 x1=6)\nQ1. What is water pollution ? Define the sources of water pollution.\nQ2. Define wetlands and their importance .\nQ3. Differentiate them : marine ecology and marine biology.\nQ4. Describe briefly the anaerobic treatment of waste water.\nQ5. What are the main function of lakes or ponds.\nQ6. How mountain ponds are formed?\nSECTION : B (Short answerType Questions ) Attempt any four (Marks : 4 x3 =12)\nAttempt any four (Marks : 4 x3 =12)\nQ1. What is eutrophication ? What are the major effects of eutrophication and how we can control it?\nQ2. Discuss the physical and chemical characteristics of sea water .\nQ3. What is Oceanography ? Discuss the various branches of oceanography.\nQ4. Explain them\na) hydrological cycle\nb) nitrogen cycle\nQ5. Discuss the layers of lakes separated by density gradient.\nSECTION : C (Long answerType Questions ) Attempt any two (Marks : 2 x6=12)\nAttempt any two (Marks : 2 x6=12)\nQ1. Give an account of the structure and function of marine ecosystem.\nQ2. What is chemical oceanography? Briefly describe the important aspect of chemical oceanography.\nQ3. Write note on :\na) Coral reefs\nb) Secondary treatment of waste water"
+}

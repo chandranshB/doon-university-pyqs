@@ -1,0 +1,115 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Make Up Examination - 2014",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "Five-year Integrated M.A. Communication Programme- Semester III",
+  "course_code": "COMM: 205",
+  "course_title": "Digital Media & Information Age",
+  "time_allowed": "2Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Sections"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Short Answer Type Questions to be answered in about 150 words. Attempt any Three Questions Marks 3 X 3 = 9 Marks",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Tim Berner's Lee",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "ARPANAT",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Edward Snowden",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Julian Assange",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Packet Switching",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Long Answer Type Questions to be answered in about 500 words. Attempt any Three Questions.) Marks 7 X 3 = 21 Marks",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "The birth of Internet was a collaborative effort of many! Identify the people whose collective contribution resulted in the birth and rise of Internet.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Edward-Snowden and Julian Assange are both software engineers turned whistle-blowers-and-are leading their lives in political asylum in different nations. Critique!",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Citizens can be made to compromise their privacy in the light of the nation’s security and common good. Critique the statement in the light of the Spying activities lead by USA and UK government authorities.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "We live in a strange-world, “Chen-Guangcheng, the Chinese activist who demanded equality in China finds a good home in United States of America, and people like Edward Snowden have to take refuge as a political asylum in other nations”. Comment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "9c62b789ee8f",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 03/Digital Media and Information Age [comm-205]_895.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-09T22:39:27",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Make Up Examination - 2014\nSchool of Communication\nFive-year Integrated M.A. Communication Programme- Semester III\nCOMM: 205\nDigital Media & Information Age\n2Hours\n30\nNote: Attempt All Sections\nSECTION: A\nShort Answer Type Questions to be answered in about 150 words. Attempt any Three Questions Marks 3 X 3 = 9 Marks\n1. Tim Berner's Lee\n2. ARPANAT\n3. Edward Snowden\n4. Julian Assange\n5. Packet Switching\nSECTION: B\nLong Answer Type Questions to be answered in about 500 words. Attempt any Three Questions.) Marks 7 X 3 = 21 Marks\n1. The birth of Internet was a collaborative effort of many! Identify the people whose collective contribution resulted in the birth and rise of Internet.\n2. Edward-Snowden and Julian Assange are both software engineers turned whistle-blowers-and-are leading their lives in political asylum in different nations. Critique!\n3. Citizens can be made to compromise their privacy in the light of the nation’s security and common good. Critique the statement in the light of the Spying activities lead by USA and UK government authorities.\n4. We live in a strange-world, “Chen-Guangcheng, the Chinese activist who demanded equality in China finds a good home in United States of America, and people like Edward Snowden have to take refuge as a political asylum in other nations”. Comment."
+}
