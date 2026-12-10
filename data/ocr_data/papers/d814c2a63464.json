@@ -1,0 +1,67 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "End Semester Examination, December, 2016",
+  "academic_year": null,
+  "school_department": "DEPARTMENT OF FRENCH AND FRANCOPHONE STUDIES",
+  "program": "B.A. (hons.) III Semester",
+  "course_code": "SLF – 203",
+  "course_title": "French through Texts – I",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A, B and C."
+  ],
+  "sections": [
+    {
+      "heading": "Section – A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Regardez et lisez bien les textes ci-dessous et dites quels sont leurs genres. Justifiez votre choix.",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1)",
+              "text": "Le roi a convoqué à Versailles les Etats Généraux, c'est-à-dire l'assemblée des députés de la noblesse, du clergé et du Tiers-Etat. Cela a mis en marche le processus de la révolution, car les députés des Etats-Généraux ont fait le serment de réformer la France. Ils ont profité de la réunion pour faire une constitution: il s'agit du Serment du Jeu de Paume. Immédiatement, la France s'est agitée. Il y a eu des troubles dans le pays tout entier qui ont aboutit, le 14 juillet 1789, à la prise de la Bastille. La Bastille était une vieille prison ou l'on détenait les prisonnier politiques, pratiquement inoccupée en 1789. mais elle était devenue le symbole de la monarchie.",
+              "marks": null
+            },
+            {
+              "label": "2)",
+              "text": "Verser la farine dans un saladier, faire un puits. Mettre le sucre, le sel, le sucre vanillé et les œufs. Mélanger l'ensemble avec un peu de lait jusqu'à obtention d'une pâte épaisse et bien homogène. Ajouter le beurre fondu et délayer. Verser le reste du lait progressivement et remuer jusqu'à obtenir une pâte onctueuse. On peut laisser reposer la pâte 1 heure environ ou commencer immédiatement les crêpes.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "12/12/16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 10,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 10 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "d814c2a63464",
+  "source_path": "01_Question_Papers (PYQs)/Department of French and Francophone Studies/Semester 03/French through Texts-I [SLF 203].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-10T13:39:11",
+  "plain_text": "Doon University\nEnd Semester Examination, December, 2016\nDEPARTMENT OF FRENCH AND FRANCOPHONE STUDIES\nB.A. (hons.) III Semester\nSLF – 203\nFrench through Texts – I\n3 Hours\n50\nNote: Attempt All Questions from Sections A, B and C.\nSection – A\nQ.1 Regardez et lisez bien les textes ci-dessous et dites quels sont leurs genres. Justifiez votre choix.\n1) Le roi a convoqué à Versailles les Etats Généraux, c'est-à-dire l'assemblée des députés de la noblesse, du clergé et du Tiers-Etat. Cela a mis en marche le processus de la révolution, car les députés des Etats-Généraux ont fait le serment de réformer la France. Ils ont profité de la réunion pour faire une constitution: il s'agit du Serment du Jeu de Paume. Immédiatement, la France s'est agitée. Il y a eu des troubles dans le pays tout entier qui ont aboutit, le 14 juillet 1789, à la prise de la Bastille. La Bastille était une vieille prison ou l'on détenait les prisonnier politiques, pratiquement inoccupée en 1789. mais elle était devenue le symbole de la monarchie.\n2) Verser la farine dans un saladier, faire un puits. Mettre le sucre, le sel, le sucre vanillé et les œufs. Mélanger l'ensemble avec un peu de lait jusqu'à obtention d'une pâte épaisse et bien homogène. Ajouter le beurre fondu et délayer. Verser le reste du lait progressivement et remuer jusqu'à obtenir une pâte onctueuse. On peut laisser reposer la pâte 1 heure environ ou commencer immédiatement les crêpes."
+}

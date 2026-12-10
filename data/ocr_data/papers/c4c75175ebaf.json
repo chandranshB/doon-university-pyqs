@@ -1,0 +1,141 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Semester Final Examination, Semester-III, 2012",
+  "academic_year": null,
+  "school_department": "School of Social Science",
+  "program": "M.SC. Integrated Economics",
+  "course_code": "SSE-244",
+  "course_title": "Foundation Course in the History of Economic Thought",
+  "time_allowed": "3 hrs",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION - A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Explain the following concepts",
+          "marks": "(Marks: 2x5 = 10)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Artificial environment",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "M-C-M* Circuit",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Monopoly Phase",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "Wage Labour",
+              "marks": null
+            },
+            {
+              "label": "(e)",
+              "text": "Financialisation of the Economy",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section - B",
+      "subheading": null,
+      "instructions": "Attempt any two questions (250 words) (Marks:5x2 =10)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Discuss the role of Say's Law of Market and Quantity Theory of Money as the foundation of classical thought.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Explain about the sources of differences between relations of production under pre-capitalist and capitalist modes of production.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Compare the possibility and necessity theories of crisis in the context of falling rate of profit.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - C",
+      "subheading": null,
+      "instructions": "Attempt any three questions (500 words) (Marks: 10x3 =30)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Compare the Ricardian and Keynesian views of economic crises. How does the Marxian view differ from the Keynesian view?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Clearly distinguish between variable capital and constant capital. Explain the organic composition of capital.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Explain the first industrial divide and the second industrial divide. Bring out their impact on the nature of the capitalist economy.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "In the light of the textbooks covered in this course and the discussions therein, discuss the major factors that might have led to the global financial crisis of 2007-08 onwards. What might have been the reasons that have helped Indian economy to withstand this crisis even in an open economy set up.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "14/11/2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "c4c75175ebaf",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 03/Foundation Course in the History of Economic Thought [sse-244].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-10T13:49:10",
+  "plain_text": "Doon University, Dehradun\nSemester Final Examination, Semester-III, 2012\nSchool of Social Science\nM.SC. Integrated Economics\nSSE-244\nFoundation Course in the History of Economic Thought\n3 hrs\n50\nSECTION - A\nQ1. Explain the following concepts\n(a) Artificial environment\n(b) M-C-M* Circuit\n(c) Monopoly Phase\n(d) Wage Labour\n(e) Financialisation of the Economy\nSection - B\nAttempt any two questions (250 words) (Marks:5x2 =10)\nQ1. Discuss the role of Say's Law of Market and Quantity Theory of Money as the foundation of classical thought.\nQ2. Explain about the sources of differences between relations of production under pre-capitalist and capitalist modes of production.\nQ3. Compare the possibility and necessity theories of crisis in the context of falling rate of profit.\nSection - C\nAttempt any three questions (500 words) (Marks: 10x3 =30)\nQ1. Compare the Ricardian and Keynesian views of economic crises. How does the Marxian view differ from the Keynesian view?\nQ2. Clearly distinguish between variable capital and constant capital. Explain the organic composition of capital.\nQ3. Explain the first industrial divide and the second industrial divide. Bring out their impact on the nature of the capitalist economy.\nQ4. In the light of the textbooks covered in this course and the discussions therein, discuss the major factors that might have led to the global financial crisis of 2007-08 onwards. What might have been the reasons that have helped Indian economy to withstand this crisis even in an open economy set up."
+}

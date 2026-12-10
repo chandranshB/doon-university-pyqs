@@ -1,0 +1,82 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": null,
+  "academic_year": "2016-17",
+  "school_department": "School of Technology",
+  "program": null,
+  "course_code": "TMC-154",
+  "course_title": "Principles of Management",
+  "time_allowed": null,
+  "max_marks": "30 marks",
+  "general_instructions": [
+    "Instruction: All Questions carry equal marks [ 6 Marks each]"
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Define the concept of Business as a System. How the environment affect Business.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain various forms of Business Organization",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain the term “Organizational behavior”",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Explain Business Management as a function.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Explain the role of Manager in the organization.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "25/3/17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "d17739df5a2f",
+  "source_path": "01_Question_Papers (PYQs)/School of Technology/MCA/Semester 02/Principles of Management [TMC 154].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-10T13:54:27",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\n2016-17\nSchool of Technology\nTMC-154\nPrinciples of Management\n30 marks\nInstruction: All Questions carry equal marks [ 6 Marks each]\n1 Define the concept of Business as a System. How the environment affect Business.\n2 Explain various forms of Business Organization\n3 Explain the term “Organizational behavior”\n4 Explain Business Management as a function.\n5 Explain the role of Manager in the organization."
+}

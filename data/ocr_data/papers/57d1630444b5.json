@@ -1,0 +1,180 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, Tenth Semester, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated (Spanish)",
+  "course_code": "SLS-506",
+  "course_title": "Spanish Literature-II: 20th Century",
+  "time_allowed": "3 hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A, B and C"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Rellena los huecos. (Marks: 1x10=10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "El vanguardista Guillaume Apollinaire, inventó __________ que es una poesía visual.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Los personajes Antonio, Justina, Iluminada, el maestro Yuste y el Padre Lasalde aparecen en la novela __________ de __________.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "__________ es el dramaturgo más importante y audaz de España franquista.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "La novela __________ de __________ es un ejemplo de realismo objetivo en que un grupo de jóvenes pasa el domingo a la orilla de un río.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Humor+ Metáfora= __________ de __________.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Antonio Machado escribió el poema __________ para denunciar la muerte de Federico García Lorca.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Marinero en Tierra es una colección de poemas de __________.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "El prolífico dramaturgo __________ que obtuvo el Premio Nobel de Literatura producía una comedia burguesa muy exitosa.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9.",
+          "text": "El __________ es la creación de Valle-Inclán. Es una nueva forma de reflejar la realidad.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10.",
+          "text": "__________, __________ y La Casa de Bernarda Alba forman la trilogía de tragedias rurales de García Lorca.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": "Responde a cinco(5) de las siguientes preguntas: (Marks: 5x5=25)",
+      "questions": [
+        {
+          "num": "1)",
+          "text": "Explica cómo funcionaba la Censura en España franquista y su impacto sobre la Literatura.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "Explica como el arte/la literatura fue usado por los dos bandos durante la Guerra Civil.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3)",
+          "text": "Escribe sobre el Vanguardismo en general y el Surrealismo en particular.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4)",
+          "text": "Escribe sobre la vida y la obra de Federico García Lorca y su importancia en la literatura española.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5)",
+          "text": "Escribe sobre la vida y la obra de Miguel de Unamuno y su importancia en la literatura española.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6)",
+          "text": "Escribe sobre las varias tendencias literarias de la narrativa española de posguerra con ejemplos concretos de cada tendencia.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Escribe un ensayo sobre la Generación de 27. Menciona los poetas y sus poemas que hemos estudiado. Además explica cómo la Guerra Civil Española afecta la poesía de la Generación de 27. Utiliza un poema de Pablo Neruda para mostrar esto.",
+          "marks": "(Marks: 15)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "25/5/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "57d1630444b5",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 10/Spanish Literature-II_20th Century [sls-506].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-10T13:55:49",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, Tenth Semester, 2016\n2016\nSchool of Languages\nM.A. Integrated (Spanish)\nSLS-506\nSpanish Literature-II: 20th Century\n3 hours\n50\nNote: Attempt All Questions from Sections A, B and C\nSECTION: A\nRellena los huecos. (Marks: 1x10=10)\n1. El vanguardista Guillaume Apollinaire, inventó __________ que es una poesía visual.\n2. Los personajes Antonio, Justina, Iluminada, el maestro Yuste y el Padre Lasalde aparecen en la novela __________ de __________.\n3. __________ es el dramaturgo más importante y audaz de España franquista.\n4. La novela __________ de __________ es un ejemplo de realismo objetivo en que un grupo de jóvenes pasa el domingo a la orilla de un río.\n5. Humor+ Metáfora= __________ de __________.\n6. Antonio Machado escribió el poema __________ para denunciar la muerte de Federico García Lorca.\n7. Marinero en Tierra es una colección de poemas de __________.\n8. El prolífico dramaturgo __________ que obtuvo el Premio Nobel de Literatura producía una comedia burguesa muy exitosa.\n9. El __________ es la creación de Valle-Inclán. Es una nueva forma de reflejar la realidad.\n10. __________, __________ y La Casa de Bernarda Alba forman la trilogía de tragedias rurales de García Lorca.\nSECTION B\nResponde a cinco(5) de las siguientes preguntas: (Marks: 5x5=25)\n1) Explica cómo funcionaba la Censura en España franquista y su impacto sobre la Literatura.\n2) Explica como el arte/la literatura fue usado por los dos bandos durante la Guerra Civil.\n3) Escribe sobre el Vanguardismo en general y el Surrealismo en particular.\n4) Escribe sobre la vida y la obra de Federico García Lorca y su importancia en la literatura española.\n5) Escribe sobre la vida y la obra de Miguel de Unamuno y su importancia en la literatura española.\n6) Escribe sobre las varias tendencias literarias de la narrativa española de posguerra con ejemplos concretos de cada tendencia.\nSECTION C\n1. Escribe un ensayo sobre la Generación de 27. Menciona los poetas y sus poemas que hemos estudiado. Además explica cómo la Guerra Civil Española afecta la poesía de la Generación de 27. Utiliza un poema de Pablo Neruda para mostrar esto."
+}

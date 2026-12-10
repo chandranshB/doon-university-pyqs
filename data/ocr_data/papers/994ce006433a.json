@@ -1,0 +1,156 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Examination, M. Sc Fifth Semester 2016",
+  "academic_year": "2016",
+  "school_department": "School of Social Sciences",
+  "program": "M. Sc Fifth Semester",
+  "course_code": "SSEI 310",
+  "course_title": "ECONOMIC GROWTH",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Section A and B and two from Section C."
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Attempt all Questions. (5x2=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What factors affect the Natural rate of growth in Harrod growth model",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Differentiate between Gw and Gn in the Harrod Domar growth model",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What do you understand by Golden rule level of capital",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is the affect of saving rate on output according to Solow",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What according to Solow is meant by efficiency of labour.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt all Questions. (4x5=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Given equation -- Y=K^{1/2} L^{1/2} In an economy 50% of output is saved and 10% of the capital stock depreciates every year. The economy starts with 16 units of capital per worker.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Find the capital per worker in the economy at the beginning of the second year",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Find the steady state level of capital",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "text": "How does endogenous growth theory explain growth without assumption of exogenous technological progress?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is the difference between Solow-model-and-endogenous-growth theory? Which factor according to Solow gives sustained growth?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Show that at golden rule level of capital marginal product of capital is same as depreciation rate.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Attempt any two questions. (2x10=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "How does population growth affect the steady state in Solow model? Explain how it affects the golden rule level of capital",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Higher saving rate leads to faster growth in Solow model but only temporarily. Explain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Discuss the role technological progress in the Solow growth model. Prove that net marginal product of capital equals rate of growth of total output.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "15/12/16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "994ce006433a",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 05/Economic Growth [SSEI 310].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-10T13:44:29",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Examination, M. Sc Fifth Semester 2016\n2016\nSchool of Social Sciences\nM. Sc Fifth Semester\nSSEI 310\nECONOMIC GROWTH\n3Hours\n50\nNote: Attempt All Questions from Section A and B and two from Section C.\nSection A\nAttempt all Questions. (5x2=10)\n1 What factors affect the Natural rate of growth in Harrod growth model\n2 Differentiate between Gw and Gn in the Harrod Domar growth model\n3 What do you understand by Golden rule level of capital\n4 What is the affect of saving rate on output according to Solow\n5 What according to Solow is meant by efficiency of labour.\nSection B\nAttempt all Questions. (4x5=20)\n1 Given equation -- Y=K^{1/2} L^{1/2} In an economy 50% of output is saved and 10% of the capital stock depreciates every year. The economy starts with 16 units of capital per worker.\n(a) Find the capital per worker in the economy at the beginning of the second year\n(b) Find the steady state level of capital\n2 How does endogenous growth theory explain growth without assumption of exogenous technological progress?\n3 What is the difference between Solow-model-and-endogenous-growth theory? Which factor according to Solow gives sustained growth?\n4 Show that at golden rule level of capital marginal product of capital is same as depreciation rate.\nSection C\nAttempt any two questions. (2x10=20)\n1 How does population growth affect the steady state in Solow model? Explain how it affects the golden rule level of capital\n2 Higher saving rate leads to faster growth in Solow model but only temporarily. Explain.\n3 Discuss the role technological progress in the Solow growth model. Prove that net marginal product of capital equals rate of growth of total output."
+}

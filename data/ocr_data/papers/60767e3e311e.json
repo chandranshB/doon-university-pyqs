@@ -1,0 +1,152 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Mid Term Examination, Second Semester, March, 2017",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "MA Integrated (Chinese, Spanish, Germany, Japanese and French)",
+  "course_code": "LGN:-402",
+  "course_title": "India Since 1947 –II",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt all questions section from A,B and C"
+  ],
+  "sections": [
+    {
+      "heading": "Section – A",
+      "subheading": null,
+      "instructions": "Answer all questions (350 words)",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Discuss, The Indian Constitution in detail; Also, mention that which year was it implemented?",
+          "marks": "8",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Discuss, Dr. B.R. Ambedkar was a social reformer, economist and a successful teacher.",
+          "marks": "6",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – B",
+      "subheading": null,
+      "instructions": "Answer all questions (350 words)",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Explain, How Jawaher Lal Nehru laid the foundation of Modern India? Also explain , Nehru’s attitude towards the two Super power.",
+          "marks": "6",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – C",
+      "subheading": null,
+      "instructions": "Write correct answer in your answer sheet (Marks 10x1=10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Which Political Institution has the authority to amend the Indian Constitution?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Nehru wanted to build socialism through Parliamentary system or Communist Revolution?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Who said “any reversal of democratic methods might lead to disruption and violence.”",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Who along with Nehru laid the foundation of Non-Alignment Movement (NAM)?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Which amendment introduced the word “socialist” in to the Indian constitution?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Which year was passed the Indian independence act by the British Parliament?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Who wrote “No peon, No water”?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "Who suggested for “Small Family” or “Family Planning”?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9.",
+          "text": "Who wrote the book “Annihilation of cast system”?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10.",
+          "text": "Who sad “When the whole world asleep, India will wake up”?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "28-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 710,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "60767e3e311e",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 02/Indian Science 1947-II [LGN 402]_1584.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-10T13:08:50",
+  "plain_text": "Doon University, Dehradun\nMid Term Examination, Second Semester, March, 2017\nSchool of Languages\nMA Integrated (Chinese, Spanish, Germany, Japanese and French)\nLGN:-402\nIndia Since 1947 –II\n2 hours\n30\nAttempt all questions section from A,B and C\nSection – A\nAnswer all questions (350 words)\nQ.1 Discuss, The Indian Constitution in detail; Also, mention that which year was it implemented?\nQ.2 Discuss, Dr. B.R. Ambedkar was a social reformer, economist and a successful teacher.\nSection – B\nAnswer all questions (350 words)\nQ.1 Explain, How Jawaher Lal Nehru laid the foundation of Modern India? Also explain , Nehru’s attitude towards the two Super power.\nSection – C\nWrite correct answer in your answer sheet (Marks 10x1=10)\n1. Which Political Institution has the authority to amend the Indian Constitution?\n2. Nehru wanted to build socialism through Parliamentary system or Communist Revolution?\n3. Who said “any reversal of democratic methods might lead to disruption and violence.”\n4. Who along with Nehru laid the foundation of Non-Alignment Movement (NAM)?\n5. Which amendment introduced the word “socialist” in to the Indian constitution?\n6. Which year was passed the Indian independence act by the British Parliament?\n7. Who wrote “No peon, No water”?\n8. Who suggested for “Small Family” or “Family Planning”?\n9. Who wrote the book “Annihilation of cast system”?\n10. Who sad “When the whole world asleep, India will wake up”?"
+}

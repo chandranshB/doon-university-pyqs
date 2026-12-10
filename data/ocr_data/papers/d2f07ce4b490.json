@@ -1,0 +1,192 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "End Semester Examination, December, 2016",
+  "academic_year": null,
+  "school_department": "School of Environment & Natural Resources",
+  "program": "M.Sc Environmental Science (NRM): First Semester",
+  "course_code": "ENR 514",
+  "course_title": "Forest Ecosystem & Management",
+  "time_allowed": "3 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A: Short Questions.",
+      "subheading": null,
+      "instructions": "Answer any five (1x5= 5)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Differentiate between exogenous and endogenous disturbances in forest.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Discuss the significance of El-Nino & La-Nina years in forest fires.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "What is chain of custody?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "What is different forest types based on forest cover?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q5.",
+          "text": "Name few agencies which work on forest management nationally and internationally.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q6.",
+          "text": "How many laws are there in a social system?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q7.",
+          "text": "What is the difference between gross primary productivity and net primary productivity?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q8.",
+          "text": "Differentiate between succession & retrogression.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B: Medium Type Questions.",
+      "subheading": null,
+      "instructions": "Answer any Five (3x5=15).",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "What are Van Panchayats? Discuss the mode of functioning of Van Panchayats and their role in forest conservation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Why forest certification is need of time? Substantiate with examples?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "What are NTFPs? Discuss the dependencies of people living in forest fringes on NTFPs.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "What are Sacred Groves? Discuss their role in conservation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q5.",
+          "text": "What is JFM? Discuss its pros and cons.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q6.",
+          "text": "What are Invasive species? Why they are threat to forest Ecosystem?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q7.",
+          "text": "What is Fujita Scale? Discuss about it.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C: Long Questions.",
+      "subheading": null,
+      "instructions": "Answer any two (2x5=10)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "What are forest fires? Discuss the role of forest fires in shaping the ecosystem with examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "What is succession? Discuss the mechanism of succession citing the example from any forest type.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Write about forest classification according to their, girth, class and administration.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "Write a note on Forest policy of 1894. What were its major drawbacks?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "5/12/16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "d2f07ce4b490",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 01/Forest Ecosystem and Management [ENR 514].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-10T13:40:55",
+  "plain_text": "Doon University\nEnd Semester Examination, December, 2016\nSchool of Environment & Natural Resources\nM.Sc Environmental Science (NRM): First Semester\nENR 514\nForest Ecosystem & Management\n3 Hours\n30\nSection A: Short Questions.\nAnswer any five (1x5= 5)\nQ1. Differentiate between exogenous and endogenous disturbances in forest.\nQ2. Discuss the significance of El-Nino & La-Nina years in forest fires.\nQ3. What is chain of custody?\nQ4. What is different forest types based on forest cover?\nQ5. Name few agencies which work on forest management nationally and internationally.\nQ6. How many laws are there in a social system?\nQ7. What is the difference between gross primary productivity and net primary productivity?\nQ8. Differentiate between succession & retrogression.\nSection B: Medium Type Questions.\nAnswer any Five (3x5=15).\nQ1. What are Van Panchayats? Discuss the mode of functioning of Van Panchayats and their role in forest conservation.\nQ2. Why forest certification is need of time? Substantiate with examples?\nQ3. What are NTFPs? Discuss the dependencies of people living in forest fringes on NTFPs.\nQ4. What are Sacred Groves? Discuss their role in conservation.\nQ5. What is JFM? Discuss its pros and cons.\nQ6. What are Invasive species? Why they are threat to forest Ecosystem?\nQ7. What is Fujita Scale? Discuss about it.\nSection C: Long Questions.\nAnswer any two (2x5=10)\nQ1. What are forest fires? Discuss the role of forest fires in shaping the ecosystem with examples.\nQ2. What is succession? Discuss the mechanism of succession citing the example from any forest type.\nQ3. Write about forest classification according to their, girth, class and administration.\nQ4. Write a note on Forest policy of 1894. What were its major drawbacks?"
+}

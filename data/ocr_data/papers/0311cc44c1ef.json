@@ -1,0 +1,138 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Third Semester; 2012",
+  "academic_year": "2012",
+  "school_department": "School of Communication",
+  "program": "M.A. Communication",
+  "course_code": "COMM 600",
+  "course_title": "Broadcast Journalism",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": null,
+      "instructions": "Very Short answer type question . Attempt any five. (Marks 10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Open ended Question",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Sit-in Interview",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "News Coordinator",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Back to Back bites",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Immediacy",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Dry Anchor",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "PTC",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "Voiceover",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": null,
+      "instructions": "( Marks- 20 Marks)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Prepare an Anchor Grafix- for TV from- the following news . copy? The rupee rose by 17 paise to 54.26 against the dollar in early trade on Wednesday at the Interbank Foreign Exchange as the American currency weakened against euro and yen overseas. Forex dealers said dollar's weakness against euro and other currencies in the global market and increased selling of American currency by exporters, supported the rupee. Meanwhile, the BSE benchmark Sensex fell by 23.84 points, or 0.13 per cent, to 18,793.54. The rupee had ended higher by 18 paise at 54.43 against the U.S. dollar in the previous session on the back of dollar sales by exporters and inflows from foreign investors.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Suppose you are a TV News Anchor . You are doing a live interview with Arvind Kejriwal after his press conference on Nitin Gadkari. Suggest five questions you will ask Mr. Kejriwal. Briefly describe the way you will present yourself onscreen ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C:- PRACTICAL -",
+      "subheading": null,
+      "instructions": "(20 Marks) To be submitted by the student at the time of exam",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Make a special TV package of 5 minutes about the Himachal Study tour .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "5/12/2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "0311cc44c1ef",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 03/Broadcast Journalism [comm-600].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-10T13:41:43",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Third Semester; 2012\n2012\nSchool of Communication\nM.A. Communication\nCOMM 600\nBroadcast Journalism\n3 Hours\n50\nNote: Attempt All Questions from Sections A,B,C.\nSECTION : A\nVery Short answer type question . Attempt any five. (Marks 10)\n1. Open ended Question\n2. Sit-in Interview\n3. News Coordinator\n4. Back to Back bites\n5. Immediacy\n6. Dry Anchor\n7. PTC\n8. Voiceover\nSECTION : B\n( Marks- 20 Marks)\nQ1. Prepare an Anchor Grafix- for TV from- the following news . copy? The rupee rose by 17 paise to 54.26 against the dollar in early trade on Wednesday at the Interbank Foreign Exchange as the American currency weakened against euro and yen overseas. Forex dealers said dollar's weakness against euro and other currencies in the global market and increased selling of American currency by exporters, supported the rupee. Meanwhile, the BSE benchmark Sensex fell by 23.84 points, or 0.13 per cent, to 18,793.54. The rupee had ended higher by 18 paise at 54.43 against the U.S. dollar in the previous session on the back of dollar sales by exporters and inflows from foreign investors.\nQ2. Suppose you are a TV News Anchor . You are doing a live interview with Arvind Kejriwal after his press conference on Nitin Gadkari. Suggest five questions you will ask Mr. Kejriwal. Briefly describe the way you will present yourself onscreen ?\nSECTION C:- PRACTICAL -\n(20 Marks) To be submitted by the student at the time of exam\n1. Make a special TV package of 5 minutes about the Himachal Study tour ."
+}

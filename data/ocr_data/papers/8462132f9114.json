@@ -1,0 +1,147 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Question Paper: Mid-Semester",
+  "academic_year": "Jan 2016 – May 2016",
+  "school_department": "School of Environment and Natural Resources",
+  "program": "M. Tech. Environmental Technology (Second Semester)",
+  "course_code": "ETC-520",
+  "course_title": "Applied Environmental Chemistry & Microbiology",
+  "time_allowed": "2:00 Hrs",
+  "max_marks": "30",
+  "general_instructions": [
+    "(i) All questions are compulsory. Read all questions carefully.",
+    "(ii) Write your name on question paper.",
+    "(iii) Mobile/cell phones are not allowed inside the examination hall."
+  ],
+  "sections": [
+    {
+      "heading": "Section A. Give answers to any Three questions:",
+      "subheading": null,
+      "instructions": "(Marks: 2 × 3 = 06)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is mean doubling time? How is it correlated with specific growth rate of bacteria?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What effect does increasing a limiting nutrient have on the yield of cells and the growth rate?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Under what circumstances is the MPN method used to determine the number of bacteria in a sample? Write its limitations.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "How microorganisms can be harmed by oxygen?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B. Give answers to any Four questions:",
+      "subheading": null,
+      "instructions": "(Marks: 3 × 4 = 12)",
+      "questions": [
+        {
+          "num": "5",
+          "text": "Discuss the kinetics of destruction of microorganisms by moist heat sterilization.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Two types of prokaryotic cells have been distinguished: bacteria and archaea. How do these cells differ from each other? How are they similar?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Discuss the various methods of microbial control by filtration.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "What are extremophiles? Discuss environmental applications of extremophiles.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "Discuss the following microbial interactions with examples: Mutualisms and Amensalism",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C. Give answers to any TWO questions:",
+      "subheading": null,
+      "instructions": "(Marks: 6 × 2 = 12)",
+      "questions": [
+        {
+          "num": "10",
+          "text": "What is synchronous and asynchronous growth? Discuss in brief the Helmstetter-Cummings Technique of obtaining synchronous culture.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "11",
+          "text": "Write short notes on inclusion bodies and diauxic growth curve.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "12",
+          "text": "Discuss the Swan-Neck Experiment of Louis Pasteur and Whittaker’s five kingdom concept.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "31/03/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "8462132f9114",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/M.Tech/Semester 02/Applied Environmental Chemistry and Microbiology [ETC-520]_686.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-10T13:34:05",
+  "plain_text": "Doon University\nQuestion Paper: Mid-Semester\nJan 2016 – May 2016\nSchool of Environment and Natural Resources\nM. Tech. Environmental Technology (Second Semester)\nETC-520\nApplied Environmental Chemistry & Microbiology\n2:00 Hrs\n30\n(i) All questions are compulsory. Read all questions carefully.\n(ii) Write your name on question paper.\n(iii) Mobile/cell phones are not allowed inside the examination hall.\nSection A. Give answers to any Three questions:\n(Marks: 2 × 3 = 06)\n1 What is mean doubling time? How is it correlated with specific growth rate of bacteria?\n2 What effect does increasing a limiting nutrient have on the yield of cells and the growth rate?\n3 Under what circumstances is the MPN method used to determine the number of bacteria in a sample? Write its limitations.\n4 How microorganisms can be harmed by oxygen?\nSection B. Give answers to any Four questions:\n(Marks: 3 × 4 = 12)\n5 Discuss the kinetics of destruction of microorganisms by moist heat sterilization.\n6 Two types of prokaryotic cells have been distinguished: bacteria and archaea. How do these cells differ from each other? How are they similar?\n7 Discuss the various methods of microbial control by filtration.\n8 What are extremophiles? Discuss environmental applications of extremophiles.\n9 Discuss the following microbial interactions with examples: Mutualisms and Amensalism\nSection C. Give answers to any TWO questions:\n(Marks: 6 × 2 = 12)\n10 What is synchronous and asynchronous growth? Discuss in brief the Helmstetter-Cummings Technique of obtaining synchronous culture.\n11 Write short notes on inclusion bodies and diauxic growth curve.\n12 Discuss the Swan-Neck Experiment of Louis Pasteur and Whittaker’s five kingdom concept."
+}

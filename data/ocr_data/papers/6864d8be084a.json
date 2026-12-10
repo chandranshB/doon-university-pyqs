@@ -1,0 +1,136 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination 2017",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated Japanese, (2nd semester)",
+  "course_code": "SLJ-109",
+  "course_title": "Composition",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Section A, B and C."
+  ],
+  "sections": [
+    {
+      "heading": "Section A:",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Write the reading and meaning of the following Kanjis.\n洗濯物 去年\n便利 漢字\n写真 値段\n手続き 保証人\n卒業 相談\n読書 新聞\n病院 本当\n部屋 小雨\n真っ赤 交通\n青空 学生証",
+          "marks": "Marks 10",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B:",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.2",
+          "text": "Write the Onyomi and Kunyomi for the following kanjis.\n悪 春\n着 海\n休 決",
+          "marks": "Marks 10",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "3",
+          "text": "Translate the following sentences in English.",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1",
+              "text": "わたしは毎日あさごはんを食べて学校へ行きます。",
+              "marks": null
+            },
+            {
+              "label": "2",
+              "text": "このかんそうきは三十分ぐらいで洗濯物がかわります。",
+              "marks": null
+            },
+            {
+              "label": "3",
+              "text": "田中さんはアメリカへ行ったことがあります。",
+              "marks": null
+            },
+            {
+              "label": "4",
+              "text": "かばんの中に辞書と雑誌が入っています。",
+              "marks": null
+            },
+            {
+              "label": "5",
+              "text": "わたしはコインランドリーで音楽を聞きながら待っています。",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "4",
+          "text": "Write a composition on any one of the following.",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "スピーチコンテスト",
+              "text": "スピーチコンテスト",
+              "marks": null
+            },
+            {
+              "label": "ホリーまつり",
+              "text": "ホリーまつり",
+              "marks": null
+            },
+            {
+              "label": "ぶんかさい",
+              "text": "ぶんかさい",
+              "marks": null
+            },
+            {
+              "label": "わたしの大学",
+              "text": "わたしの大学",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "23/3/17"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "6864d8be084a",
+  "source_path": "01_Question_Papers (PYQs)/Department of Japanese Studies/Semester 02/Composition [SLJ 109].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-10T13:53:58",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination 2017\nSchool of Languages\nM.A. Integrated Japanese, (2nd semester)\nSLJ-109\nComposition\n2 Hours\n30\nNote: Attempt All Questions from Section A, B and C.\nSection A:\nQ.1 Write the reading and meaning of the following Kanjis.\n洗濯物 去年\n便利 漢字\n写真 値段\n手続き 保証人\n卒業 相談\n読書 新聞\n病院 本当\n部屋 小雨\n真っ赤 交通\n青空 学生証\nSection B:\nQ.2 Write the Onyomi and Kunyomi for the following kanjis.\n悪 春\n着 海\n休 決\nSection C\n3 Translate the following sentences in English.\n1 わたしは毎日あさごはんを食べて学校へ行きます。\n2 このかんそうきは三十分ぐらいで洗濯物がかわります。\n3 田中さんはアメリカへ行ったことがあります。\n4 かばんの中に辞書と雑誌が入っています。\n5 わたしはコインランドリーで音楽を聞きながら待っています。\n4 Write a composition on any one of the following.\nスピーチコンテスト スピーチコンテスト\nホリーまつり ホリーまつり\nぶんかさい ぶんかさい\nわたしの大学 わたしの大学"
+}

@@ -1,0 +1,274 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester final Examination, even Semester, 2016",
+  "academic_year": "2016",
+  "school_department": "School of social science",
+  "program": "M.Sc. (Economics) 6th Sem",
+  "course_code": "SSEI-7",
+  "course_title": "Economic of Industrial Organization",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Attempt any three (15 marks)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "linear and non linear pricing",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Tying and Bundling",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2.",
+          "text": "",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "what is anti-trust treatment of price discrimination",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "What is static oligopoly competition",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3.",
+          "text": "",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Assumption Of Curnout Equilibrium",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "properties of Curnout Equillibrium",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "4.",
+          "text": "Explain the Berternd competition for best price decision",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt Any Three (15 marks)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A)",
+              "text": "Make a comparision between Berternd and Cournot.",
+              "marks": null
+            },
+            {
+              "label": "B)",
+              "text": "Brief about Dynamic Games Elements.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2.",
+          "text": "",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Credible and non-Credible Threat",
+              "marks": null
+            },
+            {
+              "label": "B)",
+              "text": "Subgame Perfect Nash Equillibrium",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3.",
+          "text": "",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A)",
+              "text": "What is Centipede Game",
+              "marks": null
+            },
+            {
+              "label": "B)",
+              "text": "Infinite repeated stage games",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "4.",
+          "text": "Explain the factors that complicate in reaching an agreement in Oligopoly market.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Attempt Any Four (20 marks)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Brief About Monopolistic Competition equilibrium",
+              "marks": null
+            },
+            {
+              "label": "B)",
+              "text": "What is Hotlling linear city Model",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2.",
+          "text": "",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Differentiate between address model and Localized Competition",
+              "marks": null
+            },
+            {
+              "label": "B)",
+              "text": "Brief about the principle of minimum differentiation.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3",
+          "text": "Explain the strategic behavior for product differentiation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": null,
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Differentiate between entry deterrence and entry barrier.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Explain the model of entry deterrence.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "5",
+          "text": "Explain the Ramsey Pricing, Peak load pricing, multi tariff pricing and Pareto Optimal Pricing for natural monopoly market.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "what you understand by cost reallocation and welfare effect of diversification.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": null,
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "location": "header",
+      "printed_text": "SSEI-7",
+      "corrected_text": "664",
+      "kind": "handwritten_override",
+      "likely_intent": "genuine_correction"
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "ZolSROB",
+    "664"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "minor_errata",
+    "score": 94,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [
+      "'SSEI-7' corrected to '664' in scan (header)"
+    ],
+    "warnings": []
+  },
+  "id": "e1ebba29f921",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 06/Economic of Industrial Organization [ssei-664].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-10T13:30:28",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester final Examination, even Semester, 2016\n2016\nSchool of social science\nM.Sc. (Economics) 6th Sem\nSSEI-7\nEconomic of Industrial Organization\n3Hours\n50\nSection A\nAttempt any three (15 marks)\n1.\na) linear and non linear pricing\nb) Tying and Bundling\n2.\na) what is anti-trust treatment of price discrimination\nb) What is static oligopoly competition\n3.\na) Assumption Of Curnout Equilibrium\nb) properties of Curnout Equillibrium\n4. Explain the Berternd competition for best price decision\nSection B\nAttempt Any Three (15 marks)\n1.\nA) Make a comparision between Berternd and Cournot.\nB) Brief about Dynamic Games Elements.\n2.\na) Credible and non-Credible Threat\nB) Subgame Perfect Nash Equillibrium\n3.\nA) What is Centipede Game\nB) Infinite repeated stage games\n4. Explain the factors that complicate in reaching an agreement in Oligopoly market.\nSection C\nAttempt Any Four (20 marks)\n1.\na) Brief About Monopolistic Competition equilibrium\nB) What is Hotlling linear city Model\n2.\na) Differentiate between address model and Localized Competition\nB) Brief about the principle of minimum differentiation.\n3 Explain the strategic behavior for product differentiation.\n4 None\na) Differentiate between entry deterrence and entry barrier.\nb) Explain the model of entry deterrence.\n5 Explain the Ramsey Pricing, Peak load pricing, multi tariff pricing and Pareto Optimal Pricing for natural monopoly market.\n6 what you understand by cost reallocation and welfare effect of diversification.\n5 None"
+}

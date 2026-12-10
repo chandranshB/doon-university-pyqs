@@ -1,0 +1,140 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Mid Term Examination March, 2017",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "MA Integrated (Chinese, Japanese, French, Spanish, and German)",
+  "course_code": "LEL-430",
+  "course_title": "India-China Relations Through History (II)",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt all questions section from A,B and C"
+  ],
+  "sections": [
+    {
+      "heading": "Section – A: Answer all questions (350 words)",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Discuss, the Post-colonial tension between India and China: A phase of Trust and Mistrust.",
+          "marks": "(Marks 1x8=8)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – B: Answer all questions (350 words)",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Explain, the causes of Sino-Indian war (1962) Also mention its “internal effects” and reaction of International Community.",
+          "marks": "(Marks 1x6=6)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – C: Answer all questions",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Discuss, the Border, Tibet and \"Sino-Pak friendship is the core problem between India and China.",
+          "marks": "(Marks 1x6=6)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2",
+          "text": "Write the correct answer in your answer sheet.",
+          "marks": "(Marks 1x1=10)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Which year was convened the Shimla Conference?",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "How many countries participated in The Shimla Conference?",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "Aksia Chin Comprises the area of Western Sector or the Eastern Sector?",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "Which year was established Diplomatic Relations between India and China?",
+              "marks": null
+            },
+            {
+              "label": "e.",
+              "text": "Who was the First Indian Ambassador to China?",
+              "marks": null
+            },
+            {
+              "label": "f.",
+              "text": "Which leader to China initially referred to India as a “Puppet to Imperialism?”",
+              "marks": null
+            },
+            {
+              "label": "g.",
+              "text": "Which year, the PLA of China marched in to Lahasa?",
+              "marks": null
+            },
+            {
+              "label": "h.",
+              "text": "Which year the Tibetan leader, Dalai Lama, accepted the 17 point agreement with China?",
+              "marks": null
+            },
+            {
+              "label": "i.",
+              "text": "Which year Jawahar Lal Nehru acknowledged Tibet as a Autonomous Region of China?",
+              "marks": null
+            },
+            {
+              "label": "j.",
+              "text": "Which year was organized the Bandung Conference?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "27/3/17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "51871709d15c",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 03/India-China Relations Through History-II [LEL 430]_1578.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-10T13:13:39",
+  "plain_text": "Doon University, Dehradun\nMid Term Examination March, 2017\nSchool of Languages\nMA Integrated (Chinese, Japanese, French, Spanish, and German)\nLEL-430\nIndia-China Relations Through History (II)\n2 hours\n30\nAttempt all questions section from A,B and C\nSection – A: Answer all questions (350 words)\nQ.1 Discuss, the Post-colonial tension between India and China: A phase of Trust and Mistrust.\nSection – B: Answer all questions (350 words)\nQ.1 Explain, the causes of Sino-Indian war (1962) Also mention its “internal effects” and reaction of International Community.\nSection – C: Answer all questions\nQ.1 Discuss, the Border, Tibet and \"Sino-Pak friendship is the core problem between India and China.\nQ2 Write the correct answer in your answer sheet.\na. Which year was convened the Shimla Conference?\nb. How many countries participated in The Shimla Conference?\nc. Aksia Chin Comprises the area of Western Sector or the Eastern Sector?\nd. Which year was established Diplomatic Relations between India and China?\ne. Who was the First Indian Ambassador to China?\nf. Which leader to China initially referred to India as a “Puppet to Imperialism?”\ng. Which year, the PLA of China marched in to Lahasa?\nh. Which year the Tibetan leader, Dalai Lama, accepted the 17 point agreement with China?\ni. Which year Jawahar Lal Nehru acknowledged Tibet as a Autonomous Region of China?\nj. Which year was organized the Bandung Conference?"
+}

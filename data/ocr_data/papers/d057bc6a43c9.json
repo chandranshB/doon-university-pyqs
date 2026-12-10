@@ -1,0 +1,174 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, Fifth Semester, 2016",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated (Spanish)",
+  "course_code": "SLS – 304",
+  "course_title": "Contemporary Spain",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C.",
+    "Answers are to be written in Spanish."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": null,
+      "instructions": "1. Fill in the Blanks (Marks: 1 x 10=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "__________ de PSOE ha sido el presidente de España durante la máxima duración.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Actualmente el presidente de España es __________.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Se celebraron los Juegos Olímpicos en Barcelona en el año __________.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "el líder de Partido Popular ganó la elecciones de 1996.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "El __________ es un sector clave para la economía de España.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Durante la transición democrática, __________ era el líder del Partido Comunista.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Varios voluntarios extranjeros apoyaban los __________ durante la guerra porque querían defender las ideas socialistas.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Los __________ es el tipo de empresa más común e importante en el sector de servicios.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "Entre 1997 y 2007 se experimentó un gran aumento el sector de __________.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "El __________ es un producto agrícola muy importante de España.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": null,
+      "instructions": "Answer the following question in 300 to 350 words. (Marks: 5 x 4= 20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "¿Qué es el Movimiento 15 M? Elabora.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explica brevemente la crisis política actual de España.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "España es un Estado de Bienestar (Welfare State). ¿Qué significa esto? ¿Cómo y desde cuándo?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Escribe sobre la Transición Democrática y por qué se considera como un gran logro del país.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Escribe sobre la economía española. Cómo ha evolucionado desde la mitad del siglo XX hasta hoy. Menciona algunas empresas importantes. (500 palabras)",
+          "marks": "(Marks: 10)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Escribe un ensayo sobre los problemas de la sociedad española contemporánea por ejemplo el paro, el envejecimiento de la población y la inmigración etc. (500 palabras)",
+          "marks": "(Marks: 10)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "9-72-16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "d057bc6a43c9",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 05/Contemporary Spain [SLS 304].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-10T13:10:31",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, Fifth Semester, 2016\nSchool of Languages\nM.A. Integrated (Spanish)\nSLS – 304\nContemporary Spain\n3 Hours\n50\nNote: Attempt All Questions from Sections A,B,C.\nAnswers are to be written in Spanish.\nSECTION : A\n1. Fill in the Blanks (Marks: 1 x 10=10)\n1 __________ de PSOE ha sido el presidente de España durante la máxima duración.\n2 Actualmente el presidente de España es __________.\n3 Se celebraron los Juegos Olímpicos en Barcelona en el año __________.\n4 el líder de Partido Popular ganó la elecciones de 1996.\n5 El __________ es un sector clave para la economía de España.\n6 Durante la transición democrática, __________ era el líder del Partido Comunista.\n7 Varios voluntarios extranjeros apoyaban los __________ durante la guerra porque querían defender las ideas socialistas.\n8 Los __________ es el tipo de empresa más común e importante en el sector de servicios.\n9 Entre 1997 y 2007 se experimentó un gran aumento el sector de __________.\n10 El __________ es un producto agrícola muy importante de España.\nSECTION : B\nAnswer the following question in 300 to 350 words. (Marks: 5 x 4= 20)\n1 ¿Qué es el Movimiento 15 M? Elabora.\n2 Explica brevemente la crisis política actual de España.\n3 España es un Estado de Bienestar (Welfare State). ¿Qué significa esto? ¿Cómo y desde cuándo?\n4 Escribe sobre la Transición Democrática y por qué se considera como un gran logro del país.\nSECTION : C\n1 Escribe sobre la economía española. Cómo ha evolucionado desde la mitad del siglo XX hasta hoy. Menciona algunas empresas importantes. (500 palabras)\n2 Escribe un ensayo sobre los problemas de la sociedad española contemporánea por ejemplo el paro, el envejecimiento de la población y la inmigración etc. (500 palabras)"
+}

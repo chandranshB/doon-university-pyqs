@@ -1,0 +1,164 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, 2016",
+  "academic_year": null,
+  "school_department": "School of Management",
+  "program": "MBA, Fifth Semester",
+  "course_code": "MBA-563",
+  "course_title": "Income Tax",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt all questions."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Short Answer Type Questions/ to be answered in about max 200 words)",
+      "instructions": "Attempt all parts. All parts carry equal marks. (2*5=10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Write note on each of the following:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Incidence of tax and residential status",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "Perquisites",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "Assessee",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "Income from House Property",
+              "marks": null
+            },
+            {
+              "label": "e.",
+              "text": "Goods and Service Tax",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Medium Answer Type Questions to be answered in about 350 words)",
+      "instructions": "Attempt all parts. All parts carry equal marks. (5*4=20)",
+      "questions": [
+        {
+          "num": "2.",
+          "text": "Briefly examine the provisions relating to treatment of business losses and unabsorbed items.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Describe the salient features of Central Sales Tax Act, 1956.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Discuss the provisions of Service Tax under Finance Act, 1994.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "What do you mean by TDS (Tax Deduction at Source)?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Long Answer Type Questions to be answered in about 500 words)",
+      "instructions": "Attempt any two. All parts carry equal marks. (10*2=20)",
+      "questions": [
+        {
+          "num": "6.",
+          "text": "Mr. X has received offers from the employers of Delhi for service as under: Which offer should he accept and why?",
+          "marks": null,
+          "table_markdown": "| | A | B |\n|---|---|---|\n| Salary | 372,000 | 3 90,000 |\n| D.A | 50,000 | 50,000 |\n| Bonus | 6,000 | 15,000 |\n| Rent Free House | 54,000 | - |\n| Rent Paid | - | 27,000 |\n| | 4,82,000 | 4,82,000 |",
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "What are the various provisions regarding exemptions and deductions as per Income Tax Act, 1961.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "Mr. X an employee of A Ltd., receives Rs. 62,000 as gratuity. He retires on January 31, 2016 after service of 29 years and 8 months. At the time of retirement monthly salary of X was Rs. 3,100. Is the entire amount of gratuity exempt from tax. If:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "i.",
+              "text": "He is covered under the payment of Gratuity Act, 1972)",
+              "marks": null
+            },
+            {
+              "label": "ii.",
+              "text": "In the case of any other employeee.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "location": "header",
+      "printed_text": "MBA-524",
+      "corrected_text": "MBA-563",
+      "kind": "handwritten_override",
+      "likely_intent": "genuine_correction"
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "12/12/16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "minor_errata",
+    "score": 94,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [
+      "'MBA-524' corrected to 'MBA-563' in scan (header)"
+    ],
+    "warnings": []
+  },
+  "id": "d2338f0c7bdc",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 05/Income Tax [imba 503].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-10T13:12:51",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, 2016\nSchool of Management\nMBA, Fifth Semester\nMBA-563\nIncome Tax\n3Hours\n50\nNote: Attempt all questions.\nSECTION: A\n(Short Answer Type Questions/ to be answered in about max 200 words)\nAttempt all parts. All parts carry equal marks. (2*5=10)\n1. Write note on each of the following:\na. Incidence of tax and residential status\nb. Perquisites\nc. Assessee\nd. Income from House Property\ne. Goods and Service Tax\nSECTION: B\n(Medium Answer Type Questions to be answered in about 350 words)\nAttempt all parts. All parts carry equal marks. (5*4=20)\n2. Briefly examine the provisions relating to treatment of business losses and unabsorbed items.\n3. Describe the salient features of Central Sales Tax Act, 1956.\n4. Discuss the provisions of Service Tax under Finance Act, 1994.\n5. What do you mean by TDS (Tax Deduction at Source)?\nSECTION: C\n(Long Answer Type Questions to be answered in about 500 words)\nAttempt any two. All parts carry equal marks. (10*2=20)\n6. Mr. X has received offers from the employers of Delhi for service as under: Which offer should he accept and why?\n| | A | B |\n|---|---|---|\n| Salary | 372,000 | 3 90,000 |\n| D.A | 50,000 | 50,000 |\n| Bonus | 6,000 | 15,000 |\n| Rent Free House | 54,000 | - |\n| Rent Paid | - | 27,000 |\n| | 4,82,000 | 4,82,000 |\n7. What are the various provisions regarding exemptions and deductions as per Income Tax Act, 1961.\n8. Mr. X an employee of A Ltd., receives Rs. 62,000 as gratuity. He retires on January 31, 2016 after service of 29 years and 8 months. At the time of retirement monthly salary of X was Rs. 3,100. Is the entire amount of gratuity exempt from tax. If:\ni. He is covered under the payment of Gratuity Act, 1972)\nii. In the case of any other employeee."
+}

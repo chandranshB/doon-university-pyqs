@@ -1,0 +1,153 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Examination, 2015",
+  "academic_year": null,
+  "school_department": "Department of Spanish Studies, School of Languages",
+  "program": "M.A. Integrated Spanish Semester VII",
+  "course_code": "SLS-401",
+  "course_title": "Spanish Literature: Middle Ages",
+  "time_allowed": "3 hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Escribe sobre los siguientes temas: (Marks: 2x10=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Escribe sobre los siguientes temas:",
+          "marks": "20",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "Alfonso X el Sabio",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "Las serranillas",
+              "marks": null
+            },
+            {
+              "label": "(iii)",
+              "text": "Las jarchas",
+              "marks": null
+            },
+            {
+              "label": "(iv)",
+              "text": "Mester de Juglaría",
+              "marks": null
+            },
+            {
+              "label": "(v)",
+              "text": "Mester de Clerecía",
+              "marks": null
+            },
+            {
+              "label": "(vi)",
+              "text": "Romancero viejo",
+              "marks": null
+            },
+            {
+              "label": "(vii)",
+              "text": "Metáfora",
+              "marks": null
+            },
+            {
+              "label": "(viii)",
+              "text": "Glosas",
+              "marks": null
+            },
+            {
+              "label": "(ix)",
+              "text": "Jorge Manrique",
+              "marks": null
+            },
+            {
+              "label": "(x)",
+              "text": "Calila-e-Dimna",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Responde a seis de las siguientes preguntas: (Marks: 5x6=30)",
+      "questions": [
+        {
+          "num": "2",
+          "text": "Responde a seis de las siguientes preguntas:",
+          "marks": "30",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "Las tres culturas: cristiana, árabe y hebraica convivieron en la Edad Media en la península. ¿Cómo se refleja esa Convivencia en la literatura medieval española?",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "Refleja sobre la evolución de la lengua castellana durante la Edad Media.",
+              "marks": null
+            },
+            {
+              "label": "(iii)",
+              "text": "¿Por qué se dice que la gran obra literaria Libro de Buen Amor de Juan Ruiz, Arcipreste de Hita es una obra miscelánea?",
+              "marks": null
+            },
+            {
+              "label": "(iv)",
+              "text": "Se dice que Coplas a la muerte de su padre de Jorge Manrique tiene un gran valor y riqueza literaria. Comenta.",
+              "marks": null
+            },
+            {
+              "label": "(v)",
+              "text": "Según Andrew M. Beresford en su artículo The poetry of medieval Spain destacan los elementos hagiográficos en el carácter del Cid. Por otro lado se dice que aunque Milagros de Nuestra Señora pertenece a Mester de Clerecía lleva los elementos de Mester de Juglaría. Opina.",
+              "marks": null
+            },
+            {
+              "label": "(vi)",
+              "text": "Se dice que la Celestina, obra clave de la literatura española, supone la transición entre la Edad Media y el Renacimiento. Comenta.",
+              "marks": null
+            },
+            {
+              "label": "(vii)",
+              "text": "Escribe sobre la importancia de El Conde Lucanor en la literatura castellana.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "16/12/2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "625c89aaf70e",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 07/Spanish Literature; Middle Ages [sls401].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-10T13:32:50",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Examination, 2015\nDepartment of Spanish Studies, School of Languages\nM.A. Integrated Spanish Semester VII\nSLS-401\nSpanish Literature: Middle Ages\n3 hours\n50\nSECTION: A\nEscribe sobre los siguientes temas: (Marks: 2x10=20)\n1 Escribe sobre los siguientes temas:\n(i) Alfonso X el Sabio\n(ii) Las serranillas\n(iii) Las jarchas\n(iv) Mester de Juglaría\n(v) Mester de Clerecía\n(vi) Romancero viejo\n(vii) Metáfora\n(viii) Glosas\n(ix) Jorge Manrique\n(x) Calila-e-Dimna\nSECTION: B\nResponde a seis de las siguientes preguntas: (Marks: 5x6=30)\n2 Responde a seis de las siguientes preguntas:\n(i) Las tres culturas: cristiana, árabe y hebraica convivieron en la Edad Media en la península. ¿Cómo se refleja esa Convivencia en la literatura medieval española?\n(ii) Refleja sobre la evolución de la lengua castellana durante la Edad Media.\n(iii) ¿Por qué se dice que la gran obra literaria Libro de Buen Amor de Juan Ruiz, Arcipreste de Hita es una obra miscelánea?\n(iv) Se dice que Coplas a la muerte de su padre de Jorge Manrique tiene un gran valor y riqueza literaria. Comenta.\n(v) Según Andrew M. Beresford en su artículo The poetry of medieval Spain destacan los elementos hagiográficos en el carácter del Cid. Por otro lado se dice que aunque Milagros de Nuestra Señora pertenece a Mester de Clerecía lleva los elementos de Mester de Juglaría. Opina.\n(vi) Se dice que la Celestina, obra clave de la literatura española, supone la transición entre la Edad Media y el Renacimiento. Comenta.\n(vii) Escribe sobre la importancia de El Conde Lucanor en la literatura castellana."
+}
