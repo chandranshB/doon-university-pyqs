@@ -1,0 +1,159 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Final Examination, First Semester, 2015",
+  "academic_year": "2015",
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated (Chinese, Spanish, German and French)",
+  "course_code": "LEL – 430",
+  "course_title": "India – China Relations through History",
+  "time_allowed": "3 hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt all Questions from Section A, B and C"
+  ],
+  "sections": [
+    {
+      "heading": "Section – A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1.",
+          "text": "Discuss, Tagor’s controversial visit to China (1924), in the light of Amartya Sen’s article “Tagore and China “Also, mention, why liberals welcomed Tagore and radicals opposed. (350 words)",
+          "marks": "(Marks: 10x1=10)",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1.",
+          "text": "Explain, How India and China are “Cultural Twins” of Trans Himalaya region? (350 words)",
+          "marks": "(Marks: 10x1=10)",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section–C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1.",
+          "text": "Write short notes on the following topics (100 words each)",
+          "marks": "(Marks: 10x1=10)",
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Zheng He",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "The purpose of East India Company in India and China",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Eurocentric world view",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Colonialism in India and China",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.2.",
+          "text": "Write correct answer in your answer sheet.",
+          "marks": "(Marks: 10x1=10)",
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Which Dynasty of China welcomed the first Indian Monk to Visit China?",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "When Zhang Qian, son in low of emperor Wu Di came to India?",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Which scholar of China translated Ramayana in Chinese?",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Which ruler of China dispatched Zhang He?",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "Kumarjiva belonged to which state of India?",
+              "marks": null
+            },
+            {
+              "label": "6.",
+              "text": "Which year Cheena Bhavan was initiated",
+              "marks": null
+            },
+            {
+              "label": "7.",
+              "text": "Who organized the lecture of Tagore in China?",
+              "marks": null
+            },
+            {
+              "label": "8.",
+              "text": "Which Emperor of China sent a mission to study boiling sugar?",
+              "marks": null
+            },
+            {
+              "label": "9.",
+              "text": "In which state of China, a Hindu temple was discovered?",
+              "marks": null
+            },
+            {
+              "label": "10.",
+              "text": "When, Indian Buddhist Monk called Vajara Bodhi Visited China?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "22-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 40,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 40 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "95954d783587",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 01/India-China Relations Through History [lel-430]_1245.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-11T21:43:40",
+  "plain_text": "Doon University, Dehradun\nFinal Examination, First Semester, 2015\n2015\nSchool of Languages\nM.A. Integrated (Chinese, Spanish, German and French)\nLEL – 430\nIndia – China Relations through History\n3 hours\n50\nAttempt all Questions from Section A, B and C\nSection – A\nQ.1. Discuss, Tagor’s controversial visit to China (1924), in the light of Amartya Sen’s article “Tagore and China “Also, mention, why liberals welcomed Tagore and radicals opposed. (350 words)\nSection – B\nQ.1. Explain, How India and China are “Cultural Twins” of Trans Himalaya region? (350 words)\nSection–C\nQ.1. Write short notes on the following topics (100 words each)\n1. Zheng He\n2. The purpose of East India Company in India and China\n3. Eurocentric world view\n4. Colonialism in India and China\nQ.2. Write correct answer in your answer sheet.\n1. Which Dynasty of China welcomed the first Indian Monk to Visit China?\n2. When Zhang Qian, son in low of emperor Wu Di came to India?\n3. Which scholar of China translated Ramayana in Chinese?\n4. Which ruler of China dispatched Zhang He?\n5. Kumarjiva belonged to which state of India?\n6. Which year Cheena Bhavan was initiated\n7. Who organized the lecture of Tagore in China?\n8. Which Emperor of China sent a mission to study boiling sugar?\n9. In which state of China, a Hindu temple was discovered?\n10. When, Indian Buddhist Monk called Vajara Bodhi Visited China?"
+}

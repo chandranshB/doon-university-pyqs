@@ -1,0 +1,145 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Third Semester Make up Examination, 2014",
+  "academic_year": null,
+  "school_department": "School of Social Sciences",
+  "program": "Msc.Economics Integrated",
+  "course_code": "SSEI-210",
+  "course_title": "Public Economics",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A & Section B & any two questions from Section C"
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": "(Do not write more than 20-25 words)",
+      "instructions": "(1*5=5)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Explain Externality.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What is an edgeworth box?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Public economics is the study of government policies with respect to attain ________ & ________.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "A locus joining all the pareto optimal allocations is called ________.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Why is multilateral trade preferred?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": "(Do not write more than than 100 words)",
+      "instructions": "(4*2.5=10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Differentiate between public goods & private goods with examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What is the main difference between the two theorems of the welfare economics?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Put some light in the features of the edgewortli box of an exchange economy.'",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Information & knowledge plays an important role in any era, how can you relate its importance to the market? Lacking such information would lead to what consequences? Giving example explain such a condition. Also tell what kind of information is required?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": "Long answer type questions",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "With the help of a diagram explain what is pareto optimality. What is an allocation? Are all allocations pareto optimal?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Using redistribution policy, government assumes to create social welfare & decrease economic efficiency loss. How far do you agree with the statement?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Explaining the properties of a exchange economy market, show diagrammatically how would a situation of competitive equilibrium be achieved?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 15,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 15 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "5272c3f39e50",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 03/Public Economics [ssei-210]_918.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-11T22:10:28",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nThird Semester Make up Examination, 2014\nSchool of Social Sciences\nMsc.Economics Integrated\nSSEI-210\nPublic Economics\n2 Hours\n30\nNote: Attempt All Questions from Sections A & Section B & any two questions from Section C\nSection A\n(Do not write more than 20-25 words)\n(1*5=5)\n1. Explain Externality.\n2. What is an edgeworth box?\n3. Public economics is the study of government policies with respect to attain ________ & ________.\n4. A locus joining all the pareto optimal allocations is called ________.\n5. Why is multilateral trade preferred?\nSection B\n(Do not write more than than 100 words)\n(4*2.5=10)\n1. Differentiate between public goods & private goods with examples.\n2. What is the main difference between the two theorems of the welfare economics?\n3. Put some light in the features of the edgewortli box of an exchange economy.'\n4. Information & knowledge plays an important role in any era, how can you relate its importance to the market? Lacking such information would lead to what consequences? Giving example explain such a condition. Also tell what kind of information is required?\nSection C\nLong answer type questions\n1. With the help of a diagram explain what is pareto optimality. What is an allocation? Are all allocations pareto optimal?\n2. Using redistribution policy, government assumes to create social welfare & decrease economic efficiency loss. How far do you agree with the statement?\n3. Explaining the properties of a exchange economy market, show diagrammatically how would a situation of competitive equilibrium be achieved?"
+}

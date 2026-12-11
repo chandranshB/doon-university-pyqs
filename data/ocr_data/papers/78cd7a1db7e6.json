@@ -1,0 +1,143 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination - 2014",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "Five-year Integrated M.A. Communication Programme- Semester III",
+  "course_code": "COMM: 205",
+  "course_title": "Digital Media & Information Age",
+  "time_allowed": "2Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A and B"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Short Answer Type Questions to be answered in about 200 words. Attempt any Five Questions)",
+      "instructions": "Marks 3 X 3 = 9 Marks",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "James Licklider",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Tim Berner's Lee",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "DARPA",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Julian Assange",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "www",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Wikileaks",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Packet Switching",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Long Answer Type Questions to be answered in about 750 words. Attempt any Two Questions.)",
+      "instructions": "Marks 7 X 3 = 21 Marks",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Briefly describe the genesis and growth of Internet.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Identify the events which led to the development of the Internet as a communication tool.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Playing National security card to intrude the citizens right to privacy is a nation's imperative right! Critique.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Briefly describe the issues and concerns which rose to prominence and a world-wide after Edward Snowden's Revelations.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "We live in a strange world, “Chen Guangcheng, the chinese activist who demanded equality in China finds a good home in United States of America, and people like Edward Snowden have to take refuge as a political asylum in other nations”. Comment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Chiefly identify the key people and their respective contributions chronologically in the evolution of Internet as a communication tool.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "78cd7a1db7e6",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 03/Digital Media and Information Age [comm-205].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-11T21:58:34",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination - 2014\nSchool of Communication\nFive-year Integrated M.A. Communication Programme- Semester III\nCOMM: 205\nDigital Media & Information Age\n2Hours\n30\nNote: Attempt All Questions from Sections A and B\nSECTION: A\n(Short Answer Type Questions to be answered in about 200 words. Attempt any Five Questions)\nMarks 3 X 3 = 9 Marks\n1. James Licklider\n2. Tim Berner's Lee\n3. DARPA\n4. Julian Assange\n5. www\n6. Wikileaks\n7. Packet Switching\nSECTION: B\n(Long Answer Type Questions to be answered in about 750 words. Attempt any Two Questions.)\nMarks 7 X 3 = 21 Marks\n1. Briefly describe the genesis and growth of Internet.\n2. Identify the events which led to the development of the Internet as a communication tool.\n3. Playing National security card to intrude the citizens right to privacy is a nation's imperative right! Critique.\n4. Briefly describe the issues and concerns which rose to prominence and a world-wide after Edward Snowden's Revelations.\n5. We live in a strange world, “Chen Guangcheng, the chinese activist who demanded equality in China finds a good home in United States of America, and people like Edward Snowden have to take refuge as a political asylum in other nations”. Comment.\n6. Chiefly identify the key people and their respective contributions chronologically in the evolution of Internet as a communication tool."
+}

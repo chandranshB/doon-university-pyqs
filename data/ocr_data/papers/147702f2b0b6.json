@@ -1,0 +1,117 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, Third Semester, 2015-16",
+  "academic_year": "2015-16",
+  "school_department": "School of Languages, Department of French Studies",
+  "program": "MA (5 years Integrated) French",
+  "course_code": "SLF 204",
+  "course_title": "French through Culture and Civilisation (France & Francophone countries) - I",
+  "time_allowed": null,
+  "max_marks": "50",
+  "general_instructions": [
+    "Répondez à 5 questions dans 750 mots : (5*10=50)"
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Discutez l'influence de religion sur l'histoire de France.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Pourquoi le XVIIIe siècle est considéré « le Siècle de Lumières » ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Comparez la renaissance carolingienne avec la Renaissance du XVe siècle.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Qu'est-ce que vous pensez d'une France qui, malgré ses difficultés financières, apporte son aide aux treize colonies anglaises d'Amérique qui luttent pour leur liberté ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Montrez la structure de la société féodale en France.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "En ce qui concerne les grands rois de France, qu'est-ce que vous préférez : un roi fort (dans l'administration de pays) mais injuste, ou bien, un roi juste mais faible ? Donnez des exemples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Parlez de tout l'intérêt que les rois de France portent aux connaissances et à la recherche scientifique.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Commentez la citation suivante :\n« Le naturel des Français est de n'aimer point ce qu'ils voient. Ne me voyant plus, vous m'aimerez et quand vous m'aurez perdu, vous me regretterez. »\n- Henri IV",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "Vous avez vu le développement de la France dès la période préhistorique jusqu'à son rayonnement exceptionnel au XVIIIe siècle. Si vous pouvez profiter d'une « time machine », dans quelle époque aimeriez –vous vivre en France ? Pourquoi ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "Que pensez-vous à la contribution de femmes dans l'histoire de France ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "14-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "147702f2b0b6",
+  "source_path": "01_Question_Papers (PYQs)/Department of French and Francophone Studies/Semester 03/French Through Culture and Civilisation (French and Frencophone Countries)-I [slf-204].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-11T21:44:01",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, Third Semester, 2015-16\n2015-16\nSchool of Languages, Department of French Studies\nMA (5 years Integrated) French\nSLF 204\nFrench through Culture and Civilisation (France & Francophone countries) - I\n50\nRépondez à 5 questions dans 750 mots : (5*10=50)\n1 Discutez l'influence de religion sur l'histoire de France.\n2 Pourquoi le XVIIIe siècle est considéré « le Siècle de Lumières » ?\n3 Comparez la renaissance carolingienne avec la Renaissance du XVe siècle.\n4 Qu'est-ce que vous pensez d'une France qui, malgré ses difficultés financières, apporte son aide aux treize colonies anglaises d'Amérique qui luttent pour leur liberté ?\n5 Montrez la structure de la société féodale en France.\n6 En ce qui concerne les grands rois de France, qu'est-ce que vous préférez : un roi fort (dans l'administration de pays) mais injuste, ou bien, un roi juste mais faible ? Donnez des exemples.\n7 Parlez de tout l'intérêt que les rois de France portent aux connaissances et à la recherche scientifique.\n8 Commentez la citation suivante :\n« Le naturel des Français est de n'aimer point ce qu'ils voient. Ne me voyant plus, vous m'aimerez et quand vous m'aurez perdu, vous me regretterez. »\n- Henri IV\n9 Vous avez vu le développement de la France dès la période préhistorique jusqu'à son rayonnement exceptionnel au XVIIIe siècle. Si vous pouvez profiter d'une « time machine », dans quelle époque aimeriez –vous vivre en France ? Pourquoi ?\n10 Que pensez-vous à la contribution de femmes dans l'histoire de France ?"
+}

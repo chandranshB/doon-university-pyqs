@@ -1,0 +1,159 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Mid-Term Examination, Third Semester, 2014",
+  "academic_year": null,
+  "school_department": "SCHOOL OF LANGUAGES",
+  "program": "MA Integrated (Chinese,Spanish, German and Japanese",
+  "course_code": "LEL – 430",
+  "course_title": "Sino-Indian Relations through History (I)",
+  "time_allowed": "2 hour",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt all Questions from Section A,B, and C"
+  ],
+  "sections": [
+    {
+      "heading": "Section – A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Discuss, How Buddhism played a cardinal role in shaping the Chinese society in the ancient period and why Chinese society ultimately endorsed Buddhism?",
+          "marks": "(300 words) (Marks: 6x1 = 6)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Explain, Sino-Indian relations between India and China in the light of Amartya Sen’s thesis “Beyond Religion”.",
+          "marks": "(350 words) (Marks: 6x1 = 6)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Write short notes on",
+          "marks": "(100 words each) (Marks: 2x4= 8)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Xuanang",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "Faxian",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "Yi Jing",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "Kumarjiva",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.2",
+          "text": "Write correct answer in your answer sheet",
+          "marks": "( Marks: 1 x 10=10)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "How many years, Yi Jing had spent in India?",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "When Faxian and Xuanang visited India?",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Whose statement is this, “is there any one in any part of India, who does not admire China”?",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "When Kashyap Matinga and Dharmraksha (Buddhist Scholars) visited China?",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "Who wrote a book “A Record of Buddhist Kingdom”?",
+              "marks": null
+            },
+            {
+              "label": "6.",
+              "text": "An intellectual named “Han Yu” belonged to China or India?",
+              "marks": null
+            },
+            {
+              "label": "7.",
+              "text": "Fu Yi, an imminent intellectual of China, opposed “Buddhism or supported it?",
+              "marks": null
+            },
+            {
+              "label": "8.",
+              "text": "Do the Chinese practice Thervada Buddhism or Mahayan Buddhism?",
+              "marks": null
+            },
+            {
+              "label": "9.",
+              "text": "Silk was imported from India to China or from China to India?",
+              "marks": null
+            },
+            {
+              "label": "10.",
+              "text": "The relationship between Dalai Lama with Chinese Government is positive or negative?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "b8f82d88af50",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 03/Sino-Indian Relations through History (I) [lel-430(2014)]_569.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-11T22:11:07",
+  "plain_text": "Doon University, Dehradun\nMid-Term Examination, Third Semester, 2014\nSCHOOL OF LANGUAGES\nMA Integrated (Chinese,Spanish, German and Japanese\nLEL – 430\nSino-Indian Relations through History (I)\n2 hour\n30\nAttempt all Questions from Section A,B, and C\nSection – A\nQ.1 Discuss, How Buddhism played a cardinal role in shaping the Chinese society in the ancient period and why Chinese society ultimately endorsed Buddhism?\nSection – B\nQ.1 Explain, Sino-Indian relations between India and China in the light of Amartya Sen’s thesis “Beyond Religion”.\nSection – C\nQ.1 Write short notes on\na. Xuanang\nb. Faxian\nc. Yi Jing\nd. Kumarjiva\nQ.2 Write correct answer in your answer sheet\n1. How many years, Yi Jing had spent in India?\n2. When Faxian and Xuanang visited India?\n3. Whose statement is this, “is there any one in any part of India, who does not admire China”?\n4. When Kashyap Matinga and Dharmraksha (Buddhist Scholars) visited China?\n5. Who wrote a book “A Record of Buddhist Kingdom”?\n6. An intellectual named “Han Yu” belonged to China or India?\n7. Fu Yi, an imminent intellectual of China, opposed “Buddhism or supported it?\n8. Do the Chinese practice Thervada Buddhism or Mahayan Buddhism?\n9. Silk was imported from India to China or from China to India?\n10. The relationship between Dalai Lama with Chinese Government is positive or negative?"
+}

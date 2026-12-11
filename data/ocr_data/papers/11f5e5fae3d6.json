@@ -1,0 +1,147 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Final Examination, Second Semester, 2016",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M. A. Integrated (Chinese, Spanish, German, French, Japanese)",
+  "course_code": "LEL – 402",
+  "course_title": "India Since 1947-II",
+  "time_allowed": "3hour",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt all Questions from Section A, B, and C"
+  ],
+  "sections": [
+    {
+      "heading": "Section – A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Discuss, what is Political Party? Are Indian Political Parties “enriching” Democracy or No? Provide vaild argument.",
+          "marks": "1x10=10",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Explain, the Political issues of Tamilnadu and Punjab?",
+          "marks": "1x10=10",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Discuss, the achievements and failures of Communist Party of India (Marxists) in West Bengal.",
+          "marks": "1x10=10",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Explain, how the Indain women are struggling since Independence?",
+          "marks": "1x10=10",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Write the correct answer in your answer sheet.",
+          "marks": "1x10=10",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Which thinker, in Modern India for the first time spoke against the Sati Pratha?",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Which year was opened a first school for girls in Calcutta?",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "In 1910, who married a widow in West Bengal?",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Who said “I have brought the Indian women out of kitchen, it is up you to see that they don’t go back?",
+              "marks": null
+            },
+            {
+              "label": "e)",
+              "text": "Which Political Party launched the programme called Operation Barga in West Bengal?",
+              "marks": null
+            },
+            {
+              "label": "f)",
+              "text": "Which Country did not accept the “Two Nation Theory”? India or Pakistan.",
+              "marks": null
+            },
+            {
+              "label": "g)",
+              "text": "Who laid the foundation of “DMK” in Tamilnadu?",
+              "marks": null
+            },
+            {
+              "label": "h)",
+              "text": "Which Political Party described “Hindi language as expansion” of “Hindi Imperialism” in South?",
+              "marks": null
+            },
+            {
+              "label": "i)",
+              "text": "Which year was formed (SAD) in Punjab.",
+              "marks": null
+            },
+            {
+              "label": "j)",
+              "text": "Which year was formed the government by the Janta Party at the Centre and who was the Prime Minister?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "3-6-16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "11f5e5fae3d6",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 02/India Since 1947-II [lel-402]_676.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-11T21:40:47",
+  "plain_text": "Doon University, Dehradun\nFinal Examination, Second Semester, 2016\nSchool of Languages\nM. A. Integrated (Chinese, Spanish, German, French, Japanese)\nLEL – 402\nIndia Since 1947-II\n3hour\n50\nAttempt all Questions from Section A, B, and C\nSection – A\nQ.1 Discuss, what is Political Party? Are Indian Political Parties “enriching” Democracy or No? Provide vaild argument.\nSection – B\nQ.1 Explain, the Political issues of Tamilnadu and Punjab?\nQ.2 Discuss, the achievements and failures of Communist Party of India (Marxists) in West Bengal.\nSection – C\nQ.1 Explain, how the Indain women are struggling since Independence?\nQ.2 Write the correct answer in your answer sheet.\na) Which thinker, in Modern India for the first time spoke against the Sati Pratha?\nb) Which year was opened a first school for girls in Calcutta?\nc) In 1910, who married a widow in West Bengal?\nd) Who said “I have brought the Indian women out of kitchen, it is up you to see that they don’t go back?\ne) Which Political Party launched the programme called Operation Barga in West Bengal?\nf) Which Country did not accept the “Two Nation Theory”? India or Pakistan.\ng) Who laid the foundation of “DMK” in Tamilnadu?\nh) Which Political Party described “Hindi language as expansion” of “Hindi Imperialism” in South?\ni) Which year was formed (SAD) in Punjab.\nj) Which year was formed the government by the Janta Party at the Centre and who was the Prime Minister?"
+}

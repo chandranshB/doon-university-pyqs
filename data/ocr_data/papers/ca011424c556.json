@@ -1,0 +1,181 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Term Examination , Second Semester,2016-2017",
+  "academic_year": null,
+  "school_department": "School of Management, IMBA",
+  "program": null,
+  "course_code": "EES-110",
+  "course_title": "Environmental Studies",
+  "time_allowed": "2:00 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt Questions from all sections :A,B,C"
+  ],
+  "sections": [
+    {
+      "heading": "Section A : Objective type questions (attempt all)",
+      "subheading": null,
+      "instructions": "(8x0.5 =4)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Which of the following terms does not apply to humans- Primary consumers b) primary producers c) secondary consumers d) heterotrophs",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "The most important reason for decrease in biodiversity is – a) Pollution b) introduction of exotic species c) over exploitation d) habitat destruction",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q 3.",
+          "text": "Trophic levels in ecosystem is formed by ; Only herbivores b) only plants c) only bacteria d) organisms linked in food chain",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q 4.",
+          "text": "The energy transferred to the next trophic level- Increases b) decreases c) remains the same d) none",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q 5.",
+          "text": "Gross primary productivity is highest in- Open oceans b) wet tropical forests c) agroecosystems d) grasslands",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q6.",
+          "text": "Kaziranga National Park is famous for – a) Hangul b) Tiger c) Elephant d) One-horned rhino",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q7.",
+          "text": "The concept of ecological pyramid was given by- a) Anon kernner b) Charles Elton c) Warming d) Mayor",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q8.",
+          "text": "Earth’s environment is mainly influenced by which forms of solar energy Light & heat b) X-rays& Y- rays c) UV radiations d) low & high frequency radiations.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B : Attempt all questions .",
+      "subheading": null,
+      "instructions": "(4x4=16)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "How energy can flow in an ecosystem . .”The flow of energy is one way and continuous in an ecosystem “Justify.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "What are the main objectives of environmental studies? Briefly explain the structure of atmosphere .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Explain them with suitable examples-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Detritus food chain",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "ecological pyramids.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q4.",
+          "text": "Define biodiversity and its types .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C : Attempt any one question .",
+      "subheading": null,
+      "instructions": "(1x10=10)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": ". What are biogeochemical cycles ? How does nitrogen and water circulates in various segments of the environment ? Explain with diagrams.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Write note on-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Values of biodiversity",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Desert ecosystem",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "23/3/17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "ca011424c556",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 02/Environmental Studies [EES 110].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-11T22:01:39",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Term Examination , Second Semester,2016-2017\nSchool of Management, IMBA\nEES-110\nEnvironmental Studies\n2:00 hours\n30\nNote: Attempt Questions from all sections :A,B,C\nSection A : Objective type questions (attempt all)\n(8x0.5 =4)\nQ1. Which of the following terms does not apply to humans- Primary consumers b) primary producers c) secondary consumers d) heterotrophs\nQ2. The most important reason for decrease in biodiversity is – a) Pollution b) introduction of exotic species c) over exploitation d) habitat destruction\nQ 3. Trophic levels in ecosystem is formed by ; Only herbivores b) only plants c) only bacteria d) organisms linked in food chain\nQ 4. The energy transferred to the next trophic level- Increases b) decreases c) remains the same d) none\nQ 5. Gross primary productivity is highest in- Open oceans b) wet tropical forests c) agroecosystems d) grasslands\nQ6. Kaziranga National Park is famous for – a) Hangul b) Tiger c) Elephant d) One-horned rhino\nQ7. The concept of ecological pyramid was given by- a) Anon kernner b) Charles Elton c) Warming d) Mayor\nQ8. Earth’s environment is mainly influenced by which forms of solar energy Light & heat b) X-rays& Y- rays c) UV radiations d) low & high frequency radiations.\nSECTION B : Attempt all questions .\n(4x4=16)\nQ1. How energy can flow in an ecosystem . .”The flow of energy is one way and continuous in an ecosystem “Justify.\nQ2. What are the main objectives of environmental studies? Briefly explain the structure of atmosphere .\nQ3. Explain them with suitable examples-\na) Detritus food chain\nb) ecological pyramids.\nQ4. Define biodiversity and its types .\nSECTION C : Attempt any one question .\n(1x10=10)\nQ1. . What are biogeochemical cycles ? How does nitrogen and water circulates in various segments of the environment ? Explain with diagrams.\nQ2. Write note on-\na) Values of biodiversity\nb) Desert ecosystem"
+}

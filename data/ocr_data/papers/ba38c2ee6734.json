@@ -1,0 +1,193 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "III SEM, Final Semester Examination, 2016-17",
+  "academic_year": "2016-17",
+  "school_department": "School of Environment & Natural Resources (M.Sc.)",
+  "program": null,
+  "course_code": "ENR- 559",
+  "course_title": "Disaster Management",
+  "time_allowed": "2 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt Questions from Sections A, B, C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": null,
+      "instructions": "( Short Answer Type Questions/ to be answered in about 50 words. Attempt any 10 Questions. (Marks: 1x 10=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What are hazard, vulnerability, risk and capability?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is risk how it can be minimize?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What are functions of local authorities in disaster management?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is the key to survival?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What is focus, epicentre and seismic waves",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Full form of NDRF, NIDM, EOC, IDRN, SDMA, HPC",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "List out the stages of disaster management?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "List any three points of disaster response plan?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "What do mean by intensity and magnitude in earth quake?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "Explain what is seismicity",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "11",
+          "text": "Describe salient features of disaster management act",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "12",
+          "text": "What is training and how it is different from teaching?",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": null,
+      "instructions": "( Short Answer Type Questions to be answered in about 150-175 words. (Attempt any 4 Questions) (Marks: 5x 4=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What do you mean by classification of earthquake?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Define the character of Table of Table Top exercise",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What are the factors responsible for increasing number of disaster?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "How do you define Disaster and Development?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Explain how disaster can be managed from space",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Describe the main points and pyramid of ICS",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C",
+      "subheading": null,
+      "instructions": "( Long Answer Type Questions to be answered in about 750 words. Attempt any two Questions. (Marks: 10x 2=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain, can earth quake be predicted",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "Or",
+              "text": "Describe in detail the Disaster Management Action Plan for a village.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "text": "Describe various survival situations and give solutions on situations",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "Or",
+              "text": "Explain why Himalaya is vulnerable and fragile",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "16/12/16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "ba38c2ee6734",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 03/Disaster Management [ENR 559].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-11T21:46:50",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nIII SEM, Final Semester Examination, 2016-17\n2016-17\nSchool of Environment & Natural Resources (M.Sc.)\nENR- 559\nDisaster Management\n2 Hours\n50\nNote: Attempt Questions from Sections A, B, C.\nSECTION : A\n( Short Answer Type Questions/ to be answered in about 50 words. Attempt any 10 Questions. (Marks: 1x 10=10)\n1 What are hazard, vulnerability, risk and capability?\n2 What is risk how it can be minimize?\n3 What are functions of local authorities in disaster management?\n4 What is the key to survival?\n5 What is focus, epicentre and seismic waves\n6 Full form of NDRF, NIDM, EOC, IDRN, SDMA, HPC\n7 List out the stages of disaster management?\n8 List any three points of disaster response plan?\n9 What do mean by intensity and magnitude in earth quake?\n10 Explain what is seismicity\n11 Describe salient features of disaster management act\n12 What is training and how it is different from teaching?\nSECTION : B\n( Short Answer Type Questions to be answered in about 150-175 words. (Attempt any 4 Questions) (Marks: 5x 4=20)\n1 What do you mean by classification of earthquake?\n2 Define the character of Table of Table Top exercise\n3 What are the factors responsible for increasing number of disaster?\n4 How do you define Disaster and Development?\n5 Explain how disaster can be managed from space\n6 Describe the main points and pyramid of ICS\nSECTION : C\n( Long Answer Type Questions to be answered in about 750 words. Attempt any two Questions. (Marks: 10x 2=20)\n1 Explain, can earth quake be predicted\nOr Describe in detail the Disaster Management Action Plan for a village.\n2 Describe various survival situations and give solutions on situations\nOr Explain why Himalaya is vulnerable and fragile"
+}

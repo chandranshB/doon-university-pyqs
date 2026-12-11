@@ -1,0 +1,151 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Second Semester, 2016-17",
+  "academic_year": "2016-17",
+  "school_department": "Department of Physics, School of Physical Sciences",
+  "program": "M.Sc. Physics 2Year Programme",
+  "course_code": "PHC-452",
+  "course_title": "Quantum Mechanics",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "1) All questions are compulsory. Read the questions carefully and attempt each part.",
+    "2) Number the questions and their sub parts properly."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Marks: 4 x 2.5 = 10",
+      "questions": [
+        {
+          "num": "1)",
+          "text": "Show that the raising and lowering operators L+ and L- are Hermitian conjugates.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "There is a bra corresponding to every ket but the converse is not true always. Elaborate with an example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3)",
+          "text": "Project an arbitrary three dimensional vector \\(\\vec{r}\\) onto two different bases using the Closure relation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4)",
+          "text": "The Hamiltonian matrix of a system is H = \\(\\begin{bmatrix} 1 & e & 0 \\\\ e & 1 & 0 \\\\ 0 & 0 & 2 \\end{bmatrix}\\). Find the energy eigenvalues of the perturbation matrix.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Marks: 4 x 3 = 12",
+      "questions": [
+        {
+          "num": "5)",
+          "text": "Write the relation between the Pauli matrices (\\(\\sigma\\)) and the Spin matrices(S). Prove that the spin matrix S<sub>y</sub> has Eigen values \\(\\pm\\hbar/2\\).",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6)",
+          "text": "Evaluate the most probable distance of the electron in Hydrogen Atom for the 1s state.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7)",
+          "text": "Derive the expression for the transformation of the matrix elements of an operator from one basis to the other basis. An operator in three dimensional system R (\\(\\hat{i}, \\hat{j}, \\hat{k}\\)) is transformed into the new system R' (\\(\\hat{i'}, \\hat{j'}, \\hat{k'}\\)). Where, the system R' is obtained by rotating R along z axis by angle \\(\\pi/4\\). Find out the new matrix elements of the operator in R system.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [],
+          "figures": [
+            {
+              "path": "data/ocr_data/figures/47ed9f6e3101_p1_f1.jpg",
+              "caption": "3D coordinate system showing rotation of axes"
+            }
+          ]
+        },
+        {
+          "num": "8)",
+          "text": "The system consisting of a particle in an infinite square well of bottom a is perturbed by raising the well by a constant amount V<sub>0</sub>. Calculate the first and second order corrections to the energy of the n<sup>th</sup> state.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "Marks: 2 x 4 = 8",
+      "questions": [
+        {
+          "num": "9)",
+          "text": "At time t=0, the wave function for the hydrogen atom is \\(\\Psi(r, 0) = \\frac{1}{\\sqrt{10}}(2\\psi_{100} + \\psi_{210} + \\sqrt{2}\\psi_{211} + \\sqrt{3}\\psi_{2,1,-1})\\). Where the subscripts are the values of the quantum numbers n, l and m. What is the expectation value for the energy of the system? Also, what is the probability of finding the state with l=1 and m=1?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10)",
+          "text": "Find the expectation value of the following:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "J,J. with respect to the state |j, m >",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "r<sup>2</sup> with respect to the ground state of hydrogen atom.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": true,
+  "diagram_notes": [
+    "A 3D coordinate system diagram showing axes x, y, z and rotated axes x', y', z' with an angle \\pi/4, located next to question 7."
+  ],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "20-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "47ed9f6e3101",
+  "source_path": "01_Question_Papers (PYQs)/Department of Physics/M.Sc- Integrated Physics/Semester 02/Quantum Mechanics [PHC 452].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-11T22:09:11",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Second Semester, 2016-17\n2016-17\nDepartment of Physics, School of Physical Sciences\nM.Sc. Physics 2Year Programme\nPHC-452\nQuantum Mechanics\n2 Hours\n30\n1) All questions are compulsory. Read the questions carefully and attempt each part.\n2) Number the questions and their sub parts properly.\nSECTION: A\nMarks: 4 x 2.5 = 10\n1) Show that the raising and lowering operators L+ and L- are Hermitian conjugates.\n2) There is a bra corresponding to every ket but the converse is not true always. Elaborate with an example.\n3) Project an arbitrary three dimensional vector \\(\\vec{r}\\) onto two different bases using the Closure relation.\n4) The Hamiltonian matrix of a system is H = \\(\\begin{bmatrix} 1 & e & 0 \\\\ e & 1 & 0 \\\\ 0 & 0 & 2 \\end{bmatrix}\\). Find the energy eigenvalues of the perturbation matrix.\nSECTION: B\nMarks: 4 x 3 = 12\n5) Write the relation between the Pauli matrices (\\(\\sigma\\)) and the Spin matrices(S). Prove that the spin matrix S<sub>y</sub> has Eigen values \\(\\pm\\hbar/2\\).\n6) Evaluate the most probable distance of the electron in Hydrogen Atom for the 1s state.\n7) Derive the expression for the transformation of the matrix elements of an operator from one basis to the other basis. An operator in three dimensional system R (\\(\\hat{i}, \\hat{j}, \\hat{k}\\)) is transformed into the new system R' (\\(\\hat{i'}, \\hat{j'}, \\hat{k'}\\)). Where, the system R' is obtained by rotating R along z axis by angle \\(\\pi/4\\). Find out the new matrix elements of the operator in R system.\n8) The system consisting of a particle in an infinite square well of bottom a is perturbed by raising the well by a constant amount V<sub>0</sub>. Calculate the first and second order corrections to the energy of the n<sup>th</sup> state.\nSECTION: C\nMarks: 2 x 4 = 8\n9) At time t=0, the wave function for the hydrogen atom is \\(\\Psi(r, 0) = \\frac{1}{\\sqrt{10}}(2\\psi_{100} + \\psi_{210} + \\sqrt{2}\\psi_{211} + \\sqrt{3}\\psi_{2,1,-1})\\). Where the subscripts are the values of the quantum numbers n, l and m. What is the expectation value for the energy of the system? Also, what is the probability of finding the state with l=1 and m=1?\n10) Find the expectation value of the following:\na. J,J. with respect to the state |j, m >\nb. r<sup>2</sup> with respect to the ground state of hydrogen atom."
+}

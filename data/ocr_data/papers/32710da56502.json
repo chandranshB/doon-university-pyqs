@@ -1,0 +1,107 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, 2015",
+  "academic_year": "2015",
+  "school_department": "School of Management",
+  "program": "(MBA-2years I Semester)",
+  "course_code": "MBA-503",
+  "course_title": "Managerial Economics",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt all sections."
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": "(10)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.",
+          "text": "Case Study:\n\nGagan Pvt. Ltd. was established in 1995. The company started manufacturing of Water Geyser with a brand name of 'Ganga'. During initial 10 years, the company made good profits. But, its profits gradually declined due to competition from national brands. The promoters of the company had a committed team of workers who were constantly working on Research and Development. Finally, they came out in the year 2006, with an innovative product, named Maha Ganga which runs even at very low voltage and consumes less electricity. Thus, the company is monopoly manufacturer of 'Maha Ganga'. The company is currently supplying its products in geographically separated markets of Punjab and Haryana. The company is currently charging the same price in Punjab and Haryana. The Chief Economist of the company has informed the top management that price elasticity of demand at currently-charged price is Rs 3000 in Punjab and Rs 5000 in Haryana. The top management is planning to charge two different prices in Punjab and Haryana. In order to take more profits.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(1)",
+              "text": "Will it be possible for the company to charge two different prices in Punjab and Haryana ? If yes, under what conditions? Explain.",
+              "marks": null
+            },
+            {
+              "label": "(2)",
+              "text": "Will it be profitable for the company to charge two different prices in Punjab and Haryana ? - Explain.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": "(2*5)",
+      "instructions": "Write short notes on the following:",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Indifference curve",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Law of Supply",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Cardinal Utility",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "National Income",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Income effect & substitution effect.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "14-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "32710da56502",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 01/Managerial Economics [mba-503].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-11T22:18:30",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, 2015\n2015\nSchool of Management\n(MBA-2years I Semester)\nMBA-503\nManagerial Economics\n3 Hours\n50\nNote: Attempt all sections.\nSection A\n(10)\nQ. Case Study:\n\nGagan Pvt. Ltd. was established in 1995. The company started manufacturing of Water Geyser with a brand name of 'Ganga'. During initial 10 years, the company made good profits. But, its profits gradually declined due to competition from national brands. The promoters of the company had a committed team of workers who were constantly working on Research and Development. Finally, they came out in the year 2006, with an innovative product, named Maha Ganga which runs even at very low voltage and consumes less electricity. Thus, the company is monopoly manufacturer of 'Maha Ganga'. The company is currently supplying its products in geographically separated markets of Punjab and Haryana. The company is currently charging the same price in Punjab and Haryana. The Chief Economist of the company has informed the top management that price elasticity of demand at currently-charged price is Rs 3000 in Punjab and Rs 5000 in Haryana. The top management is planning to charge two different prices in Punjab and Haryana. In order to take more profits.\n(1) Will it be possible for the company to charge two different prices in Punjab and Haryana ? If yes, under what conditions? Explain.\n(2) Will it be profitable for the company to charge two different prices in Punjab and Haryana ? - Explain.\nSection B\n(2*5)\nWrite short notes on the following:\n1. Indifference curve\n2. Law of Supply\n3. Cardinal Utility\n4. National Income\n5. Income effect & substitution effect."
+}

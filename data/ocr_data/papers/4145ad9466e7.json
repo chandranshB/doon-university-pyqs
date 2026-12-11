@@ -1,0 +1,159 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Final Semester Examination, Semester-I 2012",
+  "academic_year": null,
+  "school_department": "School of Social Science",
+  "program": "M.SC. Integrated Economics",
+  "course_code": "SSE-142",
+  "course_title": "Macroeconomics",
+  "time_allowed": "3hrs",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section - A",
+      "subheading": null,
+      "instructions": "Attempt all questions Marks: 5x2 = 10",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Explain the demand-pull inflation with the help of a suitable diagram.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Distinguish between disguised unemployment and seasonal unemployment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "Define cost of capital in equation form?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.4",
+          "text": "“Demonstration Effect” is given by---------- in----------Hypotheses.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.5",
+          "text": "What do you mean by Personal Income and Personal Disposable Income?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - B",
+      "subheading": null,
+      "instructions": "Attempt all questions. Marks: 4x5 =20",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Explain the factors that influence the level of investment in the economy.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "“Interest is the reward for parting with liquidity.” Discuss.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "Write short note on any two:-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Quantitative measures of control of money supply",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "Three sectors circular flow with financial sector",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "Functions of commercial bank",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.4",
+          "text": "What do you mean by net capital outflow and the trade balance. Explain how they.are related.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - C",
+      "subheading": null,
+      "instructions": "Attempt any two questions Marks:2x10 =20",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "What is Money? Discuss its functions.and significance.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Using IS-LM Model, analyze the impact of expansionary monetary and fiscal policy on the equilibrium level of income and rate of interest.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "Why Aggregate Supply slopes upward? Explain briefly any two models in support of your answer.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "7/12/2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "4145ad9466e7",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 01/Macroeconomics [sse-142].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-11T21:41:07",
+  "plain_text": "Doon University, Dehradun\nFinal Semester Examination, Semester-I 2012\nSchool of Social Science\nM.SC. Integrated Economics\nSSE-142\nMacroeconomics\n3hrs\n50\nSection - A\nAttempt all questions Marks: 5x2 = 10\nQ.1 Explain the demand-pull inflation with the help of a suitable diagram.\nQ.2 Distinguish between disguised unemployment and seasonal unemployment.\nQ.3 Define cost of capital in equation form?\nQ.4 “Demonstration Effect” is given by---------- in----------Hypotheses.\nQ.5 What do you mean by Personal Income and Personal Disposable Income?\nSection - B\nAttempt all questions. Marks: 4x5 =20\nQ.1 Explain the factors that influence the level of investment in the economy.\nQ.2 “Interest is the reward for parting with liquidity.” Discuss.\nQ.3 Write short note on any two:-\na. Quantitative measures of control of money supply\nb. Three sectors circular flow with financial sector\nc. Functions of commercial bank\nQ.4 What do you mean by net capital outflow and the trade balance. Explain how they.are related.\nSection - C\nAttempt any two questions Marks:2x10 =20\nQ.1 What is Money? Discuss its functions.and significance.\nQ.2 Using IS-LM Model, analyze the impact of expansionary monetary and fiscal policy on the equilibrium level of income and rate of interest.\nQ.3 Why Aggregate Supply slopes upward? Explain briefly any two models in support of your answer."
+}

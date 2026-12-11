@@ -1,0 +1,152 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "MID-TERM EXAMS, MARCH 2016, SCHOOL OF SOCIAL SCIENCES",
+  "academic_year": "MARCH 2016",
+  "school_department": "SCHOOL OF SOCIAL SCIENCES",
+  "program": "M.Sc. INTEGRATED ECONOMICS IIND SEMESTER",
+  "course_code": "SSG – 572",
+  "course_title": "ENGLISH LANGUAGE, LITERATURE AND APPLICATIONS",
+  "time_allowed": "2hrs",
+  "max_marks": "30m",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section-A",
+      "subheading": null,
+      "instructions": "Do not use more than 25 words in any answer related to this section. (2x4=8)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Why do we need to know about Phonetic Transcription?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What are phonemes and syllables?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What would be the phonetic transcription of the given words?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "cure",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "rise",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "book",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "shoulder",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "4",
+          "text": "What is the function of pause, tone, stress and modulation during verbal communication?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section-B",
+      "subheading": null,
+      "instructions": "Do not use more than 100 words in any answer of this section. (2x5=10)",
+      "questions": [
+        {
+          "num": "5",
+          "text": "Write a letter to the RTO complaining about the terrible conditions of the public means of transport; mostly buses, creating tremendous air pollution, over speeding, driving rashly, stopping suddenly to pick up passengers without giving any indication or moving to the side of the road, manhandling passengers, overcrowding etc.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Mention the common mistakes committed by the characters in ‘The Marriage Proposal’, which are often observed in society or life.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section-C",
+      "subheading": null,
+      "instructions": "(6x2=12)",
+      "questions": [
+        {
+          "num": "7",
+          "text": "What is the importance of essays in open exams for jobs or admission to educational institutions? How can your essay depict the depth of understanding or analytical abilities which you possess? Give examples to explain your points.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Write an essay on any ONE of the following topics.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Communication is much more than what can be expressed only through words.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Balancing our relationships at the work place and home could be the key to our success in life.",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "A positive approach to life is sometimes the only way to survive failure and criticism.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "4-4-2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "2df2edefaab3",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 02/English Language, Literature and applications [ssg-572].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-11T22:05:00",
+  "plain_text": "DOON UNIVERSITY\nMID-TERM EXAMS, MARCH 2016, SCHOOL OF SOCIAL SCIENCES\nMARCH 2016\nSCHOOL OF SOCIAL SCIENCES\nM.Sc. INTEGRATED ECONOMICS IIND SEMESTER\nSSG – 572\nENGLISH LANGUAGE, LITERATURE AND APPLICATIONS\n2hrs\n30m\nSection-A\nDo not use more than 25 words in any answer related to this section. (2x4=8)\n1 Why do we need to know about Phonetic Transcription?\n2 What are phonemes and syllables?\n3 What would be the phonetic transcription of the given words?\na) cure\n(b) rise\n(c) book\n(d) shoulder\n4 What is the function of pause, tone, stress and modulation during verbal communication?\nSection-B\nDo not use more than 100 words in any answer of this section. (2x5=10)\n5 Write a letter to the RTO complaining about the terrible conditions of the public means of transport; mostly buses, creating tremendous air pollution, over speeding, driving rashly, stopping suddenly to pick up passengers without giving any indication or moving to the side of the road, manhandling passengers, overcrowding etc.\n6 Mention the common mistakes committed by the characters in ‘The Marriage Proposal’, which are often observed in society or life.\nSection-C\n(6x2=12)\n7 What is the importance of essays in open exams for jobs or admission to educational institutions? How can your essay depict the depth of understanding or analytical abilities which you possess? Give examples to explain your points.\n8 Write an essay on any ONE of the following topics.\na) Communication is much more than what can be expressed only through words.\nb) Balancing our relationships at the work place and home could be the key to our success in life.\nc) A positive approach to life is sometimes the only way to survive failure and criticism."
+}

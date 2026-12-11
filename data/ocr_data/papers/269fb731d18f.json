@@ -1,0 +1,66 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2017",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated Japanese (Sixth Semester)",
+  "course_code": "SLJ - 305",
+  "course_title": "Translation & Interpretation",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "(Marks 15)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "米ロサンゼルス・ハリウッドで 2 6 日に開かれた米映画最大の祭典、第 8 9 回アカデミー賞の発表・授賞式で、作品賞を間違えて発表する前代未聞のハプニングがあった。作品賞に輝いたのは貧困層の黒人少年の成長を描いた「ムーンライト」だったが、受賞作を発表するプレゼンターはミュージカル映画「ラ・ラ・ランド」と発表。受賞スピーチの途中で訂正された。ABC通信などによると、作品賞のプレゼンターに作品賞ではなく、主演女優賞を受賞したエマ・ストーンさんと出演作「ラ・ラ・ランド」の名前が書かれた紙の入った封筒が手渡されたことが間違いの原因だという。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": "(Marks 15)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "“世界保健機関（ＷＨＯ）は５歳未満で死亡した子供のおよそ４人に１人が大気汚染や受動喫煙、水の汚染などの環境要因による病気が死亡原因だったとする報告書を発表した。ＷＨＯは、各国の政府に対し、妊婦や子供の受動喫煙対策の徹底と、衛生管理の強化を提言した。報告書によると、２０１２年に死亡した５歳未満の子供６５５万人のうち、１７１万人が環境要因によるものだった。このうち最も多いのは、大気汚染や受動喫煙による肺炎などの呼吸器疾患で５７万人。次いで、不衛生な環境による下痢で３６万人、適切な衛生管理が受けられずに生後１か月以内に死亡した未熟児などの乳児が２７万人、マラリアで２０万人が死亡している。受動喫煙– Passive smoking 肺炎 – Pneumonia",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "20-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "269fb731d18f",
+  "source_path": "01_Question_Papers (PYQs)/Department of Japanese Studies/Semester 06/Translation and Interpretation [SLJ 305].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-11T22:06:43",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2017\nSchool of Languages\nM.A. Integrated Japanese (Sixth Semester)\nSLJ - 305\nTranslation & Interpretation\n2 Hours\n30\nSECTION A\n(Marks 15)\nQ1. 米ロサンゼルス・ハリウッドで 2 6 日に開かれた米映画最大の祭典、第 8 9 回アカデミー賞の発表・授賞式で、作品賞を間違えて発表する前代未聞のハプニングがあった。作品賞に輝いたのは貧困層の黒人少年の成長を描いた「ムーンライト」だったが、受賞作を発表するプレゼンターはミュージカル映画「ラ・ラ・ランド」と発表。受賞スピーチの途中で訂正された。ABC通信などによると、作品賞のプレゼンターに作品賞ではなく、主演女優賞を受賞したエマ・ストーンさんと出演作「ラ・ラ・ランド」の名前が書かれた紙の入った封筒が手渡されたことが間違いの原因だという。\nSECTION B\n(Marks 15)\nQ1. “世界保健機関（ＷＨＯ）は５歳未満で死亡した子供のおよそ４人に１人が大気汚染や受動喫煙、水の汚染などの環境要因による病気が死亡原因だったとする報告書を発表した。ＷＨＯは、各国の政府に対し、妊婦や子供の受動喫煙対策の徹底と、衛生管理の強化を提言した。報告書によると、２０１２年に死亡した５歳未満の子供６５５万人のうち、１７１万人が環境要因によるものだった。このうち最も多いのは、大気汚染や受動喫煙による肺炎などの呼吸器疾患で５７万人。次いで、不衛生な環境による下痢で３６万人、適切な衛生管理が受けられずに生後１か月以内に死亡した未熟児などの乳児が２７万人、マラリアで２０万人が死亡している。受動喫煙– Passive smoking 肺炎 – Pneumonia"
+}

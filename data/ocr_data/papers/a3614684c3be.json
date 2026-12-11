@@ -1,0 +1,75 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Sixth Semester, 2016",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated- Japanese",
+  "course_code": "SLJ 305",
+  "course_title": "Translation and Interpretation",
+  "time_allowed": "1 Hours",
+  "max_marks": "15",
+  "general_instructions": [
+    "Note: Attempt All Questions."
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": "Translate the following passages.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "長い労働時間にはいくつかの原因があります。日本の多くの企業では、景気が良くなって仕事量が増えたからといって、正社員を急に増やすことはしません。仕事が減ったときにくびにするということができないからです。アルバイトや派遣社員を活用しますが、それでも十分でなく、結局正社員の仕事量が増え、労働時間も長くなることとなります。また、終身雇用制度の下で転職が一般的でなかったことから、個人の力が企業に比べて非常に弱く、個人は企業の言うことを聞かざるを得ない立場にあります。さらに、多くの企業では終身雇用制度をとっており、個人としても企業に依存していれば安心という事があります。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "「シンク・スモール・ドリーム・ビッグ（思考は小さく、夢は大きく）」とは、化学者の間でナノテクノロジーの将来性を示すのによく使われるスローガンです。かつては、夢物語でしかなかったナノテクノロジーだが、最近はバイオテクノロジーや情報テクノロジーの先端技術と結び付けられることが増えています。アメリカでナノテクノロジー研究に投じられる資金は、２００４年には年間２６億ドルを上回ったとみられており、「ナノ」という言葉が星占いから新聞漫画にいたる大衆文化にさえ浸透しつつあります。\n\n星占い astrology, horoscope\n浸透する permeate, penetrate",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Ensuring the basis for an effective corporate governance framework.\nThe corporate governance framework should promote transparent and efficient markets, be consistent with the rule of law and clearly articulate the division of responsibilities among different supervisory, regulatory and enforcement authorities.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Autoworkers can expect relatively lengthy summer holidays while employees at booming semiconductor and personal computer firms may see little time off, according to a survey conducted by The Nihon Keizai Shimbun.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "30-3-2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 15,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "a3614684c3be",
+  "source_path": "01_Question_Papers (PYQs)/Department of Japanese Studies/Semester 06/Translation and Interpretation [slj-305].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-11T22:08:00",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Sixth Semester, 2016\nSchool of Languages\nM.A. Integrated- Japanese\nSLJ 305\nTranslation and Interpretation\n1 Hours\n15\nNote: Attempt All Questions.\nTranslate the following passages.\n1 長い労働時間にはいくつかの原因があります。日本の多くの企業では、景気が良くなって仕事量が増えたからといって、正社員を急に増やすことはしません。仕事が減ったときにくびにするということができないからです。アルバイトや派遣社員を活用しますが、それでも十分でなく、結局正社員の仕事量が増え、労働時間も長くなることとなります。また、終身雇用制度の下で転職が一般的でなかったことから、個人の力が企業に比べて非常に弱く、個人は企業の言うことを聞かざるを得ない立場にあります。さらに、多くの企業では終身雇用制度をとっており、個人としても企業に依存していれば安心という事があります。\n2 「シンク・スモール・ドリーム・ビッグ（思考は小さく、夢は大きく）」とは、化学者の間でナノテクノロジーの将来性を示すのによく使われるスローガンです。かつては、夢物語でしかなかったナノテクノロジーだが、最近はバイオテクノロジーや情報テクノロジーの先端技術と結び付けられることが増えています。アメリカでナノテクノロジー研究に投じられる資金は、２００４年には年間２６億ドルを上回ったとみられており、「ナノ」という言葉が星占いから新聞漫画にいたる大衆文化にさえ浸透しつつあります。\n\n星占い astrology, horoscope\n浸透する permeate, penetrate\n3 Ensuring the basis for an effective corporate governance framework.\nThe corporate governance framework should promote transparent and efficient markets, be consistent with the rule of law and clearly articulate the division of responsibilities among different supervisory, regulatory and enforcement authorities.\n4 Autoworkers can expect relatively lengthy summer holidays while employees at booming semiconductor and personal computer firms may see little time off, according to a survey conducted by The Nihon Keizai Shimbun."
+}

@@ -1,0 +1,198 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Second Semester, 2016-17",
+  "academic_year": "2016-17",
+  "school_department": "School of Physical Sciences",
+  "program": "Core test paper of 5 Year (Integrated) MSc Program",
+  "course_code": "PHC-203",
+  "course_title": "Digital Applications",
+  "time_allowed": "3 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A and B."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "(Marks: 10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is the full form of ASCII?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Convert directly binary number 10111011011 into hexadecimal number.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Write 5 next numbers starting from hexadecimal number 9FE.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What are values of input and output logic levels of TTL.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Draw block diagram of a digital system.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "What do you understand by thermionic emission?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Distinguish between (i) SSI (ii) MSI (iii) LSI",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "List different types of ROM's.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "Draw symbols of negative edge triggered JK flipflop and give its truth table.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "Write power supply used for TTL (a) 7400 (b) 5400 gate families.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(Marks: 10)",
+      "questions": [
+        {
+          "num": "6",
+          "text": "Draw block diagram of a three bit up/down ripple counter.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Draw diagram of architecture of 8085 microprocessor.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Write truth table of rows for decimal number 6 and 7 of BCD to 7-segment decoder.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "Prove that x ⊕ 1 = x̄",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "Draw the logic circuit for A̅(A + B)(C + D)D̅ + A̅(A + B)(C + D)D̅",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "(Marks: 10)",
+      "questions": [
+        {
+          "num": "11",
+          "text": "Draw truth table for 3 input full adder. Write Boolean expression using SOP for sum and carry outputs. Simplify the Boolean expression and draw block diagram to implement the same.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "12",
+          "text": null,
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "Simplify using Karnaugh map F (w,x,y,z) = Σ m (2,3,12,13,14,15)",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "Draw block diagram of a 3-bit shift counter and give its states.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "13",
+          "text": "Draw a labelled diagram of a cathode ray tube. Derive expression for its deflection sensitivity.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "16-12-16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "848fa4be80cc",
+  "source_path": "01_Question_Papers (PYQs)/Department of Physics/M.Sc- Integrated Physics/Semester 02/Digital Applications [phc203].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-11T21:46:23",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Second Semester, 2016-17\n2016-17\nSchool of Physical Sciences\nCore test paper of 5 Year (Integrated) MSc Program\nPHC-203\nDigital Applications\n3 Hours\n30\nNote: Attempt All Questions from Sections A and B.\nSECTION: A\n(Marks: 10)\n1 What is the full form of ASCII?\n2 Convert directly binary number 10111011011 into hexadecimal number.\n3 Write 5 next numbers starting from hexadecimal number 9FE.\n4 What are values of input and output logic levels of TTL.\n5 Draw block diagram of a digital system.\n6 What do you understand by thermionic emission?\n7 Distinguish between (i) SSI (ii) MSI (iii) LSI\n8 List different types of ROM's.\n9 Draw symbols of negative edge triggered JK flipflop and give its truth table.\n10 Write power supply used for TTL (a) 7400 (b) 5400 gate families.\nSECTION: B\n(Marks: 10)\n6 Draw block diagram of a three bit up/down ripple counter.\n7 Draw diagram of architecture of 8085 microprocessor.\n8 Write truth table of rows for decimal number 6 and 7 of BCD to 7-segment decoder.\n9 Prove that x ⊕ 1 = x̄\n10 Draw the logic circuit for A̅(A + B)(C + D)D̅ + A̅(A + B)(C + D)D̅\nSECTION: C\n(Marks: 10)\n11 Draw truth table for 3 input full adder. Write Boolean expression using SOP for sum and carry outputs. Simplify the Boolean expression and draw block diagram to implement the same.\n12 None\n(i) Simplify using Karnaugh map F (w,x,y,z) = Σ m (2,3,12,13,14,15)\n(ii) Draw block diagram of a 3-bit shift counter and give its states.\n13 Draw a labelled diagram of a cathode ray tube. Derive expression for its deflection sensitivity."
+}

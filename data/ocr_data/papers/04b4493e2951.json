@@ -1,0 +1,138 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Exam, 2015",
+  "academic_year": null,
+  "school_department": null,
+  "program": null,
+  "course_code": "SOL J - 205",
+  "course_title": "History of Japan, Semester III",
+  "time_allowed": "10 – 1PM hrs",
+  "max_marks": "50",
+  "general_instructions": [
+    "All questions are compulsory."
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "(Answer any four questions)",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Discuss in detail about the art and literature of Meiji Period.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Explain about the causes and results of first Sino Japanese war.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "Do you agree that Russo- Japanese war helped Japan to become a strong Asian nation. What was the immediate result of this war?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.4",
+          "text": "Write in detail about the Grand Castles and the Arts of Azuchi Momoyama Period. Give examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.5",
+          "text": "Discuss about the first encounter of Europe with Japan. How Japanese perceived Europeans?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "(Answer any four questions)",
+      "questions": [
+        {
+          "num": "Q.6",
+          "text": "Write about the five articles of Charter Oath, 1868.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.7",
+          "text": "what do you mean by Kokugaku and Rangaku.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.8",
+          "text": "Discuss about the formation of Political Parties in Meiji Period.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.9",
+          "text": "what do you mean by Meiji Restoration?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.10",
+          "text": "Write about the Kabuki Theatre.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.11",
+          "text": "Write a short note on the following (chose any five)\nChikamatsu Monzaemon, Fukuzawa Yukiichi, Sen no Rikyu, Oda Nobunaga, Toyotomi Hideyoshi, Itagaki Taishuke, Furita Oribe, Matsuo Basho",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "21.12.2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "04b4493e2951",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 03/History of Japan [solj-205].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-11T21:57:24",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Exam, 2015\nSOL J - 205\nHistory of Japan, Semester III\n10 – 1PM hrs\n50\nAll questions are compulsory.\nSection A\n(Answer any four questions)\nQ.1 Discuss in detail about the art and literature of Meiji Period.\nQ.2 Explain about the causes and results of first Sino Japanese war.\nQ.3 Do you agree that Russo- Japanese war helped Japan to become a strong Asian nation. What was the immediate result of this war?\nQ.4 Write in detail about the Grand Castles and the Arts of Azuchi Momoyama Period. Give examples.\nQ.5 Discuss about the first encounter of Europe with Japan. How Japanese perceived Europeans?\nSection B\n(Answer any four questions)\nQ.6 Write about the five articles of Charter Oath, 1868.\nQ.7 what do you mean by Kokugaku and Rangaku.\nQ.8 Discuss about the formation of Political Parties in Meiji Period.\nQ.9 what do you mean by Meiji Restoration?\nQ.10 Write about the Kabuki Theatre.\nSection C\nQ.11 Write a short note on the following (chose any five)\nChikamatsu Monzaemon, Fukuzawa Yukiichi, Sen no Rikyu, Oda Nobunaga, Toyotomi Hideyoshi, Itagaki Taishuke, Furita Oribe, Matsuo Basho"
+}

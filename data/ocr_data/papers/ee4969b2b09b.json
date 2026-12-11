@@ -1,0 +1,107 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, 2016 (IXth Semester)",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A Integrated (Chinese)",
+  "course_code": "SLC-510",
+  "course_title": "Selected Readings in Modern and Contemporary Chinese Literature-IV",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "Answer any ten of the following questions. (Marks: 10X1=10)",
+      "questions": [
+        {
+          "num": "一",
+          "text": "请选择一首现当代诗人的诗歌，分析诗歌的内容与当时中国社会。",
+          "marks": null
+        }
+      ]
+    },
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "Answer any five of the following questions. (Marks: 5X8=40)",
+      "questions": [
+        {
+          "num": "一",
+          "text": "有庆是怎么死的？他的死亡给富贵一家人什么影响？",
+          "marks": null
+        },
+        {
+          "num": "二",
+          "text": "请根据小说《活着》的内容来简谈中国文化大革命。",
+          "marks": null
+        },
+        {
+          "num": "三",
+          "text": "富贵说“牛是半个人”。请用这句话描写富贵（人）与牛（富贵）的关系。",
+          "marks": null
+        },
+        {
+          "num": "四",
+          "text": "“城里天天都在死人，我吓都吓死了，眼下进城去开会就是进了棺材。”谁对谁说？为什么？以后发生了什么？",
+          "marks": null
+        },
+        {
+          "num": "五",
+          "text": "“做人还是平常点好，争这个争那个，争来争去赔了自己的命。”谁对谁说？说话人有什么意思？你同意吗？",
+          "marks": null
+        },
+        {
+          "num": "六",
+          "text": "人想活着，为了活下去，什么事都能干。把中国内战作为背景，请你分析这句话。",
+          "marks": null
+        },
+        {
+          "num": "七",
+          "text": "解释以下你怎么理解《活着》这本小说的题目？这本小说的核心思想是什么？",
+          "marks": null
+        },
+        {
+          "num": "八",
+          "text": "“人只要活得高兴，穷也不怕。”这句话谁对谁说？为什么？你同意吗？",
+          "marks": null
+        },
+        {
+          "num": "九",
+          "text": "福贵给作者留下了很深刻的印象。为什么？",
+          "marks": null
+        },
+        {
+          "num": "十",
+          "text": "请选一个作人物介绍：\n富贵 （或） 家珍 （或） 凤霞",
+          "marks": null
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "12/12/16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "ee4969b2b09b",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 09/Selected Readings in Modern and Contemporary Chinese Literature-IV [slc 510].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-11T21:40:21",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, 2016 (IXth Semester)\nSchool of Languages\nM.A Integrated (Chinese)\nSLC-510\nSelected Readings in Modern and Contemporary Chinese Literature-IV\n3 Hours\n50\nSECTION A\nAnswer any ten of the following questions. (Marks: 10X1=10)\n一 请选择一首现当代诗人的诗歌，分析诗歌的内容与当时中国社会。\nSECTION A\nAnswer any five of the following questions. (Marks: 5X8=40)\n一 有庆是怎么死的？他的死亡给富贵一家人什么影响？\n二 请根据小说《活着》的内容来简谈中国文化大革命。\n三 富贵说“牛是半个人”。请用这句话描写富贵（人）与牛（富贵）的关系。\n四 “城里天天都在死人，我吓都吓死了，眼下进城去开会就是进了棺材。”谁对谁说？为什么？以后发生了什么？\n五 “做人还是平常点好，争这个争那个，争来争去赔了自己的命。”谁对谁说？说话人有什么意思？你同意吗？\n六 人想活着，为了活下去，什么事都能干。把中国内战作为背景，请你分析这句话。\n七 解释以下你怎么理解《活着》这本小说的题目？这本小说的核心思想是什么？\n八 “人只要活得高兴，穷也不怕。”这句话谁对谁说？为什么？你同意吗？\n九 福贵给作者留下了很深刻的印象。为什么？\n十 请选一个作人物介绍：\n富贵 （或） 家珍 （或） 凤霞"
+}

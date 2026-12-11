@@ -1,0 +1,152 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, IV Semester, 2013",
+  "academic_year": null,
+  "school_department": "School of Social Sciences",
+  "program": "MSc Economics",
+  "course_code": "SSEI-224",
+  "course_title": "Environmental Economics",
+  "time_allowed": "3 hrs.",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": null,
+      "instructions": "All questions are compulsory and carry equal marks. (Marks: 5x2=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Define resource economics.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Will an increase in the income of a very poor individual help to eliminate environmental degradation? Explain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain the shift in the demand curve when there is a marginal external benefit involved.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Mention any two forms of market failure.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What is the basic difference between the circular flow model and the material balance model?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": null,
+      "instructions": "Answer any FOUR. (Marks: 4x5=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Discuss the sources of pollution.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Consider a firm producing a pollution generating product. Will a technology change help the firm avoid any emission charges? Explain using proper diagrams.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Discuss any method of measuring environmental benefit.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Given the TSB (total social benefit) curve as an upward rising curve, explain using a suitable diagram the incremental benefits for an improvement in the air quality.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Differentiate between private good and externality. Use suitable examples to explain your answer.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C",
+      "subheading": null,
+      "instructions": "Answer any TWO: (Marks: 2x10=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Discuss the relationship between economic development and environmental degradation. Use appropriate diagram to explain the different notions that may exist to show the relationship between per-capita income of an economy and pollution.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Is it possible to reduce pollution without government intervention? Explain how bargaining helps to reduce pollution when the property rights are assigned to the polluter. Use suitable diagram wherever necessary. (Hint: use marginal functions)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Using proper economic models and suitable diagrams show how society's welfare is measured. (Hint: use demand and supply functions)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "7/6/13"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "baddec22cc79",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 04/Environmental Economics [ssei-224(2013)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-11T21:48:49",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, IV Semester, 2013\nSchool of Social Sciences\nMSc Economics\nSSEI-224\nEnvironmental Economics\n3 hrs.\n50\nNote: Attempt All Questions from Sections A,B,C.\nSECTION : A\nAll questions are compulsory and carry equal marks. (Marks: 5x2=10)\n1 Define resource economics.\n2 Will an increase in the income of a very poor individual help to eliminate environmental degradation? Explain.\n3 Explain the shift in the demand curve when there is a marginal external benefit involved.\n4 Mention any two forms of market failure.\n5 What is the basic difference between the circular flow model and the material balance model?\nSECTION : B\nAnswer any FOUR. (Marks: 4x5=20)\n1 Discuss the sources of pollution.\n2 Consider a firm producing a pollution generating product. Will a technology change help the firm avoid any emission charges? Explain using proper diagrams.\n3 Discuss any method of measuring environmental benefit.\n4 Given the TSB (total social benefit) curve as an upward rising curve, explain using a suitable diagram the incremental benefits for an improvement in the air quality.\n5 Differentiate between private good and externality. Use suitable examples to explain your answer.\nSECTION : C\nAnswer any TWO: (Marks: 2x10=20)\n1 Discuss the relationship between economic development and environmental degradation. Use appropriate diagram to explain the different notions that may exist to show the relationship between per-capita income of an economy and pollution.\n2 Is it possible to reduce pollution without government intervention? Explain how bargaining helps to reduce pollution when the property rights are assigned to the polluter. Use suitable diagram wherever necessary. (Hint: use marginal functions)\n3 Using proper economic models and suitable diagrams show how society's welfare is measured. (Hint: use demand and supply functions)"
+}

@@ -1,0 +1,143 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Tenth Semester, 2016",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. (5 years integrated) in German",
+  "course_code": "SLG-507",
+  "course_title": "Texts of German Literature – II",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "(1X5=5) Beantworten Sie alle Fragen.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Wie versteht man das griechische Wort ‚dráma‘ im Deutschen?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Wie heißt der Inszenierungsort der Dramentexte?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Woraus bestanden die dionysischen Oratorien in der griechischen Antike?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Was ist das wichtigste Mittel des Brechtschen Lehrtheaters?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Welche dramatischen Werke von Georg Büchner haben Sie bis jetzt gelesen?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "(5X3=15) Beantworten Sie beliebige drei (3) der folgenden Fragen.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Was für Unterschiede gibt es zwischen dem narrativen und dramatischen Text.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Worin unterscheidet sich das geschlossene Drama von dem offenen? Gehen Sie auf zumindest drei verschiedene Unterscheidungen ein.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Wie entsteht nach Laureen Nussbaum das feministische Prinzip in Brechts Werken, vor allem in seinem Drama Mutter Courage und ihre Kinder?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Gehen Sie kurz auf den mythologischen Charakter von Iphigenie auf Tauris ein.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Zeigen Sie am Beispiel, wie Shakespeares Werke gewissen Einfluss auf Büchner ausgeübt haben?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "(10X1=10) Beantworten Sie von den folgenden irgendeine Frage Ihrer Wahl.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Welches von den bisher gelesenen Dramen hat Ihnen am besten gefallen? Stellen Sie zunächst die Handlung dieses Dramas dar und beschreiben Sie die historischen, kulturellen und sozialen Aspekte, die Ihrer Meinung nach dieses Werk hervorhebt.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Welche deutsche Dichter haben die aristotelische Dramentheorie im Grunde widerlegt bzw. bereichert? Zeigen Sie am Beispiel, wo diese Widerlegungen/Bereicherungen in der Geschichte des deutschen Dramas ihre Geltung finden.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "11/04/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "8f980ffbc6a2",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 10/Texts of German Literature-II [slg-507].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-11T22:02:07",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Tenth Semester, 2016\nSchool of Languages\nM.A. (5 years integrated) in German\nSLG-507\nTexts of German Literature – II\n2 hours\n30\nSection A\n(1X5=5) Beantworten Sie alle Fragen.\n1 Wie versteht man das griechische Wort ‚dráma‘ im Deutschen?\n2 Wie heißt der Inszenierungsort der Dramentexte?\n3 Woraus bestanden die dionysischen Oratorien in der griechischen Antike?\n4 Was ist das wichtigste Mittel des Brechtschen Lehrtheaters?\n5 Welche dramatischen Werke von Georg Büchner haben Sie bis jetzt gelesen?\nSection B\n(5X3=15) Beantworten Sie beliebige drei (3) der folgenden Fragen.\n1 Was für Unterschiede gibt es zwischen dem narrativen und dramatischen Text.\n2 Worin unterscheidet sich das geschlossene Drama von dem offenen? Gehen Sie auf zumindest drei verschiedene Unterscheidungen ein.\n3 Wie entsteht nach Laureen Nussbaum das feministische Prinzip in Brechts Werken, vor allem in seinem Drama Mutter Courage und ihre Kinder?\n4 Gehen Sie kurz auf den mythologischen Charakter von Iphigenie auf Tauris ein.\n5 Zeigen Sie am Beispiel, wie Shakespeares Werke gewissen Einfluss auf Büchner ausgeübt haben?\nSection C\n(10X1=10) Beantworten Sie von den folgenden irgendeine Frage Ihrer Wahl.\n1 Welches von den bisher gelesenen Dramen hat Ihnen am besten gefallen? Stellen Sie zunächst die Handlung dieses Dramas dar und beschreiben Sie die historischen, kulturellen und sozialen Aspekte, die Ihrer Meinung nach dieses Werk hervorhebt.\n2 Welche deutsche Dichter haben die aristotelische Dramentheorie im Grunde widerlegt bzw. bereichert? Zeigen Sie am Beispiel, wo diese Widerlegungen/Bereicherungen in der Geschichte des deutschen Dramas ihre Geltung finden."
+}

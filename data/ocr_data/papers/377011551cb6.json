@@ -1,0 +1,117 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Examination, Second Semester, 2013",
+  "academic_year": null,
+  "school_department": "SCHOOL OF LANGUAGES",
+  "program": "MA Integrated (Chinese, Spanish, German)",
+  "course_code": "LEL-431",
+  "course_title": "Sino-Indian Relations Through History (Part II)",
+  "time_allowed": "3 hour",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt all Questions from Section A, B, and C"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION – A",
+      "subheading": null,
+      "instructions": "(Attempt all Questions) (in 400 words)",
+      "questions": [
+        {
+          "num": "Q. 1",
+          "text": "Discuss, how Rajiv Gandhi’s visit (Dec 1988) and A.B. Vajpayee’s visit to China (June 2003) improved the Sino-Indian relations.",
+          "marks": "(Marks: 10 x 1=10)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION – B",
+      "subheading": null,
+      "instructions": "(Attempt all Questions) (in 400 words)",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Explain, how the Pokhran II affected Sino-Indian relations in the negative direction?",
+          "marks": "(Marks: 10 x 1=10)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Discuss, how Post-Mao Cultural Relations between India-China shaped Sino-Indian Relations?",
+          "marks": "(Marks: 10 x 1=10)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION – C",
+      "subheading": null,
+      "instructions": "(Attempt all Questions) (in 400 words)",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "As a student of Sino-Indian relations what measures would you suggest to improve the Sino-Indian Relations?",
+          "marks": "(Marks: 10 X 1 = 10)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Write short notes on (100 words each).",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "India-China Economic Relations.",
+              "marks": "(Marks :1 x 2.5=2.5)"
+            },
+            {
+              "label": "2.",
+              "text": "Sino-Indian relations in the cold war era.",
+              "marks": "(Marks :1 x 2.5=2.5)"
+            },
+            {
+              "label": "3.",
+              "text": "Sino-Indian relations in the Post-Cold War period.",
+              "marks": "(Marks :1 x 2.5=2.5)"
+            },
+            {
+              "label": "4.",
+              "text": "The main reasons of disputes between India and China.",
+              "marks": "(Marks :1 x 2.5=2.5)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "6-6-013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 1200,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "377011551cb6",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 02/Sino-Indian Relations through History-II [lel-431(2013)]_208.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-11T22:10:46",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Examination, Second Semester, 2013\nSCHOOL OF LANGUAGES\nMA Integrated (Chinese, Spanish, German)\nLEL-431\nSino-Indian Relations Through History (Part II)\n3 hour\n50\nAttempt all Questions from Section A, B, and C\nSECTION – A\n(Attempt all Questions) (in 400 words)\nQ. 1 Discuss, how Rajiv Gandhi’s visit (Dec 1988) and A.B. Vajpayee’s visit to China (June 2003) improved the Sino-Indian relations.\nSECTION – B\n(Attempt all Questions) (in 400 words)\nQ.1 Explain, how the Pokhran II affected Sino-Indian relations in the negative direction?\nQ.2 Discuss, how Post-Mao Cultural Relations between India-China shaped Sino-Indian Relations?\nSECTION – C\n(Attempt all Questions) (in 400 words)\nQ.1 As a student of Sino-Indian relations what measures would you suggest to improve the Sino-Indian Relations?\nQ.2 Write short notes on (100 words each).\n1. India-China Economic Relations.\n2. Sino-Indian relations in the cold war era.\n3. Sino-Indian relations in the Post-Cold War period.\n4. The main reasons of disputes between India and China."
+}

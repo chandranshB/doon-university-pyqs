@@ -1,0 +1,163 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, First Semester, 2014",
+  "academic_year": null,
+  "school_department": "School of Languages, Centre for French Studies",
+  "program": "B.A. Hons.",
+  "course_code": "SLF 102",
+  "course_title": "French through Creative activities- I",
+  "time_allowed": "1.5 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A, C. Section B offers a choice."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": "Choisissez un verbe et le conjuguez en accordance avec la phrase.",
+      "instructions": "( faire, aller, venir, être, avoir, parler) (Marks:0.50*10=5)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Elle _______ le devoir.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Nous _______ du ski dans les Alpes.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Tu _______ faim?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Vous _______ à quelle heure ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Nous _______ l'anglais.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Où est-ce qu'ils _______ ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Nous _______ une voiture.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Vos stylos _______ dans le sac.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "Je _______ de France et vous _______ le Frindi.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "D'où est-ce qu'elles _______ ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": "(Question ONE is compulsory. Attempt any ONE question from Question Two.)",
+      "instructions": "(Marks: 2x7.5=15)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Décrivez au moins cinq membres de votre famille. Vous pouvez utiliser les noms, l’âge, les professions, les qualités pour décrire les gens de votre famille.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Décrivez votre habitude de 6h du matin jusqu'à 11h du soir. OR Conjuguez les verbes suivants:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a",
+              "text": "Agir",
+              "marks": null
+            },
+            {
+              "label": "b",
+              "text": "Voyager",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C",
+      "subheading": null,
+      "instructions": "(Marks: 10 x 1=10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Présentez-vous dans 10 lignes.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "J"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "4c05d85abf77",
+  "source_path": "01_Question_Papers (PYQs)/Department of French and Francophone Studies/Semester 01/French Through Creative Activities-I [slf-102(2014)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-11T21:45:17",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, First Semester, 2014\nSchool of Languages, Centre for French Studies\nB.A. Hons.\nSLF 102\nFrench through Creative activities- I\n1.5 Hours\n30\nNote: Attempt All Questions from Sections A, C. Section B offers a choice.\nSECTION : A\nChoisissez un verbe et le conjuguez en accordance avec la phrase.\n( faire, aller, venir, être, avoir, parler) (Marks:0.50*10=5)\n1 Elle _______ le devoir.\n2 Nous _______ du ski dans les Alpes.\n3 Tu _______ faim?\n4 Vous _______ à quelle heure ?\n5 Nous _______ l'anglais.\n6 Où est-ce qu'ils _______ ?\n7 Nous _______ une voiture.\n8 Vos stylos _______ dans le sac.\n9 Je _______ de France et vous _______ le Frindi.\n10 D'où est-ce qu'elles _______ ?\nSECTION : B\n(Question ONE is compulsory. Attempt any ONE question from Question Two.)\n(Marks: 2x7.5=15)\n1 Décrivez au moins cinq membres de votre famille. Vous pouvez utiliser les noms, l’âge, les professions, les qualités pour décrire les gens de votre famille.\n2 Décrivez votre habitude de 6h du matin jusqu'à 11h du soir. OR Conjuguez les verbes suivants:\na Agir\nb Voyager\nSECTION : C\n(Marks: 10 x 1=10)\n1. Présentez-vous dans 10 lignes."
+}

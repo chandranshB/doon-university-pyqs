@@ -1,0 +1,180 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Second Semester, 2014",
+  "academic_year": null,
+  "school_department": "School of Management",
+  "program": "MBA 5 Year",
+  "course_code": "IMBA 201",
+  "course_title": "Business Economics-II",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A and B."
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "State True/False with reason (not more than 40 worlds). (2x10=20 marks)",
+      "questions": [
+        {
+          "num": "a)",
+          "text": "The demand for money will fall if real interest rates rise.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "b)",
+          "text": "If the RBI wishes to decrease (tighten) the money supply if will decrease CRR.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "c)",
+          "text": "National debt increase with the increase of fiscal deficit.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "d)",
+          "text": "Stock and Flow variables are same.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "e)",
+          "text": "Money multiplier and investment multiplier are synonyms to each other.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "f)",
+          "text": "Sales tax is an example of indirect tax.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "g)",
+          "text": "Stagflation is also termed as disinflation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "h)",
+          "text": "Permanent income has no effect on consumption pattern of a consumer.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "i)",
+          "text": "To purchase a home is a secular consumption.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "j)",
+          "text": "Trough is the lowest point of business cycle.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt any six question all carrying equal marks. (5x6=30 marks)",
+      "questions": [
+        {
+          "num": "a)",
+          "text": "Explain the effect of various phase of business cycle on economy.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "b)",
+          "text": "Explain Income consumption curve for inferior and superior goods.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "c)",
+          "text": "Write a short note on multiplier and its impact on GDP.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "d)",
+          "text": "Explain Keynesian model of income determination.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "e)",
+          "text": "Write a short note on the different types of business taxes.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "f)",
+          "text": "Explain the role of fiscal policy in the development of an economy.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "g)",
+          "text": "Explain various types of demand for money.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "h)",
+          "text": "“Inflation is a double edge sword” comment on the statement.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "20/5/2014"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "e528cbf709d9",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 02/Bussiness Economics-II [imba-201].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-11T21:42:29",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Second Semester, 2014\nSchool of Management\nMBA 5 Year\nIMBA 201\nBusiness Economics-II\n3 Hours\n50\nNote: Attempt All Questions from Sections A and B.\nSection A\nState True/False with reason (not more than 40 worlds). (2x10=20 marks)\na) The demand for money will fall if real interest rates rise.\nb) If the RBI wishes to decrease (tighten) the money supply if will decrease CRR.\nc) National debt increase with the increase of fiscal deficit.\nd) Stock and Flow variables are same.\ne) Money multiplier and investment multiplier are synonyms to each other.\nf) Sales tax is an example of indirect tax.\ng) Stagflation is also termed as disinflation.\nh) Permanent income has no effect on consumption pattern of a consumer.\ni) To purchase a home is a secular consumption.\nj) Trough is the lowest point of business cycle.\nSection B\nAttempt any six question all carrying equal marks. (5x6=30 marks)\na) Explain the effect of various phase of business cycle on economy.\nb) Explain Income consumption curve for inferior and superior goods.\nc) Write a short note on multiplier and its impact on GDP.\nd) Explain Keynesian model of income determination.\ne) Write a short note on the different types of business taxes.\nf) Explain the role of fiscal policy in the development of an economy.\ng) Explain various types of demand for money.\nh) “Inflation is a double edge sword” comment on the statement."
+}

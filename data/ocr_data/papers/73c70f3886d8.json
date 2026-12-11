@@ -1,0 +1,150 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, First Semester, 2015",
+  "academic_year": null,
+  "school_department": "School of Social Sciences",
+  "program": "M.A. Economics 2 Years",
+  "course_code": "SSG-572",
+  "course_title": "Basics of Computer Applications",
+  "time_allowed": "3Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "(Short Answer Type Questions/to be answered in about 25 words)\nAttempt All Questions\n(Marks: 1 X 6 = 6)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is an operating system?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Define the term Internet.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "How can a bar chart be prepared in MS Excel?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Differentiate email address and email id with example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Write down the names of 3 major web browsers.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "What is SPSS?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(Short Answer Type Questions/to be answered in about 100 words)\nAttempt Any 4 Questions\n(Marks: 3 X 4 = 12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Describe how a power point presentation can be made.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is a search engine? How can a search engine help to download the data from the web?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Write down two multimedia devices used in our daily life and explain how they are useful.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Write down the evolution of computers through various generations of computers.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What is an application software? Write down 4 major application software used in computers or mobile phones and briefly describe their utility.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "(Long Answer Type Questions to be answered in about 300 words)\nAttempt All Questions\n(Marks: 6 X 2 = 12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Describe how a document in MS Word is formatted. The document includes simple text, tabular data and a diagram. Draw appropriate diagrams to explain. How is a word document different from a text document?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Draw a schematic diagram of a computer illustrating various parts of it. Explain major input and output devices with example. What is the role of RAM in a computer?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "23-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "73c70f3886d8",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/M.A. Economics/Semester 01/Basic of Computer Applications [ssg-572].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-11T21:47:56",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, First Semester, 2015\nSchool of Social Sciences\nM.A. Economics 2 Years\nSSG-572\nBasics of Computer Applications\n3Hours\n30\nSECTION: A\n(Short Answer Type Questions/to be answered in about 25 words)\nAttempt All Questions\n(Marks: 1 X 6 = 6)\n1 What is an operating system?\n2 Define the term Internet.\n3 How can a bar chart be prepared in MS Excel?\n4 Differentiate email address and email id with example.\n5 Write down the names of 3 major web browsers.\n6 What is SPSS?\nSECTION: B\n(Short Answer Type Questions/to be answered in about 100 words)\nAttempt Any 4 Questions\n(Marks: 3 X 4 = 12)\n1 Describe how a power point presentation can be made.\n2 What is a search engine? How can a search engine help to download the data from the web?\n3 Write down two multimedia devices used in our daily life and explain how they are useful.\n4 Write down the evolution of computers through various generations of computers.\n5 What is an application software? Write down 4 major application software used in computers or mobile phones and briefly describe their utility.\nSECTION: C\n(Long Answer Type Questions to be answered in about 300 words)\nAttempt All Questions\n(Marks: 6 X 2 = 12)\n1 Describe how a document in MS Word is formatted. The document includes simple text, tabular data and a diagram. Draw appropriate diagrams to explain. How is a word document different from a text document?\n2 Draw a schematic diagram of a computer illustrating various parts of it. Explain major input and output devices with example. What is the role of RAM in a computer?"
+}

@@ -1,0 +1,164 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, First Semester, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Media & Communication Studies",
+  "program": "M.A Communication 2 Years",
+  "course_code": "COMM 518",
+  "course_title": "Political Economy of India",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Short Answer Type Questions/ to be answered in about 50 words.",
+      "instructions": "Attempt Any Five Questions. (Marks:2X5=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Coalition politics?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Communal violence?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Terrorism?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Agrarian Unrest?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Nexus between Crime and Politics?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Residuary Powers?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Policy Paralysis?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Short Answer Type Questions to be answered in about 250 words.",
+      "instructions": "Attempt Any Four Questions. (Marks:5X4=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "‘Development and happiness are directly linked’. Critically examine the statement.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Describe the unitary features of Indian constitution?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What are the aspirations of women in India? What issues advocacy groups should address?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What do you understand by caste conflict?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Write a short note on ‘economic liberalization’?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Long Answer Type Questions to be answered in about 750 words.",
+      "instructions": "Attempt Any Two Questions. (Marks:10X2=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Discuss your observations about India as a Nation. Does it need conscious efforts to develop the idea of nationhood among its citizens?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What do you understand by regionalism? Explain the reasons of growth of regionalism?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain the causes of violence in India.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "19/12/16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "eb1713c6ba42",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 01/Political Economy of India [comm 518].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-11T21:42:50",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, First Semester, 2016\n2016\nSchool of Media & Communication Studies\nM.A Communication 2 Years\nCOMM 518\nPolitical Economy of India\n3Hours\n50\nSECTION: A\n(Short Answer Type Questions/ to be answered in about 50 words.\nAttempt Any Five Questions. (Marks:2X5=10)\n1 Coalition politics?\n2 Communal violence?\n3 Terrorism?\n4 Agrarian Unrest?\n5 Nexus between Crime and Politics?\n6 Residuary Powers?\n7 Policy Paralysis?\nSECTION: B\n(Short Answer Type Questions to be answered in about 250 words.\nAttempt Any Four Questions. (Marks:5X4=20)\n1 ‘Development and happiness are directly linked’. Critically examine the statement.\n2 Describe the unitary features of Indian constitution?\n3 What are the aspirations of women in India? What issues advocacy groups should address?\n4 What do you understand by caste conflict?\n5 Write a short note on ‘economic liberalization’?\nSECTION: C\n(Long Answer Type Questions to be answered in about 750 words.\nAttempt Any Two Questions. (Marks:10X2=20)\n1 Discuss your observations about India as a Nation. Does it need conscious efforts to develop the idea of nationhood among its citizens?\n2 What do you understand by regionalism? Explain the reasons of growth of regionalism?\n3 Explain the causes of violence in India."
+}

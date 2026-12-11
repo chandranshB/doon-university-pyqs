@@ -1,0 +1,166 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, First Semester, 2012",
+  "academic_year": "2012",
+  "school_department": "School of Social Science",
+  "program": "M.Sc. Integrated Economics",
+  "course_code": "SSG – 102",
+  "course_title": "Computer Application for Economists",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": null,
+      "instructions": "( Short Answer Type Questions/ to be answered in about 75 words). Attempt ALL Questions. (Marks: 5x2=10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What is a word processor?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        },
+        {
+          "num": "2.",
+          "text": "What is a spread sheet?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        },
+        {
+          "num": "3.",
+          "text": "What is a Database application?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        },
+        {
+          "num": "4.",
+          "text": "Define standard font size, color , margin for a aesthetic presentation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        },
+        {
+          "num": "5.",
+          "text": "What are presentation application?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": null,
+      "instructions": "( Short Answer Type Questions to be answered in about 250 words. )Attempt ALL Questions. (Marks: 4x5=20)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What are the features of word processors?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        },
+        {
+          "num": "2.",
+          "text": "What are the features of spreadsheet?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        },
+        {
+          "num": "3.",
+          "text": "What are the features of Presentation application?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        },
+        {
+          "num": "4.",
+          "text": "What are the features of an Database application?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        },
+        {
+          "num": "5.",
+          "text": "Write the application which make following datatypes-\n• CSV\n• SAV\n• XLS\n• DOC\n• PPT\n• ACCDB",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C",
+      "subheading": null,
+      "instructions": "( Long Answer Type Questions to be answered in about 750 words.) Attempt any TWO Question. (Marks: 10x2=20)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Describe how to prepare a report / resume in a word processor",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        },
+        {
+          "num": "2.",
+          "text": "Describe how to use excel for mathematical and statistical functions",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        },
+        {
+          "num": "3.",
+          "text": "Describe how to use excel for Graph plot and interpretation",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        },
+        {
+          "num": "4.",
+          "text": "Describe how to use access for preparing a questionaire",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        },
+        {
+          "num": "5.",
+          "text": "Describe how to prepare an effective presentation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "18/12/2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "a4e61e0ee00b",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 01/Computer Application for Economists [ssg-102].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-11T22:02:31",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, First Semester, 2012\n2012\nSchool of Social Science\nM.Sc. Integrated Economics\nSSG – 102\nComputer Application for Economists\n3 Hours\n50\nNote: Attempt All Questions from Sections A,B,C.\nSECTION : A\n( Short Answer Type Questions/ to be answered in about 75 words). Attempt ALL Questions. (Marks: 5x2=10)\n1. What is a word processor?\n2. What is a spread sheet?\n3. What is a Database application?\n4. Define standard font size, color , margin for a aesthetic presentation.\n5. What are presentation application?\nSECTION : B\n( Short Answer Type Questions to be answered in about 250 words. )Attempt ALL Questions. (Marks: 4x5=20)\n1. What are the features of word processors?\n2. What are the features of spreadsheet?\n3. What are the features of Presentation application?\n4. What are the features of an Database application?\n5. Write the application which make following datatypes-\n• CSV\n• SAV\n• XLS\n• DOC\n• PPT\n• ACCDB\nSECTION : C\n( Long Answer Type Questions to be answered in about 750 words.) Attempt any TWO Question. (Marks: 10x2=20)\n1. Describe how to prepare a report / resume in a word processor\n2. Describe how to use excel for mathematical and statistical functions\n3. Describe how to use excel for Graph plot and interpretation\n4. Describe how to use access for preparing a questionaire\n5. Describe how to prepare an effective presentation."
+}

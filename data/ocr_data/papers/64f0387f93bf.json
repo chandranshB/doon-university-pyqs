@@ -1,0 +1,91 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Exam, 2015",
+  "academic_year": null,
+  "school_department": null,
+  "program": null,
+  "course_code": "SOL J - 102",
+  "course_title": "Introduction of Japanese Scripts, Semester I",
+  "time_allowed": "10 – 1 pm",
+  "max_marks": "50",
+  "general_instructions": [
+    "All questions are compulsory."
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Write the following English words in Japanese.\nHospital, Post office, Primary school, Shopping, Festival, Friend, Marriage, Airplane, Doll, Bicycle",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Write the English equivalent of the following hiragana.\nうんてんしゅ、じゅうしょ、びじゅつかん、りょこう、びょうき、しょうがくきん、あたたかい、やさい、べんきょう、えんそうかい",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.3",
+          "text": "Write the Onyomi and Kunyomi of the following Kanji.\n種、風、薬、魚、森、乗、作、親、受、送、来、橋、姉、買、西、寝、食、静、朝、国",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.4",
+          "text": "Write the reading and meaning of the following Kanji.\n毎朝、日本語、勉強、教室、動物、音楽、学校、東京、今週、誕生日",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.5",
+          "text": "Write the kanji for the underlined words.\nわたしのせんせいはたなかせんせいです。\nちゅうごくはかざんがおいしいです。\nわたしはらいげつちゅうへいきます。\nきょうしつにおんなのひとはすくないです。",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "17-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 35,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 35 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "64f0387f93bf",
+  "source_path": "01_Question_Papers (PYQs)/Department of Japanese Studies/Semester 01/Introduction to Japanese Scripts [solj-102].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-11T21:39:58",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Exam, 2015\nSOL J - 102\nIntroduction of Japanese Scripts, Semester I\n10 – 1 pm\n50\nAll questions are compulsory.\nSection A\nQ.1 Write the following English words in Japanese.\nHospital, Post office, Primary school, Shopping, Festival, Friend, Marriage, Airplane, Doll, Bicycle\nQ.2 Write the English equivalent of the following hiragana.\nうんてんしゅ、じゅうしょ、びじゅつかん、りょこう、びょうき、しょうがくきん、あたたかい、やさい、べんきょう、えんそうかい\nSection B\nQ.3 Write the Onyomi and Kunyomi of the following Kanji.\n種、風、薬、魚、森、乗、作、親、受、送、来、橋、姉、買、西、寝、食、静、朝、国\nQ.4 Write the reading and meaning of the following Kanji.\n毎朝、日本語、勉強、教室、動物、音楽、学校、東京、今週、誕生日\nQ.5 Write the kanji for the underlined words.\nわたしのせんせいはたなかせんせいです。\nちゅうごくはかざんがおいしいです。\nわたしはらいげつちゅうへいきます。\nきょうしつにおんなのひとはすくないです。"
+}

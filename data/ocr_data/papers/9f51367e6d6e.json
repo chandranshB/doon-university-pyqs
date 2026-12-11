@@ -1,0 +1,150 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, Third Semester, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Media & Communication Studies",
+  "program": "M.A Communication 2 Years",
+  "course_code": "COMM 624",
+  "course_title": "Politics and Communication",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A (Short Answer Type Questions/ to be answered in about 50 words.",
+      "subheading": null,
+      "instructions": "Attempt Any Five Questions. (Marks:2X5=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Power?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Liberalism?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Marxism?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Communitarian view?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Ideology?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Economic Reforms?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B (Short Answer-Type Questions to be answered in about 250 words.",
+      "subheading": null,
+      "instructions": "Attempt Any Four Questions. (Marks:5X4=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "‘Politics is strife of interests masquerading as a contest of principles. It is a conduct of public affairs for private advantage.’ Critically examine the statement.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Discuss the corruption and watchdog role of news media?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Describe the linkages between ‘media and market’ & its impact on society?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Explain with help of example how do films carry ideological structures?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Is it desirable for state to run the media entities? Discuss.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C (Long Answer Type Questions to be answered in about 750 words.",
+      "subheading": null,
+      "instructions": "Attempt Any Two Questions. (Marks:10X2=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Examine the role of mainstream media in US elections? Also explain how it has contributed in our understanding about the limitations of news media in shaping public opinion in democratic societies?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain the paradoxes of Indian politics?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "8-12-16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "9f51367e6d6e",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 03/Politics and Communication [comm 624].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-11T21:39:08",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, Third Semester, 2016\n2016\nSchool of Media & Communication Studies\nM.A Communication 2 Years\nCOMM 624\nPolitics and Communication\n3Hours\n50\nSECTION: A (Short Answer Type Questions/ to be answered in about 50 words.\nAttempt Any Five Questions. (Marks:2X5=10)\n1 Power?\n2 Liberalism?\n3 Marxism?\n4 Communitarian view?\n5 Ideology?\n6 Economic Reforms?\nSECTION: B (Short Answer-Type Questions to be answered in about 250 words.\nAttempt Any Four Questions. (Marks:5X4=20)\n1 ‘Politics is strife of interests masquerading as a contest of principles. It is a conduct of public affairs for private advantage.’ Critically examine the statement.\n2 Discuss the corruption and watchdog role of news media?\n3 Describe the linkages between ‘media and market’ & its impact on society?\n4 Explain with help of example how do films carry ideological structures?\n5 Is it desirable for state to run the media entities? Discuss.\nSECTION: C (Long Answer Type Questions to be answered in about 750 words.\nAttempt Any Two Questions. (Marks:10X2=20)\n1 Examine the role of mainstream media in US elections? Also explain how it has contributed in our understanding about the limitations of news media in shaping public opinion in democratic societies?\n2 Explain the paradoxes of Indian politics?"
+}

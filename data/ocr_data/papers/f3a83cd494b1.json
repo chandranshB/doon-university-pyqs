@@ -1,0 +1,137 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Fifth Semester, 2014",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated (Spanish)",
+  "course_code": "SLS –304",
+  "course_title": "Contemporary Spain",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C.",
+    "Answers are to be written in Spanish."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "Rellena los huecos.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "El líder del Partido Comunista de España durante la transición democrática se llama",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "España entró a la CEE (Comunidad Económica Europea ahora la Unión Europea) en el de de .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "España tiene una estructura semi-federal, dividida en regiones que reciben el nombre de que tienen su propio parlamento y pueden sus recursos económicos.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Nombra algunos eventos importantes que tuvieron lugar en España en el año 1992: -",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": "Responde a CUATRO (4) de las siguientes preguntas en no más de 200 palabras.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "¿Quiénes eran las principales figuras políticas de la transición a democracia española y por qué?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "¿Cómo era España bajo la dictadura Franquista? ¿Qué papel desempeñó la iglesia en ella?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "¿Qué reformas fueron introducidas por el gobierno de la II República y cuál era la reacción de las clases privilegiadas de España ante ellas?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Explica las diferentes fases de la dictadura Franquista.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Cuáles eran los logros y los fracasos del PSOE en su primer mandato entre 1982-1996.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C",
+      "subheading": null,
+      "instructions": "Escribe un ensayo de no más de 750 palabras sobre UNO (1) de los siguientes temas",
+      "questions": [
+        {
+          "num": "1",
+          "text": "La transición a la democracia es el logro más grande de la historia contemporánea de España mientras la Guerra Civil es el fracaso más grande. ¿Por qué?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "¿Cuáles son los diferentes ciclos migratorios que España ha experimentado en el siglo XX y que impacto han tenido ellos sobre la sociedad española?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 754,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "f3a83cd494b1",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 05/Contemporary Spain [sls-30492014)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-11T21:41:38",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Fifth Semester, 2014\nSchool of Languages\nM.A. Integrated (Spanish)\nSLS –304\nContemporary Spain\n2 Hours\n30\nNote: Attempt All Questions from Sections A,B,C.\nAnswers are to be written in Spanish.\nSECTION A\nRellena los huecos.\n1 El líder del Partido Comunista de España durante la transición democrática se llama\n2 España entró a la CEE (Comunidad Económica Europea ahora la Unión Europea) en el de de .\n3 España tiene una estructura semi-federal, dividida en regiones que reciben el nombre de que tienen su propio parlamento y pueden sus recursos económicos.\n4 Nombra algunos eventos importantes que tuvieron lugar en España en el año 1992: -\nSECTION B\nResponde a CUATRO (4) de las siguientes preguntas en no más de 200 palabras.\n1 ¿Quiénes eran las principales figuras políticas de la transición a democracia española y por qué?\n2 ¿Cómo era España bajo la dictadura Franquista? ¿Qué papel desempeñó la iglesia en ella?\n3 ¿Qué reformas fueron introducidas por el gobierno de la II República y cuál era la reacción de las clases privilegiadas de España ante ellas?\n4 Explica las diferentes fases de la dictadura Franquista.\n5 Cuáles eran los logros y los fracasos del PSOE en su primer mandato entre 1982-1996.\nSECTION : C\nEscribe un ensayo de no más de 750 palabras sobre UNO (1) de los siguientes temas\n1 La transición a la democracia es el logro más grande de la historia contemporánea de España mientras la Guerra Civil es el fracaso más grande. ¿Por qué?\n2 ¿Cuáles son los diferentes ciclos migratorios que España ha experimentado en el siglo XX y que impacto han tenido ellos sobre la sociedad española?"
+}

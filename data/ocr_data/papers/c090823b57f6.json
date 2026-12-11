@@ -1,0 +1,170 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2016-2017",
+  "academic_year": "2016-2017",
+  "school_department": "School of Physical Sciences",
+  "program": "M.Sc.(Mathematics)II-Semester",
+  "course_code": "MAC-451",
+  "course_title": "Functional Analysis",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt all questions from Section A, any four questions from Section B and any two questions from Section C."
+  ],
+  "sections": [
+    {
+      "heading": "Section: A",
+      "subheading": "(6/5 x 5 = 6 Marks)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "(1)",
+          "text": "Let T be a bounded linear operator, then the norm can be defined by",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(2)",
+          "text": "Prove that the real line R is separable.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(3)",
+          "text": "If a metric is induced by a norm, what additional properties it attains other than those of a metric ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(4)",
+          "text": "Let α and β be any positive numbers and p > 1, q be such that 1/p + 1/q = 1. Show that",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(5)",
+          "text": "Prove that for any two bounded linear operators T₁ and T₂ on a normed space, there holds",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(6)",
+          "text": "Prove that the space C[a, b] is not an inner product space.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section: B",
+      "subheading": "(3 x 4 = 12 Marks)",
+      "instructions": "Prove following prepositions:",
+      "questions": [
+        {
+          "num": "(1)",
+          "text": "Let X = (X, d) be a metric space. Then:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "A convergent sequence in X is bounded and its limit is unique.",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "x_n -> x and y_n -> y in X, then d(x_n, y_n) -> d(x, y).",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "(2)",
+          "text": "In an inner product space x_n -> x, y_n -> y imply that <x_n, y_n> -> <x, y>. What is the implication of this result ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(3)",
+          "text": "Consider C[0, 2π] and determine the smallest r such that y ∈ B̃(x; r), where x(t) = sin t and y(t) = cos t.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(4)",
+          "text": "Let T : D(T) -> Y be a linear operator, where D(T) ⊂ X and X, Y are normed spaces. Then T is continuous if and only if T is bounded.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(5)",
+          "text": "On a finite dimensional vector space X, any norm || · || is equivalent to any other norm || · ||₀.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section: C",
+      "subheading": "(6 x 2 = 12 Marks)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "(1)",
+          "text": "Prove the Hölder inequality",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(2)",
+          "text": "The class of continuous functions, C[a, b] is complete.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(3)",
+          "text": "The space l^∞ is not separable.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "20-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "c090823b57f6",
+  "source_path": "01_Question_Papers (PYQs)/Department of Mathematics/M.Sc- Integrated Mathematics/Semester 02/Functional Analysis [MAC 451].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-11T21:38:47",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2016-2017\n2016-2017\nSchool of Physical Sciences\nM.Sc.(Mathematics)II-Semester\nMAC-451\nFunctional Analysis\n2 Hours\n30\nAttempt all questions from Section A, any four questions from Section B and any two questions from Section C.\nSection: A\n(6/5 x 5 = 6 Marks)\n(1) Let T be a bounded linear operator, then the norm can be defined by\n(2) Prove that the real line R is separable.\n(3) If a metric is induced by a norm, what additional properties it attains other than those of a metric ?\n(4) Let α and β be any positive numbers and p > 1, q be such that 1/p + 1/q = 1. Show that\n(5) Prove that for any two bounded linear operators T₁ and T₂ on a normed space, there holds\n(6) Prove that the space C[a, b] is not an inner product space.\nSection: B\n(3 x 4 = 12 Marks)\nProve following prepositions:\n(1) Let X = (X, d) be a metric space. Then:\n(a) A convergent sequence in X is bounded and its limit is unique.\n(b) x_n -> x and y_n -> y in X, then d(x_n, y_n) -> d(x, y).\n(2) In an inner product space x_n -> x, y_n -> y imply that <x_n, y_n> -> <x, y>. What is the implication of this result ?\n(3) Consider C[0, 2π] and determine the smallest r such that y ∈ B̃(x; r), where x(t) = sin t and y(t) = cos t.\n(4) Let T : D(T) -> Y be a linear operator, where D(T) ⊂ X and X, Y are normed spaces. Then T is continuous if and only if T is bounded.\n(5) On a finite dimensional vector space X, any norm || · || is equivalent to any other norm || · ||₀.\nSection: C\n(6 x 2 = 12 Marks)\n(1) Prove the Hölder inequality\n(2) The class of continuous functions, C[a, b] is complete.\n(3) The space l^∞ is not separable."
+}

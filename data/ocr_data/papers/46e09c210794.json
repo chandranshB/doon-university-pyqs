@@ -1,0 +1,155 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2014, Third Semester",
+  "academic_year": null,
+  "school_department": null,
+  "program": "M. Tech. (Environmental Technology)",
+  "course_code": "ETC 535",
+  "course_title": "Industrial Solid Waste Management",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Answer in about max 100 words).",
+      "instructions": "Attempt any EIGHT questions. (Marks: 1.25 x 8 = 10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Hazardous wastes from nonspecific sources.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Enlist industries responsible for hazardous waste production in India.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is the mixture rule for Hazardous waste?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "On-site and off-site waste storage facilities.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What is the storage site design criterion for hazardous waste?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "What type of packing material is used for storing hazardous industrial waste?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Write about Basel Convention on the transboundary movement of hazardous wastes.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Risk of uncontrolled landfilling of industrial wastes.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "Natural liners being used in landfill operation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Answer in about 300 words).",
+      "instructions": "Attempt THREE questions. (Marks: 4 x 3 = 12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Describe major characteristic tests to decide the hazardous nature of any industrial waste.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Describe hazardous waste compatibility in detail.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Describe liner system of a typical modern landfill. Also give example of synthetic lining materials.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Describe the modern landfill technology to dispose industrial waste with MSW. Also discuss multi-disposal technology in brief.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Answer in about 750 words).",
+      "instructions": "(Marks: 1 x 8 = 8)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Describe major waste-to-energy technologies available for waste treatment. Also, draw flow chart of fluidized bed pyrolysis process.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "46e09c210794",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/M.Tech/Semester 03/Industrial Solid and Waste Management [etc-535].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-11T22:02:53",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2014, Third Semester\nM. Tech. (Environmental Technology)\nETC 535\nIndustrial Solid Waste Management\n2 Hours\n30\nSECTION: A\n(Answer in about max 100 words).\nAttempt any EIGHT questions. (Marks: 1.25 x 8 = 10)\n1 Hazardous wastes from nonspecific sources.\n2 Enlist industries responsible for hazardous waste production in India.\n3 What is the mixture rule for Hazardous waste?\n4 On-site and off-site waste storage facilities.\n5 What is the storage site design criterion for hazardous waste?\n6 What type of packing material is used for storing hazardous industrial waste?\n7 Write about Basel Convention on the transboundary movement of hazardous wastes.\n8 Risk of uncontrolled landfilling of industrial wastes.\n9 Natural liners being used in landfill operation.\nSECTION: B\n(Answer in about 300 words).\nAttempt THREE questions. (Marks: 4 x 3 = 12)\n1 Describe major characteristic tests to decide the hazardous nature of any industrial waste.\n2 Describe hazardous waste compatibility in detail.\n3 Describe liner system of a typical modern landfill. Also give example of synthetic lining materials.\n4 Describe the modern landfill technology to dispose industrial waste with MSW. Also discuss multi-disposal technology in brief.\nSECTION: C\n(Answer in about 750 words).\n(Marks: 1 x 8 = 8)\n1 Describe major waste-to-energy technologies available for waste treatment. Also, draw flow chart of fluidized bed pyrolysis process."
+}

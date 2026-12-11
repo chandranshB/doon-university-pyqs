@@ -1,0 +1,150 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination - 2014",
+  "academic_year": "2014",
+  "school_department": "School of Communication",
+  "program": "Five-year Integrated M.A. Communication Programme- Semester I",
+  "course_code": "COMM: 105",
+  "course_title": "Economic Development and Planning",
+  "time_allowed": "2Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt All Questions from Sections A and B"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "Short Answer Type Questions to be answered in about 200 words. Attempt any Five Questions",
+      "instructions": "Attempt any Five Questions",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Write a brief note on the following PQLI",
+          "marks": "3",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Write a brief note on the following Social Indicators",
+          "marks": "3",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Write a brief note on the following Structural developments",
+          "marks": "3",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Write a brief note on the following GNP- Per Capita",
+          "marks": "3",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Write a brief note on the following Welfare",
+          "marks": "3",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Write a brief note on the following Inclusive growth",
+          "marks": "3",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Write a brief note on the following Underemployment",
+          "marks": "3",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "Write a brief note on the following Differentiate between Growth and Development",
+          "marks": "3",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9.",
+          "text": "Write a brief note on the following Human Capabilities",
+          "marks": "3",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "Long Answer Type Questions to be answered in about 750 words. Attempt any Two Questions.",
+      "instructions": "Attempt any Two Questions",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Define HDI. Is it a true and appropriate measure of development indices? Critique.",
+          "marks": "7.5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Development thrust as required after the independence was provided by the First Five year plan or not? Comment.",
+          "marks": "7.5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Critically examine the history of Five Year plans in India.",
+          "marks": "7.5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Planning commission plays an important role in studying the requirements of any given nation’s development strategy and agenda. How far do you agree with the recent decision of abolishing it will help in development and growth in India?",
+          "marks": "7.5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Identify the factors which results in inconsistencies while calculating the GNP for a given nation.",
+          "marks": "7.5",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 64.5,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "553c5a441f88",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 01/Economic Development and Planning [comm-105].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-11T22:00:21",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination - 2014\n2014\nSchool of Communication\nFive-year Integrated M.A. Communication Programme- Semester I\nCOMM: 105\nEconomic Development and Planning\n2Hours\n30\nAttempt All Questions from Sections A and B\nSECTION: A\nShort Answer Type Questions to be answered in about 200 words. Attempt any Five Questions\nAttempt any Five Questions\n1. Write a brief note on the following PQLI\n2. Write a brief note on the following Social Indicators\n3. Write a brief note on the following Structural developments\n4. Write a brief note on the following GNP- Per Capita\n5. Write a brief note on the following Welfare\n6. Write a brief note on the following Inclusive growth\n7. Write a brief note on the following Underemployment\n8. Write a brief note on the following Differentiate between Growth and Development\n9. Write a brief note on the following Human Capabilities\nSECTION: B\nLong Answer Type Questions to be answered in about 750 words. Attempt any Two Questions.\nAttempt any Two Questions\n1. Define HDI. Is it a true and appropriate measure of development indices? Critique.\n2. Development thrust as required after the independence was provided by the First Five year plan or not? Comment.\n3. Critically examine the history of Five Year plans in India.\n4. Planning commission plays an important role in studying the requirements of any given nation’s development strategy and agenda. How far do you agree with the recent decision of abolishing it will help in development and growth in India?\n5. Identify the factors which results in inconsistencies while calculating the GNP for a given nation."
+}

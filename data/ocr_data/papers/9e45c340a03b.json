@@ -1,0 +1,129 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, First Semester, 2015",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "M.A. Communication",
+  "course_code": "COMM: 500",
+  "course_title": "Principles of Communication",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION:",
+      "subheading": null,
+      "instructions": "Attempt any three questions. Each question carries 5 marks. A (200-250 words each) (Marks: 5X3=15)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Shannon-Weaver model of communication is more effective in person-to-person communication than mass audience. Comment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "A convenient way to describe an act of communication is to answer five Ws. Explain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What are folk and traditional media.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Discuss cultivation theory and social learning theory.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Write a note on various types of communication.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(Attempt any two questions. Each question carries 10 marks. (300-500 words each) (Marks: 10X2=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write a detailed note on war for news in the television newsrooms.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Discuss the following theories. (A) Individual differences, (B) Agenda Setting, (C) Cognitive Dissonance.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Write a note technological determinism with particular reference to McLuhan.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "Attempt only one question. The question carries 12 marks. (600 words minimum) (Marks: 15X1=15)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write a detailed note on evolution of mass media with a particular reference to India.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Normative theories focus more on the relationship between the press and the government than between the press and readers. Explain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "14-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "9e45c340a03b",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 01/Principles of Communication [comm-500].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-11T22:03:54",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, First Semester, 2015\nSchool of Communication\nM.A. Communication\nCOMM: 500\nPrinciples of Communication\n3 Hours\n50\nSECTION:\nAttempt any three questions. Each question carries 5 marks. A (200-250 words each) (Marks: 5X3=15)\n1 Shannon-Weaver model of communication is more effective in person-to-person communication than mass audience. Comment.\n2 A convenient way to describe an act of communication is to answer five Ws. Explain.\n3 What are folk and traditional media.\n4 Discuss cultivation theory and social learning theory.\n5 Write a note on various types of communication.\nSECTION: B\n(Attempt any two questions. Each question carries 10 marks. (300-500 words each) (Marks: 10X2=20)\n1 Write a detailed note on war for news in the television newsrooms.\n2 Discuss the following theories. (A) Individual differences, (B) Agenda Setting, (C) Cognitive Dissonance.\n3 Write a note technological determinism with particular reference to McLuhan.\nSECTION: C\nAttempt only one question. The question carries 12 marks. (600 words minimum) (Marks: 15X1=15)\n1 Write a detailed note on evolution of mass media with a particular reference to India.\n2 Normative theories focus more on the relationship between the press and the government than between the press and readers. Explain."
+}

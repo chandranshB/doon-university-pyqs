@@ -1,0 +1,110 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Exam , 2017",
+  "academic_year": null,
+  "school_department": null,
+  "program": null,
+  "course_code": "SLG- 106",
+  "course_title": "Everyday German Language and culture",
+  "time_allowed": "2 hrs",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Bereich A",
+      "subheading": null,
+      "instructions": "Alle Fragen sind obligatorisch. Punkt : 4+3+4=11",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Bilden Sie das Praeteritum !",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Ergaenzen Sie den Genitiv!",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Und Jetzt Uebersetzen.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Bereich B",
+      "subheading": null,
+      "instructions": "Punkt: 4+5+5= 14",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Schreiben Sie deutsches Wort mit Artikel fuer folgende englische Woerter !",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Adjektivendungen",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Praepositionen mit Akkusativ, Dativ oder Wechsel!",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Bereich C",
+      "subheading": null,
+      "instructions": "Punkt: 5",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Schreiben Sie einen Aufsatz ueber das Thema Meine Universitaet!",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "28-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 13,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 13 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "a3276e52016b",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 02/Everyday German Language and Culture [SLG 106].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-11T22:03:10",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Exam , 2017\nSLG- 106\nEveryday German Language and culture\n2 hrs\n30\nBereich A\nAlle Fragen sind obligatorisch. Punkt : 4+3+4=11\n1. Bilden Sie das Praeteritum !\n2. Ergaenzen Sie den Genitiv!\n3. Und Jetzt Uebersetzen.\nBereich B\nPunkt: 4+5+5= 14\n1. Schreiben Sie deutsches Wort mit Artikel fuer folgende englische Woerter !\n2. Adjektivendungen\n3. Praepositionen mit Akkusativ, Dativ oder Wechsel!\nBereich C\nPunkt: 5\n1. Schreiben Sie einen Aufsatz ueber das Thema Meine Universitaet!"
+}
