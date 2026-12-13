@@ -1,0 +1,152 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, First Semester, 2015",
+  "academic_year": "2015",
+  "school_department": "School of Environment and Natural Resources",
+  "program": "M.Sc. Environmental Science",
+  "course_code": "EGC-572",
+  "course_title": "Environmental Issues, Laws & Policies",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A, B, and C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "Define",
+      "instructions": "(Marks: 2.5X6=15)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Conflict Resources",
+          "marks": "2.5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Ecosystem Services",
+          "marks": "2.5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Livelihood and Natural Resources",
+          "marks": "2.5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Security and Hazard",
+          "marks": "2.5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Adaptation and Adoption",
+          "marks": "2.5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Vulnerability and Resilience",
+          "marks": "2.5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Concepts of Consensus and Treaty",
+          "marks": "2.5",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(Marks: 7.5X2=15)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Trace the Agenda of CBD and CITES.",
+          "marks": "7.5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Diagrammatically and through specific events, trace the UN’s role in International Environmental Regulation.",
+          "marks": "7.5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "State the International Cases that have led to the development of Int. Environmental Law.",
+          "marks": "7.5",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "(Marks: 10X2 =20)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "The Environmental Policy environment in India was visible since ancient time but its presence became concretized in the British Era. Discuss.",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Discuss the 4 stages of Environmental Policy Development in India concisely, with an emphasis on the Legal cases that have helped in modern Policy formulation.",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Choosing any Nation under the United Nations Framework, trace its Actions regarding a Climate Change or any Ecological Conflict in detail, also highlight the ecology of the Nation.",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "14-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "769f4368d331",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 01/Environmental Issues,Laws and Policies [egc-572].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-13T03:43:26",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, First Semester, 2015\n2015\nSchool of Environment and Natural Resources\nM.Sc. Environmental Science\nEGC-572\nEnvironmental Issues, Laws & Policies\n3Hours\n50\nNote: Attempt All Questions from Sections A, B, and C.\nSECTION: A\nDefine\n(Marks: 2.5X6=15)\n1. Conflict Resources\n2. Ecosystem Services\n3. Livelihood and Natural Resources\n4. Security and Hazard\n5. Adaptation and Adoption\n6. Vulnerability and Resilience\n7. Concepts of Consensus and Treaty\nSECTION: B\n(Marks: 7.5X2=15)\n1. Trace the Agenda of CBD and CITES.\n2. Diagrammatically and through specific events, trace the UN’s role in International Environmental Regulation.\n3. State the International Cases that have led to the development of Int. Environmental Law.\nSECTION: C\n(Marks: 10X2 =20)\n1. The Environmental Policy environment in India was visible since ancient time but its presence became concretized in the British Era. Discuss.\n2. Discuss the 4 stages of Environmental Policy Development in India concisely, with an emphasis on the Legal cases that have helped in modern Policy formulation.\n3. Choosing any Nation under the United Nations Framework, trace its Actions regarding a Climate Change or any Ecological Conflict in detail, also highlight the ecology of the Nation."
+}

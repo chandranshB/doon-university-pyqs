@@ -1,0 +1,163 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, 2016 (Special Back Paper)",
+  "academic_year": "2016",
+  "school_department": "Department of Economics",
+  "program": "M.Sc. Fourth Semester",
+  "course_code": "SSEI- 222",
+  "course_title": "Econometrics II",
+  "time_allowed": "3 hrs.",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": null,
+      "instructions": "Answer the following (Marks: 2x5=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Statistically define a biased and an unbiased estimator.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Who developed the 2SLS method? When is a 2SLS method used?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "A white noise error term is a random term that has multiple variances.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "If an omitted variable is correlated with an included variable in a model then the parameters of the model will be unbiased.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Multicollinearity problem arises mostly in cross section data. True or false?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": null,
+      "instructions": "Answer any FOUR. (Marks: 4x5=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Assume an econometric model with k explanatory variables. If due to some reason, r explanatory variables have been wrongly excluded from this model. Examine the consequences of specification error in such a case.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Define recursive models. Why recursive models are also called triangular systems? Explain using suitable equations.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Discuss the several challenges faced by econometricians while dealing with time series data.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Discuss the method of Indirect Least Squares (ILS)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Define the necessary and sufficient conditions for identification of a system of simultaneous equations.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C",
+      "subheading": null,
+      "instructions": "Answer any TWO. (Marks: 2x10=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Assume the Keynesian model of income determination Consumption function: Ct = a0 + a1Yt - a2Tt + u Investment function: It = b0 + b1 Yt-1 + v Taxation function: Tt = c0 + c1Yt + w Definition equation: Yt = Ct + It + Gt Where C is consumption, I is investment, T is tax, Y is income, Yt-1 is income in previous period and G is government expenditure.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Is the model mathematically complete? Why or why not?",
+              "marks": "2"
+            },
+            {
+              "label": "b)",
+              "text": "Identify the consumption function and the investment function using the criteria for identification.",
+              "marks": "4+4"
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "text": "Define a non-stationary stochastic process. Using suitable equations distinguish between random walk with drift and random walk without drift.",
+          "marks": "2+4+4",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Define model specification error. Discuss the different types of specification errors.",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "2-6-2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "2c7c5dadd178",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 04/Econometrics II [ssei-222].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-13T04:07:47",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, 2016 (Special Back Paper)\n2016\nDepartment of Economics\nM.Sc. Fourth Semester\nSSEI- 222\nEconometrics II\n3 hrs.\n50\nNote: Attempt All Questions from Sections A,B,C.\nSECTION : A\nAnswer the following (Marks: 2x5=10)\n1 Statistically define a biased and an unbiased estimator.\n2 Who developed the 2SLS method? When is a 2SLS method used?\n3 A white noise error term is a random term that has multiple variances.\n4 If an omitted variable is correlated with an included variable in a model then the parameters of the model will be unbiased.\n5 Multicollinearity problem arises mostly in cross section data. True or false?\nSECTION : B\nAnswer any FOUR. (Marks: 4x5=20)\n1 Assume an econometric model with k explanatory variables. If due to some reason, r explanatory variables have been wrongly excluded from this model. Examine the consequences of specification error in such a case.\n2 Define recursive models. Why recursive models are also called triangular systems? Explain using suitable equations.\n3 Discuss the several challenges faced by econometricians while dealing with time series data.\n4 Discuss the method of Indirect Least Squares (ILS)\n5 Define the necessary and sufficient conditions for identification of a system of simultaneous equations.\nSECTION : C\nAnswer any TWO. (Marks: 2x10=20)\n1 Assume the Keynesian model of income determination Consumption function: Ct = a0 + a1Yt - a2Tt + u Investment function: It = b0 + b1 Yt-1 + v Taxation function: Tt = c0 + c1Yt + w Definition equation: Yt = Ct + It + Gt Where C is consumption, I is investment, T is tax, Y is income, Yt-1 is income in previous period and G is government expenditure.\na) Is the model mathematically complete? Why or why not?\nb) Identify the consumption function and the investment function using the criteria for identification.\n2 Define a non-stationary stochastic process. Using suitable equations distinguish between random walk with drift and random walk without drift.\n3 Define model specification error. Discuss the different types of specification errors."
+}

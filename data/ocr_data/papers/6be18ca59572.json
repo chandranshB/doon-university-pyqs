@@ -1,0 +1,172 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DooN UNIVERSITY DEHRADUN",
+  "exam_title": "Final Examination Second Semester 2016",
+  "academic_year": "2016",
+  "school_department": "School of Social Sciences",
+  "program": null,
+  "course_code": "SSEI 151",
+  "course_title": "Macroeconomics",
+  "time_allowed": "3 Hours",
+  "max_marks": "MM50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Attempt All questions from this section",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What do you understand by “ Sacrifice Ratio”? Explain in your own words.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Draw a short Run Aggregate Supply curve and give reasons for its shape.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Write in brief what does the theory of Liquidity Preference tell?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Draw a neat diagram showing ‘Steady State’ wity labour augmenting as given in Solow’s Growth model and also give the condition when the consumption is maximum.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What do you mean by ‘Automatic stabilizers’? Give an example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt all questions from this section",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Discuss the main assumptions and their implications of Mundell Fleming’ model and explain the shape of L M* curve giving reasons for it.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is a Phillip curve? Explain what do you understand by Adaptive expectations’? Discuss the forces on which the rate of Inflation depends as given by Phillip curve.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain in your own words what do you understand by ‘Convergence’.Discuss in brief the Endogenous growth theory with basic model",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "How will reduction in taxes affect the IS curve? Explain with the help of a diagram.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Discuss Production function ( supply of goods) as given in Solows growth model . Explainwhat does the slope of the curve of production function show?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Attempt any two questions",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Derive The I S curve and LM curveand discuss the short run equilibrium achieved in the economy with help of IS LM model .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain using diagram the determination of Exchange Rate under Flexible exchange rate and the affect of Fiscal and Monetary measures on Income and Exchange rate .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What do you understand by ‘Stabilization Policy ‘? Give a few bexamples of Supply and Demand shocks.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A",
+              "text": "Economy is affected by Adverse supply shock and Agrigate Demand is held constant .",
+              "marks": null
+            },
+            {
+              "label": "B",
+              "text": "In response to Adverse supply shock the government increases the Aggre gate Demand.",
+              "marks": null
+            }
+          ],
+          "figures": [
+            {
+              "path": "data/ocr_data/figures/6be18ca59572_p1_f1.jpg",
+              "caption": "Draw a short Run Aggregate Supply curve"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [
+    "Draw a short Run Aggregate Supply curve",
+    "Draw a neat diagram showing ‘Steady State’ wity labour augmenting as given in Solow’s Growth model",
+    "Explain with the help of a diagram"
+  ],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24/5/2016",
+    "Q3157 2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "6be18ca59572",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 02/Macroeconomics [ssei-151].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-13T03:50:07",
+  "plain_text": "DooN UNIVERSITY DEHRADUN\nFinal Examination Second Semester 2016\n2016\nSchool of Social Sciences\nSSEI 151\nMacroeconomics\n3 Hours\nMM50\nSection A\nAttempt All questions from this section\n1 What do you understand by “ Sacrifice Ratio”? Explain in your own words.\n2 Draw a short Run Aggregate Supply curve and give reasons for its shape.\n3 Write in brief what does the theory of Liquidity Preference tell?\n4 Draw a neat diagram showing ‘Steady State’ wity labour augmenting as given in Solow’s Growth model and also give the condition when the consumption is maximum.\n5 What do you mean by ‘Automatic stabilizers’? Give an example.\nSection B\nAttempt all questions from this section\n1 Discuss the main assumptions and their implications of Mundell Fleming’ model and explain the shape of L M* curve giving reasons for it.\n2 What is a Phillip curve? Explain what do you understand by Adaptive expectations’? Discuss the forces on which the rate of Inflation depends as given by Phillip curve.\n3 Explain in your own words what do you understand by ‘Convergence’.Discuss in brief the Endogenous growth theory with basic model\n4 How will reduction in taxes affect the IS curve? Explain with the help of a diagram.\n5 Discuss Production function ( supply of goods) as given in Solows growth model . Explainwhat does the slope of the curve of production function show?\nSection C\nAttempt any two questions\n1 Derive The I S curve and LM curveand discuss the short run equilibrium achieved in the economy with help of IS LM model .\n2 Explain using diagram the determination of Exchange Rate under Flexible exchange rate and the affect of Fiscal and Monetary measures on Income and Exchange rate .\n3 What do you understand by ‘Stabilization Policy ‘? Give a few bexamples of Supply and Demand shocks.\nA Economy is affected by Adverse supply shock and Agrigate Demand is held constant .\nB In response to Adverse supply shock the government increases the Aggre gate Demand."
+}

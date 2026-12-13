@@ -1,0 +1,157 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final semester Examination, 2016",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "2 years/5yrs Int. MA Communication 1st sem / 7th sem",
+  "course_code": "COMM 500",
+  "course_title": "Principles of communication",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION- A",
+      "subheading": null,
+      "instructions": "( Very Short Answer Type Questions) Attempt any FIVE Questions. 3x5= 15 Marks",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Define the terms ‘Theory’ and ‘Model’ separately.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "What do you understand by the term ‘Cultivation analysis’?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "‘Globalization is the need of present time’. Explain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.4",
+          "text": "What do you understand by the term ‘Behaviorism’?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.5",
+          "text": "Why is the media considered to be the fourth pillar of democracy?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.6",
+          "text": "‘Self Image’.is a barrier.to communication..Comment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION-B",
+      "subheading": null,
+      "instructions": "(Short Answer Type Questions) Attempt any FOUR questions. 4X5= 20 Marks",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Illustrate the Dance’s Model of Communication. Also, write down the drawbacks of Dance’s model.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Explain the ‘Cognitive Dissonance’ theory of communication.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "Write down the effects of media on children’s Socialization?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.4",
+          "text": "“Participatory approach is better applied strategy of development”. Explain with suitable example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.5",
+          "text": "Critically examine the role of people in the process of ‘diffusion of information’?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.6",
+          "text": "Explain the Shannon and Weaver’s model of communication.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C-",
+      "subheading": null,
+      "instructions": "(Long Answer Type Questions) Attempt any ONE Question. 15X1= 15 Marks",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Describe how the political advertising helps media as an agent for setting an agenda into the minds of the people. Give answer with suitable recent examples. Also, explain the relationship of agenda setting role of the media and Noelle- Neumann’s ‘Spiral of Silence’ within society.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Describe the process of mass communication with the help of the Westley and MacLean’s model. Consider the effect of ‘Demonetization’ in your city as an external reality.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "16-12-16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "6b318dc1457c",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 01/Principles of Communication [comm 500].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-13T03:52:35",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal semester Examination, 2016\nSchool of Communication\n2 years/5yrs Int. MA Communication 1st sem / 7th sem\nCOMM 500\nPrinciples of communication\n3 Hours\n50\nSECTION- A\n( Very Short Answer Type Questions) Attempt any FIVE Questions. 3x5= 15 Marks\nQ.1 Define the terms ‘Theory’ and ‘Model’ separately.\nQ.2 What do you understand by the term ‘Cultivation analysis’?\nQ.3 ‘Globalization is the need of present time’. Explain.\nQ.4 What do you understand by the term ‘Behaviorism’?\nQ.5 Why is the media considered to be the fourth pillar of democracy?\nQ.6 ‘Self Image’.is a barrier.to communication..Comment.\nSECTION-B\n(Short Answer Type Questions) Attempt any FOUR questions. 4X5= 20 Marks\nQ.1 Illustrate the Dance’s Model of Communication. Also, write down the drawbacks of Dance’s model.\nQ.2 Explain the ‘Cognitive Dissonance’ theory of communication.\nQ.3 Write down the effects of media on children’s Socialization?\nQ.4 “Participatory approach is better applied strategy of development”. Explain with suitable example.\nQ.5 Critically examine the role of people in the process of ‘diffusion of information’?\nQ.6 Explain the Shannon and Weaver’s model of communication.\nSECTION C-\n(Long Answer Type Questions) Attempt any ONE Question. 15X1= 15 Marks\nQ.1 Describe how the political advertising helps media as an agent for setting an agenda into the minds of the people. Give answer with suitable recent examples. Also, explain the relationship of agenda setting role of the media and Noelle- Neumann’s ‘Spiral of Silence’ within society.\nQ.2 Describe the process of mass communication with the help of the Westley and MacLean’s model. Consider the effect of ‘Demonetization’ in your city as an external reality."
+}

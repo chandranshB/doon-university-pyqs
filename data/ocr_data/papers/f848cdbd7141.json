@@ -1,0 +1,173 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, First Semester; 2012",
+  "academic_year": "2012",
+  "school_department": "School of Communication",
+  "program": "M.A. Communication",
+  "course_code": "COMM 520",
+  "course_title": "Journalism Skills",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt All Questions from Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": "Attempt any Eight questions.",
+      "instructions": "Write in short about:",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "VO",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "FOOC",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Despatch",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Press Council",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Run Order",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Teleprompter",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "VOX Pops",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "Radio Talk",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9.",
+          "text": "Two Ways",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10.",
+          "text": "OB Van",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": null,
+      "instructions": "Attempt any two",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Interviewing is the most important tool of Journalism. Comment .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "The Breaking News Syndrome is killing the zeal for good reporting.Do you agree?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Discuss the essential skills required to become a good Presenter and do Live anchoring.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section:C",
+      "subheading": null,
+      "instructions": "Attempt any two",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Describe the main stages in making of a Documentary.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Discuss the different formats of Radio and TV Prgoraming.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Make a radio copy of 35 seconds from the following News item .\n\nवानखेड़े स्टेडियम की पिच स्पिन गेंदबाजी को मदद कर रही है और भारतीय टीम में तीन स्पनर खेल रहे हैं - अश्विन, ओझा और हरभजन सिंह.\n\nऐसे में इंग्लैंड के लिए इस स्कोर का पीछा करना काफी मुश्किल हो सकता है.\n\nलंच पर इंग्लैंड का स्कोर था बिना कोई विकेट खोए सात रन.\n\nआज सुबह भारत ने 266/6 के स्कोर से आगे खेलना शुरू किया.\n\nपुजारा और अश्विन ने पिछले दिन की तरह संभल कर खेलना शुरू किया. दोनों ने सातवें विकेट के लिए 111 रन जोड़े जब अश्विन पनेसर की गेंद पर पगबाधा आउट हो गए.\n\nइसके बाद हरभजन सिंह ने पुजारा का अच्छा साथ दिया और दोनों ने मिलकर भारतीय स्कोर को 300 के पार कर दिया. हरभजन 21 रन पर ऑफ स्पिनर गेम स्वॉन का शिकार बने.\n\nइसके बाद स्वॉन ने पुजारा की कीमती विकेट भी हासिल किया. पुजारा 135 रन बनाकर स्टंप आउट हो गए.\n\nभारतीय पारी 327 पर खत्म हुई. इंग्लैंड के लिए पनेसर ने पांच और स्वॉन ने चार विकेट लिए.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "12/12/2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "f848cdbd7141",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 01/Journalism Skills [comm-520].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-13T03:39:52",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, First Semester; 2012\n2012\nSchool of Communication\nM.A. Communication\nCOMM 520\nJournalism Skills\n3 Hours\n50\nAttempt All Questions from Sections A,B,C.\nSECTION : A\nAttempt any Eight questions.\nWrite in short about:\n1. VO\n2. FOOC\n3. Despatch\n4. Press Council\n5. Run Order\n6. Teleprompter\n7. VOX Pops\n8. Radio Talk\n9. Two Ways\n10. OB Van\nSECTION : B\nAttempt any two\nQ1. Interviewing is the most important tool of Journalism. Comment .\nQ2. The Breaking News Syndrome is killing the zeal for good reporting.Do you agree?\nQ3. Discuss the essential skills required to become a good Presenter and do Live anchoring.\nSection:C\nAttempt any two\nQ1. Describe the main stages in making of a Documentary.\nQ2. Discuss the different formats of Radio and TV Prgoraming.\nQ3. Make a radio copy of 35 seconds from the following News item .\n\nवानखेड़े स्टेडियम की पिच स्पिन गेंदबाजी को मदद कर रही है और भारतीय टीम में तीन स्पनर खेल रहे हैं - अश्विन, ओझा और हरभजन सिंह.\n\nऐसे में इंग्लैंड के लिए इस स्कोर का पीछा करना काफी मुश्किल हो सकता है.\n\nलंच पर इंग्लैंड का स्कोर था बिना कोई विकेट खोए सात रन.\n\nआज सुबह भारत ने 266/6 के स्कोर से आगे खेलना शुरू किया.\n\nपुजारा और अश्विन ने पिछले दिन की तरह संभल कर खेलना शुरू किया. दोनों ने सातवें विकेट के लिए 111 रन जोड़े जब अश्विन पनेसर की गेंद पर पगबाधा आउट हो गए.\n\nइसके बाद हरभजन सिंह ने पुजारा का अच्छा साथ दिया और दोनों ने मिलकर भारतीय स्कोर को 300 के पार कर दिया. हरभजन 21 रन पर ऑफ स्पिनर गेम स्वॉन का शिकार बने.\n\nइसके बाद स्वॉन ने पुजारा की कीमती विकेट भी हासिल किया. पुजारा 135 रन बनाकर स्टंप आउट हो गए.\n\nभारतीय पारी 327 पर खत्म हुई. इंग्लैंड के लिए पनेसर ने पांच और स्वॉन ने चार विकेट लिए."
+}

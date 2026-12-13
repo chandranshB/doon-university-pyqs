@@ -1,0 +1,181 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Second Semester, 2015-16",
+  "academic_year": "2015-16",
+  "school_department": "School of Physical Sciences",
+  "program": "Generic Elective test paper of 5 Years (Integrated) MSc Programmes",
+  "course_code": "PHC-453",
+  "course_title": "Solid State Physics-I",
+  "time_allowed": "2Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "(Marks: 1 X 6 =6)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "For a cubic crystal lattice, what do the following represent?",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "<111>",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "[010]",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "(111)",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "{100}",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2.",
+          "text": "Assuming iron sodium (Na) has a lattice parameter, a, of 0.287 nm, what is its atomic radius?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Name two types of non-directional bonding. What type of bonding is present in (a) Diamond (b) NaCl (c) H2O",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "What does the term polycrystalline mean? Draw the X-ray pattern for crystalline and amorphous materials.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "How many crystal systems are there? Write down the lattice parameters for tetragonal crystal structure.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Draw [1/2, 1, 0] in (110).",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(Marks: 4 X 3 =12)",
+      "questions": [
+        {
+          "num": "7.",
+          "text": "What do you understand by Lennard Jones Potential? Explain the shape of a typical interatomic potential along with parameters A and B.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "Cu crystallizes in a face centred cubic.",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Determine which X-ray reflections will be observed for Cu.",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Write down the extinction rule for the allowed reflections.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "9.",
+          "text": "What is the family of planes {hkl} with an interplanar spacing of d = 1.246 Å in nickel (Ni) with a = 3.524 Å? Calculate the packing fraction of the face-centred cubic structure.",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "(Marks: 6 X 2=12)",
+      "questions": [
+        {
+          "num": "10.",
+          "text": "",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Define the term reciprocal lattice and explain its relation to Bragg reflection.",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "What is Brillouin Zone (BZ). Explain in detail about I<sup>st</sup>, II<sup>nd</sup> and III<sup>rd</sup> BZ.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "11.",
+          "text": "",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Calculate the volume of unit cell for a hexagonal close packed structure in which the atom occupying the lattice points has radius of 1.6 Å.",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "For Au, calculate the planar packing fraction (fractional area occupied by atoms) of the (110) plane and the linear packing density (atoms/cm) of the [100] direction. Given, r = 4.05 x 10<sup>-8</sup> cm",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "2/4/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "901db9531a76",
+  "source_path": "01_Question_Papers (PYQs)/Department of Physics/M.Sc- Integrated Physics/Semester 02/Solid State Physics-I [phc-453].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-13T03:44:57",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Second Semester, 2015-16\n2015-16\nSchool of Physical Sciences\nGeneric Elective test paper of 5 Years (Integrated) MSc Programmes\nPHC-453\nSolid State Physics-I\n2Hours\n30\nNote: Attempt All Questions from Sections A,B,C.\nSECTION: A\n(Marks: 1 X 6 =6)\n1. For a cubic crystal lattice, what do the following represent?\n(a) <111>\n(b) [010]\n(c) (111)\n(d) {100}\n2. Assuming iron sodium (Na) has a lattice parameter, a, of 0.287 nm, what is its atomic radius?\n3. Name two types of non-directional bonding. What type of bonding is present in (a) Diamond (b) NaCl (c) H2O\n4. What does the term polycrystalline mean? Draw the X-ray pattern for crystalline and amorphous materials.\n5. How many crystal systems are there? Write down the lattice parameters for tetragonal crystal structure.\n6. Draw [1/2, 1, 0] in (110).\nSECTION: B\n(Marks: 4 X 3 =12)\n7. What do you understand by Lennard Jones Potential? Explain the shape of a typical interatomic potential along with parameters A and B.\n8. Cu crystallizes in a face centred cubic.\n(a) Determine which X-ray reflections will be observed for Cu.\n(b) Write down the extinction rule for the allowed reflections.\n9. What is the family of planes {hkl} with an interplanar spacing of d = 1.246 Å in nickel (Ni) with a = 3.524 Å? Calculate the packing fraction of the face-centred cubic structure.\nSECTION: C\n(Marks: 6 X 2=12)\n10.\n(a) Define the term reciprocal lattice and explain its relation to Bragg reflection.\n(b) What is Brillouin Zone (BZ). Explain in detail about I<sup>st</sup>, II<sup>nd</sup> and III<sup>rd</sup> BZ.\n11.\n(a) Calculate the volume of unit cell for a hexagonal close packed structure in which the atom occupying the lattice points has radius of 1.6 Å.\n(b) For Au, calculate the planar packing fraction (fractional area occupied by atoms) of the (110) plane and the linear packing density (atoms/cm) of the [100] direction. Given, r = 4.05 x 10<sup>-8</sup> cm"
+}

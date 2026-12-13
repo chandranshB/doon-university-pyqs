@@ -1,0 +1,218 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination, Second Semester -2017",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A Integrated German",
+  "course_code": "SLG- 108",
+  "course_title": "Textual Comprehension and Recitation",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Ergänzen Sie die Lücken",
+          "marks": "8 Marks",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Rosa ist ________.",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Was ________ Sie im Deutschkurs?",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Es war ________.",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Tanja ________ Berlin super.",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "Was machst du ________?",
+              "marks": null
+            },
+            {
+              "label": "6.",
+              "text": "Es ________ mir leid.",
+              "marks": null
+            },
+            {
+              "label": "7.",
+              "text": "Die ________ kostet 900 Euro.",
+              "marks": null
+            },
+            {
+              "label": "8.",
+              "text": "Das kaufe ich für ________ Freund.",
+              "marks": null
+            },
+            {
+              "label": "9.",
+              "text": "Können Sie das bitte ________?",
+              "marks": null
+            },
+            {
+              "label": "10.",
+              "text": "Die Donau ist ein langer ________.",
+              "marks": null
+            },
+            {
+              "label": "11.",
+              "text": "Er arbeitet ________ Dienstag ________ Sonntag.",
+              "marks": null
+            },
+            {
+              "label": "12.",
+              "text": "Lily fährt mit ________ Mutter nach Schweden.",
+              "marks": null
+            },
+            {
+              "label": "13.",
+              "text": "Tim hat keine Arbeit. Er ist ________.",
+              "marks": null
+            },
+            {
+              "label": "14.",
+              "text": "Sie macht eine Lehre. Sie ist ________.",
+              "marks": null
+            },
+            {
+              "label": "15.",
+              "text": "Albert soll ________ Alkohol trinken.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q2.",
+          "text": "Welche Präposition passt?",
+          "marks": "5 Marks",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Sie fahren ________ dem Fahrrad die Elbe ________.",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "________ nächster Woche habe ich Urlaub.",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "________ dem Haus steht eine Bank.",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "________ ________ Wand hängen Bilder.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "5.",
+          "text": "Legen Sie die Kamera _______ Schrank.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Ich komme _____ 16 Uhr _____ der Arbeit nach Hause.",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q 1.",
+          "text": "Antworten Sie die folgenden Fragen.",
+          "marks": "6 Marks",
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Wer ist Giovanna Rathmaier und warum lernt sie Deutsch?",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Warum war alles sehr fremd für Andrick am Anfang?",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Wie arbeiten Frau Werner und ihre Studenten?",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q2.",
+          "text": "Sie sind beim Arzt. Schreiben Sie einen Dialog.",
+          "marks": "5 Marks",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Diktat",
+          "marks": "6 Marks",
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "23/3/17"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Non-contiguous question sequence: skipped Q3, Q4."
+    ]
+  },
+  "id": "2fe8528731d6",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 02/Textual Comprehension and Recitation [SLG 108].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-13T04:06:01",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination, Second Semester -2017\nSchool of Languages\nM.A Integrated German\nSLG- 108\nTextual Comprehension and Recitation\n2 Hours\n30\nSection A\nQ1. Ergänzen Sie die Lücken\n1. Rosa ist ________.\n2. Was ________ Sie im Deutschkurs?\n3. Es war ________.\n4. Tanja ________ Berlin super.\n5. Was machst du ________?\n6. Es ________ mir leid.\n7. Die ________ kostet 900 Euro.\n8. Das kaufe ich für ________ Freund.\n9. Können Sie das bitte ________?\n10. Die Donau ist ein langer ________.\n11. Er arbeitet ________ Dienstag ________ Sonntag.\n12. Lily fährt mit ________ Mutter nach Schweden.\n13. Tim hat keine Arbeit. Er ist ________.\n14. Sie macht eine Lehre. Sie ist ________.\n15. Albert soll ________ Alkohol trinken.\nQ2. Welche Präposition passt?\n1. Sie fahren ________ dem Fahrrad die Elbe ________.\n2. ________ nächster Woche habe ich Urlaub.\n3. ________ dem Haus steht eine Bank.\n4. ________ ________ Wand hängen Bilder.\n5. Legen Sie die Kamera _______ Schrank.\n6. Ich komme _____ 16 Uhr _____ der Arbeit nach Hause.\nSECTION B\nQ 1. Antworten Sie die folgenden Fragen.\n1. Wer ist Giovanna Rathmaier und warum lernt sie Deutsch?\n2. Warum war alles sehr fremd für Andrick am Anfang?\n3. Wie arbeiten Frau Werner und ihre Studenten?\nQ2. Sie sind beim Arzt. Schreiben Sie einen Dialog.\nSection C\nQ1. Diktat"
+}

@@ -1,0 +1,165 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated Spanish Semester IV",
+  "course_code": "SLS- 205",
+  "course_title": "Latin American History and Culture",
+  "time_allowed": "3 hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt All Questions from Sections A and B"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "Attempt all Questions.",
+      "instructions": "(Marks: 1x10=10)",
+      "questions": [
+        {
+          "num": "",
+          "text": "Answer the following:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "................................................. is known as “El Protector de los Indios”",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "........................................ are the off springs of Peninsulares, born and brought up in Latin America.",
+              "marks": null
+            },
+            {
+              "label": "(iii)",
+              "text": "Name the four vice royalities that were established in Latin America.",
+              "marks": null
+            },
+            {
+              "label": "(iv)",
+              "text": "What was Consejo de Indias?",
+              "marks": null
+            },
+            {
+              "label": "(v)",
+              "text": "What were the most powerful economic unit in the 17th Century Latin America?",
+              "marks": null
+            },
+            {
+              "label": "(vi)",
+              "text": "What do you understand by the term Mestizaje?",
+              "marks": null
+            },
+            {
+              "label": "(vii)",
+              "text": "What were the two main factors that affected the european and indegenous relationship?",
+              "marks": null
+            },
+            {
+              "label": "(viii)",
+              "text": "What do you understand by the tern Columbian Exchange?",
+              "marks": null
+            },
+            {
+              "label": "(ix)",
+              "text": "The New World was divided amongst Spain and Portugal by which Treaty?",
+              "marks": null
+            },
+            {
+              "label": "(x)",
+              "text": "Name two eminent writers that emerged in the beginning of the 17th Century in Latin America and also became known in Spain.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "Attempt all Questions.",
+      "instructions": "(150-200 words) (Marks: 4x5=20)",
+      "questions": [
+        {
+          "num": "",
+          "text": "Answer the following:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "Write a note on the Slave Trade in Latin America.",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "Differenciate between the Hacienda and the Mita system.",
+              "marks": null
+            },
+            {
+              "label": "(iii)",
+              "text": "Briefly describe the physical relief features of Latin America",
+              "marks": null
+            },
+            {
+              "label": "(iv)",
+              "text": "Write a note on the Aztec Civilization",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "Attempt all Questions.",
+      "instructions": "(500-700 words) (Marks: 10x2=20)",
+      "questions": [
+        {
+          "num": "",
+          "text": "Answer the following:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "Write a note on the Evangelization of the Indians by the Europeans",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "Briefly describe the culture and economic exchange between the Old World and the New World.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "7-12-16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "28a42a09f2d7",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 04/Latin American History and Culture [SLS 205].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-13T04:02:49",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, 2016\n2016\nSchool of Languages\nM.A. Integrated Spanish Semester IV\nSLS- 205\nLatin American History and Culture\n3 hours\n50\nAttempt All Questions from Sections A and B\nSECTION: A\nAttempt all Questions.\n(Marks: 1x10=10)\nAnswer the following:\n(i) ................................................. is known as “El Protector de los Indios”\n(ii) ........................................ are the off springs of Peninsulares, born and brought up in Latin America.\n(iii) Name the four vice royalities that were established in Latin America.\n(iv) What was Consejo de Indias?\n(v) What were the most powerful economic unit in the 17th Century Latin America?\n(vi) What do you understand by the term Mestizaje?\n(vii) What were the two main factors that affected the european and indegenous relationship?\n(viii) What do you understand by the tern Columbian Exchange?\n(ix) The New World was divided amongst Spain and Portugal by which Treaty?\n(x) Name two eminent writers that emerged in the beginning of the 17th Century in Latin America and also became known in Spain.\nSECTION: B\nAttempt all Questions.\n(150-200 words) (Marks: 4x5=20)\nAnswer the following:\n(i) Write a note on the Slave Trade in Latin America.\n(ii) Differenciate between the Hacienda and the Mita system.\n(iii) Briefly describe the physical relief features of Latin America\n(iv) Write a note on the Aztec Civilization\nSECTION: C\nAttempt all Questions.\n(500-700 words) (Marks: 10x2=20)\nAnswer the following:\n(i) Write a note on the Evangelization of the Indians by the Europeans\n(ii) Briefly describe the culture and economic exchange between the Old World and the New World."
+}

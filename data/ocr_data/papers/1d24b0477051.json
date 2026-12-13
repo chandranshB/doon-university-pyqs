@@ -1,0 +1,169 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, First Semester, 2012",
+  "academic_year": "2012",
+  "school_department": "School of Social Sciences",
+  "program": "M.Sc. Integrated Economics",
+  "course_code": "SSEI- 141",
+  "course_title": "Microeconomic Theory-I",
+  "time_allowed": "3 hrs.",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "All questions are compulsory and carry equal marks. Word limit: 50 words (Marks: 5x2=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Define an economic model with an example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Mention two features of a Giffen good.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Define Elasticity of substitution.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What are the conditions of equilibrium for a firm in the product market?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Explain derived demand with an example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Answer any FOUR questions. Word limit: 250 words (Marks: 4x5=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Differentiate between microeconomics and macroeconomics with suitable examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "State the law of Diminishing Marginal Utility. Explain consumer’s equilibrium as given by Marshall.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain why the demand curve slopes downward to the right.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Discuss the reason for the U-shape long run Average Cost curve with a suitable diagram.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Using a suitable diagram explain the determination of wages when the factor market and the product market both are under competitive market condition.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Point out the features of a perfectly competitive market.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "Answer any TWO questions. Word limit: 750 words (Marks: 2x10=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What do you mean by scarcity and choice? Discuss the basic problems of an economy using examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Discuss the law of variable proportion. Which is the most critical stage and why? Use suitable diagram to explain your answer.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Using suitable diagram show that price effect is equal to the sum of substitution effect and income effect.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "location": "header",
+      "printed_text": "First",
+      "corrected_text": null,
+      "kind": "struck_through",
+      "likely_intent": "genuine_correction"
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "14/12/2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "minor_errata",
+    "score": 94,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [
+      "'First' struck out in scan (header)"
+    ],
+    "warnings": []
+  },
+  "id": "1d24b0477051",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 01/Microeconomic Theory-I [ssei-141].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-13T04:09:30",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, First Semester, 2012\n2012\nSchool of Social Sciences\nM.Sc. Integrated Economics\nSSEI- 141\nMicroeconomic Theory-I\n3 hrs.\n50\nNote: Attempt All Questions from Sections A,B,C.\nSECTION: A\nAll questions are compulsory and carry equal marks. Word limit: 50 words (Marks: 5x2=10)\n1 Define an economic model with an example.\n2 Mention two features of a Giffen good.\n3 Define Elasticity of substitution.\n4 What are the conditions of equilibrium for a firm in the product market?\n5 Explain derived demand with an example.\nSECTION: B\nAnswer any FOUR questions. Word limit: 250 words (Marks: 4x5=20)\n1 Differentiate between microeconomics and macroeconomics with suitable examples.\n2 State the law of Diminishing Marginal Utility. Explain consumer’s equilibrium as given by Marshall.\n3 Explain why the demand curve slopes downward to the right.\n4 Discuss the reason for the U-shape long run Average Cost curve with a suitable diagram.\n5 Using a suitable diagram explain the determination of wages when the factor market and the product market both are under competitive market condition.\n6 Point out the features of a perfectly competitive market.\nSECTION: C\nAnswer any TWO questions. Word limit: 750 words (Marks: 2x10=20)\n1 What do you mean by scarcity and choice? Discuss the basic problems of an economy using examples.\n2 Discuss the law of variable proportion. Which is the most critical stage and why? Use suitable diagram to explain your answer.\n3 Using suitable diagram show that price effect is equal to the sum of substitution effect and income effect."
+}

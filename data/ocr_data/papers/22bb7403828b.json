@@ -1,0 +1,454 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY,DEHRADUN",
+  "exam_title": "FINAL EXAMINATION 2013-14 Second Semester",
+  "academic_year": "2013-14",
+  "school_department": null,
+  "program": "M.A. Integrated Language(Chienese/Spanish/German/Japanese)",
+  "course_code": "EES-110",
+  "course_title": "Environmental Studies",
+  "time_allowed": "3:00 hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt Questions from all sections :A,B,C"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": null,
+      "instructions": "( Objective Type Questions ) Attempt all (Marks : 12x1=12)",
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "Which of the following is not influenced by human activities ?",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Depletion of ground water",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "destruction of mangroves and wetlands",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "increased extinction rates of species",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "none",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q2",
+          "text": "Which of the following statements about forest is not correct ?",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "forest reduces soil erosion",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "provides recreational opportunities",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "provides a source of economic development",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "none",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q3",
+          "text": "Deforestation generally decreases –",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "drought",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "soil erosion",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "rainfall",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "global warming",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q4",
+          "text": "The major green house gas is –",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "ozone",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "CFCs",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "methane",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "caron di oxide",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q5",
+          "text": "Thinning of ozone layer is maximum in-",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Antarctica",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Europe",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Arctic",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Africa",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q6",
+          "text": "Which of the following is not a green house gas?",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Phosphorus",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "CFCs",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Methane",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Nitrous oxide",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q7",
+          "text": "Which of the following is a disadvantage of most of the renewable energy sources ?",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Highly polluting",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "high waste disposal cost",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "unreliable supply",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "high running cost",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q8",
+          "text": "Solar energy technology comprises of–",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Thermal conversion",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Photo conversion",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "both",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "none",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q9",
+          "text": "Wind mills are mainly present in –",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Japan",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Denmark",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Norway",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Germany",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q10",
+          "text": "Conventional sources of energy includes-",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Hydroelectricity",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "wind energy",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "solar energy",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "geothermal energy",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q11",
+          "text": "Which of the following types of coal has maximum carbon and calorific value ?",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Anthracite",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Bituminous",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Lignite",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Peat wood",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q12",
+          "text": "Major causes of deforestation are –",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Shifting cultivation",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Fuel requirements",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "raw materials for industries",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "all of these",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Short answer type questions. (Attempt any three) (Marks :3x6=18)",
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "Define green house effect .What are the major impacts of green house effect.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2",
+          "text": "What are renewable and non renewable resources ? Give examples.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3",
+          "text": "Discuss the natural formation and occurrence of ozone in the stratosphere? Which are the agents responsible for ozone depletion.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4",
+          "text": "Explain them :",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Kyoto Protocol",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "coal",
+              "marks": null
+            },
+            {
+              "label": "cs)",
+              "text": "Montreal Protocol",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C",
+      "subheading": null,
+      "instructions": "(Long Answer Type Questions ) Attempt any two(Marks : 2x10=20)",
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "What is meant by acid rain ? How does it form ? What are the major impacts of acid rain and how can we control it ?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2",
+          "text": "Write note on –",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Forest resources",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Mineral resources",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q3",
+          "text": "Define energy resource .Give a brief account of any one non conventional energy resource.",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "30/5/2014"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "22bb7403828b",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 02/Environmental Studies [EES-110(2014)]_23.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-13T04:04:35",
+  "plain_text": "DOON UNIVERSITY,DEHRADUN\nFINAL EXAMINATION 2013-14 Second Semester\n2013-14\nM.A. Integrated Language(Chienese/Spanish/German/Japanese)\nEES-110\nEnvironmental Studies\n3:00 hours\n50\nNote: Attempt Questions from all sections :A,B,C\nSECTION : A\n( Objective Type Questions ) Attempt all (Marks : 12x1=12)\nQ1 Which of the following is not influenced by human activities ?\na) Depletion of ground water\nb) destruction of mangroves and wetlands\nc) increased extinction rates of species\nd) none\nQ2 Which of the following statements about forest is not correct ?\na) forest reduces soil erosion\nb) provides recreational opportunities\nc) provides a source of economic development\nd) none\nQ3 Deforestation generally decreases –\na) drought\nb) soil erosion\nc) rainfall\nd) global warming\nQ4 The major green house gas is –\na) ozone\nb) CFCs\nc) methane\nd) caron di oxide\nQ5 Thinning of ozone layer is maximum in-\na) Antarctica\nb) Europe\nc) Arctic\nd) Africa\nQ6 Which of the following is not a green house gas?\na) Phosphorus\nb) CFCs\nc) Methane\nd) Nitrous oxide\nQ7 Which of the following is a disadvantage of most of the renewable energy sources ?\na) Highly polluting\nb) high waste disposal cost\nc) unreliable supply\nd) high running cost\nQ8 Solar energy technology comprises of–\na) Thermal conversion\nb) Photo conversion\nc) both\nd) none\nQ9 Wind mills are mainly present in –\na) Japan\nb) Denmark\nc) Norway\nd) Germany\nQ10 Conventional sources of energy includes-\na) Hydroelectricity\nb) wind energy\nc) solar energy\nd) geothermal energy\nQ11 Which of the following types of coal has maximum carbon and calorific value ?\na) Anthracite\nb) Bituminous\nc) Lignite\nd) Peat wood\nQ12 Major causes of deforestation are –\na) Shifting cultivation\nb) Fuel requirements\nc) raw materials for industries\nd) all of these\nSection B\nShort answer type questions. (Attempt any three) (Marks :3x6=18)\nQ1 Define green house effect .What are the major impacts of green house effect.\nQ2 What are renewable and non renewable resources ? Give examples.\nQ3 Discuss the natural formation and occurrence of ozone in the stratosphere? Which are the agents responsible for ozone depletion.\nQ4 Explain them :\na) Kyoto Protocol\nb) coal\ncs) Montreal Protocol\nSECTION : C\n(Long Answer Type Questions ) Attempt any two(Marks : 2x10=20)\nQ1 What is meant by acid rain ? How does it form ? What are the major impacts of acid rain and how can we control it ?\nQ2 Write note on –\na) Forest resources\nb) Mineral resources\nQ3 Define energy resource .Give a brief account of any one non conventional energy resource."
+}

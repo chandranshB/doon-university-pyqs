@@ -1,0 +1,111 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Management",
+  "program": "(MBA-2 yrs 2<sup>nd</sup> Sem)",
+  "course_code": "MMS-514",
+  "course_title": "Financial Management",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt any three of the following. Each question carries 10 marks"
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Define Capital Expenditure? Explain the Techniques used for selecting Capital projects in the Capital Budgeting process.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Explain the relevance of time value of money in financing and investment decisions.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "(a) Define Cost of Capital?\n(b) A company is considering the following to raise additional capital for its expansion schemes:\n\nTax rate is 50%. Which option would you recommend? Show workings.",
+          "marks": null,
+          "table_markdown": "| Equity (% of total capital) | Debt (% of total capital) | Cost of equity % | Cost of debt (pre-tax) % |\n|---|---|---|---|\n| 75 | 25 | 16 | 12 |\n| 50 | 50 | 18 | 14 |\n| 25 | 75 | 24 | 18 |",
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Define Cost of Capital?",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "A company is considering the following to raise additional capital for its expansion schemes:\n\nTax rate is 50%. Which option would you recommend? Show workings.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "4.",
+          "text": "Mr. Good wrench deposits $2,500 today in a savings account that earns 9% interest. He plans to deposit $2,500 every year for a total of 30 years. How much cash will Mr. Good wrench accumulate in his retirement savings account, when he retires in 30 years?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "A firm’s cost of capital is 10%. It is considering two mutually exclusive profits X and Y. The details are given below :",
+          "marks": null,
+          "table_markdown": "| Year | Project ‘X’ ($) | Project ‘Y’ ($) |\n|---|---|---|\n| Investment | 8,40,000 | 6,40,000 |\n| Net cash Inflow: | 1 20,000 | 1,20,000 |\n| | 2,40,000 | 80,000 |\n| | 3,60,000 | 1,40,000 |",
+          "subquestions": []
+        },
+        {
+          "num": "1",
+          "text": "Compute",
+          "marks": null,
+          "table_markdown": "| Year | 1 | 2 | 3 | 4 | 5 | 6 |\n| P.V. Factor (@ 10%) | 0.909 | 0.826 | 0.751 | 0.683 | 0.621 | 0.572 |",
+          "subquestions": [
+            {
+              "label": "a",
+              "text": "Payback period",
+              "marks": null
+            },
+            {
+              "label": "b",
+              "text": "Net Present Value",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "5/4/2016"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "2f71ceafa557",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 02/Financial Management [mms-514].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-13T03:31:35",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination, 2016\n2016\nSchool of Management\n(MBA-2 yrs 2<sup>nd</sup> Sem)\nMMS-514\nFinancial Management\n2 Hours\n30\nAttempt any three of the following. Each question carries 10 marks\n1. Define Capital Expenditure? Explain the Techniques used for selecting Capital projects in the Capital Budgeting process.\n2. Explain the relevance of time value of money in financing and investment decisions.\n3. (a) Define Cost of Capital?\n(b) A company is considering the following to raise additional capital for its expansion schemes:\n\nTax rate is 50%. Which option would you recommend? Show workings.\n| Equity (% of total capital) | Debt (% of total capital) | Cost of equity % | Cost of debt (pre-tax) % |\n|---|---|---|---|\n| 75 | 25 | 16 | 12 |\n| 50 | 50 | 18 | 14 |\n| 25 | 75 | 24 | 18 |\n(a) Define Cost of Capital?\n(b) A company is considering the following to raise additional capital for its expansion schemes:\n\nTax rate is 50%. Which option would you recommend? Show workings.\n4. Mr. Good wrench deposits $2,500 today in a savings account that earns 9% interest. He plans to deposit $2,500 every year for a total of 30 years. How much cash will Mr. Good wrench accumulate in his retirement savings account, when he retires in 30 years?\n5. A firm’s cost of capital is 10%. It is considering two mutually exclusive profits X and Y. The details are given below :\n| Year | Project ‘X’ ($) | Project ‘Y’ ($) |\n|---|---|---|\n| Investment | 8,40,000 | 6,40,000 |\n| Net cash Inflow: | 1 20,000 | 1,20,000 |\n| | 2,40,000 | 80,000 |\n| | 3,60,000 | 1,40,000 |\n1 Compute\n| Year | 1 | 2 | 3 | 4 | 5 | 6 |\n| P.V. Factor (@ 10%) | 0.909 | 0.826 | 0.751 | 0.683 | 0.621 | 0.572 |\na Payback period\nb Net Present Value"
+}
