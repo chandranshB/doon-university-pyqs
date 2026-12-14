@@ -1,0 +1,114 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2017",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated Spanish-Semester-IV",
+  "course_code": "SLS-206",
+  "course_title": "Introduction to Literature-II (Focus on Latin America)",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A and B"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A Attempt all Questions.",
+      "subheading": null,
+      "instructions": "(Marks: 1x10=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Combina los autores con sus obras:",
+          "marks": null,
+          "table_markdown": "| 1. Horacio Quiroga | a. Las Venas Abiertas de América Latina |\n| 2. Jose Martí | b. Diario de aborde y primeras cartas del descubrimiento |\n| 3. Eduardo Galeano | c. El Hombre que aprendió a ladrar |\n| 4. Sor Juana Inés de la Cruz | d. La Mulata |\n| 5. Bartolome de las Casas | e. Nuestra América |\n| 6. Gabriel García Marquez | f. La Soledad de América Latina |\n| 7. Mario Benedetti | g. Brevisima relación de la destrucción de las indias |\n| 8. Cristóbal Colón | h. Comentarios reales de los Incas |\n| 9. Nicolas Guillén | i. A la Deriva |\n| 10. Garsilaso de la Vega | j. Autos sacramentales |",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B Attempt all Questions.",
+      "subheading": null,
+      "instructions": "(Marks:2x5=10)",
+      "questions": [
+        {
+          "num": "(i)",
+          "text": "Con la referencia al poema Mulata por Nicolas Guillén explica las características de la Poesía Negra",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(ii)",
+          "text": "¿Qué propone Bartolome de las Casas a través de su texto?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(iii)",
+          "text": "¿Cómo se refleja el Naturalismo en el texto de Horacio Quiroga?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(iv)",
+          "text": "\"Por fin, una tarde se animó a preguntarle, en varios sobrios ladridos: \"Dime, Leo, con toda franqueza: ¿qué opinas de mi forma de ladrar?\". La respuesta de Leo fue bastante escueta y sincera: \"Yo diría que lo haces bastante bien, pero tendrás que mejorar. Cuando ladras, todavía se te nota el acento humano.\"",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Define el microcuento",
+              "marks": "(2 puntos)"
+            },
+            {
+              "label": "b)",
+              "text": "Analiza la última línea del texto",
+              "marks": "(2 puntos)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C Attempt all Questions",
+      "subheading": null,
+      "instructions": "(1x10)",
+      "questions": [
+        {
+          "num": "(i)",
+          "text": "Explica la relación entre la Literatura y la Identidad de América Latina con los ejemplos",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "22-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "d617872e7628",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 04/Introduction to Literature-II(Focus on Latin America) [SLS 206].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-14T09:04:13",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2017\nSchool of Languages\nM.A. Integrated Spanish-Semester-IV\nSLS-206\nIntroduction to Literature-II (Focus on Latin America)\n2 hours\n30\nNote: Attempt All Questions from Sections A and B\nSECTION: A Attempt all Questions.\n(Marks: 1x10=10)\n1 Combina los autores con sus obras:\n| 1. Horacio Quiroga | a. Las Venas Abiertas de América Latina |\n| 2. Jose Martí | b. Diario de aborde y primeras cartas del descubrimiento |\n| 3. Eduardo Galeano | c. El Hombre que aprendió a ladrar |\n| 4. Sor Juana Inés de la Cruz | d. La Mulata |\n| 5. Bartolome de las Casas | e. Nuestra América |\n| 6. Gabriel García Marquez | f. La Soledad de América Latina |\n| 7. Mario Benedetti | g. Brevisima relación de la destrucción de las indias |\n| 8. Cristóbal Colón | h. Comentarios reales de los Incas |\n| 9. Nicolas Guillén | i. A la Deriva |\n| 10. Garsilaso de la Vega | j. Autos sacramentales |\nSECTION: B Attempt all Questions.\n(Marks:2x5=10)\n(i) Con la referencia al poema Mulata por Nicolas Guillén explica las características de la Poesía Negra\n(ii) ¿Qué propone Bartolome de las Casas a través de su texto?\n(iii) ¿Cómo se refleja el Naturalismo en el texto de Horacio Quiroga?\n(iv) \"Por fin, una tarde se animó a preguntarle, en varios sobrios ladridos: \"Dime, Leo, con toda franqueza: ¿qué opinas de mi forma de ladrar?\". La respuesta de Leo fue bastante escueta y sincera: \"Yo diría que lo haces bastante bien, pero tendrás que mejorar. Cuando ladras, todavía se te nota el acento humano.\"\na) Define el microcuento\nb) Analiza la última línea del texto\nSECTION: C Attempt all Questions\n(1x10)\n(i) Explica la relación entre la Literatura y la Identidad de América Latina con los ejemplos"
+}

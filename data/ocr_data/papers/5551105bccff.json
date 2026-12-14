@@ -1,0 +1,252 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, 2016 (Semester- II)",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": null,
+  "course_code": "SLC- 107",
+  "course_title": "Reading Chinese-II",
+  "time_allowed": "2hrs",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section - A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Write the meaning of the following words in Chinese Characters along with pinyin, tone marks and in proper stroke order.",
+          "marks": "(10*0.5=5)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Computer",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "Traffic lights",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "to cough",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "to skate",
+              "marks": null
+            },
+            {
+              "label": "e.",
+              "text": "to jog",
+              "marks": null
+            },
+            {
+              "label": "f.",
+              "text": "Driving license",
+              "marks": null
+            },
+            {
+              "label": "g.",
+              "text": "Enteritis",
+              "marks": null
+            },
+            {
+              "label": "h.",
+              "text": "Throat",
+              "marks": null
+            },
+            {
+              "label": "i.",
+              "text": "Kitchen",
+              "marks": null
+            },
+            {
+              "label": "j.",
+              "text": "Paint",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2.",
+          "text": "Make sentences with the following words.",
+          "marks": "(10*1=10)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "感兴趣",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "老外",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "平方米",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "司机",
+              "marks": null
+            },
+            {
+              "label": "e.",
+              "text": "发烧",
+              "marks": null
+            },
+            {
+              "label": "f.",
+              "text": "也许",
+              "marks": null
+            },
+            {
+              "label": "g.",
+              "text": "奖学金",
+              "marks": null
+            },
+            {
+              "label": "h.",
+              "text": "寂寞",
+              "marks": null
+            },
+            {
+              "label": "i.",
+              "text": "堵车",
+              "marks": null
+            },
+            {
+              "label": "j.",
+              "text": "于是",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2.",
+          "text": "Choose the right word to fill in the blank.",
+          "marks": "(10*0.5=5)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": null,
+              "text": "(有，意思，演出，虽然，感到，必须，打算，从来，方便，出国)",
+              "marks": null
+            },
+            {
+              "label": "a.",
+              "text": "我________不喝酒。",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "________只学了一个多月，但是已经会说很多话了。",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "我们住的地方有地铁站，交通很________。",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "有时候我也_______寂寞，但是过一会儿就好了。",
+              "marks": null
+            },
+            {
+              "label": "e.",
+              "text": "妈妈不想让我________留学。",
+              "marks": null
+            },
+            {
+              "label": "f.",
+              "text": "他们班汉语节目________得非常好。",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "g",
+          "text": "这个词是什么__________？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "h",
+          "text": "我________你考得好。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "i",
+          "text": "我________毕业以后去中国留学。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "j",
+          "text": "学习汉语________坚持。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Compose a conversation on the backdrop of following situation.",
+          "marks": "10 Marks",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a",
+              "text": "考试以后你和你的朋友的对话。(Total 10 lines; 5 lines each)",
+              "marks": null
+            },
+            {
+              "label": "b",
+              "text": "你的一个朋友想租一套房子，你怎么帮助你的朋友了？(Total 10 lines, 5 lines each)",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "22-3-17"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Non-contiguous question sequence: skipped Q3, Q4, Q5."
+    ]
+  },
+  "id": "5551105bccff",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 02/Reading Chinese II [SLC 107]_1373.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-14T08:21:22",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, 2016 (Semester- II)\nSchool of Languages\nSLC- 107\nReading Chinese-II\n2hrs\n30\nSection - A\n1. Write the meaning of the following words in Chinese Characters along with pinyin, tone marks and in proper stroke order.\na. Computer\nb. Traffic lights\nc. to cough\nd. to skate\ne. to jog\nf. Driving license\ng. Enteritis\nh. Throat\ni. Kitchen\nj. Paint\n2. Make sentences with the following words.\na. 感兴趣\nb. 老外\nc. 平方米\nd. 司机\ne. 发烧\nf. 也许\ng. 奖学金\nh. 寂寞\ni. 堵车\nj. 于是\n2. Choose the right word to fill in the blank.\nNone (有，意思，演出，虽然，感到，必须，打算，从来，方便，出国)\na. 我________不喝酒。\nb. ________只学了一个多月，但是已经会说很多话了。\nc. 我们住的地方有地铁站，交通很________。\nd. 有时候我也_______寂寞，但是过一会儿就好了。\ne. 妈妈不想让我________留学。\nf. 他们班汉语节目________得非常好。\ng 这个词是什么__________？\nh 我________你考得好。\ni 我________毕业以后去中国留学。\nj 学习汉语________坚持。\n6 Compose a conversation on the backdrop of following situation.\na 考试以后你和你的朋友的对话。(Total 10 lines; 5 lines each)\nb 你的一个朋友想租一套房子，你怎么帮助你的朋友了？(Total 10 lines, 5 lines each)"
+}

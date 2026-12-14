@@ -1,0 +1,147 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Mid-term Examination, 2014",
+  "academic_year": null,
+  "school_department": "School of environmental science",
+  "program": "M.Sc. 3rd sem (Environmental science)",
+  "course_code": "EES-554",
+  "course_title": "statistic and computer application",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A, B, C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "( Short Answer Type Questions/ to be answered in about 25/75 words.",
+      "instructions": "Attempt any three Questions (3*2=6-marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Differentiate between tabulation and classification of data.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What are the essential parts of the tables?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "The median of the observations 8, 11, 13, 15,x+1, x+3, 30, 35, 40, 43 arranged in ascending order is 22. Find x.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Write down the formula for range, interquartile range, quartile deviation and coefficient of quartile deviation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "( Short Answer Type Questions to be answered in about 100/250 words.",
+      "instructions": "Attempt any three questions. (4*3=12 marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Calculate the mode of the following frequency distribution.",
+          "marks": null,
+          "table_markdown": "| Size | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 |\n| Frequency | 2 | 5 | 8 | 9 | 12 | 14 | 14 | 15 | 11 | 13 |",
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Calculate Q1, Q2, and D2 from the following data.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What are the frequencies. Discuss the frequency distribution.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Explain the types of Classification.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "( Long Answer Type Questions to be answered in about 750 words.",
+      "instructions": "Attempt any two Questions. (2*6=12marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Define statistics and discuss its scope and limitation with its charactertistics.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "The following table gives heights of boys and girls studying in a college. Find",
+          "marks": null,
+          "table_markdown": "| | Boys | Girls |\n| number | 400 | 100 |\n| Average height | 68 inch | 65 inch |\n| variance | 9 | 4 |",
+          "subquestions": [
+            {
+              "label": "I.",
+              "text": "standard deviation of the height of boys and girls taken together",
+              "marks": null
+            },
+            {
+              "label": "II.",
+              "text": "whose heights are more variables?",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3",
+          "text": "what are the primary purpose of graph? Describe the various types of graph and their uses.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "56906b2599da",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 03/Statistic and Computer Application [ees-554].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-14T09:02:34",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Mid-term Examination, 2014\nSchool of environmental science\nM.Sc. 3rd sem (Environmental science)\nEES-554\nstatistic and computer application\n2 Hours\n30\nNote: Attempt All Questions from Sections A, B, C.\nSECTION: A\n( Short Answer Type Questions/ to be answered in about 25/75 words.\nAttempt any three Questions (3*2=6-marks)\n1 Differentiate between tabulation and classification of data.\n2 What are the essential parts of the tables?\n3 The median of the observations 8, 11, 13, 15,x+1, x+3, 30, 35, 40, 43 arranged in ascending order is 22. Find x.\n4 Write down the formula for range, interquartile range, quartile deviation and coefficient of quartile deviation.\nSECTION: B\n( Short Answer Type Questions to be answered in about 100/250 words.\nAttempt any three questions. (4*3=12 marks)\n1 Calculate the mode of the following frequency distribution.\n| Size | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 |\n| Frequency | 2 | 5 | 8 | 9 | 12 | 14 | 14 | 15 | 11 | 13 |\n2 Calculate Q1, Q2, and D2 from the following data.\n3 What are the frequencies. Discuss the frequency distribution.\n4 Explain the types of Classification.\nSECTION: C\n( Long Answer Type Questions to be answered in about 750 words.\nAttempt any two Questions. (2*6=12marks)\n1 Define statistics and discuss its scope and limitation with its charactertistics.\n2 The following table gives heights of boys and girls studying in a college. Find\n| | Boys | Girls |\n| number | 400 | 100 |\n| Average height | 68 inch | 65 inch |\n| variance | 9 | 4 |\nI. standard deviation of the height of boys and girls taken together\nII. whose heights are more variables?\n3 what are the primary purpose of graph? Describe the various types of graph and their uses."
+}

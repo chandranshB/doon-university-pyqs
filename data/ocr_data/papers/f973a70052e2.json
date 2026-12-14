@@ -1,0 +1,169 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, First Semester, 2016",
+  "academic_year": "2016",
+  "school_department": "Department of Physics, School of Physical Sciences",
+  "program": "Integrated M.Sc. 5 Year Programme",
+  "course_code": "PHG-101",
+  "course_title": "Mechanics Generic Elective",
+  "time_allowed": "3 Hours",
+  "max_marks": "60",
+  "general_instructions": [
+    "All questions are compulsory. Read the questions carefully and attempt each part.",
+    "Number the questions and their sub parts properly.",
+    "Write proper units wherever applicable."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1)",
+          "text": "What is the difference between the two types of Elastic Modulus: Y and n?",
+          "marks": "4 x 3 = 12",
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "Write the expression for the principle of superposition.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3)",
+          "text": "Name and write the statement for the second law given by Kepler.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "4)",
+          "text": "What quantity of obtained by the using the expression: 1/2 x stress x strain ? What are the units of this quantity?",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "5)",
+          "text": "What is escape velocity? Derive the expression for escape velocity on earth.",
+          "marks": "4 x 6 = 24",
+          "subquestions": []
+        },
+        {
+          "num": "6)",
+          "text": "Given a vector A = 4i - 2j + 3k . Write a vector B that is:-",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Parallel to A",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Anti-parallel to A",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Perpendicular to A",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "7)",
+          "text": "Draw the stress-strain curve for a wire and clearly label the following items on the curve:",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Hooke's law region",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "Elastic limit",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "Permanent set",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "Yield point",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "8)",
+          "text": "Write the statement for the law of conservation of energy. Derive the work-energy theorem.",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "9)",
+          "text": "Two satellites are moving in circular orbits of radius R1= 4 km and R2= 64 km around Jupiter. The time period of revolution for satellite 1 is T1= 0.125 hours. Find the time taken by the satellite 2 to go once around Jupiter. Give the answer in proper units.",
+          "marks": "3 x 8 = 24",
+          "subquestions": []
+        },
+        {
+          "num": "10)",
+          "text": "Two vectors P = a i + b j and Q = c i + d j form the two adjacent sides of a square. Find the suitable relations between a, b, c and d that satisfy this condition.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "11)",
+          "text": "Rank the net gravitational force on the particle m in increasing order: All the given particles have the same mass m= 2-kg and the distances shown are d= 10 m and D= 50 m. (Write the answers with proper units)",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": true,
+  "diagram_notes": [
+    "Stress-strain curve diagram required in question 7",
+    "Gravitational force ranking diagrams (i), (ii), (iii), (iv) in question 11"
+  ],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "9-12-16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 60,
+    "declared_max_marks": 60,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "f973a70052e2",
+  "source_path": "01_Question_Papers (PYQs)/Department of Physics/M.Sc- Integrated Physics/Semester 01/Mechanics Generic Elective [PHG 101].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-14T08:53:48",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, First Semester, 2016\n2016\nDepartment of Physics, School of Physical Sciences\nIntegrated M.Sc. 5 Year Programme\nPHG-101\nMechanics Generic Elective\n3 Hours\n60\nAll questions are compulsory. Read the questions carefully and attempt each part.\nNumber the questions and their sub parts properly.\nWrite proper units wherever applicable.\nSECTION: A\n1) What is the difference between the two types of Elastic Modulus: Y and n?\n2) Write the expression for the principle of superposition.\n3) Name and write the statement for the second law given by Kepler.\n4) What quantity of obtained by the using the expression: 1/2 x stress x strain ? What are the units of this quantity?\nSECTION: B\n5) What is escape velocity? Derive the expression for escape velocity on earth.\n6) Given a vector A = 4i - 2j + 3k . Write a vector B that is:-\na) Parallel to A\nb) Anti-parallel to A\nc) Perpendicular to A\n7) Draw the stress-strain curve for a wire and clearly label the following items on the curve:\na. Hooke's law region\nb. Elastic limit\nc. Permanent set\nd. Yield point\n8) Write the statement for the law of conservation of energy. Derive the work-energy theorem.\nSECTION: C\n9) Two satellites are moving in circular orbits of radius R1= 4 km and R2= 64 km around Jupiter. The time period of revolution for satellite 1 is T1= 0.125 hours. Find the time taken by the satellite 2 to go once around Jupiter. Give the answer in proper units.\n10) Two vectors P = a i + b j and Q = c i + d j form the two adjacent sides of a square. Find the suitable relations between a, b, c and d that satisfy this condition.\n11) Rank the net gravitational force on the particle m in increasing order: All the given particles have the same mass m= 2-kg and the distances shown are d= 10 m and D= 50 m. (Write the answers with proper units)"
+}

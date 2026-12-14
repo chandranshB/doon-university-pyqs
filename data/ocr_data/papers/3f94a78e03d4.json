@@ -1,0 +1,161 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": null,
+  "exam_title": "Semester End Examination",
+  "academic_year": "2015-16",
+  "school_department": null,
+  "program": "MBA(2 Years) - III Semester",
+  "course_code": "MMS -519",
+  "course_title": "Strategic Management",
+  "time_allowed": null,
+  "max_marks": "50 Marks",
+  "general_instructions": [
+    "1. All questions have to be attempted.",
+    "2. Marks will be-detected in case answer exceeds word limit."
+  ],
+  "sections": [
+    {
+      "heading": "Section – A: [ 10 Marks]",
+      "subheading": null,
+      "instructions": "[Each Answer should not exceed 150 words]",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Answer the following questions:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Why has International Firms been so successful?",
+              "marks": "[ 2 marks]"
+            },
+            {
+              "label": "b.",
+              "text": "What Challenges does an Indian firms in their overseas operations face now?",
+              "marks": "[ 2 marks]"
+            },
+            {
+              "label": "c.",
+              "text": "Is the competitive threat from other competitors an immediate concern?",
+              "marks": "[1 marks]"
+            },
+            {
+              "label": "d.",
+              "text": "What should be the operational Strategy for new Startups ?",
+              "marks": "[ 1marks]"
+            },
+            {
+              "label": "e.",
+              "text": "In recent one decade, Why do you suppose Indian firms has been successful in building a global organization while India’s top two domestic producers are only starting now ?",
+              "marks": "[2 marks]"
+            },
+            {
+              "label": "f.",
+              "text": "If you were an Investor, would you choose to invest in Indian Firms or their foreign counterparts, why ?",
+              "marks": "[2 Marks]"
+            }
+          ]
+        },
+        {
+          "heading": "Section- B: [ 20 marks]",
+          "subheading": null,
+          "instructions": "[Each answer should not exceed 200 words]",
+          "questions": [
+            {
+              "num": "1",
+              "text": "List factors determines the National Competitiveness or competitive advantage of a nation.",
+              "marks": "[ 2+2 Marks]",
+              "table_markdown": null,
+              "subquestions": []
+            },
+            {
+              "num": "2",
+              "text": "Define the term “Strategy” ? “Japanese companies rarely have strategies”, Justify the statement .",
+              "marks": "[ 2+2 Marks]",
+              "table_markdown": null,
+              "subquestions": []
+            },
+            {
+              "num": "3",
+              "text": "Define the term “added-value”. How Added-value is required for sustainable competitive advantage",
+              "marks": "[ 2+ 2 Marks]",
+              "table_markdown": null,
+              "subquestions": []
+            },
+            {
+              "num": "4",
+              "text": "Define the term “vision”. Define the major components of vision. Does a firm required vision to remain successful .",
+              "marks": "[ 1+2+1 Marks].",
+              "table_markdown": null,
+              "subquestions": []
+            },
+            {
+              "num": "5",
+              "text": "“ Industry structure normally changes relatively slowly”. How Industrial transformation takes place.Illustrate with example",
+              "marks": "[ 2+2 Marks]",
+              "table_markdown": null,
+              "subquestions": []
+            }
+          ]
+        },
+        {
+          "heading": "Section- C: [ 20 marks]",
+          "subheading": null,
+          "instructions": "[Each answer should not exceed 250 words and should include corporate case/ example ]",
+          "questions": [
+            {
+              "num": "6",
+              "text": "Value-Chain Approach",
+              "marks": "[ 5Marks]",
+              "table_markdown": null,
+              "subquestions": []
+            },
+            {
+              "num": "7",
+              "text": "Role of Strategic Management in Marketing, Finance, HR and Global Competitiveness.",
+              "marks": "[5 Marks]",
+              "table_markdown": null,
+              "subquestions": []
+            },
+            {
+              "num": "8",
+              "text": "Corporate Restructuring.",
+              "marks": "[.5 Marks]",
+              "table_markdown": null,
+              "subquestions": []
+            },
+            {
+              "num": "9",
+              "text": "Corporate governance and its role in Merger and Acquisition ?",
+              "marks": "[ 5 Marks]",
+              "table_markdown": null,
+              "subquestions": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 150,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "3f94a78e03d4",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 03/Stratigic Management [mms-519].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-14T09:01:40",
+  "plain_text": "Semester End Examination\n2015-16\nMBA(2 Years) - III Semester\nMMS -519\nStrategic Management\n50 Marks\n1. All questions have to be attempted.\n2. Marks will be-detected in case answer exceeds word limit.\nSection – A: [ 10 Marks]\n[Each Answer should not exceed 150 words]\n1 Answer the following questions:\na. Why has International Firms been so successful?\nb. What Challenges does an Indian firms in their overseas operations face now?\nc. Is the competitive threat from other competitors an immediate concern?\nd. What should be the operational Strategy for new Startups ?\ne. In recent one decade, Why do you suppose Indian firms has been successful in building a global organization while India’s top two domestic producers are only starting now ?\nf. If you were an Investor, would you choose to invest in Indian Firms or their foreign counterparts, why ?"
+}

@@ -1,0 +1,122 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2014",
+  "academic_year": null,
+  "school_department": "Department of Economics",
+  "program": "M.Sc. Fifth Semester",
+  "course_code": "SSEI-310",
+  "course_title": "Economic Growth",
+  "time_allowed": "2 hrs.",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": null,
+      "instructions": "All questions are compulsory and carry equal marks. Answer TRUE and FALSE and give reason for your answer (Marks: 2x3=6)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Capital accumulation results when some proportion of present income is saved and invested in order to augment future output and income.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Harrod-Domar growth model states that in the absence of government , the growth rate of national income will be directly or positively related to the savings ratio and inversely related to the economy’s capital-output ratio.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Economic growth is an essential component but not the only component.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": null,
+      "instructions": "Answer any THREE. (Marks: 3x4=12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Define economic growth. How is economic development different from economic growth?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "How can you classify technological progress? Discuss.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Define and derive the actual rate of growth as given by Harrod.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Define warranted rate of growth. Derive the fundamental equation for warranted rate of growth.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C",
+      "subheading": null,
+      "instructions": "Answer any ONE. (Marks: 1x12=12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "State Domar growth model. Given the proportion of saving as 0.2 and the marginal productivity of capital as 0.25, what will be the full employment equilibrium rate of investment according to Domar? Further assuming the capital stock at ₹ 1600 and investment at ₹ 80, show that the aggregate demand of the economy will be equal to the productive capacity at the full employment equilibrium as stated by Domar.",
+          "marks": "(2+1+9)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Discuss Solow’s contribution to growth. Use suitable examples and diagrams wherever necessary.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "b299e432b636",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 05/Economic Growth [ssei-310].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-14T08:59:33",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2014\nDepartment of Economics\nM.Sc. Fifth Semester\nSSEI-310\nEconomic Growth\n2 hrs.\n30\nNote: Attempt All Questions from Sections A,B,C.\nSECTION : A\nAll questions are compulsory and carry equal marks. Answer TRUE and FALSE and give reason for your answer (Marks: 2x3=6)\n1 Capital accumulation results when some proportion of present income is saved and invested in order to augment future output and income.\n2 Harrod-Domar growth model states that in the absence of government , the growth rate of national income will be directly or positively related to the savings ratio and inversely related to the economy’s capital-output ratio.\n3 Economic growth is an essential component but not the only component.\nSECTION : B\nAnswer any THREE. (Marks: 3x4=12)\n1 Define economic growth. How is economic development different from economic growth?\n2 How can you classify technological progress? Discuss.\n3 Define and derive the actual rate of growth as given by Harrod.\n4 Define warranted rate of growth. Derive the fundamental equation for warranted rate of growth.\nSECTION : C\nAnswer any ONE. (Marks: 1x12=12)\n1 State Domar growth model. Given the proportion of saving as 0.2 and the marginal productivity of capital as 0.25, what will be the full employment equilibrium rate of investment according to Domar? Further assuming the capital stock at ₹ 1600 and investment at ₹ 80, show that the aggregate demand of the economy will be equal to the productive capacity at the full employment equilibrium as stated by Domar.\n2 Discuss Solow’s contribution to growth. Use suitable examples and diagrams wherever necessary."
+}

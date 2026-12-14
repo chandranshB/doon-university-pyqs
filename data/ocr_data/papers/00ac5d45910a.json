@@ -1,0 +1,173 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Examination, First Semester, 2012",
+  "academic_year": null,
+  "school_department": "School of Environment & Natural Resources",
+  "program": "M.Sc. (Environmental Studies)",
+  "course_code": "EES – 511",
+  "course_title": "Environmental Biology",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A, Five Questions from B and Two Questions from C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Short Answer Type Questions. Attempt all Questions).",
+      "instructions": "(Marks: 2x5=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What are Ecological pyramids?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What do you mean by primary productivity and secondary productivity.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is climax? What are the three theories of climax?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Differentiate between mutualism and commensalism.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What do you understand by term ecological niche?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Short Answer Type Questions. Attempt any Five Questions)",
+      "instructions": "(Marks: 4x5=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Differentiate between in-situ and ex-situ conservation",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Write short note on Ecological niche and Keystone species.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Discuss in detail detritus food chain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Define biogeochemical cycle and discuss in detail nitrogen cycle.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What do you mean by diversity? Explain diversity index.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Discuss law of limiting factors and law of minimum.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Explain thermal stratification in lakes?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Long Answer Type Questions. Attempt any Two Questions)",
+      "instructions": "(Marks: 10x2=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What are ecosystem energetics? Describe the energy-flow in a typical-ecosystem.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is succession? Describe the causes, trends and basic types of succession.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain the theory of population growth. How far this is applicable to real population growth in nature?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Give detailed account of IUCN categories of threat for Biodiversity.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "14/12/2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "00ac5d45910a",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 01/Environmental Biology [ees-511].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-14T08:58:19",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Examination, First Semester, 2012\nSchool of Environment & Natural Resources\nM.Sc. (Environmental Studies)\nEES – 511\nEnvironmental Biology\n3 Hours\n50\nNote: Attempt All Questions from Sections A, Five Questions from B and Two Questions from C.\nSECTION: A\n(Short Answer Type Questions. Attempt all Questions).\n(Marks: 2x5=10)\n1 What are Ecological pyramids?\n2 What do you mean by primary productivity and secondary productivity.\n3 What is climax? What are the three theories of climax?\n4 Differentiate between mutualism and commensalism.\n5 What do you understand by term ecological niche?\nSECTION: B\n(Short Answer Type Questions. Attempt any Five Questions)\n(Marks: 4x5=20)\n1 Differentiate between in-situ and ex-situ conservation\n2 Write short note on Ecological niche and Keystone species.\n3 Discuss in detail detritus food chain.\n4 Define biogeochemical cycle and discuss in detail nitrogen cycle.\n5 What do you mean by diversity? Explain diversity index.\n6 Discuss law of limiting factors and law of minimum.\n7 Explain thermal stratification in lakes?\nSECTION: C\n(Long Answer Type Questions. Attempt any Two Questions)\n(Marks: 10x2=20)\n1 What are ecosystem energetics? Describe the energy-flow in a typical-ecosystem.\n2 What is succession? Describe the causes, trends and basic types of succession.\n3 Explain the theory of population growth. How far this is applicable to real population growth in nature?\n4 Give detailed account of IUCN categories of threat for Biodiversity."
+}

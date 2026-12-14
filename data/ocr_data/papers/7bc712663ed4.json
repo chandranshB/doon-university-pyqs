@@ -1,0 +1,139 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Fourth Semester-2013",
+  "academic_year": "Fourth Semester-2013",
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated, Spanish",
+  "course_code": "SLS 206",
+  "course_title": "Introduction to Latin American Literature",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Attempt all. (10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "¿Qué significa la palabra precolombina?",
+          "marks": null
+        },
+        {
+          "num": "2.",
+          "text": "¿Quien dijo “¡Que es la historia de América Latina sino una crónica de lo maravilloso en lo real!”?",
+          "marks": null
+        },
+        {
+          "num": "3.",
+          "text": "¿Qué es Popul Vuh? ¿De qué habla?",
+          "marks": null
+        },
+        {
+          "num": "4.",
+          "text": "¿La novela feminista surgió con el periodo boom o postboom ?",
+          "marks": null
+        },
+        {
+          "num": "5.",
+          "text": "¿Quién escribió Facundo: Civilización y Barbarie?",
+          "marks": null
+        },
+        {
+          "num": "6.",
+          "text": "¿Nombra uno de los mayores exponentes del realismo mágico?",
+          "marks": null
+        },
+        {
+          "num": "7.",
+          "text": "Nombra dos escritores latinoamericanos del periodo boom.",
+          "marks": null
+        },
+        {
+          "num": "8.",
+          "text": "¿A la publicación de que libro, empezó Modernismo?",
+          "marks": null
+        },
+        {
+          "num": "9.",
+          "text": "¿Quién ha escrito ‘Los de Abajo’?",
+          "marks": null
+        },
+        {
+          "num": "10.",
+          "text": "¿Cuál es el tema central de la novela ‘Los de Abajo?",
+          "marks": null
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt all. (5x4=20)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "¿Qué es el Boom latinoamericano? ¿Cómo se diferencia el post boom del boom?",
+          "marks": null
+        },
+        {
+          "num": "2.",
+          "text": "¿Cuáles son las características fundamentales de los principales testimonios del descubrimiento y la conquista?",
+          "marks": null
+        },
+        {
+          "num": "3.",
+          "text": "¿Cómo fue la literatura latinoamericana de la segunda mitad del siglo XX?",
+          "marks": null
+        },
+        {
+          "num": "4.",
+          "text": "¿Qué es la novela regionalista costumbrista? ¿Qué es la novelística indigenista? ¿Cómo es diferente?",
+          "marks": null
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Attempt all. (10+10=20)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Elabora Modernismo dando énfasis a las corrientes que influyeron modernismo, ¿por qué empezó Modernismo?, las características fundamentales de Modernismo, y sus exponentes principales.",
+          "marks": null
+        },
+        {
+          "num": "2.",
+          "text": "Lee el texto y responde a las preguntas según el texto.\n“La universidad europea ha de ceder a la universidad americana. La historia de América, de los incas de acá, ha de enseñarse al dedillo, aunque no se enseñe la de los arcontes de Grecia. Nuestra Grecia es preferible a la Grecia que no es nuestra. Nos es más necesaria.”\n¿Por este fragmento del ensayo ‘Nuestra América’, que ‘solución’ ofrece José Martí? ¿Qué quiere enfatizar? Elabora el título. ¿Cuáles son las otras cosas que menciona que son necesarias para el cambio social y la edificación de un continente libre y fuerte? Elabóralas.",
+          "marks": null
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 40,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 40 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "7bc712663ed4",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 04/Introduction to Latin American Literature [sls-206(2013)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-14T08:56:01",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Fourth Semester-2013\nFourth Semester-2013\nSchool of Languages\nM.A. Integrated, Spanish\nSLS 206\nIntroduction to Latin American Literature\n3 Hours\n50\nSection A\nAttempt all. (10)\n1. ¿Qué significa la palabra precolombina?\n2. ¿Quien dijo “¡Que es la historia de América Latina sino una crónica de lo maravilloso en lo real!”?\n3. ¿Qué es Popul Vuh? ¿De qué habla?\n4. ¿La novela feminista surgió con el periodo boom o postboom ?\n5. ¿Quién escribió Facundo: Civilización y Barbarie?\n6. ¿Nombra uno de los mayores exponentes del realismo mágico?\n7. Nombra dos escritores latinoamericanos del periodo boom.\n8. ¿A la publicación de que libro, empezó Modernismo?\n9. ¿Quién ha escrito ‘Los de Abajo’?\n10. ¿Cuál es el tema central de la novela ‘Los de Abajo?\nSection B\nAttempt all. (5x4=20)\n1. ¿Qué es el Boom latinoamericano? ¿Cómo se diferencia el post boom del boom?\n2. ¿Cuáles son las características fundamentales de los principales testimonios del descubrimiento y la conquista?\n3. ¿Cómo fue la literatura latinoamericana de la segunda mitad del siglo XX?\n4. ¿Qué es la novela regionalista costumbrista? ¿Qué es la novelística indigenista? ¿Cómo es diferente?\nSection C\nAttempt all. (10+10=20)\n1. Elabora Modernismo dando énfasis a las corrientes que influyeron modernismo, ¿por qué empezó Modernismo?, las características fundamentales de Modernismo, y sus exponentes principales.\n2. Lee el texto y responde a las preguntas según el texto.\n“La universidad europea ha de ceder a la universidad americana. La historia de América, de los incas de acá, ha de enseñarse al dedillo, aunque no se enseñe la de los arcontes de Grecia. Nuestra Grecia es preferible a la Grecia que no es nuestra. Nos es más necesaria.”\n¿Por este fragmento del ensayo ‘Nuestra América’, que ‘solución’ ofrece José Martí? ¿Qué quiere enfatizar? Elabora el título. ¿Cuáles son las otras cosas que menciona que son necesarias para el cambio social y la edificación de un continente libre y fuerte? Elabóralas."
+}

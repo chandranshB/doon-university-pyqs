@@ -1,0 +1,208 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester-Examination, Fourth Semester, 2016-17",
+  "academic_year": "2016-17",
+  "school_department": "School of Physical Sciences",
+  "program": "Core-test paper of 5 Year (Integrated) MSc Program",
+  "course_code": "PHC-253",
+  "course_title": "Analog Systems and Applications",
+  "time_allowed": "2Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A, B, C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "(Marks: 10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "The alternating voltage applied to FWR is 25sin100πt. Assuming diode to be ideal, calculate the dc current through a load of 100Ω.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is diffusion current?Give examples of LED materials.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Calculate the barrier potential for Si junction at (a) 100°C (b) 0°C",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Write the characteristics of an ideal op amp.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Define:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "PIV of half wave rectifier",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "knee voltage",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "avalanche breakdown",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "reverse saturation current",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(Marks: 10)",
+      "questions": [
+        {
+          "num": "6",
+          "text": null,
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Does a full wave rectifier better than half wave rectifier? Explain.",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Obtain expression for rectification efficiency of centre tapped rectifier.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "7",
+          "text": "A Zener regulator has an input voltage in the range 20V and a load current in the range of 20mA. If the Zener voltage is 6.8V, calculate the value of series resistor. Draw the circuit diagram for the same.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "v1=0.42 mV and v2=0.44 mV, A01 is 10^5 and CMRR is 80 dB. Determine output voltage.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": null,
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "What happens when positive voltage is applied to p-side of p-n junction? Explain.",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "Why band-bending occurs in a p-n junction?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "(Marks: 10)",
+      "questions": [
+        {
+          "num": "10",
+          "text": null,
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "What do you understand by mobility of charge carriers in a semiconductor?",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "A n-type Si rod of length 0.7 cm has a cross-sectional area of 0.1 cm². A DC bias, voltage of 35V across on the rod results in a 5.6-amp DC current. Under this bias, an electric pulse applied at one end takes 10μs to traverse the length of the Si rod. Determine the carrier concentration.",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Differentiate between a solar cell and photo diode.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "11",
+          "text": null,
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Explain the virtual ground in an op amp circuit.",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Discuss op amp as integrator.OR differentiator circuit.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "22-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "f8643f7ba8f1",
+  "source_path": "01_Question_Papers (PYQs)/Department of Physics/M.Sc- Integrated Physics/Semester 04/Analog Systems and Applications [PHC 253].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-14T08:54:48",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester-Examination, Fourth Semester, 2016-17\n2016-17\nSchool of Physical Sciences\nCore-test paper of 5 Year (Integrated) MSc Program\nPHC-253\nAnalog Systems and Applications\n2Hours\n30\nNote: Attempt All Questions from Sections A, B, C.\nSECTION: A\n(Marks: 10)\n1 The alternating voltage applied to FWR is 25sin100πt. Assuming diode to be ideal, calculate the dc current through a load of 100Ω.\n2 What is diffusion current?Give examples of LED materials.\n3 Calculate the barrier potential for Si junction at (a) 100°C (b) 0°C\n4 Write the characteristics of an ideal op amp.\n5 Define:\n(a) PIV of half wave rectifier\n(b) knee voltage\n(c) avalanche breakdown\n(d) reverse saturation current\nSECTION: B\n(Marks: 10)\n6 None\n(a) Does a full wave rectifier better than half wave rectifier? Explain.\n(b) Obtain expression for rectification efficiency of centre tapped rectifier.\n7 A Zener regulator has an input voltage in the range 20V and a load current in the range of 20mA. If the Zener voltage is 6.8V, calculate the value of series resistor. Draw the circuit diagram for the same.\n8 v1=0.42 mV and v2=0.44 mV, A01 is 10^5 and CMRR is 80 dB. Determine output voltage.\n9 None\n(i) What happens when positive voltage is applied to p-side of p-n junction? Explain.\n(ii) Why band-bending occurs in a p-n junction?\nSECTION: C\n(Marks: 10)\n10 None\n(a) What do you understand by mobility of charge carriers in a semiconductor?\n(b) A n-type Si rod of length 0.7 cm has a cross-sectional area of 0.1 cm². A DC bias, voltage of 35V across on the rod results in a 5.6-amp DC current. Under this bias, an electric pulse applied at one end takes 10μs to traverse the length of the Si rod. Determine the carrier concentration.\n(c) Differentiate between a solar cell and photo diode.\n11 None\n(a) Explain the virtual ground in an op amp circuit.\n(b) Discuss op amp as integrator.OR differentiator circuit."
+}

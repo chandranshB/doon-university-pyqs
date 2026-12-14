@@ -1,0 +1,146 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2014",
+  "academic_year": null,
+  "school_department": "School of Management",
+  "program": "IMBA I SEMESTER",
+  "course_code": "IMBA 105",
+  "course_title": "Business Communication",
+  "time_allowed": "2:30 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A, B, and any two questions from section C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A.",
+      "subheading": null,
+      "instructions": "(10 marks)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "What is business communication? Discuss the essential features of business communication. Why is communication important in modern day business?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q1.",
+          "text": "Explain the purpose and role of business communication?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B.",
+      "subheading": null,
+      "instructions": "(5marks)",
+      "questions": [
+        {
+          "num": "Q2.",
+          "text": "Write short notes on the following",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a-",
+              "text": "Listening",
+              "marks": null
+            },
+            {
+              "label": "b-",
+              "text": "Formal communication",
+              "marks": null
+            },
+            {
+              "label": "c-",
+              "text": "Oral Communication",
+              "marks": null
+            },
+            {
+              "label": "d-",
+              "text": "Telephonic Communication",
+              "marks": null
+            },
+            {
+              "label": "e-",
+              "text": "Internal communication",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C.",
+      "subheading": null,
+      "instructions": "(2x7.5 marks)",
+      "questions": [
+        {
+          "num": "Q3.",
+          "text": "What is Presentation? Give suitable guidelines for a good and effective presentation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "What is communication path or process? Explain in detail.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "What are barriers to communication? How can you overcome the barriers to communication?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "What are group discussions? How will you plan and conduct a group discussion?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "location": "header",
+      "printed_text": "1:30 Hours",
+      "corrected_text": "2:30 Hours",
+      "kind": "handwritten_override",
+      "likely_intent": "genuine_correction"
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "Handwritten digit '2' written over printed '1' in Time Allowed field."
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "minor_errata",
+    "score": 94,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [
+      "'1:30 Hours' corrected to '2:30 Hours' in scan (header)"
+    ],
+    "warnings": []
+  },
+  "id": "01f014c37a9c",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 01/Business Communication [imba-105(2014)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-14T08:57:36",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2014\nSchool of Management\nIMBA I SEMESTER\nIMBA 105\nBusiness Communication\n2:30 Hours\n30\nNote: Attempt All Questions from Sections A, B, and any two questions from section C.\nSECTION: A.\n(10 marks)\nQ1. What is business communication? Discuss the essential features of business communication. Why is communication important in modern day business?\nQ1. Explain the purpose and role of business communication?\nSECTION: B.\n(5marks)\nQ2. Write short notes on the following\na- Listening\nb- Formal communication\nc- Oral Communication\nd- Telephonic Communication\ne- Internal communication\nSECTION: C.\n(2x7.5 marks)\nQ3. What is Presentation? Give suitable guidelines for a good and effective presentation.\nQ3. What is communication path or process? Explain in detail.\nQ4. What are barriers to communication? How can you overcome the barriers to communication?\nQ4. What are group discussions? How will you plan and conduct a group discussion?"
+}

@@ -1,0 +1,161 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Final Semester Exam 2016 December",
+  "academic_year": null,
+  "school_department": null,
+  "program": "MSc (Economics) 7th Semester MA (Economics) 1st Semester",
+  "course_code": "SSEI-531 SSEI 511",
+  "course_title": "Macroeconomics-1 Advances Macroeconomics-1",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": "(Very Short Answers) Attempt All Questions",
+      "instructions": "(2x5=10)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "What are Automatic stabilizers in the Economy? Explain with example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Draw a diagram and explain ‘Liquidity Trap’.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Differentiate between ‘Depreciation and Devaluation’ of currency.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "Explain Any One Duration factor responsible for Full Employment in the economy.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q5.",
+          "text": "Explain Any 2 assumptions of Mundell Fleming Model.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": "(Medium Answers) Attempt Any 4 Questions",
+      "instructions": "(5x4=20)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Explain how will the economy achieve equilibrium with the help of IS and LM curve?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Explain the components of ‘Balance of Payment’.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "What do you understand by Inside Lag? Is it longer in Fiscal policy or Monetary policy?Explain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "Explain with the help of a diagram how Expanding Fiscal Policy affects Private Investment, Interest rate and Growth in the economy.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q5.",
+          "text": "Draw a diagram and explain how an economy will find most suitable Consumption Expenditure under ‘Golden Rule’ .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": "(Long Answers) Attempt Any 2 Questions",
+      "instructions": "(10x2=20)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Discuss Endogenous growth theory and give its main differences with Exogenous growth theory (Neo Classical Growth theory)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Differentiate between Real and Nominal Exchange rate. How does the government maintain stability in exchange rate when exchange rate in the market rises above or below the fixed exchange rate?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": null,
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Discuss the effect of wage cut on unemployment as explained by Classical Thinkers. Did JM Keynes differ from the view? Explain how?",
+              "marks": "(6)"
+            },
+            {
+              "label": "b)",
+              "text": "Discuss the implications of Unemployment in the economy.",
+              "marks": "(4)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "14/12/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "46cd0fccc226",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 07/Advances Macroeconomics-1 [SSEI 531, SSEI 511].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-14T08:54:13",
+  "plain_text": "Doon University\nFinal Semester Exam 2016 December\nMSc (Economics) 7th Semester MA (Economics) 1st Semester\nSSEI-531 SSEI 511\nMacroeconomics-1 Advances Macroeconomics-1\n3 Hours\n50\nSECTION A\n(Very Short Answers) Attempt All Questions\n(2x5=10)\nQ1. What are Automatic stabilizers in the Economy? Explain with example.\nQ2. Draw a diagram and explain ‘Liquidity Trap’.\nQ3. Differentiate between ‘Depreciation and Devaluation’ of currency.\nQ4. Explain Any One Duration factor responsible for Full Employment in the economy.\nQ5. Explain Any 2 assumptions of Mundell Fleming Model.\nSECTION B\n(Medium Answers) Attempt Any 4 Questions\n(5x4=20)\nQ1. Explain how will the economy achieve equilibrium with the help of IS and LM curve?\nQ2. Explain the components of ‘Balance of Payment’.\nQ3. What do you understand by Inside Lag? Is it longer in Fiscal policy or Monetary policy?Explain.\nQ4. Explain with the help of a diagram how Expanding Fiscal Policy affects Private Investment, Interest rate and Growth in the economy.\nQ5. Draw a diagram and explain how an economy will find most suitable Consumption Expenditure under ‘Golden Rule’ .\nSECTION C\n(Long Answers) Attempt Any 2 Questions\n(10x2=20)\nQ1. Discuss Endogenous growth theory and give its main differences with Exogenous growth theory (Neo Classical Growth theory)\nQ2. Differentiate between Real and Nominal Exchange rate. How does the government maintain stability in exchange rate when exchange rate in the market rises above or below the fixed exchange rate?\nQ3. None\na) Discuss the effect of wage cut on unemployment as explained by Classical Thinkers. Did JM Keynes differ from the view? Explain how?\nb) Discuss the implications of Unemployment in the economy."
+}

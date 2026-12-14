@@ -1,0 +1,115 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Fifth Semester; 2012",
+  "academic_year": "2012",
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated (German)",
+  "course_code": "SLG-301",
+  "course_title": "Themes in German Literature",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "(5 X 3 = 15)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Welcher literarischen Epoche wird das Gedicht Die Götter Griechenlands von Friedrich Schiller zugeordnet?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Wer hat die Verserzählung Musarion oder die Philosophie der Grazien geschrieben?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Wann wurde Klopstocks Ode Der Zürchersee veröffentlicht?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "(10 X 2 = 20) Beantworten Sie beliebige zwei von den folgenden Fragen!",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Beschreiben Sie kurz, worum es im Gedicht Thränen des Vaterlands von Andreas Gryphius geht?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Wie lässt das antike Zeitalter nach dem Gedicht Die Götter Griechenlands sich von der modernen Zeit unterscheiden?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Beschreiben Sie den Hauptcharakter von Lessings Ideendrama Nathan der Weise?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "(15 X 1 = 15)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Was für ein Roman ist Goethes Die Leiden des jungen Werthers? Wer hat früher noch solche Romane geschrieben? Wie ist Goethes Werther anders als die früheren solchen Romane? Gehen Sie kurz auf die zeitgeschichtliche Wirkung von Goethes Werther ein! oder",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Was ist das Hauptthema von Lessings Ideendrama Nathan der Weise? Bitte legen Sie den Inhalt dieses Dramas in seinen zeitgeschichtlichen Rahmen und diskutieren Sie die Bedeutsamkeit dieses Drama für unsere Zeit!",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "6/12/2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "95b07dd9b70b",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 05/Themes in German Literature [slg-301].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-14T09:03:41",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Fifth Semester; 2012\n2012\nSchool of Languages\nM.A. Integrated (German)\nSLG-301\nThemes in German Literature\n3 Hours\n50\nSection A\n(5 X 3 = 15)\n1 Welcher literarischen Epoche wird das Gedicht Die Götter Griechenlands von Friedrich Schiller zugeordnet?\n2 Wer hat die Verserzählung Musarion oder die Philosophie der Grazien geschrieben?\n3 Wann wurde Klopstocks Ode Der Zürchersee veröffentlicht?\nSection B\n(10 X 2 = 20) Beantworten Sie beliebige zwei von den folgenden Fragen!\n1 Beschreiben Sie kurz, worum es im Gedicht Thränen des Vaterlands von Andreas Gryphius geht?\n2 Wie lässt das antike Zeitalter nach dem Gedicht Die Götter Griechenlands sich von der modernen Zeit unterscheiden?\n3 Beschreiben Sie den Hauptcharakter von Lessings Ideendrama Nathan der Weise?\nSection C\n(15 X 1 = 15)\n1 Was für ein Roman ist Goethes Die Leiden des jungen Werthers? Wer hat früher noch solche Romane geschrieben? Wie ist Goethes Werther anders als die früheren solchen Romane? Gehen Sie kurz auf die zeitgeschichtliche Wirkung von Goethes Werther ein! oder\n2 Was ist das Hauptthema von Lessings Ideendrama Nathan der Weise? Bitte legen Sie den Inhalt dieses Dramas in seinen zeitgeschichtlichen Rahmen und diskutieren Sie die Bedeutsamkeit dieses Drama für unsere Zeit!"
+}

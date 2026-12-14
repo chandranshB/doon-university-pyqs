@@ -1,0 +1,162 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, Second Semester 2013",
+  "academic_year": "Second Semester 2013",
+  "school_department": "School of Languages",
+  "program": "M.A. (German)",
+  "course_code": "SLG-110",
+  "course_title": "India and Germany since 1947",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "(Marks: 2 X 7 = 14)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "When was the Berlin Wall constructed and when did it fall?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "How are the two theatrical performances – Ballet and Opera different from each-other?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What was the official name of Eastern Germany?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What were the four occupation forces which took over Germany after the World War II?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What were the two currencies in East and West Germany after the currency reform?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "When did the Student’s Revolution take place in Germany?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "What kind of a pyramid do you get when you arrange the different age-groups of German population starting with the youngest at the bottom?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Answer any four of the following questions: (Marks: 4 X 4 = 16)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What are the main types of schools in Germany? How are they different from each-other?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is the taxonomic division of the post-war German literature? What is this division based on?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "How did the Greens emerge as a political movement and party?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is the importance of the APO in German history?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What is German government doing to change the present demographic trends of its society?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "Answer any two of the following questions: (Marks: 10 X 2 = 20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What are the main institutions of higher education in Germany? Present a comprehensive picture of higher education in Germany while comparing it with the Indian system.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Illustrate in chronological order the major historical developments of the 1960s in Germany and show its impact on the German society, education and politics.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "How did Germany get divided into Eastern and Western Germany in 1949 and how did it get reunified in 1990? What were the reasons for division and reunification?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "b2708e082d29",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 02/India and Germany since 1947 [slg-110(2013)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-14T08:57:55",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, Second Semester 2013\nSecond Semester 2013\nSchool of Languages\nM.A. (German)\nSLG-110\nIndia and Germany since 1947\n3 Hours\n50\nSECTION: A\n(Marks: 2 X 7 = 14)\n1 When was the Berlin Wall constructed and when did it fall?\n2 How are the two theatrical performances – Ballet and Opera different from each-other?\n3 What was the official name of Eastern Germany?\n4 What were the four occupation forces which took over Germany after the World War II?\n5 What were the two currencies in East and West Germany after the currency reform?\n6 When did the Student’s Revolution take place in Germany?\n7 What kind of a pyramid do you get when you arrange the different age-groups of German population starting with the youngest at the bottom?\nSECTION: B\nAnswer any four of the following questions: (Marks: 4 X 4 = 16)\n1 What are the main types of schools in Germany? How are they different from each-other?\n2 What is the taxonomic division of the post-war German literature? What is this division based on?\n3 How did the Greens emerge as a political movement and party?\n4 What is the importance of the APO in German history?\n5 What is German government doing to change the present demographic trends of its society?\nSECTION: C\nAnswer any two of the following questions: (Marks: 10 X 2 = 20)\n1 What are the main institutions of higher education in Germany? Present a comprehensive picture of higher education in Germany while comparing it with the Indian system.\n2 Illustrate in chronological order the major historical developments of the 1960s in Germany and show its impact on the German society, education and politics.\n3 How did Germany get divided into Eastern and Western Germany in 1949 and how did it get reunified in 1990? What were the reasons for division and reunification?"
+}

@@ -1,0 +1,103 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Second Semester, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Languages",
+  "program": "M.A Integrated Japanese",
+  "course_code": "SLJ-307",
+  "course_title": "Essay and Letter Writing",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "5 月 31 日（火）はあなたの誕生日です。誕生日パーティーをしようと思います。\nクラスメイトを招待するメールを書きなさい。\n件名も書き、E-mail を書くのと同じレイアウトにすること。",
+          "marks": "(10 点)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "2",
+          "text": "次のメールが届きました。返信のメールを書きなさい。\n件名も書き、E-mail を書くのと同じフォーマットにすること。\n\n件名：イベントに協力してくださいませんか\n\n○○さん\n\n初めてメールいたします。\nABC スクールで日本語を教えている、田中と申します。\n\nABC スクールは、6 月 10 日に文化祭を企画しています。\n子どもたちに色々な文化の紹介をするためのプログラムで、\n現在、イベントを手伝ってくださる方を募集しています。\n\n先日、ドゥーン大学の武藤先生に、\n4 月に行われた文化祭\" DOKI DOKI \" の写真を見せていただきました。\n大変すてきなイベントで、\n私たちの学校でも、日本文化を紹介していただけたらと思いました。\nぜひ、お手伝いいただけないでしょうか。\n\nお返事お待ちしています。よろしくお願いいたします。\n\nABC スクール\n田中 めぐみ",
+          "marks": "(20 点)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "もうすぐ大学を卒業します。お世話になった先生にメールを書きなさい。件名も書き、E-mail を書くのと同じレイアウトにすること。",
+          "marks": "(20 点)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "■時間が余ったら書いてください■",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1)",
+              "text": "日本語を勉強して、良かったことは何ですか。",
+              "marks": null
+            },
+            {
+              "label": "2)",
+              "text": "ガイドブックを作るプロジェクトはどうでしたか。",
+              "marks": null
+            },
+            {
+              "label": "3)",
+              "text": "これからも日本語を勉強しますか。",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "25/5/2016"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "39907dbf0ffb",
+  "source_path": "01_Question_Papers (PYQs)/Department of Japanese Studies/Semester 02/Essay and Letter Writing [slj-307]_642.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-14T09:07:54",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Second Semester, 2016\n2016\nSchool of Languages\nM.A Integrated Japanese\nSLJ-307\nEssay and Letter Writing\n3 Hours\n50\nSECTION: A\n1 5 月 31 日（火）はあなたの誕生日です。誕生日パーティーをしようと思います。\nクラスメイトを招待するメールを書きなさい。\n件名も書き、E-mail を書くのと同じレイアウトにすること。\nSECTION: B\n2 次のメールが届きました。返信のメールを書きなさい。\n件名も書き、E-mail を書くのと同じフォーマットにすること。\n\n件名：イベントに協力してくださいませんか\n\n○○さん\n\n初めてメールいたします。\nABC スクールで日本語を教えている、田中と申します。\n\nABC スクールは、6 月 10 日に文化祭を企画しています。\n子どもたちに色々な文化の紹介をするためのプログラムで、\n現在、イベントを手伝ってくださる方を募集しています。\n\n先日、ドゥーン大学の武藤先生に、\n4 月に行われた文化祭\" DOKI DOKI \" の写真を見せていただきました。\n大変すてきなイベントで、\n私たちの学校でも、日本文化を紹介していただけたらと思いました。\nぜひ、お手伝いいただけないでしょうか。\n\nお返事お待ちしています。よろしくお願いいたします。\n\nABC スクール\n田中 めぐみ\nSECTION: C\n1 もうすぐ大学を卒業します。お世話になった先生にメールを書きなさい。件名も書き、E-mail を書くのと同じレイアウトにすること。\n2 ■時間が余ったら書いてください■\n1) 日本語を勉強して、良かったことは何ですか。\n2) ガイドブックを作るプロジェクトはどうでしたか。\n3) これからも日本語を勉強しますか。"
+}

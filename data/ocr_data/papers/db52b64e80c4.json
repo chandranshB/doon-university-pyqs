@@ -1,0 +1,376 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Term Examination",
+  "academic_year": "Second Semester, 2016-2017",
+  "school_department": "School of Languages",
+  "program": "MA Integrated",
+  "course_code": "EES-110",
+  "course_title": "Environmental Studies",
+  "time_allowed": "2:00 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt Questions from all sections :A,B,C"
+  ],
+  "sections": [
+    {
+      "heading": "Section A : Objective type questions (attempt all)",
+      "subheading": null,
+      "instructions": "(10x1 =10)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Which of the following National Parks do not have tigers as their main wildlife –",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Gir",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Corbett",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Dudwa",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Ranthambore",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q2.",
+          "text": "Western Ghats are very rich in endemic species of –",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Birds",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Lions",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Amphibians",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Turtles",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q3.",
+          "text": "In an ecosystem ,which one shows one way passage-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Nitrogen",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "water",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "energy",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "carbon",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q4.",
+          "text": "Red Data Book giving the list of endangered species of plants and animals is published by –",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "UNESCO",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "IUCN",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "WHO",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "none",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q5.",
+          "text": "The Biosphere Reserve situated in Uttarakhand is –",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Nilgiri",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Nandadevi",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Valley of flower",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "all",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q6.",
+          "text": "The species that are considered in imminent danger of extinction are known as –",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Threatened",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Vulnerable",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Endangered",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Rare",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q7.",
+          "text": "The darker zones in lakes where light penetration is negligible is called –",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Littoral zone",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Limnetic zone",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Profoundal zone",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Aphotic zone",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q8.",
+          "text": "The organisms feeding on dead organisms are called –",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Autotrophs-",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Carnivores-",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Detritivores-",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Omnivores",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q9",
+          "text": "Which of the following conceptual spheres of the environment is having the least storage capacity for living matter ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Atmosphere",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "hydrosphere",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "lithosphere",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "biosphere",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q10.",
+          "text": "Most plants absorb nitrogen from the soil in the form of-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Nitrites",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "nitrates",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "ammonia",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "free nitrogen",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B : Attempt all questions .",
+      "subheading": null,
+      "instructions": "(3x4=12)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Define environment. What are the main segments of the environment?Explain them.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Define productivity and its types .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Explain the direct and indirect value of biodiversity.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C : Attempt any one question .",
+      "subheading": null,
+      "instructions": "(1x8=8)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "What are the hot spots of the biodiversity? Briefly describe the conservation of biodiversity.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Define ecosystem and its types . Describe the characteristics features and structure of the ocean ecosystem.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "25-372"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "db52b64e80c4",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 02/Environmental Studies [EES 110]_1577.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-14T08:58:56",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Term Examination\nSecond Semester, 2016-2017\nSchool of Languages\nMA Integrated\nEES-110\nEnvironmental Studies\n2:00 hours\n30\nNote: Attempt Questions from all sections :A,B,C\nSection A : Objective type questions (attempt all)\n(10x1 =10)\nQ1. Which of the following National Parks do not have tigers as their main wildlife –\na) Gir\nb) Corbett\nc) Dudwa\nd) Ranthambore\nQ2. Western Ghats are very rich in endemic species of –\na) Birds\nb) Lions\nc) Amphibians\nd) Turtles\nQ3. In an ecosystem ,which one shows one way passage-\na) Nitrogen\nb) water\nc) energy\nd) carbon\nQ4. Red Data Book giving the list of endangered species of plants and animals is published by –\na) UNESCO\nb) IUCN\nc) WHO\nd) none\nQ5. The Biosphere Reserve situated in Uttarakhand is –\na) Nilgiri\nb) Nandadevi\nc) Valley of flower\nd) all\nQ6. The species that are considered in imminent danger of extinction are known as –\na) Threatened\nb) Vulnerable\nc) Endangered\nd) Rare\nQ7. The darker zones in lakes where light penetration is negligible is called –\na) Littoral zone\nb) Limnetic zone\nc) Profoundal zone\nd) Aphotic zone\nQ8. The organisms feeding on dead organisms are called –\na) Autotrophs-\nb) Carnivores-\nc) Detritivores-\nd) Omnivores\nQ9 Which of the following conceptual spheres of the environment is having the least storage capacity for living matter ?\na) Atmosphere\nb) hydrosphere\nc) lithosphere\nd) biosphere\nQ10. Most plants absorb nitrogen from the soil in the form of-\na) Nitrites\nb) nitrates\nc) ammonia\nd) free nitrogen\nSECTION B : Attempt all questions .\n(3x4=12)\nQ1. Define environment. What are the main segments of the environment?Explain them.\nQ2. Define productivity and its types .\nQ3. Explain the direct and indirect value of biodiversity.\nSECTION C : Attempt any one question .\n(1x8=8)\nQ1. What are the hot spots of the biodiversity? Briefly describe the conservation of biodiversity.\nQ2. Define ecosystem and its types . Describe the characteristics features and structure of the ocean ecosystem."
+}

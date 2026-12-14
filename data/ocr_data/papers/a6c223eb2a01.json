@@ -1,0 +1,201 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Midsem Examination, 2014",
+  "academic_year": "2014",
+  "school_department": "School of Environment & Natural Resources",
+  "program": "M.Tech. (Environmental Technology)",
+  "course_code": "ETC: 550",
+  "course_title": "Basic Instrumentation in Environment Science and Engineering",
+  "time_allowed": "2:00 h",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A: 10 marks",
+      "subheading": null,
+      "instructions": "Attempt any 10 question (each carry 1 marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Name one Classical technique for each Separation, Quantitative and Qualitative analysis",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Flame test is a ............ technique.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Write one source of determinate error.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Name three Acid-Base theories.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "The conductance C, of a salt solution ............, with its dilution.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "The intensity of transmitted light is observed in ............ technique.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "The ‘Glass Electrode’ is used for.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Which two acids are used in Kjeldahl analysis?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "What is the TDS of fresh water in ppm?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "Write the name of a Complexing agent?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "11",
+          "text": "How can you correct a determinate error?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B: 10 marks",
+      "subheading": null,
+      "instructions": "Attempt any five questions (each carry 2 marks). Answer within 100 words.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "If, 500 ml of a solution contains 24.5 g H2SO4 the molarity and normality are.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What are conjugated acid-base pair. Give one example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What are the Complexometric titrations?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Write a relation for standard deviation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Calculate the weight of Na present in 50.0 g of Na2SO4",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "What is the difference between Qualitative and Quantitative Analytical technique? Explain with examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C: 10 marks",
+      "subheading": null,
+      "instructions": "Attempt any two questions. (Each carry 5 marks). Answer within 200 words.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is Conductometry? And what are the factors affected the conductance of a solution.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What are buffers? Explain different type of buffers with example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "The tin-and zinc contents of a brass sample are analyzed with the following results: (a) Zn: 33.27, 33.37, and 33.34% and (b) Sn: 0.022, 0.025 and 0.026%. Calculate the standard deviation in each analysis.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "Semester III"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 17,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 17 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "a6c223eb2a01",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/M.Tech/Semester 01/Basic Instrumentation In Environment Science and Engineering [etc-550].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-14T09:06:13",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMidsem Examination, 2014\n2014\nSchool of Environment & Natural Resources\nM.Tech. (Environmental Technology)\nETC: 550\nBasic Instrumentation in Environment Science and Engineering\n2:00 h\n30\nSection A: 10 marks\nAttempt any 10 question (each carry 1 marks)\n1 Name one Classical technique for each Separation, Quantitative and Qualitative analysis\n2 Flame test is a ............ technique.\n3 Write one source of determinate error.\n4 Name three Acid-Base theories.\n5 The conductance C, of a salt solution ............, with its dilution.\n6 The intensity of transmitted light is observed in ............ technique.\n7 The ‘Glass Electrode’ is used for.\n8 Which two acids are used in Kjeldahl analysis?\n9 What is the TDS of fresh water in ppm?\n10 Write the name of a Complexing agent?\n11 How can you correct a determinate error?\nSection B: 10 marks\nAttempt any five questions (each carry 2 marks). Answer within 100 words.\n1 If, 500 ml of a solution contains 24.5 g H2SO4 the molarity and normality are.\n2 What are conjugated acid-base pair. Give one example.\n3 What are the Complexometric titrations?\n4 Write a relation for standard deviation.\n5 Calculate the weight of Na present in 50.0 g of Na2SO4\n6 What is the difference between Qualitative and Quantitative Analytical technique? Explain with examples.\nSection C: 10 marks\nAttempt any two questions. (Each carry 5 marks). Answer within 200 words.\n1 What is Conductometry? And what are the factors affected the conductance of a solution.\n2 What are buffers? Explain different type of buffers with example.\n3 The tin-and zinc contents of a brass sample are analyzed with the following results: (a) Zn: 33.27, 33.37, and 33.34% and (b) Sn: 0.022, 0.025 and 0.026%. Calculate the standard deviation in each analysis."
+}

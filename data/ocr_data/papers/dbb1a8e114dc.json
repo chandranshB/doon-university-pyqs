@@ -1,0 +1,143 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2014",
+  "academic_year": null,
+  "school_department": "Department of Economics",
+  "program": "M.Sc. (Economics) First Semester",
+  "course_code": "SSEI- 110",
+  "course_title": "Microeconomics-I",
+  "time_allowed": "2 Hrs.",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": null,
+      "instructions": "All questions are compulsory and carry equal marks. Answer TRUE or FALSE and give reason for your answer. (Marks: 1x6=6)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "ONGC is an industry",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        },
+        {
+          "num": "2.",
+          "text": "Demand is a function of ONLY the price of the product.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        },
+        {
+          "num": "3.",
+          "text": "According to Cardinal Utility Theory, consumer is in equilibrium when the MU of good x is equal to the price of the good.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        },
+        {
+          "num": "4.",
+          "text": "The Indifference Curve for two goods complementary to each other is a straight line.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        },
+        {
+          "num": "5.",
+          "text": "The Revealed Preference Theory was postulated by Hicks.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        },
+        {
+          "num": "6.",
+          "text": "When the Income elasticity of a good is greater than one, it can be termed as a luxury good.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": null,
+      "instructions": "Answer any THREE. Word limit: 250 words (Marks: 3x4=12)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "State the properties of an Indifference Curve.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        },
+        {
+          "num": "2.",
+          "text": "If Good A and Good B are substitute goods how will an increase in the price of Good A change the demand for Good B. What is the value of the cross elasticity of demand for the two goods?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        },
+        {
+          "num": "3.",
+          "text": "Define Marginal Rate of Substitution of good x for good y. What is the logic behind Diminishing Marginal Rate of Substitution?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        },
+        {
+          "num": "4.",
+          "text": "Show using suitable diagram why Indifference curves cannot intersect.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C",
+      "subheading": null,
+      "instructions": "Attempt any ONE Question. Word limit: 700 words (Marks: 1x12=12)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Define the budget of a consumer. Show diagrammatically how a consumer attains equilibrium according to the Indifference Curve Theory.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        },
+        {
+          "num": "2.",
+          "text": "Explain the Revealed Preference Theory using suitable diagram.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "dbb1a8e114dc",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 01/Microeconomics -I [ssei-110].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-14T08:22:30",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2014\nDepartment of Economics\nM.Sc. (Economics) First Semester\nSSEI- 110\nMicroeconomics-I\n2 Hrs.\n30\nNote: Attempt All Questions from Sections A,B,C.\nSECTION : A\nAll questions are compulsory and carry equal marks. Answer TRUE or FALSE and give reason for your answer. (Marks: 1x6=6)\n1. ONGC is an industry\n2. Demand is a function of ONLY the price of the product.\n3. According to Cardinal Utility Theory, consumer is in equilibrium when the MU of good x is equal to the price of the good.\n4. The Indifference Curve for two goods complementary to each other is a straight line.\n5. The Revealed Preference Theory was postulated by Hicks.\n6. When the Income elasticity of a good is greater than one, it can be termed as a luxury good.\nSECTION : B\nAnswer any THREE. Word limit: 250 words (Marks: 3x4=12)\n1. State the properties of an Indifference Curve.\n2. If Good A and Good B are substitute goods how will an increase in the price of Good A change the demand for Good B. What is the value of the cross elasticity of demand for the two goods?\n3. Define Marginal Rate of Substitution of good x for good y. What is the logic behind Diminishing Marginal Rate of Substitution?\n4. Show using suitable diagram why Indifference curves cannot intersect.\nSECTION : C\nAttempt any ONE Question. Word limit: 700 words (Marks: 1x12=12)\n1. Define the budget of a consumer. Show diagrammatically how a consumer attains equilibrium according to the Indifference Curve Theory.\n2. Explain the Revealed Preference Theory using suitable diagram."
+}

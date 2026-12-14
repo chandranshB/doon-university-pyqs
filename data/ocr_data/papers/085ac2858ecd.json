@@ -1,0 +1,161 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Third Semester; 2012",
+  "academic_year": "2012",
+  "school_department": "School Of Languages",
+  "program": "MA Integrated (Chinese)",
+  "course_code": "SLC-205",
+  "course_title": "Contemporary China (1949 onwards)",
+  "time_allowed": "3 hour",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt all Questions from Section A, B, and C"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION – A",
+      "subheading": null,
+      "instructions": "(Attempt all Questions) (in 300 words)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "In Mao’s view, why the “thought Reform” was necessary to build socialism in China?",
+          "marks": "(Marks: 10 x 1=10)",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION – B",
+      "subheading": null,
+      "instructions": "(Attempt all Questions) (in 300 words)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Discuss, how Mao’s thesis of “Agrarian Socialism” clashed with Liu Shaoqi’s thesis of Industrial Development”?",
+          "marks": "(Marks: 10 x 1=10)",
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "The Cultural Revolution was a “Decade of disaster”, Why? Do you agree with it or not.",
+          "marks": "(Marks: 10 x 1=10)",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION – C",
+      "subheading": null,
+      "instructions": "(Attempt all Questions) (in 300 words) (Marks: 2.5 x 4=10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Write short notes on the following topics (with 75 words each)",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "The CPC’S 8th party Congress (1956)",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "The CPC’S 9th party Congress (1969)",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "The Lin Biao affair (1971)",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "The CPC’S10th Party Congress (1973)",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2.",
+          "text": "Write the correct answer in your answer sheet.",
+          "marks": "(Marks: 1 x 10=10)",
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Which year the PRC was founded?",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Mao’s main domain was peasantry or Industrial worker?",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Liu Shaoqi was pro Soviet Union or anti Soviet Union.?",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Which year was China’s First Five year plan declared?",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "Which year Mao did suggest the idea of “Agricultural Co-operativization”?",
+              "marks": null
+            },
+            {
+              "label": "6.",
+              "text": "Which year, the Sino-Soviet treaty of friendship, between the Soviet Union and China was Concluded?",
+              "marks": null
+            },
+            {
+              "label": "7.",
+              "text": "What was the period of the Second Five year plan in China?",
+              "marks": null
+            },
+            {
+              "label": "8.",
+              "text": "Which year was held the famous LuShan Conference in China?",
+              "marks": null
+            },
+            {
+              "label": "9.",
+              "text": "Who identified the Cultural Revolution as a “Decade of Disaster”?",
+              "marks": null
+            },
+            {
+              "label": "10.",
+              "text": "The Gang of Four supported Mao’s radical politics or opposed it?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 610,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "085ac2858ecd",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 03/Contemporary China (1949 Onwards) [slc-205]_1307.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-14T08:23:17",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Third Semester; 2012\n2012\nSchool Of Languages\nMA Integrated (Chinese)\nSLC-205\nContemporary China (1949 onwards)\n3 hour\n50\nAttempt all Questions from Section A, B, and C\nSECTION – A\n(Attempt all Questions) (in 300 words)\n1. In Mao’s view, why the “thought Reform” was necessary to build socialism in China?\nSECTION – B\n(Attempt all Questions) (in 300 words)\n1. Discuss, how Mao’s thesis of “Agrarian Socialism” clashed with Liu Shaoqi’s thesis of Industrial Development”?\n2. The Cultural Revolution was a “Decade of disaster”, Why? Do you agree with it or not.\nSECTION – C\n(Attempt all Questions) (in 300 words) (Marks: 2.5 x 4=10)\n1. Write short notes on the following topics (with 75 words each)\n1. The CPC’S 8th party Congress (1956)\n2. The CPC’S 9th party Congress (1969)\n3. The Lin Biao affair (1971)\n4. The CPC’S10th Party Congress (1973)\n2. Write the correct answer in your answer sheet.\n1. Which year the PRC was founded?\n2. Mao’s main domain was peasantry or Industrial worker?\n3. Liu Shaoqi was pro Soviet Union or anti Soviet Union.?\n4. Which year was China’s First Five year plan declared?\n5. Which year Mao did suggest the idea of “Agricultural Co-operativization”?\n6. Which year, the Sino-Soviet treaty of friendship, between the Soviet Union and China was Concluded?\n7. What was the period of the Second Five year plan in China?\n8. Which year was held the famous LuShan Conference in China?\n9. Who identified the Cultural Revolution as a “Decade of Disaster”?\n10. The Gang of Four supported Mao’s radical politics or opposed it?"
+}
