@@ -1,0 +1,159 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, Second Semester, 2016-17",
+  "academic_year": "2016-17",
+  "school_department": "School of Physical Sciences",
+  "program": "Core Physics 5 Years (Integrated) MSc Programmes",
+  "course_code": "PHC-102",
+  "course_title": "Mechanics",
+  "time_allowed": "3 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A and B. There is choice in section C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "(Marks: 2 X 4 =8)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Give two examples to illustrate the law of conservation of linear momentum with explanation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "With what velocity should a rocket move so that every year spent on it corresponds to four years on earth?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What is damping? On what factors the damping depends?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "State the postulates of special theory of relativity.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(Marks: 4 X 3=12)",
+      "questions": [
+        {
+          "num": "5.",
+          "text": null,
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "What do you mean by angular momentum. Explain the geometrical meaning of angular momentum.",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Calculate the work done per unit volume of a body for volumetric strain.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "6.",
+          "text": "Differentiate between simple harmonic oscillator, damped oscillator and driven oscillator. Prove that total energy of a simple harmonic oscillator is constant.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Discuss fully the Michelson -Morley experiment with important results obtained from it.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "(Attempt any part from e or f) (Marks: 10)",
+      "questions": [
+        {
+          "num": "8.",
+          "text": "Solve the following parts:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "A solid cylinder of radius 5 cm is converted into a hollow cylinder of same mass and length and external radius 7 cm. If the restoring couple per unit radian twist in original cylinder, is C, deduce the same for the new hollow cylinder.",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "A particle is subjected to a central force \\( F = Ae^{-\\alpha r} \\) where \\( A \\) and \\( \\alpha \\) are constants. Calculate the potential energy associated with force.",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "A particle of mass 100 gm is placed in a field of potential \\( U = 5x^2 + 10 \\) ergs/gm. Find the frequency.",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "A solid cylinder of mass 20 kg rotates about its axis with angular speed 100 rad s\\(^{-1}\\). The radius of cylinder is 0.25 m. What is kinetic energy associated with its rotation?",
+              "marks": null
+            },
+            {
+              "label": "(e)",
+              "text": "State Kepler's law of planetary motion.",
+              "marks": null
+            },
+            {
+              "label": "(f)",
+              "text": "OR Obtain the formula for relativistic length contraction.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "14/12/78"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "4fcf28f46e1b",
+  "source_path": "01_Question_Papers (PYQs)/Department of Physics/M.Sc- Integrated Physics/Semester 02/Mechanics [phc102].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-15T06:07:34",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, Second Semester, 2016-17\n2016-17\nSchool of Physical Sciences\nCore Physics 5 Years (Integrated) MSc Programmes\nPHC-102\nMechanics\n3 Hours\n30\nNote: Attempt All Questions from Sections A and B. There is choice in section C.\nSECTION: A\n(Marks: 2 X 4 =8)\n1. Give two examples to illustrate the law of conservation of linear momentum with explanation.\n2. With what velocity should a rocket move so that every year spent on it corresponds to four years on earth?\n3. What is damping? On what factors the damping depends?\n4. State the postulates of special theory of relativity.\nSECTION: B\n(Marks: 4 X 3=12)\n5. None\n(a) What do you mean by angular momentum. Explain the geometrical meaning of angular momentum.\n(b) Calculate the work done per unit volume of a body for volumetric strain.\n6. Differentiate between simple harmonic oscillator, damped oscillator and driven oscillator. Prove that total energy of a simple harmonic oscillator is constant.\n7. Discuss fully the Michelson -Morley experiment with important results obtained from it.\nSECTION: C\n(Attempt any part from e or f) (Marks: 10)\n8. Solve the following parts:\n(a) A solid cylinder of radius 5 cm is converted into a hollow cylinder of same mass and length and external radius 7 cm. If the restoring couple per unit radian twist in original cylinder, is C, deduce the same for the new hollow cylinder.\n(b) A particle is subjected to a central force \\( F = Ae^{-\\alpha r} \\) where \\( A \\) and \\( \\alpha \\) are constants. Calculate the potential energy associated with force.\n(c) A particle of mass 100 gm is placed in a field of potential \\( U = 5x^2 + 10 \\) ergs/gm. Find the frequency.\n(d) A solid cylinder of mass 20 kg rotates about its axis with angular speed 100 rad s\\(^{-1}\\). The radius of cylinder is 0.25 m. What is kinetic energy associated with its rotation?\n(e) State Kepler's law of planetary motion.\n(f) OR Obtain the formula for relativistic length contraction."
+}

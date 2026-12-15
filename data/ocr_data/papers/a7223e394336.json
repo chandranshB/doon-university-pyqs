@@ -1,0 +1,264 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Second Semester, 2015-16",
+  "academic_year": "2015-16",
+  "school_department": "School of Physical Sciences",
+  "program": "2-Years MSc Program",
+  "course_code": "PHC-454",
+  "course_title": "Atomic and Molecular Physics",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "(Marks: 1 X 6 = 6)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "The ratio of frequencies of the first line of the Lyman series and first line of Balmer series is",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(A)",
+              "text": "27/5",
+              "marks": null
+            },
+            {
+              "label": "(B)",
+              "text": "27/8",
+              "marks": null
+            },
+            {
+              "label": "(C)",
+              "text": "8/27",
+              "marks": null
+            },
+            {
+              "label": "(D)",
+              "text": "5/27",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2.",
+          "text": "The Bohr formula is utilized to calculate ionization energy. He atom is found to yield a result higher than experimental value because of",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(A)",
+              "text": "Electron-electron interaction",
+              "marks": null
+            },
+            {
+              "label": "(B)",
+              "text": "Spin-orbit interaction",
+              "marks": null
+            },
+            {
+              "label": "(C)",
+              "text": "Spin-spin interaction",
+              "marks": null
+            },
+            {
+              "label": "(D)",
+              "text": "None of the above",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3.",
+          "text": "The maximum number of electron in a subshell with orbital quantum number l is",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(A)",
+              "text": "(2l+1)",
+              "marks": null
+            },
+            {
+              "label": "(B)",
+              "text": "2(2l-1)",
+              "marks": null
+            },
+            {
+              "label": "(C)",
+              "text": "2(2l+1)",
+              "marks": null
+            },
+            {
+              "label": "(D)",
+              "text": "l(l+1)",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "4.",
+          "text": "The magnetic moment associated with first orbit in hydrogen atom is given by",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(A)",
+              "text": "h / 4πme",
+              "marks": null
+            },
+            {
+              "label": "(B)",
+              "text": "4πme / h",
+              "marks": null
+            },
+            {
+              "label": "(C)",
+              "text": "eh / 4πm",
+              "marks": null
+            },
+            {
+              "label": "(D)",
+              "text": "eh / 4π",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "5.",
+          "text": "For an atom in the state of $^2D_{5/2}$ the Lande g factor should be",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(A)",
+              "text": "2",
+              "marks": null
+            },
+            {
+              "label": "(B)",
+              "text": "1.75",
+              "marks": null
+            },
+            {
+              "label": "(C)",
+              "text": "1.20",
+              "marks": null
+            },
+            {
+              "label": "(D)",
+              "text": "1.33",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "6.",
+          "text": "The spectral term of an atom having filled subshell has ground state",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(A)",
+              "text": "$^1P_1$",
+              "marks": null
+            },
+            {
+              "label": "(B)",
+              "text": "$^2S_{1/2}$",
+              "marks": null
+            },
+            {
+              "label": "(C)",
+              "text": "$^1S_0$",
+              "marks": null
+            },
+            {
+              "label": "(D)",
+              "text": "$^1D_2$",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(Marks: 4 X 3 = 12)",
+      "questions": [
+        {
+          "num": "7.",
+          "text": "What are symmetric and antisymmetric wave functions? State and prove Pauli's exclusion principle on the basis of these functions. Derive an expression for the maximum number of electrons that can go into a shell with its principal quantum number n.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "Find the total magnetic moment, in Bohr magneton, of an atom in the $^3P_2$ state. Into how many substate will this state split in presence of weak magnetic field as well as high magnetic field.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9.",
+          "text": "Deduced terms of $3p4d$ configuration system in L-S and $j-j$ couplings. Show them in diagram. Find out the spectral term for $4d^2 5s$.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "(Marks: 6 X 2 = 12)",
+      "questions": [
+        {
+          "num": "10.",
+          "text": "An atom with quartet transition, the separation between the upper state multiplet levels are found to be 12, 20, and 28 $cm^{-1}$, while the separation between the lower state multiplet levels are found to be 15 and 25 $cm^{-1}$. Obtain the term of the particular transition involved and draw the energy level diagram also.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "11.",
+          "text": "Illustrate with the help of diagrams the splitting of $^2D_{5/2}$ and $^2D_{3/2}$ levels of sodium when (i) a weak magnetic field, (ii) a strong magnetic field is applied.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "31/03/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "a7223e394336",
+  "source_path": "01_Question_Papers (PYQs)/Department of Physics/M.Sc- Integrated Physics/Semester 02/Atomic and Molecular Physics [phc-454].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-15T06:15:10",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Second Semester, 2015-16\n2015-16\nSchool of Physical Sciences\n2-Years MSc Program\nPHC-454\nAtomic and Molecular Physics\n2 Hours\n30\nNote: Attempt All Questions from Sections A,B,C.\nSECTION: A\n(Marks: 1 X 6 = 6)\n1. The ratio of frequencies of the first line of the Lyman series and first line of Balmer series is\n(A) 27/5\n(B) 27/8\n(C) 8/27\n(D) 5/27\n2. The Bohr formula is utilized to calculate ionization energy. He atom is found to yield a result higher than experimental value because of\n(A) Electron-electron interaction\n(B) Spin-orbit interaction\n(C) Spin-spin interaction\n(D) None of the above\n3. The maximum number of electron in a subshell with orbital quantum number l is\n(A) (2l+1)\n(B) 2(2l-1)\n(C) 2(2l+1)\n(D) l(l+1)\n4. The magnetic moment associated with first orbit in hydrogen atom is given by\n(A) h / 4πme\n(B) 4πme / h\n(C) eh / 4πm\n(D) eh / 4π\n5. For an atom in the state of $^2D_{5/2}$ the Lande g factor should be\n(A) 2\n(B) 1.75\n(C) 1.20\n(D) 1.33\n6. The spectral term of an atom having filled subshell has ground state\n(A) $^1P_1$\n(B) $^2S_{1/2}$\n(C) $^1S_0$\n(D) $^1D_2$\nSECTION: B\n(Marks: 4 X 3 = 12)\n7. What are symmetric and antisymmetric wave functions? State and prove Pauli's exclusion principle on the basis of these functions. Derive an expression for the maximum number of electrons that can go into a shell with its principal quantum number n.\n8. Find the total magnetic moment, in Bohr magneton, of an atom in the $^3P_2$ state. Into how many substate will this state split in presence of weak magnetic field as well as high magnetic field.\n9. Deduced terms of $3p4d$ configuration system in L-S and $j-j$ couplings. Show them in diagram. Find out the spectral term for $4d^2 5s$.\nSECTION: C\n(Marks: 6 X 2 = 12)\n10. An atom with quartet transition, the separation between the upper state multiplet levels are found to be 12, 20, and 28 $cm^{-1}$, while the separation between the lower state multiplet levels are found to be 15 and 25 $cm^{-1}$. Obtain the term of the particular transition involved and draw the energy level diagram also.\n11. Illustrate with the help of diagrams the splitting of $^2D_{5/2}$ and $^2D_{3/2}$ levels of sodium when (i) a weak magnetic field, (ii) a strong magnetic field is applied."
+}

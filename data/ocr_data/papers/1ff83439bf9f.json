@@ -1,0 +1,185 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Second Semester, 2012",
+  "academic_year": null,
+  "school_department": null,
+  "program": "Ph.D (Environmental Science)",
+  "course_code": "EES-514",
+  "course_title": "Geomatics",
+  "time_allowed": "Three Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: paper is divided into three sections. Attempt all questions from section A , B and C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A.",
+      "subheading": "Short note on the following topics. Attempt any FIVE questions.",
+      "instructions": "(Marks: 3X5=15)",
+      "questions": [
+        {
+          "num": "a)",
+          "text": "What is Geographical Information System",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "b)",
+          "text": "What do you mean by GPS",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "c)",
+          "text": "What is raster and Vector",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "d)",
+          "text": "What do you mean by pixel?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "e)",
+          "text": "What do you mean by resolution and its type",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "f)",
+          "text": "What is point line and polygon",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "g)",
+          "text": "What do you mean by map and its elements",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B.",
+      "subheading": "Attempt any THREE questions.",
+      "instructions": "(Marks: 5x3=15)",
+      "questions": [
+        {
+          "num": "Q. 1.",
+          "text": "Explain in detail the data conversion process.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2.",
+          "text": "Describe the different components and working of Global Positioning System (GPS) and its applications in different fields?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3.",
+          "text": "How and why the followings are differing from each other.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Natural Resources and Environmental Studies",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Visual and digital interpretation",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "GIS and GPS",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Map and satellite Image",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "INSAT system and LANDSAT",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.4.",
+          "text": "What is overlay analysis, how it can be used in GIS application with an example?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C.",
+      "subheading": "Attempt any TWO questions",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Describe the components of GPS and its applications in the field of Natural Resource Management?",
+          "marks": "(Marks= 10)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "What do you mean by database generation, how GIS can be used in village level planning with an example?",
+          "marks": "(Marks=10)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "How habitats can be mapped, monitored and managed using technological interventions?",
+          "marks": "(Marks=10)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "13/12/2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 60,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "1ff83439bf9f",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 02/Geometics [ees-514].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-15T06:16:44",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Second Semester, 2012\nPh.D (Environmental Science)\nEES-514\nGeomatics\nThree Hours\n50\nNote: paper is divided into three sections. Attempt all questions from section A , B and C.\nSECTION: A.\nShort note on the following topics. Attempt any FIVE questions.\n(Marks: 3X5=15)\na) What is Geographical Information System\nb) What do you mean by GPS\nc) What is raster and Vector\nd) What do you mean by pixel?\ne) What do you mean by resolution and its type\nf) What is point line and polygon\ng) What do you mean by map and its elements\nSECTION: B.\nAttempt any THREE questions.\n(Marks: 5x3=15)\nQ. 1. Explain in detail the data conversion process.\nQ.2. Describe the different components and working of Global Positioning System (GPS) and its applications in different fields?\nQ.3. How and why the followings are differing from each other.\n1. Natural Resources and Environmental Studies\n2. Visual and digital interpretation\n3. GIS and GPS\n4. Map and satellite Image\n5. INSAT system and LANDSAT\nQ.4. What is overlay analysis, how it can be used in GIS application with an example?\nSECTION: C.\nAttempt any TWO questions\nQ1. Describe the components of GPS and its applications in the field of Natural Resource Management?\nQ2. What do you mean by database generation, how GIS can be used in village level planning with an example?\nQ3. How habitats can be mapped, monitored and managed using technological interventions?"
+}

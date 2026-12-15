@@ -1,0 +1,182 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, First Semester, 2012",
+  "academic_year": null,
+  "school_department": "School of Environment & Natural Resources",
+  "program": "M.Sc. Environmental Science (Natural Resource Management)",
+  "course_code": "ENR – 514",
+  "course_title": "Forest Ecosystem & Management",
+  "time_allowed": "-3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Short Answer Type Questions/ to be answered in about 25words). Attempt any TEN Questions.",
+      "instructions": "(Marks: 1x10=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What are the major forest biomes on earth? Where are tropical forests located on the earth?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "How trees are classified based on crown?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is Agroforestrey?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Name the forest based on crown density.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Name the forest types which are found in Uttarakhand.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Differentiate between surface fire and crown fire.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Differentiate between autotrophic and heterotrophic succession.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Name some invasive species threatening forest ecosystem.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "Differentiate between Annexure I and annexure II Countries.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "Which top five states of India having highest percentage of geographical area under forest cover?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "11",
+          "text": "Which region of India is rich in forest cover? Name the states falling under this region.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "12",
+          "text": "Which tress species are considered as Super trees and Why?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "( Long Answer Type Questions to be answered in about 250 words.) Attempt any FIVE Questions.",
+      "instructions": "(Marks: 5x5 =25)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is GIM? Discuss how GIM is being implemented in India and its role in forest management.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is the unique system of forest management specific to Uttarakhand? How the system has evolved with time?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Discuss the role of Sacred Groves in Forest Management.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What are C&I? Discuss the Bhopal India Process in the context of C&I.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What do you understand by CDM? Discuss why forestry sector can also be part of CDM mechanism?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Differentiate between REDD & REDD Plus. What are the difficulties in implementing REDD in Country like India.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "3/12/2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 35,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 35 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "583355cef82e",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 01/Forest Ecosystem and Management [enr-514].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-15T06:05:47",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, First Semester, 2012\nSchool of Environment & Natural Resources\nM.Sc. Environmental Science (Natural Resource Management)\nENR – 514\nForest Ecosystem & Management\n-3 Hours\n50\nNote: Attempt All Questions from Sections A,B,C.\nSECTION: A\n(Short Answer Type Questions/ to be answered in about 25words). Attempt any TEN Questions.\n(Marks: 1x10=10)\n1 What are the major forest biomes on earth? Where are tropical forests located on the earth?\n2 How trees are classified based on crown?\n3 What is Agroforestrey?\n4 Name the forest based on crown density.\n5 Name the forest types which are found in Uttarakhand.\n6 Differentiate between surface fire and crown fire.\n7 Differentiate between autotrophic and heterotrophic succession.\n8 Name some invasive species threatening forest ecosystem.\n9 Differentiate between Annexure I and annexure II Countries.\n10 Which top five states of India having highest percentage of geographical area under forest cover?\n11 Which region of India is rich in forest cover? Name the states falling under this region.\n12 Which tress species are considered as Super trees and Why?\nSECTION: B\n( Long Answer Type Questions to be answered in about 250 words.) Attempt any FIVE Questions.\n(Marks: 5x5 =25)\n1 What is GIM? Discuss how GIM is being implemented in India and its role in forest management.\n2 What is the unique system of forest management specific to Uttarakhand? How the system has evolved with time?\n3 Discuss the role of Sacred Groves in Forest Management.\n4 What are C&I? Discuss the Bhopal India Process in the context of C&I.\n5 What do you understand by CDM? Discuss why forestry sector can also be part of CDM mechanism?\n6 Differentiate between REDD & REDD Plus. What are the difficulties in implementing REDD in Country like India."
+}

@@ -1,0 +1,130 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Management",
+  "program": "MBA-2 yrs 2nd Sem",
+  "course_code": "MBA-202",
+  "course_title": "Management Science",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION- A",
+      "subheading": null,
+      "instructions": "(10*1=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Determine an initial basic feasible solution to the following transportation method by using (a) NWCM and (b) VAM",
+          "marks": null,
+          "table_markdown": "| | D1 | D2 | D3 | D4 | Supply |\n|---|---|---|---|---|---|\n| S1 | 21 | 16 | 15 | 2 | 11 |\n| S2 | 17 | 18 | 14 | 23 | 13 |\n| S3 | 32 | 27 | 18 | 41 | 19 |\n| Demand | 6 | 10 | 12 | 15 | 43 |",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION- B",
+      "subheading": null,
+      "instructions": "(2.5*4=10)",
+      "questions": [
+        {
+          "num": "2",
+          "text": "Write short notes on any 4:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Two-person zero sum game",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Dominance principle",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Decision making process",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "Characteristics of operation research",
+              "marks": null
+            },
+            {
+              "label": "(e)",
+              "text": "Assignment problem",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION- C",
+      "subheading": null,
+      "instructions": "Attempt any two: (5*2=10)",
+      "questions": [
+        {
+          "num": "3",
+          "text": "What do you mean by operation research? Discuss its scope.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Find the sequence that minimizes the total time required in performing the following jobs on 3 machines in the order ABC. Processing time (in hours) are given in the following table:",
+          "marks": null,
+          "table_markdown": "| Job | : | 1 | 2 | 3 | 4 | 5 |\n|---|---|---|---|---|---|---|\n| Machine A | : | 8 | 10 | 6 | 7 | 11 |\n| Machine B | : | 5 | 6 | 2 | 3 | 4 |\n| Machine C | : | 4 | 9 | 8 | 6 | 5 |",
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "A department has five employees with five jobs to be performed. The time (in hours) each man will take to perform each job in the effectiveness matrix. How should the jobs be allocated, one per employee, so as to minimize the total man-hours?",
+          "marks": null,
+          "table_markdown": "| | I | II | III | IV | V |\n|---|---|---|---|---|---|\n| A | 10 | 5 | 13 | 15 | 16 |\n| B | 3 | 9 | 18 | 13 | 6 |\n| C | 10 | 7 | 2 | 2 | 2 |\n| D | 7 | 11 | 9 | 7 | 12 |\n| E | 7 | 9 | 10 | 4 | 12 |",
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "location": "header",
+      "printed_text": "MMS - S10",
+      "corrected_text": "(MBA-202) Management Science",
+      "kind": "struck_through",
+      "likely_intent": "genuine_correction"
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "4-4-2016"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "minor_errata",
+    "score": 94,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [
+      "'MMS - S10' corrected to '(MBA-202) Management Science' in scan (header)"
+    ],
+    "warnings": []
+  },
+  "id": "4988d35e5440",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 02/Management Science [mms-510].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-15T06:18:23",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination, 2016\n2016\nSchool of Management\nMBA-2 yrs 2nd Sem\nMBA-202\nManagement Science\n2 Hours\n30\nSECTION- A\n(10*1=10)\n1 Determine an initial basic feasible solution to the following transportation method by using (a) NWCM and (b) VAM\n| | D1 | D2 | D3 | D4 | Supply |\n|---|---|---|---|---|---|\n| S1 | 21 | 16 | 15 | 2 | 11 |\n| S2 | 17 | 18 | 14 | 23 | 13 |\n| S3 | 32 | 27 | 18 | 41 | 19 |\n| Demand | 6 | 10 | 12 | 15 | 43 |\nSECTION- B\n(2.5*4=10)\n2 Write short notes on any 4:\n(a) Two-person zero sum game\n(b) Dominance principle\n(c) Decision making process\n(d) Characteristics of operation research\n(e) Assignment problem\nSECTION- C\nAttempt any two: (5*2=10)\n3 What do you mean by operation research? Discuss its scope.\n4. Find the sequence that minimizes the total time required in performing the following jobs on 3 machines in the order ABC. Processing time (in hours) are given in the following table:\n| Job | : | 1 | 2 | 3 | 4 | 5 |\n|---|---|---|---|---|---|---|\n| Machine A | : | 8 | 10 | 6 | 7 | 11 |\n| Machine B | : | 5 | 6 | 2 | 3 | 4 |\n| Machine C | : | 4 | 9 | 8 | 6 | 5 |\n5. A department has five employees with five jobs to be performed. The time (in hours) each man will take to perform each job in the effectiveness matrix. How should the jobs be allocated, one per employee, so as to minimize the total man-hours?\n| | I | II | III | IV | V |\n|---|---|---|---|---|---|\n| A | 10 | 5 | 13 | 15 | 16 |\n| B | 3 | 9 | 18 | 13 | 6 |\n| C | 10 | 7 | 2 | 2 | 2 |\n| D | 7 | 11 | 9 | 7 | 12 |\n| E | 7 | 9 | 10 | 4 | 12 |"
+}

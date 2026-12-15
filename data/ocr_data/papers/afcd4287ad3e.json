@@ -1,0 +1,219 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Mid-Semester 2015 (Monsoon Semester)",
+  "academic_year": null,
+  "school_department": "School of Environment & Natural Resources (SENR)",
+  "program": "M.Sc. I Sem",
+  "course_code": "EES - 520",
+  "course_title": "Atmosphere, Weather & Climate",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Answer not more than 20 words (1 Marks each)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is potential temperature?",
+          "marks": "1",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is the difference between barotropic and baroclinic atmosphere?",
+          "marks": "1",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What are the forces that balance a geostrophic wind?",
+          "marks": "1",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is synoptic scale motion?",
+          "marks": "1",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What is the difference between universal gas constant and specific gas constant?",
+          "marks": "1",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Answer any FIVE of the following (2 Marks each)",
+      "questions": [
+        {
+          "num": "6",
+          "text": "Airline passengers flying at high latitudes are exposed to higher ozone concentrations than those flying in the tropics. Explain.",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Airliners traveling between Tokyo and Los Angeles often follow a great circle route westbound and a latitude circle eastbound. Explain.",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "If a layer of the atmosphere is well mixed in the vertical, how would you expect the potential temperature within it to change with height?",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "Compare the temperature and moisture characteristics of the following air masses : cA, cP, mP, mT and cT.",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "Describe different types of fog formation.",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "11",
+          "text": "What is the difference between coriolis force and centrifugal force? Explain.",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "12",
+          "text": "Which one among polar jet stream and subtropical jet stream is faster and why?",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "13",
+          "text": "What is hydrostatic approximation? Derive an expression for the pressure variation with altitude.",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Answer any THREE of the following (5 Marks each)",
+      "questions": [
+        {
+          "num": "14",
+          "text": "What is dry adiabatic lapse rate? Derive an expression for dry adiabatic lapse rate and show that it is 9.76°C/km. (g = 9.8 ms⁻², Cp = 1006 Jkg⁻¹degC⁻¹)",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "15",
+          "text": "What are weather fronts? How and where are they formed? Describe different types of weather fronts.",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "16",
+          "text": "What is cloud? How are the clouds classified? Describe different types of clouds.",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "17",
+          "text": "Describe the three cell model of global circulation of winds and the factors responsible for three cell structure. Explain the movement of surface winds while describing the causes of high pressure belts and low pressure belts formation.",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "18",
+          "text": "Explain the formation and the characteristics of mid-latitude cyclone and anti-cyclone.",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "19",
+          "text": "What is continuity equation? Show that continuity equation is given by $\\frac{\\partial N}{\\partial t} + \\nabla.(vN) = 0$ where N is the no. concentration of gas molecules. Other symbols have their usual meaning.",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "20",
+          "text": "Derive an expression for coriolis force when an air parcel is moved along meridian, i.e., when latitudinal displacement takes place.",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "location": "header",
+      "printed_text": "M.Sc. II Sem",
+      "corrected_text": "M.Sc. I Sem",
+      "kind": "struck_through",
+      "likely_intent": "genuine_correction"
+    },
+    {
+      "location": "header",
+      "printed_text": "[unclear struck text]",
+      "corrected_text": "EES - 520",
+      "kind": "handwritten_override",
+      "likely_intent": "genuine_correction"
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "23/3/17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 27,
+    "declared_max_marks": 30,
+    "header_errata": [
+      "'M.Sc. II Sem' corrected to 'M.Sc. I Sem' in scan (header)",
+      "'[unclear struck text]' corrected to 'EES - 520' in scan (header)"
+    ],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 27 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "afcd4287ad3e",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 02/Atmosphere,Weather and Climate [EES 520].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-15T06:13:34",
+  "plain_text": "Doon University\nMid-Semester 2015 (Monsoon Semester)\nSchool of Environment & Natural Resources (SENR)\nM.Sc. I Sem\nEES - 520\nAtmosphere, Weather & Climate\n2 hours\n30\nSection A\nAnswer not more than 20 words (1 Marks each)\n1 What is potential temperature?\n2 What is the difference between barotropic and baroclinic atmosphere?\n3 What are the forces that balance a geostrophic wind?\n4 What is synoptic scale motion?\n5 What is the difference between universal gas constant and specific gas constant?\nSection B\nAnswer any FIVE of the following (2 Marks each)\n6 Airline passengers flying at high latitudes are exposed to higher ozone concentrations than those flying in the tropics. Explain.\n7 Airliners traveling between Tokyo and Los Angeles often follow a great circle route westbound and a latitude circle eastbound. Explain.\n8 If a layer of the atmosphere is well mixed in the vertical, how would you expect the potential temperature within it to change with height?\n9 Compare the temperature and moisture characteristics of the following air masses : cA, cP, mP, mT and cT.\n10 Describe different types of fog formation.\n11 What is the difference between coriolis force and centrifugal force? Explain.\n12 Which one among polar jet stream and subtropical jet stream is faster and why?\n13 What is hydrostatic approximation? Derive an expression for the pressure variation with altitude.\nSection C\nAnswer any THREE of the following (5 Marks each)\n14 What is dry adiabatic lapse rate? Derive an expression for dry adiabatic lapse rate and show that it is 9.76°C/km. (g = 9.8 ms⁻², Cp = 1006 Jkg⁻¹degC⁻¹)\n15 What are weather fronts? How and where are they formed? Describe different types of weather fronts.\n16 What is cloud? How are the clouds classified? Describe different types of clouds.\n17 Describe the three cell model of global circulation of winds and the factors responsible for three cell structure. Explain the movement of surface winds while describing the causes of high pressure belts and low pressure belts formation.\n18 Explain the formation and the characteristics of mid-latitude cyclone and anti-cyclone.\n19 What is continuity equation? Show that continuity equation is given by $\\frac{\\partial N}{\\partial t} + \\nabla.(vN) = 0$ where N is the no. concentration of gas molecules. Other symbols have their usual meaning.\n20 Derive an expression for coriolis force when an air parcel is moved along meridian, i.e., when latitudinal displacement takes place."
+}

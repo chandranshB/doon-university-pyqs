@@ -1,0 +1,95 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Term Examination, Fourth Semester;2013",
+  "academic_year": "2013",
+  "school_department": "School of Languages",
+  "program": "M.A Integrated (Chinese)",
+  "course_code": "SLC- 206",
+  "course_title": "Selected Readings-II",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt all the questions",
+    "Section A: Attempt all questions.",
+    "Section B: Attempt all questions.",
+    "Section C: Attempt any three questions. (300 字左右)"
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "(Marks: 1X4=4)",
+      "questions": [
+        {
+          "num": "Q 1.",
+          "text": "整理句子：（四个）",
+          "marks": null,
+          "table_markdown": "| | | | | | | |\n|---|---|---|---|---|---|---|\n| 一）回 | 谁 | 这 | 怎么 | 说不清 | 也 | 究竟是事 |\n| 二）既。。也 | 不上 | 窗户 | 关 | 不开 | 个 | 打这 |\n| 三）把 | 他 | 书 | 心爱 | 本 | 的 | 那了丢 |\n| 四）就 | 喜欢 | 你 | 不要 | 不 | 既然 | 了学 |\n| 五）意味着 | 人类 | 科学 | 的 | 进步 | 发展 | 的 |",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "(Marks: 1X10=10)",
+      "questions": [
+        {
+          "num": "Q 1.",
+          "text": "完成句子（十个）：",
+          "marks": null,
+          "table_markdown": "| | | |\n|---|---|---|\n| 一）昨天她骑自行车进城， | | （差点儿） |\n| 二）她对学生那么关心， | | （简直） |\n| 三）他虽然很有钱， | | （讲究） |\n| 四） | ，所以普通话说得不太标准。（毕竟） |\n| 五）他不去就算了， | | （反正） |\n| 六）他已经学了七年的汉语， | | （难怪） |\n| 七）大家都关心他， | 这是为什么？（偏偏） |\n| 八）她打扮成这个样子， | | （几乎） |\n| 九）大家都讨厌他， | | （甚至） |\n| 十）马克故意大声唱歌， | （怎么。。。也。。。不） |\n| 十一）姐姐买首饰， | （是为了） |\n| 十二） | 我都看过（凡是。。。） |\n| 十三）每个人的经验都是 | （积累起来） |",
+          "subquestions": []
+        },
+        {
+          "num": "Q 2.",
+          "text": "根据指定词语回答问题：（四个）",
+          "marks": null,
+          "table_markdown": "| | | |\n|---|---|---|\n| 一）你出门常坐出租汽车吗？ | （至多） |\n| 二）这个假期你过得怎么样？ | （。。。。得慌） |\n| 三）你觉得安娜的汉语说得怎么样？ | （算是 毕竟） |\n| 四）昨天的讨论有结果了吗？ | （花 毫无） |\n| 五）刚来的小王老师上课时为什么有点儿不好意思？ | （毕竟 而且） |",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "(Marks: 4X3=12)",
+      "questions": [
+        {
+          "num": "Q 1.",
+          "text": "根据书上的课文内容回答问题：（三个）",
+          "marks": null,
+          "table_markdown": "| | |\n|---|---|\n| 一）有了“面的”司机老年人的生活更方便了。你同意吗？为什么？ |\n| 二）真正有眼光的是画家的前妻还是那位年轻的妻子？为什么？ |\n| 三）吸烟者的烦恼主要是什么？ |\n| 四）人们制作广告的目的是什么？好的广告是一门艺术。你有什么意见？ |\n| 五）李群工作，生活得怎么样？ |",
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "10",
+    "3.4.2013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 26,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 26 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "afae1849a1a5",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 02/Selected Readings- II (Chinese) [slc-206(2013)]_533.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-15T05:59:27",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Term Examination, Fourth Semester;2013\n2013\nSchool of Languages\nM.A Integrated (Chinese)\nSLC- 206\nSelected Readings-II\n2 Hours\n30\nAttempt all the questions\nSection A: Attempt all questions.\nSection B: Attempt all questions.\nSection C: Attempt any three questions. (300 字左右)\nSection A\n(Marks: 1X4=4)\nQ 1. 整理句子：（四个）\n| | | | | | | |\n|---|---|---|---|---|---|---|\n| 一）回 | 谁 | 这 | 怎么 | 说不清 | 也 | 究竟是事 |\n| 二）既。。也 | 不上 | 窗户 | 关 | 不开 | 个 | 打这 |\n| 三）把 | 他 | 书 | 心爱 | 本 | 的 | 那了丢 |\n| 四）就 | 喜欢 | 你 | 不要 | 不 | 既然 | 了学 |\n| 五）意味着 | 人类 | 科学 | 的 | 进步 | 发展 | 的 |\nSection B\n(Marks: 1X10=10)\nQ 1. 完成句子（十个）：\n| | | |\n|---|---|---|\n| 一）昨天她骑自行车进城， | | （差点儿） |\n| 二）她对学生那么关心， | | （简直） |\n| 三）他虽然很有钱， | | （讲究） |\n| 四） | ，所以普通话说得不太标准。（毕竟） |\n| 五）他不去就算了， | | （反正） |\n| 六）他已经学了七年的汉语， | | （难怪） |\n| 七）大家都关心他， | 这是为什么？（偏偏） |\n| 八）她打扮成这个样子， | | （几乎） |\n| 九）大家都讨厌他， | | （甚至） |\n| 十）马克故意大声唱歌， | （怎么。。。也。。。不） |\n| 十一）姐姐买首饰， | （是为了） |\n| 十二） | 我都看过（凡是。。。） |\n| 十三）每个人的经验都是 | （积累起来） |\nQ 2. 根据指定词语回答问题：（四个）\n| | | |\n|---|---|---|\n| 一）你出门常坐出租汽车吗？ | （至多） |\n| 二）这个假期你过得怎么样？ | （。。。。得慌） |\n| 三）你觉得安娜的汉语说得怎么样？ | （算是 毕竟） |\n| 四）昨天的讨论有结果了吗？ | （花 毫无） |\n| 五）刚来的小王老师上课时为什么有点儿不好意思？ | （毕竟 而且） |\nSection C\n(Marks: 4X3=12)\nQ 1. 根据书上的课文内容回答问题：（三个）\n| | |\n|---|---|\n| 一）有了“面的”司机老年人的生活更方便了。你同意吗？为什么？ |\n| 二）真正有眼光的是画家的前妻还是那位年轻的妻子？为什么？ |\n| 三）吸烟者的烦恼主要是什么？ |\n| 四）人们制作广告的目的是什么？好的广告是一门艺术。你有什么意见？ |\n| 五）李群工作，生活得怎么样？ |"
+}

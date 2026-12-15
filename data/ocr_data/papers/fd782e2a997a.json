@@ -1,0 +1,171 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Question Paper: End Semester Examination",
+  "academic_year": "Aug 2015 – Dec 2015",
+  "school_department": "School of Environment and Natural Resources",
+  "program": "M. Tech. Environmental Technology (First Semester)",
+  "course_code": "ETC-500",
+  "course_title": "Fundamentals of Biological Processes & Environmental Engineering",
+  "time_allowed": "3:00 Hrs",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A: Give answers to any ten questions:",
+      "subheading": null,
+      "instructions": "(Marks: 10 × 1 = 10)",
+      "questions": [
+        {
+          "num": "(i)",
+          "text": "What are ecological pyramids?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(ii)",
+          "text": "Write Monod and Michaelis-Menten equation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(iii)",
+          "text": "What is fast carbon cycle?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(iv)",
+          "text": "Anammox bacteria directly convert ammonia to nitrogen gas by using ........ as an electron acceptor under anaerobic conditions.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(v)",
+          "text": "Aromatic amino acids absorb UV light at .........nm wavelength.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(vi)",
+          "text": "What is Lindermann's law of 10%?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(vii)",
+          "text": "The following eukarya ........act to “polish” effluent streams by helping to cleanse them of fine particulate materials.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(viii)",
+          "text": "Write two characteristics feature of food web.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(ix)",
+          "text": "Differentiate “anoxic” and “anaerobic” conditions.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(x)",
+          "text": "What are epimers? What is cell potential?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(xi)",
+          "text": "Calculate the number of mol of ammonia NH3 required to produce 5.0 mol of Cu(NH3)4SO4 according to the equation: CuSO4 + 4NH3 → Cu(NH3)4SO4",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B: Give answers to any five questions:",
+      "subheading": null,
+      "instructions": "(Marks: 4 × 5 = 20)",
+      "questions": [
+        {
+          "num": "a)",
+          "text": "Discuss various environmental applications of enzymes.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "b)",
+          "text": "What are the characteristic and differing features of Bacteria, Archaea and Eukarya.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "c)",
+          "text": "Describe in brief (any one): (1) Photosynthesis; (2) Constructed wetlands; (3) Composting",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "d)",
+          "text": "Draw the basic structure of DNA and RNA. Indicate phosphodiester bond, glycosidic linkage and anomeric carbon in it.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "e)",
+          "text": "What are polysaccharides? Discuss any one polysaccharide in brief.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "f)",
+          "text": "What is the difference between elementary and complex reaction. Write the differential rate equation for the following reactions, assuming them to be elementary reactions: A + 2B + 3C → Products A + 3B → 2C + D + 2E",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "16/12/2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "fd782e2a997a",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/M.Tech/Semester 01/Fundamental of Biological Proccess and Environmentfal Engineering [etc-500].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-15T06:12:05",
+  "plain_text": "Doon University\nQuestion Paper: End Semester Examination\nAug 2015 – Dec 2015\nSchool of Environment and Natural Resources\nM. Tech. Environmental Technology (First Semester)\nETC-500\nFundamentals of Biological Processes & Environmental Engineering\n3:00 Hrs\n30\nSection A: Give answers to any ten questions:\n(Marks: 10 × 1 = 10)\n(i) What are ecological pyramids?\n(ii) Write Monod and Michaelis-Menten equation.\n(iii) What is fast carbon cycle?\n(iv) Anammox bacteria directly convert ammonia to nitrogen gas by using ........ as an electron acceptor under anaerobic conditions.\n(v) Aromatic amino acids absorb UV light at .........nm wavelength.\n(vi) What is Lindermann's law of 10%?\n(vii) The following eukarya ........act to “polish” effluent streams by helping to cleanse them of fine particulate materials.\n(viii) Write two characteristics feature of food web.\n(ix) Differentiate “anoxic” and “anaerobic” conditions.\n(x) What are epimers? What is cell potential?\n(xi) Calculate the number of mol of ammonia NH3 required to produce 5.0 mol of Cu(NH3)4SO4 according to the equation: CuSO4 + 4NH3 → Cu(NH3)4SO4\nSection B: Give answers to any five questions:\n(Marks: 4 × 5 = 20)\na) Discuss various environmental applications of enzymes.\nb) What are the characteristic and differing features of Bacteria, Archaea and Eukarya.\nc) Describe in brief (any one): (1) Photosynthesis; (2) Constructed wetlands; (3) Composting\nd) Draw the basic structure of DNA and RNA. Indicate phosphodiester bond, glycosidic linkage and anomeric carbon in it.\ne) What are polysaccharides? Discuss any one polysaccharide in brief.\nf) What is the difference between elementary and complex reaction. Write the differential rate equation for the following reactions, assuming them to be elementary reactions: A + 2B + 3C → Products A + 3B → 2C + D + 2E"
+}

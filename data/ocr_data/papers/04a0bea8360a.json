@@ -1,0 +1,138 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Mid Semester Examination, Second Semester 2014",
+  "academic_year": "2014",
+  "school_department": "School of Management",
+  "program": "IMBA 5 year (3rd semester)",
+  "course_code": "IMBA – 303",
+  "course_title": "Financial Management",
+  "time_allowed": "1 1/2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt All Questions from Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Read the following case and answer below.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Calculate the following for both the projects:",
+          "marks": "10",
+          "table_markdown": "| Particulars | Project X (Rs) | Project Y (Rs) |\n| Initial Investment | 15,00,000 | 15,00,000 |\n| Cash inflow |  |  |\n| 1st year | 1,00,000 | 1,50,000 |\n| 2nd year | 2,50,000 | 2,00,000 |\n| 3rd year | 3,50,000 | 6,00,000 |\n| 4th year | 5,50,000 | 5,75,000 |\n| 5th year | 7,50,000 | 5,25,000 |\n| Total | 20,00,000 | 20,50,000 |",
+          "subquestions": [
+            {
+              "label": "a",
+              "text": "Pay-back period",
+              "marks": null
+            },
+            {
+              "label": "b",
+              "text": "Net present value at 10%",
+              "marks": null
+            },
+            {
+              "label": "c",
+              "text": "PI at 10%",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Define the following (not more than 40 worlds). (1x5=5 marks)",
+      "questions": [
+        {
+          "num": "a",
+          "text": "Cost of Capital.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "b",
+          "text": "Non Recurring financial function.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "c",
+          "text": "IRR.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "d",
+          "text": "ARR",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "e",
+          "text": "Time value of money.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Attempt any two questions. All questions carry the equal marks. (7.5x2=15 marks)",
+      "questions": [
+        {
+          "num": "a",
+          "text": "Explain the principles of the financial management.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "b",
+          "text": "Explain cost of debt.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "c",
+          "text": "Explain cost of equity.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "04a0bea8360a",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 01/Financial Management [imba-303(2014)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-15T06:11:38",
+  "plain_text": "Doon University\nMid Semester Examination, Second Semester 2014\n2014\nSchool of Management\nIMBA 5 year (3rd semester)\nIMBA – 303\nFinancial Management\n1 1/2 Hours\n30\nAttempt All Questions from Sections A,B,C.\nSection A\nRead the following case and answer below.\n1 Calculate the following for both the projects:\n| Particulars | Project X (Rs) | Project Y (Rs) |\n| Initial Investment | 15,00,000 | 15,00,000 |\n| Cash inflow |  |  |\n| 1st year | 1,00,000 | 1,50,000 |\n| 2nd year | 2,50,000 | 2,00,000 |\n| 3rd year | 3,50,000 | 6,00,000 |\n| 4th year | 5,50,000 | 5,75,000 |\n| 5th year | 7,50,000 | 5,25,000 |\n| Total | 20,00,000 | 20,50,000 |\na Pay-back period\nb Net present value at 10%\nc PI at 10%\nSection B\nDefine the following (not more than 40 worlds). (1x5=5 marks)\na Cost of Capital.\nb Non Recurring financial function.\nc IRR.\nd ARR\ne Time value of money.\nSection C\nAttempt any two questions. All questions carry the equal marks. (7.5x2=15 marks)\na Explain the principles of the financial management.\nb Explain cost of debt.\nc Explain cost of equity."
+}

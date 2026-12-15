@@ -1,0 +1,158 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, First Semester, 2015",
+  "academic_year": "2015",
+  "school_department": "School of Environment & Natural Resources",
+  "program": "M.Sc. (Natural Resource Management)",
+  "course_code": "ENR – 512",
+  "course_title": "Energy Resources and their Management",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt all questions"
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "Define any five.",
+          "marks": "(2x5= 10)",
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Declination angle",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Zenith angle",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Solar Azimuth angle",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Fin Efficiency",
+              "marks": null
+            },
+            {
+              "label": "e)",
+              "text": "Solar constant",
+              "marks": null
+            },
+            {
+              "label": "f)",
+              "text": "Air Mass",
+              "marks": null
+            },
+            {
+              "label": "g)",
+              "text": "OTEC",
+              "marks": null
+            },
+            {
+              "label": "h)",
+              "text": "Geothermal Power",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q2",
+          "text": "Attempt any five questions.",
+          "marks": "(5x5=25)",
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "How direct solar radiation is measurement. Discuss the principle and working of the instrument used.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Discuss various components of a solar flat plate collector.",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Why hydro power is preferred over thermal power?",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "How the use of renewable energy can support the climate change concerns?",
+              "marks": null
+            },
+            {
+              "label": "e)",
+              "text": "How Tides are generated? Explain the Environmental Impacts of Tidal Energy.",
+              "marks": null
+            },
+            {
+              "label": "f)",
+              "text": "Write short note on Trans- esterification and pyrolysis process.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q3",
+          "text": "Attempt any two questions.",
+          "marks": "(7.5x2=15)",
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Define Solidity, nacelle, power coefficient, cut-in, cut-out and design speed of a wind machine.",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Make a diagram of a wind generator and discuss its important components with significance.",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Draw a diagram of a hydro power plant. Define catchment area, dam, penstock, tailrace and turbines of a hydropower plant.",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "Explain the types of Geothermal Power Conversion System with the help of flow diagram.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "16/12/2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "f915d5fbcf67",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 01/Energy Resources and their Management [enr-512].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-15T05:43:56",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, First Semester, 2015\n2015\nSchool of Environment & Natural Resources\nM.Sc. (Natural Resource Management)\nENR – 512\nEnergy Resources and their Management\n3 Hours\n50\nNote: Attempt all questions\nQ1 Define any five.\na) Declination angle\nb) Zenith angle\nc) Solar Azimuth angle\nd) Fin Efficiency\ne) Solar constant\nf) Air Mass\ng) OTEC\nh) Geothermal Power\nQ2 Attempt any five questions.\na) How direct solar radiation is measurement. Discuss the principle and working of the instrument used.\nb) Discuss various components of a solar flat plate collector.\nc) Why hydro power is preferred over thermal power?\nd) How the use of renewable energy can support the climate change concerns?\ne) How Tides are generated? Explain the Environmental Impacts of Tidal Energy.\nf) Write short note on Trans- esterification and pyrolysis process.\nQ3 Attempt any two questions.\n(a) Define Solidity, nacelle, power coefficient, cut-in, cut-out and design speed of a wind machine.\n(b) Make a diagram of a wind generator and discuss its important components with significance.\n(c) Draw a diagram of a hydro power plant. Define catchment area, dam, penstock, tailrace and turbines of a hydropower plant.\n(d) Explain the types of Geothermal Power Conversion System with the help of flow diagram."
+}

@@ -1,0 +1,176 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, Third Semester, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Languages",
+  "program": "M.A. (5 years integrated) in German",
+  "course_code": "SLG-204",
+  "course_title": "Introduction to the Study of Literature – I",
+  "time_allowed": "3 hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Definieren Sie die folgenden rhetorischen Mitteln und führen Sie jeweils ein treffendes Beispiel vor!",
+          "marks": "(2X5=10)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Alliteration",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Ironie",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Metapher",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Paradoxon",
+              "marks": null
+            },
+            {
+              "label": "e)",
+              "text": "Personifikation",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "II.",
+          "text": "Bilden Sie jeweils einen grammatisch sowie semantisch richtigen Satz mit den folgenden Wörtern!",
+          "marks": "(1X5=5)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Feierabend",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Maßnahmen treffen",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "sich ändern",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "trübsinnig",
+              "marks": null
+            },
+            {
+              "label": "e)",
+              "text": "unentbehrlich",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Beantworten Sie die folgenden Fragen in Ihren eigenen Wörtern. Jede Frage trägt jeweils fünf (5) Punkte.",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Welches Missverständnis der Frau in der Kurzgeschichte Das Fenstertheater?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Warum langweilte sich der alte Mann in der Kurzgeschichte Ein Tisch ist ein Tisch?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Was für ein Problem hat der Protagonist in der Kurzgeschichte Der Lacher?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Was ist ‚Gruppe 47‘? Was für eine Rolle hat sie in der deutschen Nachkriegsliteratur gespielt?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Warum gibt die alte Frau in der Kurzgeschichte Das Brot ihrem Mann am nächsten Abend eine Scheibe extra des Brotes?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Beantworten Sie eine (1) der folgenden Fragen Ihrer Wahl. Jede Frage trägt zehn (10) Punkte.",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Der Erzähler in der Kurzgeschichte Wenn die Haifische Menschen wären von Bertolt Brecht bietet durch Herrn K. viele Möglichkeiten an. Was würden also die Haifische alles nach dem Erzähler machen, wenn sie Menschen wären?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Worum geht es im Gedicht Inventur von Günter Eich? Was für ein Bild des Nachkriegsdeutschlands schildert dieses Gedicht Ihrer Meinung nach?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "9-12-16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 21,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 21 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "a8bc7f0f6a8f",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 03/Introduction to the Study of Literature-I [slg 204].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-15T06:31:19",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, Third Semester, 2016\n2016\nSchool of Languages\nM.A. (5 years integrated) in German\nSLG-204\nIntroduction to the Study of Literature – I\n3 hours\n50\nSection A\n1. Definieren Sie die folgenden rhetorischen Mitteln und führen Sie jeweils ein treffendes Beispiel vor!\na) Alliteration\nb) Ironie\nc) Metapher\nd) Paradoxon\ne) Personifikation\nII. Bilden Sie jeweils einen grammatisch sowie semantisch richtigen Satz mit den folgenden Wörtern!\na) Feierabend\nb) Maßnahmen treffen\nc) sich ändern\nd) trübsinnig\ne) unentbehrlich\nSection B\nBeantworten Sie die folgenden Fragen in Ihren eigenen Wörtern. Jede Frage trägt jeweils fünf (5) Punkte.\n1. Welches Missverständnis der Frau in der Kurzgeschichte Das Fenstertheater?\n2. Warum langweilte sich der alte Mann in der Kurzgeschichte Ein Tisch ist ein Tisch?\n3. Was für ein Problem hat der Protagonist in der Kurzgeschichte Der Lacher?\n4. Was ist ‚Gruppe 47‘? Was für eine Rolle hat sie in der deutschen Nachkriegsliteratur gespielt?\n5. Warum gibt die alte Frau in der Kurzgeschichte Das Brot ihrem Mann am nächsten Abend eine Scheibe extra des Brotes?\nSection C\nBeantworten Sie eine (1) der folgenden Fragen Ihrer Wahl. Jede Frage trägt zehn (10) Punkte.\n1. Der Erzähler in der Kurzgeschichte Wenn die Haifische Menschen wären von Bertolt Brecht bietet durch Herrn K. viele Möglichkeiten an. Was würden also die Haifische alles nach dem Erzähler machen, wenn sie Menschen wären?\n2. Worum geht es im Gedicht Inventur von Günter Eich? Was für ein Bild des Nachkriegsdeutschlands schildert dieses Gedicht Ihrer Meinung nach?"
+}

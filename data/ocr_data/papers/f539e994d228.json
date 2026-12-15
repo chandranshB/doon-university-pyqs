@@ -1,0 +1,165 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Fifth Semester; 2012",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated (German)",
+  "course_code": "SLG-304",
+  "course_title": "Corporate Cultures and Business Practices",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "Worauf geht das Wort Kultur zurück? Wie würden Sie den Begriff Kultur erklären?",
+          "marks": "(Marks:3x1=3)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2",
+          "text": "Wer hat den Begriff Organisationskultur geprägt? Warum ist die Rede über Organisationskultur überhaupt wichtig?",
+          "marks": "(Marks:3x1=3)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3",
+          "text": "Bitte erweitern Sie die folgenden Abkürzungen:",
+          "marks": "(Marks:2x2=4)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "i.",
+              "text": "GmbH",
+              "marks": null
+            },
+            {
+              "label": "ii.",
+              "text": "KGaA",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "Wie entsteht die Unternehmenskultur? Wie wird es anhand Sackmann's Modell erklärt?",
+          "marks": "(Marks: 4x1=4)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2",
+          "text": "Beschreiben Sie kurz die vier Arten der Organisationskultur.",
+          "marks": "(Marks: 4x1=4)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3",
+          "text": "Worum geht es beim Eberhard Dülfer's Schichtenmodell?",
+          "marks": "(Marks: 4x1=4)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4",
+          "text": "Beschreiben Sie kurz die Gründung der Gesellschaft mit beschränkter Haftung.",
+          "marks": "(Marks: 4x1=4)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q5",
+          "text": "Hinsichtlich der Vor- und Nachteile einer GmbH, warum ist sie eine beliebte Gesellschaftsform?",
+          "marks": "(Marks: 4x1=4)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "Die Grundlage einer GmbH ist der Gesellschaftsvertrag. Welche Angaben muss er enthalten?",
+          "marks": "(Marks:5x1=5)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2",
+          "text": "Diskutieren Sie kurz:",
+          "marks": "(Marks:2.5x2=5)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1)",
+              "text": "Funktionalistisches Kulturverständnis",
+              "marks": null
+            },
+            {
+              "label": "2)",
+              "text": "Deterministisches Kulturverständnis",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q3",
+          "text": "Erwähnen Sie die Rechte und Pflichten des GmbH-Geschäftsführers.",
+          "marks": "(Marks:5x1=5)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4",
+          "text": "Was ist eine Aktiengesellschaft? Diskutieren Sie ihre Grundzüge.",
+          "marks": "(Marks:5x1=5)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "13/12/2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "f539e994d228",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 05/Corporate Cultures and Business Practices [slg-304].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-15T06:13:53",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Fifth Semester; 2012\nSchool of Languages\nM.A. Integrated (German)\nSLG-304\nCorporate Cultures and Business Practices\n3 Hours\n50\nSECTION A\nQ1 Worauf geht das Wort Kultur zurück? Wie würden Sie den Begriff Kultur erklären?\nQ2 Wer hat den Begriff Organisationskultur geprägt? Warum ist die Rede über Organisationskultur überhaupt wichtig?\nQ3 Bitte erweitern Sie die folgenden Abkürzungen:\ni. GmbH\nii. KGaA\nSECTION B\nQ1 Wie entsteht die Unternehmenskultur? Wie wird es anhand Sackmann's Modell erklärt?\nQ2 Beschreiben Sie kurz die vier Arten der Organisationskultur.\nQ3 Worum geht es beim Eberhard Dülfer's Schichtenmodell?\nQ4 Beschreiben Sie kurz die Gründung der Gesellschaft mit beschränkter Haftung.\nQ5 Hinsichtlich der Vor- und Nachteile einer GmbH, warum ist sie eine beliebte Gesellschaftsform?\nSECTION C\nQ1 Die Grundlage einer GmbH ist der Gesellschaftsvertrag. Welche Angaben muss er enthalten?\nQ2 Diskutieren Sie kurz:\n1) Funktionalistisches Kulturverständnis\n2) Deterministisches Kulturverständnis\nQ3 Erwähnen Sie die Rechte und Pflichten des GmbH-Geschäftsführers.\nQ4 Was ist eine Aktiengesellschaft? Diskutieren Sie ihre Grundzüge."
+}

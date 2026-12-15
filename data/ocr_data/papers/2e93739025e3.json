@@ -1,0 +1,178 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Term Examination, 2014, Semester IIIrd",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "M.A. (Mass Communication)-5 Year Integrated",
+  "course_code": "COMM – 202",
+  "course_title": "Communication for Development and Social Change",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": "SECTION: A (Short Answer Type Questions/ to be answered in about 25 words. Attempt any SIX Questions. (Marks:1*6=6)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Expand SITE.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Name one critique of Dominant Paradigm.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Explain modernisation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Name any two third world countries.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Name any two development indicators.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Name any two scientists associated with Dominant Paradigm.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Explain the meaning of advocacy.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "Name the four transnationals.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": "SECTION: B (Short Answer Type Questions to be answered in about 75 words. Attempt any FOUR Questions. (Marks:3*4=12)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Who gave diffusion of innovations? Explain the theory.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Explain ‘Culture of Silence’.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What is social mobilisation?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "What is Kheda experiment? Explain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Explain ‘participation’ with reference to development.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Enlist 6 differences between developing and developed countries.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": "SECTION: C ( Long Answer Type Questions to be answered in about 750 words. Attempt any ONE Question. (Marks:12*1=12)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Explain the concept of Development.-How did it change pre-and-post-World War II?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Define Dependency Theory. Why is it a critique of Dominant Paradigm?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What is Dominant Paradigm? Elaborate.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24/9/2014"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "2e93739025e3",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 03/Communication for Development and Social Change [comm-202].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-15T06:01:50",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Term Examination, 2014, Semester IIIrd\nSchool of Communication\nM.A. (Mass Communication)-5 Year Integrated\nCOMM – 202\nCommunication for Development and Social Change\n2 Hours\n30\nSECTION: A (Short Answer Type Questions/ to be answered in about 25 words. Attempt any SIX Questions. (Marks:1*6=6)\n1. Expand SITE.\n2. Name one critique of Dominant Paradigm.\n3. Explain modernisation.\n4. Name any two third world countries.\n5. Name any two development indicators.\n6. Name any two scientists associated with Dominant Paradigm.\n7. Explain the meaning of advocacy.\n8. Name the four transnationals.\nSECTION: B (Short Answer Type Questions to be answered in about 75 words. Attempt any FOUR Questions. (Marks:3*4=12)\n1. Who gave diffusion of innovations? Explain the theory.\n2. Explain ‘Culture of Silence’.\n3. What is social mobilisation?\n4. What is Kheda experiment? Explain.\n5. Explain ‘participation’ with reference to development.\n6. Enlist 6 differences between developing and developed countries.\nSECTION: C ( Long Answer Type Questions to be answered in about 750 words. Attempt any ONE Question. (Marks:12*1=12)\n1. Explain the concept of Development.-How did it change pre-and-post-World War II?\n2. Define Dependency Theory. Why is it a critique of Dominant Paradigm?\n3. What is Dominant Paradigm? Elaborate."
+}

@@ -1,0 +1,176 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-term Examination, First Semester, 2014",
+  "academic_year": "2014",
+  "school_department": "School of Social Sciences",
+  "program": "MSc Economics",
+  "course_code": "SSEI-111",
+  "course_title": "MACROECONOMICS I",
+  "time_allowed": "2 hrs.",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A, B, C"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "All questions are compulsory and carry equal marks. (Marks: 6x1=6)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Services are generally captured in the national income accounting using the income method.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "NDP at factor cost is closest to national income.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Neither CPI nor GDP deflator take into account the qualitative changes that are taking place in the economy.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "One shot jump in prices is inflation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Transfer payments are never a part of current income.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "The aggregate supply curve in the classical macroeconomic model is perfectly elastic.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Answer any THREE questions. (Marks: 3x4=12)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Explain the following:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Wage-employment paradox",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "Paradox of thrift",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2.",
+          "text": "Distinguish between the following concepts:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Gross Domestic Product and Gross National Product",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "Real vs Nominal National Income",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3.",
+          "text": "Explain the following concepts:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Net Domestic Product",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "GDP at Factor Cost",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "4.",
+          "text": "What is Say's law? How did classical economists use this law to show that involuntary unemployment is impossible in a free economy?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "Answer any ONE question. (Marks: 1x12=12)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Why is the long-run classical aggregate supply curve a vertical line? Explain the concept of classical dichotomy through classical macroeconomic model.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "How do we measure inflation in India? Explain all the three methods and describe their relative merits and demerits.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "b87b8e565353",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 01/Macroeconomics-I [ssei-111].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-15T06:15:33",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-term Examination, First Semester, 2014\n2014\nSchool of Social Sciences\nMSc Economics\nSSEI-111\nMACROECONOMICS I\n2 hrs.\n30\nNote: Attempt All Questions from Sections A, B, C\nSECTION: A\nAll questions are compulsory and carry equal marks. (Marks: 6x1=6)\n1. Services are generally captured in the national income accounting using the income method.\n2. NDP at factor cost is closest to national income.\n3. Neither CPI nor GDP deflator take into account the qualitative changes that are taking place in the economy.\n4. One shot jump in prices is inflation.\n5. Transfer payments are never a part of current income.\n6. The aggregate supply curve in the classical macroeconomic model is perfectly elastic.\nSECTION: B\nAnswer any THREE questions. (Marks: 3x4=12)\n1. Explain the following:\na. Wage-employment paradox\nb. Paradox of thrift\n2. Distinguish between the following concepts:\na. Gross Domestic Product and Gross National Product\nb. Real vs Nominal National Income\n3. Explain the following concepts:\na. Net Domestic Product\nb. GDP at Factor Cost\n4. What is Say's law? How did classical economists use this law to show that involuntary unemployment is impossible in a free economy?\nSECTION: C\nAnswer any ONE question. (Marks: 1x12=12)\n1. Why is the long-run classical aggregate supply curve a vertical line? Explain the concept of classical dichotomy through classical macroeconomic model.\n2. How do we measure inflation in India? Explain all the three methods and describe their relative merits and demerits."
+}

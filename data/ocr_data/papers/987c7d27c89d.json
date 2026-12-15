@@ -1,0 +1,191 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Second Semester, 2013",
+  "academic_year": null,
+  "school_department": "M.Sc., School of Environment & Natural Resources",
+  "program": "M.Sc. Environmental Science (EVS and NRM)",
+  "course_code": "EES – 555",
+  "course_title": "Hazards Risk Analysis",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A:",
+      "subheading": null,
+      "instructions": "Write short note on the following within 150 words. Attempt any 5 Each question carries 2 marks: (2X5) = 10",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": null,
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "What is Risk Assessment?",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "List the major salient features of Disaster Management Act?",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Define the total functional responsibility in ICS system?",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "What do mean by Gender and Disaster?",
+              "marks": null
+            },
+            {
+              "label": "e)",
+              "text": "What are the basic properties and types for a hazardous material?",
+              "marks": null
+            },
+            {
+              "label": "f)",
+              "text": "Define carcinogens and its categories on the basis of cancerous potentiality?",
+              "marks": null
+            },
+            {
+              "label": "g)",
+              "text": "Discuss the importance of Potency factor (pf) with respect to incremental lifetime cancer risk",
+              "marks": null
+            },
+            {
+              "label": "h)",
+              "text": "What are various factors of perception which may enhance or lower the risk perception?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section B:",
+      "subheading": null,
+      "instructions": "Write short note on following not more than 250 wards. Attempt any 5 Each question carries 4 marks: (4X5) = 20",
+      "questions": [
+        {
+          "num": "Q 2.",
+          "text": null,
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Describe Communication, Networking and Coordination during Disaster?",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "List the disaster identify by High Power Committee, Govt. of India?",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "What is the role of trainings in Disaster Management?",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Discuss the Risk assessment process and its various components to analyse risk from any exposure?",
+              "marks": null
+            },
+            {
+              "label": "e)",
+              "text": "What is risk? Discuss various perspectives on Risks?",
+              "marks": null
+            },
+            {
+              "label": "f)",
+              "text": "List put the contents of Disaster Management Action Plan?",
+              "marks": null
+            },
+            {
+              "label": "g)",
+              "text": "What are the typical features of Landslide Area?",
+              "marks": null
+            },
+            {
+              "label": "h)",
+              "text": "What do you mean by Mountain Desert & Erosion of Hill Economy?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section C:",
+      "subheading": null,
+      "instructions": "Long answer of any two questions, minimum 750 words, Each question carries 10 marks: (2x10) = 20",
+      "questions": [
+        {
+          "num": "Q 3.",
+          "text": null,
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Describe all the stages of Disaster Management Cycle with sketch?",
+              "marks": null
+            },
+            {
+              "label": "Or",
+              "text": "",
+              "marks": null
+            },
+            {
+              "label": "a)",
+              "text": "Explain how natural resources, people and development are concern with disaster?",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Describe in detail the classification of landslides?",
+              "marks": null
+            },
+            {
+              "label": "Or",
+              "text": "",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Describe preparedness In Uttarakhand in terms of Disaster management?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "987c7d27c89d",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 02/Hazards Risk Analysis [ees-555(2013)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-15T06:04:15",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Second Semester, 2013\nM.Sc., School of Environment & Natural Resources\nM.Sc. Environmental Science (EVS and NRM)\nEES – 555\nHazards Risk Analysis\n3 Hours\n50\nSection A:\nWrite short note on the following within 150 words. Attempt any 5 Each question carries 2 marks: (2X5) = 10\nQ1. None\na) What is Risk Assessment?\nb) List the major salient features of Disaster Management Act?\nc) Define the total functional responsibility in ICS system?\nd) What do mean by Gender and Disaster?\ne) What are the basic properties and types for a hazardous material?\nf) Define carcinogens and its categories on the basis of cancerous potentiality?\ng) Discuss the importance of Potency factor (pf) with respect to incremental lifetime cancer risk\nh) What are various factors of perception which may enhance or lower the risk perception?\nSection B:\nWrite short note on following not more than 250 wards. Attempt any 5 Each question carries 4 marks: (4X5) = 20\nQ 2. None\na) Describe Communication, Networking and Coordination during Disaster?\nb) List the disaster identify by High Power Committee, Govt. of India?\nc) What is the role of trainings in Disaster Management?\nd) Discuss the Risk assessment process and its various components to analyse risk from any exposure?\ne) What is risk? Discuss various perspectives on Risks?\nf) List put the contents of Disaster Management Action Plan?\ng) What are the typical features of Landslide Area?\nh) What do you mean by Mountain Desert & Erosion of Hill Economy?\nSection C:\nLong answer of any two questions, minimum 750 words, Each question carries 10 marks: (2x10) = 20\nQ 3. None\na) Describe all the stages of Disaster Management Cycle with sketch?\nOr\na) Explain how natural resources, people and development are concern with disaster?\nb) Describe in detail the classification of landslides?\nOr\nb) Describe preparedness In Uttarakhand in terms of Disaster management?"
+}

@@ -1,0 +1,116 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, September 2014",
+  "academic_year": "2014",
+  "school_department": "School of Environment & Natural Resources",
+  "program": "M.Sc Environmental Science (NRM): Third Semester",
+  "course_code": "ENR-3",
+  "course_title": "RESTORATION ECOLOGY",
+  "time_allowed": "-2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "Short Answer Type Questions to be answered in about 250 words.",
+      "instructions": "Attempt any Four Questions. (Marks: 4x4=16)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What is Ecological Restoration? Differentiate between Restoration Ecology and Ecorestoration.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What are the challenges of the ecological restoration",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What are the ecological principles of ecosystem recovery after disturbance?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "What are biofertilizers? Discuss the role of any two biofertilizers in ecosystem recovery.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Discuss the mechanism in which microbes contribute in restoring the soil fertility.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "Long Answer Type Questions to be answered in about 750 words.",
+      "instructions": "Attempt any TWO Questions. (Marks: 7x2=14)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Discuss the processes of forest degradation and list the consequences of forest degradation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Discuss how micropropagation and mycorrhizae can be exploited in restoration of degraded lands.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Discuss the role of leguminous and non-leguminous plants in recovery of degraded ecosystems.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "location": "header",
+      "printed_text": "ENR-3",
+      "corrected_text": "ENR-2",
+      "kind": "handwritten_override",
+      "likely_intent": "genuine_correction"
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "minor_errata",
+    "score": 94,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [
+      "'ENR-3' corrected to 'ENR-2' in scan (header)"
+    ],
+    "warnings": []
+  },
+  "id": "23f96dd79a6a",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 03/Restoration Ecology [enr-553].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-15T06:29:42",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, September 2014\n2014\nSchool of Environment & Natural Resources\nM.Sc Environmental Science (NRM): Third Semester\nENR-3\nRESTORATION ECOLOGY\n-2 Hours\n30\nSECTION: A\nShort Answer Type Questions to be answered in about 250 words.\nAttempt any Four Questions. (Marks: 4x4=16)\n1. What is Ecological Restoration? Differentiate between Restoration Ecology and Ecorestoration.\n2. What are the challenges of the ecological restoration\n3. What are the ecological principles of ecosystem recovery after disturbance?\n4. What are biofertilizers? Discuss the role of any two biofertilizers in ecosystem recovery.\n5. Discuss the mechanism in which microbes contribute in restoring the soil fertility.\nSECTION: B\nLong Answer Type Questions to be answered in about 750 words.\nAttempt any TWO Questions. (Marks: 7x2=14)\n1. Discuss the processes of forest degradation and list the consequences of forest degradation.\n2. Discuss how micropropagation and mycorrhizae can be exploited in restoration of degraded lands.\n3. Discuss the role of leguminous and non-leguminous plants in recovery of degraded ecosystems."
+}

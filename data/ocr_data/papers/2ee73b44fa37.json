@@ -1,0 +1,133 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination, Second Semester, 2013",
+  "academic_year": null,
+  "school_department": "School of Management",
+  "program": "MBA",
+  "course_code": "MMS -516",
+  "course_title": "Human Resource Management",
+  "time_allowed": "2Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Attempt all questions in brief. (Marks: 5x2=10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Distinguish between Human Resource Management & Personnel Management.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Distinguish between Recruitment & Selection.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What is job analysis?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "What are the different sources of recruitment?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "What is the benefit of HR audit?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": "Case Study:",
+      "instructions": "(Marks: 2x5= 10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Mrs. Jones worked for 20 years in the Horlicks Biscuits Ltd, she joined very recently the Nutrine Biscuits Ltd, as the production manager, she was supposed to attend a routine departmental heads meeting last Friday at 4.30 p.m., which was presided over by the managing director of the company. She did not attend the meeting as there was no formal or informal communication to her, the managing director didn't like her absence as there were many important items to be discussed regarding production department, Mrs. Jones was called by the managing director on the next day and asked explanation for not attending the meeting Mrs. Jones replies that there was no information. The secretary said that it was a routine meeting and as such information was not sent to any departmental head. But all other heads, except Mrs. Jones, attended the meeting.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Who is responsible for the occurrence of such a mistake?",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Find out the reason for the incident. How do you propose to solve such problems?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": "Attempt any two questions: (Marks: 2x5=10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What are the different steps in selection process? What is Application Blank? Explain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Explain in detail the process of Human Resource Planning? Write its importance in organizations.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "“There has been a knowledge explosion in the field of Human Resource Management in the recent past and the trend is likely to continue in future.” Elaborate the statement and enumerate the recent development in the field of human resource management.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "9-9-13"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "2ee73b44fa37",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 02/Human Resource management [mms-516(2013)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-15T06:07:01",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination, Second Semester, 2013\nSchool of Management\nMBA\nMMS -516\nHuman Resource Management\n2Hours\n30\nSECTION: A\nAttempt all questions in brief. (Marks: 5x2=10)\n1. Distinguish between Human Resource Management & Personnel Management.\n2. Distinguish between Recruitment & Selection.\n3. What is job analysis?\n4. What are the different sources of recruitment?\n5. What is the benefit of HR audit?\nSECTION B\nCase Study:\n(Marks: 2x5= 10)\n1. Mrs. Jones worked for 20 years in the Horlicks Biscuits Ltd, she joined very recently the Nutrine Biscuits Ltd, as the production manager, she was supposed to attend a routine departmental heads meeting last Friday at 4.30 p.m., which was presided over by the managing director of the company. She did not attend the meeting as there was no formal or informal communication to her, the managing director didn't like her absence as there were many important items to be discussed regarding production department, Mrs. Jones was called by the managing director on the next day and asked explanation for not attending the meeting Mrs. Jones replies that there was no information. The secretary said that it was a routine meeting and as such information was not sent to any departmental head. But all other heads, except Mrs. Jones, attended the meeting.\n(a) Who is responsible for the occurrence of such a mistake?\n(b) Find out the reason for the incident. How do you propose to solve such problems?\nSECTION C\nAttempt any two questions: (Marks: 2x5=10)\n1. What are the different steps in selection process? What is Application Blank? Explain.\n2. Explain in detail the process of Human Resource Planning? Write its importance in organizations.\n3. “There has been a knowledge explosion in the field of Human Resource Management in the recent past and the trend is likely to continue in future.” Elaborate the statement and enumerate the recent development in the field of human resource management."
+}
