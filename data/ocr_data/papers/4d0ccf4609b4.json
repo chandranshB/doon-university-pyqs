@@ -1,0 +1,404 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Term Examination, Second Semester, 2013",
+  "academic_year": "2013",
+  "school_department": "School of Mass Communication",
+  "program": "MA Integrated (Communication)",
+  "course_code": "EES-110",
+  "course_title": "Environmental Studies",
+  "time_allowed": "2:00 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt Questions from all sections : A,B,C"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A (Objective Type Questions)",
+      "subheading": null,
+      "instructions": "Attempt all",
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "Atmosphere is divided into-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "4 concentric layers",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "5 concentric layers",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "3 concentric layers",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "2 concentric layers",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q2",
+          "text": "Which of the following conceptual spheres of the environment is having the least storage capacity for matter?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Atmosphere",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Hydrosphere",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Lithosphere",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Biosphere",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q3",
+          "text": "A food web is consists of –",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "a portion of a food chain",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "producers, consumers& decomposers",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "interlocking of food chains",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "a set of similar consumers",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q4",
+          "text": "The objective of environmental education is-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "raise consciousness about environmental conditions",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "to teach environmentally appropriate behavior",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "create an environmental awareness among the people",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "all of the above",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q5",
+          "text": "Ecological pyramid which is always upright-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "pyramid of biomass",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "pyramid of energy",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "pyramid of no.",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "all",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q6",
+          "text": "The tropic level I of any food chain is recognized as-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "herbivores",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "heterotrophs",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "carnivores",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "none",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q7",
+          "text": "The rate at which radiant energy is stored at producer level is known as-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "productivity",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "net productivity",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "primary productivity",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "none",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q8",
+          "text": "The energy transformation of an ecosystem is based on –",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "I law of thermodynamics",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "II law of thermodynamics",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "both",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "none",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q9",
+          "text": "In ecological system solar energy is firstly converted into-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "heat",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "chemical energy",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "mechanical energy",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "all",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q10",
+          "text": "The concept of ecological pyramid was given by-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Anon kerner",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Charles Elton",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Warming",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Mayor",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B (Short Answer Type Questions)",
+      "subheading": null,
+      "instructions": "Attempt all five",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Define environment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "What is food web?Give example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Draw two food chains of any ecosystem.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "What is the first law of thermodynamics?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q5.",
+          "text": "Describe the pyramid of energy.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C (Long Answer Type Questions)",
+      "subheading": null,
+      "instructions": "Attempt any three",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Describe the various segments of environment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Define the structure (components)of ecosystem.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "What is food chain?How many types of food chains are present in any ecosystem, explain them.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "Define ecological pyramids and their types.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "1.4.2013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "4d0ccf4609b4",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 02/Environmental Studies [ees-110(2013].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-16T22:21:58",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Term Examination, Second Semester, 2013\n2013\nSchool of Mass Communication\nMA Integrated (Communication)\nEES-110\nEnvironmental Studies\n2:00 hours\n30\nAttempt Questions from all sections : A,B,C\nSECTION : A (Objective Type Questions)\nAttempt all\nQ1 Atmosphere is divided into-\na) 4 concentric layers\nb) 5 concentric layers\nc) 3 concentric layers\nd) 2 concentric layers\nQ2 Which of the following conceptual spheres of the environment is having the least storage capacity for matter?\na) Atmosphere\nb) Hydrosphere\nc) Lithosphere\nd) Biosphere\nQ3 A food web is consists of –\na) a portion of a food chain\nb) producers, consumers& decomposers\nc) interlocking of food chains\nd) a set of similar consumers\nQ4 The objective of environmental education is-\na) raise consciousness about environmental conditions\nb) to teach environmentally appropriate behavior\nc) create an environmental awareness among the people\nd) all of the above\nQ5 Ecological pyramid which is always upright-\na) pyramid of biomass\nb) pyramid of energy\nc) pyramid of no.\nd) all\nQ6 The tropic level I of any food chain is recognized as-\na) herbivores\nb) heterotrophs\nc) carnivores\nd) none\nQ7 The rate at which radiant energy is stored at producer level is known as-\na) productivity\nb) net productivity\nc) primary productivity\nd) none\nQ8 The energy transformation of an ecosystem is based on –\na) I law of thermodynamics\nb) II law of thermodynamics\nc) both\nd) none\nQ9 In ecological system solar energy is firstly converted into-\na) heat\nb) chemical energy\nc) mechanical energy\nd) all\nQ10 The concept of ecological pyramid was given by-\na) Anon kerner\nb) Charles Elton\nc) Warming\nd) Mayor\nSECTION : B (Short Answer Type Questions)\nAttempt all five\nQ1. Define environment.\nQ2. What is food web?Give example.\nQ3. Draw two food chains of any ecosystem.\nQ4. What is the first law of thermodynamics?\nQ5. Describe the pyramid of energy.\nSECTION : C (Long Answer Type Questions)\nAttempt any three\nQ1. Describe the various segments of environment.\nQ2. Define the structure (components)of ecosystem.\nQ3. What is food chain?How many types of food chains are present in any ecosystem, explain them.\nQ4. Define ecological pyramids and their types."
+}

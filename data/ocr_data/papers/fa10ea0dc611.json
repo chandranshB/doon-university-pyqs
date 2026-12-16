@@ -1,0 +1,140 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "END SEMESTER EXAMINATION DEC2016",
+  "academic_year": null,
+  "school_department": "SCHOOL OF MANAGEMENT",
+  "program": "MBA-I SEMESTER",
+  "course_code": "MMS-503",
+  "course_title": "Managerial Economics",
+  "time_allowed": null,
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt all questions"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION-A.",
+      "subheading": null,
+      "instructions": "Answer the following questions in short, all questions carry equal marks. (2 marks each)",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "What is Law of demand.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "What is price elasticity of demand.. How is it measured.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "What is national income",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.4",
+          "text": "Define Gross National Product. How is it different . from G.D.P?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.5",
+          "text": "Draw Circular flow diagram.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B.",
+      "subheading": null,
+      "instructions": "Answer the following questions, all questions carry equal marks.(5 marks each).",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Define Managerial Economics, its scope and main characteristics.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Define Oligopoly. What are its characteristics.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "Define Production Function , important facts about production function and its types.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.4",
+          "text": "Define Business cycle, Recession , who decides when we are in recession, recession dates from which phase of business cycle.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C.",
+      "subheading": null,
+      "instructions": "Answer the following questions. All questions carry equal marks. (10 marks each)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "State and explain the Law of demand, discuss the various exceptions to Law of Demand sand the concept of shifts in demand.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What do you mean by price discrimination . What are the various kinds of price discrimination. Give your answer with suitable examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "19/12/16"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 17,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 17 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "fa10ea0dc611",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 01/Managerial Economics [mms 503].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-16T21:48:51",
+  "plain_text": "DOON UNIVERSITY\nEND SEMESTER EXAMINATION DEC2016\nSCHOOL OF MANAGEMENT\nMBA-I SEMESTER\nMMS-503\nManagerial Economics\n50\nAttempt all questions\nSECTION-A.\nAnswer the following questions in short, all questions carry equal marks. (2 marks each)\nQ.1 What is Law of demand.\nQ.2 What is price elasticity of demand.. How is it measured.\nQ.3 What is national income\nQ.4 Define Gross National Product. How is it different . from G.D.P?\nQ.5 Draw Circular flow diagram.\nSECTION B.\nAnswer the following questions, all questions carry equal marks.(5 marks each).\nQ.1 Define Managerial Economics, its scope and main characteristics.\nQ.2 Define Oligopoly. What are its characteristics.\nQ.3 Define Production Function , important facts about production function and its types.\nQ.4 Define Business cycle, Recession , who decides when we are in recession, recession dates from which phase of business cycle.\nSECTION C.\nAnswer the following questions. All questions carry equal marks. (10 marks each)\n1 State and explain the Law of demand, discuss the various exceptions to Law of Demand sand the concept of shifts in demand.\n2 What do you mean by price discrimination . What are the various kinds of price discrimination. Give your answer with suitable examples."
+}

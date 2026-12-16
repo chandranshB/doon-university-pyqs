@@ -1,0 +1,208 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Exam, First Semester, 2012",
+  "academic_year": null,
+  "school_department": "School of Environment & Natural Resources",
+  "program": "M.Sc. (Natural Resource Management)",
+  "course_code": "ENR – 512",
+  "course_title": "Energy Resources",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt Questions from All Sections: A, B, C"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "(Answer limit – 25 words). Attempt any EIGHT Questions. (Marks: 1.5 x 8 = 12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What are the major environmental impacts of Thermal Power Plants?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What are different types of Biomasses which can be converted into the useable form of energy?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Where are the major locations of Geothermal Energy sources in India and why?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "On what factors the total available Hydropower will depend in a power plant?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Briefly explain the availability of Hydropower resources in India.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Explain the Lift and Drag forces acting on wind mill blades?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Which are the geographical regions in India where wind energy is being extracted to generate electricity?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Write short note on solar thermal collectors?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "Write short note on extraction of energy from the oceans using tidal waves.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "What is the principle of generation of Nuclear Energy?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(Answer limit – 250 words). Attempt any SIX Questions. (Marks: 3 x 6 = 18)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "The thermal power plants using coal and natural gas are highly polluting to the environment still they are the major sources of power in India why is so?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain the principle involved in generating energy from the ocean.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain the basic principle of the Solar Cell.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "With a block diagram explain various stages in the process of generating electricity from wind.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Explain the environmental impacts and economic aspects of hydropower.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Explain the process of anaerobic digestion in bioenergy.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "What is turbine in a steam engine and how it is connected to the generator?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Why wind energy is considered renewable and environment friendly?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "(Answer limit – 750 words). Attempt any TWO Questions (Marks: 2x 10 = 20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "With the help of a neat diagram explain the working of a Hydropower plant.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Write an essay on energy from Biomass including advantages, disadvantages and economic aspects.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Write a detailed description of the working of the Solar Voltaic Cells.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "17/12/2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "158d65ced876",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 01/Energy Resources [enr-512].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-16T22:03:48",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Exam, First Semester, 2012\nSchool of Environment & Natural Resources\nM.Sc. (Natural Resource Management)\nENR – 512\nEnergy Resources\n3 Hours\n50\nNote: Attempt Questions from All Sections: A, B, C\nSECTION: A\n(Answer limit – 25 words). Attempt any EIGHT Questions. (Marks: 1.5 x 8 = 12)\n1 What are the major environmental impacts of Thermal Power Plants?\n2 What are different types of Biomasses which can be converted into the useable form of energy?\n3 Where are the major locations of Geothermal Energy sources in India and why?\n4 On what factors the total available Hydropower will depend in a power plant?\n5 Briefly explain the availability of Hydropower resources in India.\n6 Explain the Lift and Drag forces acting on wind mill blades?\n7 Which are the geographical regions in India where wind energy is being extracted to generate electricity?\n8 Write short note on solar thermal collectors?\n9 Write short note on extraction of energy from the oceans using tidal waves.\n10 What is the principle of generation of Nuclear Energy?\nSECTION: B\n(Answer limit – 250 words). Attempt any SIX Questions. (Marks: 3 x 6 = 18)\n1 The thermal power plants using coal and natural gas are highly polluting to the environment still they are the major sources of power in India why is so?\n2 Explain the principle involved in generating energy from the ocean.\n3 Explain the basic principle of the Solar Cell.\n4 With a block diagram explain various stages in the process of generating electricity from wind.\n5 Explain the environmental impacts and economic aspects of hydropower.\n6 Explain the process of anaerobic digestion in bioenergy.\n7 What is turbine in a steam engine and how it is connected to the generator?\n8 Why wind energy is considered renewable and environment friendly?\nSECTION: C\n(Answer limit – 750 words). Attempt any TWO Questions (Marks: 2x 10 = 20)\n1 With the help of a neat diagram explain the working of a Hydropower plant.\n2 Write an essay on energy from Biomass including advantages, disadvantages and economic aspects.\n3 Write a detailed description of the working of the Solar Voltaic Cells."
+}

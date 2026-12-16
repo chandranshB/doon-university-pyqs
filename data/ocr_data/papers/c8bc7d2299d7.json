@@ -1,0 +1,215 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, First Semester, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Languages",
+  "program": "M.A Integrated Japanese",
+  "course_code": "SLJ-102",
+  "course_title": "Introduction to Japanese Scripts",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "(Marks: 0.5 x 10 = 5)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Fill in the blanks.",
+          "marks": null,
+          "table_markdown": "| English | my own | someone else's |\n|---|---|---|\n| (example) father | 父 | お父さん |\n| mother | (1) | (2) |\n| elder brother | (3) | : (4) |\n| younger brother | (5) | (6) |\n| elder sister | (7) | (8) |\n| younger sister | (9) | (10) |",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(Marks: 1 x 35 = 35)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Write the following words in Hiragana.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1)",
+              "text": "私は金曜日に動物園へいきます。",
+              "marks": null
+            },
+            {
+              "label": "2)",
+              "text": "来週、サッカーの試合を見ます。",
+              "marks": null
+            },
+            {
+              "label": "3)",
+              "text": "インドは南アジアにあります。",
+              "marks": null
+            },
+            {
+              "label": "4)",
+              "text": "これは父の時計です。",
+              "marks": null
+            },
+            {
+              "label": "5)",
+              "text": "インドには、生がたくさんいます。",
+              "marks": null
+            },
+            {
+              "label": "6)",
+              "text": "八月十日にフランスへいきます。",
+              "marks": null
+            },
+            {
+              "label": "7)",
+              "text": "試験の前にかんじを復習しましたか",
+              "marks": null
+            },
+            {
+              "label": "8)",
+              "text": "教室を出てください。",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "text": "Write the English words in Katakana.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1)",
+              "text": "あのおとこのひとはちゅうごくじんです。",
+              "marks": null
+            },
+            {
+              "label": "2)",
+              "text": "まいにち、りょこうをします。",
+              "marks": null
+            },
+            {
+              "label": "3)",
+              "text": "父は、かいしゃではたらいています。",
+              "marks": null
+            },
+            {
+              "label": "4)",
+              "text": "ぎんこうは９じから３じまでです。",
+              "marks": null
+            },
+            {
+              "label": "5)",
+              "text": "あさごはんをたべました。",
+              "marks": null
+            },
+            {
+              "label": "6)",
+              "text": "にほんごのべんきょうがすきです。",
+              "marks": null
+            },
+            {
+              "label": "7)",
+              "text": "わたしのうちは、ショッピングモールのちかくです。",
+              "marks": null
+            },
+            {
+              "label": "8)",
+              "text": "ドイツのくるまはたかいです。",
+              "marks": null
+            },
+            {
+              "label": "9)",
+              "text": "せんしゅう、かいものにいきました。",
+              "marks": null
+            },
+            {
+              "label": "10)",
+              "text": "インドはひろいです。",
+              "marks": null
+            },
+            {
+              "label": "11)",
+              "text": "インドにたくさんのうらがあります。",
+              "marks": null
+            },
+            {
+              "label": "12)",
+              "text": "あのみせのジュースはやすいです。",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "(Marks: 2x5=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Rewrite the following sentences using Hiragana, Katakana, Kanji.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1)",
+              "text": "Watashi wa Doon daigaku no gakusei desu.",
+              "marks": null
+            },
+            {
+              "label": "2)",
+              "text": "Nihongo wo manande imasu.",
+              "marks": null
+            },
+            {
+              "label": "3)",
+              "text": "Kayoobi no otera e ikimasu.",
+              "marks": null
+            },
+            {
+              "label": "4)",
+              "text": "Kyou hayaku okimashita.",
+              "marks": null
+            },
+            {
+              "label": "5)",
+              "text": "Shiken wa owari desu.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "12/12/16"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "c8bc7d2299d7",
+  "source_path": "01_Question_Papers (PYQs)/Department of Japanese Studies/Semester 01/Introduction to Japanese Scripts [SLJ 201].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-16T22:33:23",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, First Semester, 2016\n2016\nSchool of Languages\nM.A Integrated Japanese\nSLJ-102\nIntroduction to Japanese Scripts\n3Hours\n50\nSECTION: A\n(Marks: 0.5 x 10 = 5)\n1. Fill in the blanks.\n| English | my own | someone else's |\n|---|---|---|\n| (example) father | 父 | お父さん |\n| mother | (1) | (2) |\n| elder brother | (3) | : (4) |\n| younger brother | (5) | (6) |\n| elder sister | (7) | (8) |\n| younger sister | (9) | (10) |\nSECTION: B\n(Marks: 1 x 35 = 35)\n1. Write the following words in Hiragana.\n1) 私は金曜日に動物園へいきます。\n2) 来週、サッカーの試合を見ます。\n3) インドは南アジアにあります。\n4) これは父の時計です。\n5) インドには、生がたくさんいます。\n6) 八月十日にフランスへいきます。\n7) 試験の前にかんじを復習しましたか\n8) 教室を出てください。\n2 Write the English words in Katakana.\n1) あのおとこのひとはちゅうごくじんです。\n2) まいにち、りょこうをします。\n3) 父は、かいしゃではたらいています。\n4) ぎんこうは９じから３じまでです。\n5) あさごはんをたべました。\n6) にほんごのべんきょうがすきです。\n7) わたしのうちは、ショッピングモールのちかくです。\n8) ドイツのくるまはたかいです。\n9) せんしゅう、かいものにいきました。\n10) インドはひろいです。\n11) インドにたくさんのうらがあります。\n12) あのみせのジュースはやすいです。\nSECTION: C\n(Marks: 2x5=10)\n1 Rewrite the following sentences using Hiragana, Katakana, Kanji.\n1) Watashi wa Doon daigaku no gakusei desu.\n2) Nihongo wo manande imasu.\n3) Kayoobi no otera e ikimasu.\n4) Kyou hayaku okimashita.\n5) Shiken wa owari desu."
+}

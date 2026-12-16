@@ -1,0 +1,148 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Final Semester Examination, Semester-III, 2012",
+  "academic_year": null,
+  "school_department": "School of Social Science",
+  "program": "M.SC. Integrated Economics",
+  "course_code": "SSE-241",
+  "course_title": "Public Economics",
+  "time_allowed": "2hrs",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION - A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q-1",
+          "text": "Explain the following concepts",
+          "marks": "(Marks: 3 x 5 = 15)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Edgeworth Box",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Pareto efficiency",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Marginal rate of substitution",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "Economic Surplus",
+              "marks": null
+            },
+            {
+              "label": "(e)",
+              "text": "Demand Independence",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION - B",
+      "subheading": null,
+      "instructions": "Answer any Seven questions:- (Marks: 7x5 = 35)",
+      "questions": [
+        {
+          "num": "Q-2",
+          "text": "With suitable examples, explain the basic features of public goods?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q-3",
+          "text": "There is no trade-off between equity and efficiency. Explain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q-4",
+          "text": "What are the major assumptions that result in market efficiency?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q-5",
+          "text": "How the challenges of double coincidence of wants and issue of indivisibility are taken care of in an exchange economy.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q-6",
+          "text": "With the help of diagram explain the concepts of stable and unstable equilibrium in a market system.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q-7",
+          "text": "Suppose there are three people A, B and C. Let there be four possible allocations W, X, Y and Z. Let us imagine that the ranking of different allocations as revealed by all the three people in the economy is as per the table below. Check which allocations can be Pareto optimal. Explain your answer in detail",
+          "marks": null,
+          "table_markdown": "| Ranking | A | B | C |\n|---|---|---|---|\n| Best | W | X=W=Z | X=Z |\n| Average | X=Y | Y | W |\n| Least | Z | | Y |",
+          "subquestions": []
+        },
+        {
+          "num": "Q-8",
+          "text": "Explain the conditions of production efficiency, exchange efficiency and match efficiency in the contest of market coordination. Explain with the help of suitable examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q-9",
+          "text": "What do you mean by price signaling? Explain the term in the context of market operation under government intervention.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q-10",
+          "text": "Critically discuss the issue of loss of economic surplus in case of quantitative restrictions, taxes and subsidies.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "18/12/2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "63de0c7580ec",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 03/Public Economics [sse-241].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-16T21:49:27",
+  "plain_text": "Doon University, Dehradun\nFinal Semester Examination, Semester-III, 2012\nSchool of Social Science\nM.SC. Integrated Economics\nSSE-241\nPublic Economics\n2hrs\n50\nSECTION - A\nQ-1 Explain the following concepts\n(a) Edgeworth Box\n(b) Pareto efficiency\n(c) Marginal rate of substitution\n(d) Economic Surplus\n(e) Demand Independence\nSECTION - B\nAnswer any Seven questions:- (Marks: 7x5 = 35)\nQ-2 With suitable examples, explain the basic features of public goods?\nQ-3 There is no trade-off between equity and efficiency. Explain.\nQ-4 What are the major assumptions that result in market efficiency?\nQ-5 How the challenges of double coincidence of wants and issue of indivisibility are taken care of in an exchange economy.\nQ-6 With the help of diagram explain the concepts of stable and unstable equilibrium in a market system.\nQ-7 Suppose there are three people A, B and C. Let there be four possible allocations W, X, Y and Z. Let us imagine that the ranking of different allocations as revealed by all the three people in the economy is as per the table below. Check which allocations can be Pareto optimal. Explain your answer in detail\n| Ranking | A | B | C |\n|---|---|---|---|\n| Best | W | X=W=Z | X=Z |\n| Average | X=Y | Y | W |\n| Least | Z | | Y |\nQ-8 Explain the conditions of production efficiency, exchange efficiency and match efficiency in the contest of market coordination. Explain with the help of suitable examples.\nQ-9 What do you mean by price signaling? Explain the term in the context of market operation under government intervention.\nQ-10 Critically discuss the issue of loss of economic surplus in case of quantitative restrictions, taxes and subsidies."
+}

@@ -1,0 +1,204 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Term Examination, 2014",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated (German), Semester I",
+  "course_code": "SLG-103",
+  "course_title": "Textual Comprehension and Recitation-I",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Diktat",
+          "marks": "0.5x12=6 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "2",
+          "text": "Bitte ergänzen Sie das Pronomen.",
+          "marks": "0.5x6=3 Marks",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1)",
+              "text": "Herr Wolfgang wohnt in Berlin. ........... ist mein Onkel.",
+              "marks": null
+            },
+            {
+              "label": "2)",
+              "text": "........... heiße Adia.",
+              "marks": null
+            },
+            {
+              "label": "3)",
+              "text": "Frank und ich sind Geschwister. ........... sind Zwillinge.",
+              "marks": null
+            },
+            {
+              "label": "4)",
+              "text": "Woher kommen ...........?",
+              "marks": null
+            },
+            {
+              "label": "5)",
+              "text": "Angelika ist meine Tante. ........... wohnt in Düsseldorf.",
+              "marks": null
+            },
+            {
+              "label": "6)",
+              "text": "Das Baby weint. ........... hat Hunger.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3",
+          "text": "Sätze bilden!",
+          "marks": "1x10=10 Marks",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1)",
+              "text": "lesen",
+              "marks": null
+            },
+            {
+              "label": "2)",
+              "text": "schreiben",
+              "marks": null
+            },
+            {
+              "label": "3)",
+              "text": "gehen",
+              "marks": null
+            },
+            {
+              "label": "4)",
+              "text": "kaufen",
+              "marks": null
+            },
+            {
+              "label": "5)",
+              "text": "essen",
+              "marks": null
+            },
+            {
+              "label": "6)",
+              "text": "haben",
+              "marks": null
+            },
+            {
+              "label": "7)",
+              "text": "studieren",
+              "marks": null
+            },
+            {
+              "label": "8)",
+              "text": "wohnen",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "9)",
+          "text": "besuchen",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10)",
+          "text": "reparieren",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q4",
+          "text": "Bitte lesen Sie den Text und setzen Sie die Possessivpronomen ein. ...........(1) Name ist Max. Ich bin 13 Jahre alt. Ich habe zwei Geschwister. Konrad ist ...........(2) Bruder. Er ist 15 Jahre alt. ...........(3) Freundin heißt Annette. Konrad spielt Cricket. Agnes ist ...........(4) Schwester. Sie ist 17 Jahre alt. ...........(5) Freund heißt Heinz. Agnes spielt Tischtennis. ...........(6) Vater ist Pilot und ...........(7) Mutter ist Buchhalterin. Konrad hat einen Hund. ...........(8) Hund heißt Sebastian. Agnes hat eine Katze. ...........(9) Katze heißt Beatrix. Wir wohnen in Berlin. ...........(10) Stadt ist sehr groß und schön. ...........(11) Haus ist auch sehr hübsch. Ich liebe ...........(12) Familie.",
+          "marks": "0.5x12=6 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q5",
+          "text": "Bitte stellen Sie die Fragen.",
+          "marks": "0.5x10=5 Marks",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1)",
+              "text": "Das Kind kauft eine Schokolade.",
+              "marks": null
+            },
+            {
+              "label": "2)",
+              "text": "Wir spielen Korbball.",
+              "marks": null
+            },
+            {
+              "label": "3)",
+              "text": "Ich telefoniere meinen Freund.",
+              "marks": null
+            },
+            {
+              "label": "4)",
+              "text": "Rosa schreibt den Brief.",
+              "marks": null
+            },
+            {
+              "label": "5)",
+              "text": "Der Arzt untersucht die Patienten.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "20417c5b2f3e",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 01/Textual Comprehension and Recitation-I [slg-103(2014)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-16T22:00:49",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Term Examination, 2014\nSchool of Languages\nM.A. Integrated (German), Semester I\nSLG-103\nTextual Comprehension and Recitation-I\n2 Hours\n30\nSECTION A\n1 Diktat\nSECTION B\n2 Bitte ergänzen Sie das Pronomen.\n1) Herr Wolfgang wohnt in Berlin. ........... ist mein Onkel.\n2) ........... heiße Adia.\n3) Frank und ich sind Geschwister. ........... sind Zwillinge.\n4) Woher kommen ...........?\n5) Angelika ist meine Tante. ........... wohnt in Düsseldorf.\n6) Das Baby weint. ........... hat Hunger.\n3 Sätze bilden!\n1) lesen\n2) schreiben\n3) gehen\n4) kaufen\n5) essen\n6) haben\n7) studieren\n8) wohnen\n9) besuchen\n10) reparieren\nSECTION C\nQ4 Bitte lesen Sie den Text und setzen Sie die Possessivpronomen ein. ...........(1) Name ist Max. Ich bin 13 Jahre alt. Ich habe zwei Geschwister. Konrad ist ...........(2) Bruder. Er ist 15 Jahre alt. ...........(3) Freundin heißt Annette. Konrad spielt Cricket. Agnes ist ...........(4) Schwester. Sie ist 17 Jahre alt. ...........(5) Freund heißt Heinz. Agnes spielt Tischtennis. ...........(6) Vater ist Pilot und ...........(7) Mutter ist Buchhalterin. Konrad hat einen Hund. ...........(8) Hund heißt Sebastian. Agnes hat eine Katze. ...........(9) Katze heißt Beatrix. Wir wohnen in Berlin. ...........(10) Stadt ist sehr groß und schön. ...........(11) Haus ist auch sehr hübsch. Ich liebe ...........(12) Familie.\nQ5 Bitte stellen Sie die Fragen.\n1) Das Kind kauft eine Schokolade.\n2) Wir spielen Korbball.\n3) Ich telefoniere meinen Freund.\n4) Rosa schreibt den Brief.\n5) Der Arzt untersucht die Patienten."
+}

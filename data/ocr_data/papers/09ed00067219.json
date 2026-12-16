@@ -1,0 +1,173 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, First Semester, 2012",
+  "academic_year": null,
+  "school_department": "School of Environment & Natural Resources",
+  "program": "M.Sc. (Environmental Studies)",
+  "course_code": "EES – 515",
+  "course_title": "Environmental Pollution",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt Questions from All Sections: A, B, C"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "(Questions to be answered in about 100 words) Attempt any FIVE Questions. (Marks: 2 x 5=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Discuss the role of Ozone in Troposphere and Stratosphere.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What are various criteria pollutants for ambient air quality monitoring?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What do you understand by the term “effective height of stakes”? How stakes height can help in pollutants dispersion?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Discuss acid rain phenomenon? How acid rain affects nutrient cycling and environment?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Define aerosol? What are the various constituents of aerosols and their source?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Discuss in detail about effects of various air pollutants on human health?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B .",
+      "subheading": null,
+      "instructions": "(Questions to be answered in about 250 words) Attempt any FOUR Questions. (Marks: 5x 4=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Give brief notes on physico-chemical & biological characteristics of Water pollution?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What are the sources of water pollution? Give detailed account on Remediation of pollutants by biological intervention?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Define sound pressure level? What L10, Leq and L90 stand for?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Discuss Gaussian plume model with Equation for concentration at ground?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Define SPM? Describe various control measures for SPM emissions?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Discuss various methods of sampling and analysis of pollutants in air.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C .",
+      "subheading": null,
+      "instructions": "(Questions to be answered in about 750 words) Attempt any TWO Questions. (Marks: 10x 2=20).",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What are the sources of soil pollution? Give detailed account on Remediation of polluted soil.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Draw the labelled waste water treatment plant? Give detail account on various available technologies for waste water treatment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Discuss sources and impacts of Noise pollution? What are various control measures for noise pollution?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is the role of meteorology in pollutants dispersion? Discuss the role of stable, unstable & neutral atmospheric conditions on different plume form.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "13/12/2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "09ed00067219",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 01/Environmental Pollution [ees-515].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-16T22:28:11",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, First Semester, 2012\nSchool of Environment & Natural Resources\nM.Sc. (Environmental Studies)\nEES – 515\nEnvironmental Pollution\n3Hours\n50\nNote: Attempt Questions from All Sections: A, B, C\nSECTION: A\n(Questions to be answered in about 100 words) Attempt any FIVE Questions. (Marks: 2 x 5=10)\n1 Discuss the role of Ozone in Troposphere and Stratosphere.\n2 What are various criteria pollutants for ambient air quality monitoring?\n3 What do you understand by the term “effective height of stakes”? How stakes height can help in pollutants dispersion?\n4 Discuss acid rain phenomenon? How acid rain affects nutrient cycling and environment?\n5 Define aerosol? What are the various constituents of aerosols and their source?\n6 Discuss in detail about effects of various air pollutants on human health?\nSECTION: B .\n(Questions to be answered in about 250 words) Attempt any FOUR Questions. (Marks: 5x 4=20)\n1 Give brief notes on physico-chemical & biological characteristics of Water pollution?\n2 What are the sources of water pollution? Give detailed account on Remediation of pollutants by biological intervention?\n3 Define sound pressure level? What L10, Leq and L90 stand for?\n4 Discuss Gaussian plume model with Equation for concentration at ground?\n5 Define SPM? Describe various control measures for SPM emissions?\n6 Discuss various methods of sampling and analysis of pollutants in air.\nSECTION: C .\n(Questions to be answered in about 750 words) Attempt any TWO Questions. (Marks: 10x 2=20).\n1 What are the sources of soil pollution? Give detailed account on Remediation of polluted soil.\n2 Draw the labelled waste water treatment plant? Give detail account on various available technologies for waste water treatment.\n3 Discuss sources and impacts of Noise pollution? What are various control measures for noise pollution?\n4 What is the role of meteorology in pollutants dispersion? Discuss the role of stable, unstable & neutral atmospheric conditions on different plume form."
+}

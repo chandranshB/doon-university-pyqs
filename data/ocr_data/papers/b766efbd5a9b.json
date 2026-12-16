@@ -1,0 +1,199 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2014, Semester I",
+  "academic_year": "2014",
+  "school_department": "School of Languages",
+  "program": "M.A Integrated (Chinese)",
+  "course_code": "SLC 101",
+  "course_title": "Sounds and Tones",
+  "time_allowed": "1 Hour",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write the sounds in pinyin and mark the tones:\nGan3dao4 xiao3shuo1 wu3hui4 yang2guang1 gong1cheng2shi1 shang4ban1\nYou3hao3 gang3wen4 zhao4xiang4ji1 tiao4wu3 zheng1jin4 you3yi4",
+          "marks": "10X1=10",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write the sentences in Chinese characters (写汉字)",
+          "marks": "10X1=10",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1",
+              "text": "这是我们全家的照片。",
+              "marks": null
+            },
+            {
+              "label": "2",
+              "text": "你的车是新的还是旧的？",
+              "marks": null
+            },
+            {
+              "label": "3",
+              "text": "他是不是你的朋友？",
+              "marks": null
+            },
+            {
+              "label": "4",
+              "text": "他们都是留学生。",
+              "marks": null
+            },
+            {
+              "label": "5",
+              "text": "我去银行换钱。",
+              "marks": null
+            },
+            {
+              "label": "6",
+              "text": "我是印度人。",
+              "marks": null
+            },
+            {
+              "label": "7",
+              "text": "我在都安大学学习汉语。",
+              "marks": null
+            },
+            {
+              "label": "8",
+              "text": "我觉得语法不太难。",
+              "marks": null
+            },
+            {
+              "label": "9",
+              "text": "你喝茶还是喝咖啡？",
+              "marks": null
+            },
+            {
+              "label": "10",
+              "text": "你的箱子很重。",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Answer question based on the text:",
+          "marks": "10X1=10",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "1",
+          "text": "马丽家有几口人？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "她爸爸爸爸作什么工作？忙吗？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "妈妈工作吗？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "姐姐作什么工作？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "马丽在哪儿学习？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "她学习什么？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "她觉得汉语难不难？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "马丽有外国朋友没有？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "马丽常去图书馆吗？她借书吗？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "马丽的车是新的还是旧的？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "b766efbd5a9b",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 01/Sound and Tones [slc-101]_59.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-16T22:08:53",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2014, Semester I\n2014\nSchool of Languages\nM.A Integrated (Chinese)\nSLC 101\nSounds and Tones\n1 Hour\n30\nSECTION A\n1 Write the sounds in pinyin and mark the tones:\nGan3dao4 xiao3shuo1 wu3hui4 yang2guang1 gong1cheng2shi1 shang4ban1\nYou3hao3 gang3wen4 zhao4xiang4ji1 tiao4wu3 zheng1jin4 you3yi4\nSECTION B\n1 Write the sentences in Chinese characters (写汉字)\n1 这是我们全家的照片。\n2 你的车是新的还是旧的？\n3 他是不是你的朋友？\n4 他们都是留学生。\n5 我去银行换钱。\n6 我是印度人。\n7 我在都安大学学习汉语。\n8 我觉得语法不太难。\n9 你喝茶还是喝咖啡？\n10 你的箱子很重。\nSection C\n1 Answer question based on the text:\n1 马丽家有几口人？\n2 她爸爸爸爸作什么工作？忙吗？\n3 妈妈工作吗？\n4 姐姐作什么工作？\n5 马丽在哪儿学习？\n6 她学习什么？\n7 她觉得汉语难不难？\n8 马丽有外国朋友没有？\n9 马丽常去图书馆吗？她借书吗？\n10 马丽的车是新的还是旧的？"
+}

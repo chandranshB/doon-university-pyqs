@@ -1,0 +1,120 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination , Second Semester -2016",
+  "academic_year": null,
+  "school_department": "School of languages",
+  "program": "M.A Integrated (German)",
+  "course_code": "SLG-108",
+  "course_title": "Textual Comprehension and Recitation",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Bilden Sie Sätze vergessen, die Tasche, geben, die Zeit, bekommen, gesund, das Konzert, vorlesen, mutig, erzählen, der Streit, bleiben, schrecklich, das Wetter, die Zeitung, wirklich, die Wohnung, begabt, denken, der Brief",
+          "marks": "10 marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Was passt? 1. Guten Abend, wir haben einen Tisch reserviert. 2. Sie möchten bestellen? 3. Ja, richtig, kommen Sie bitte mit. 4. Das macht 26 Euro 50. 5. Ja, bitte. Also, ich nehme eine Suppe und ein Mineralwasser. 6. Guten Appetit! 7. Ja, alles zusammen bitte! 8. Und schmeckt’s ? 9. Danke, gleichfalls. 10. Sie möchten zahlen? 11. Mm, ja lecker! 12. Hier sind 30 Euro.",
+          "marks": "3 marks",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Was machen Sie ?",
+          "marks": "5 marks",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Wenn ich krank bin, ___________________________",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Wenn ich eine Erkältung habe, ___________________________",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Wenn ich Geburtstag habe, ___________________________",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Wenn ich ins Restaurant gehe, ___________________________",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "Wenn ich nervös bin, ___________________________",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q2.",
+          "text": "Wie lernen Sie Deutsch? Welche Lerntechniken benutzen Sie?",
+          "marks": "4 marks",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Diktat ( 16 Wörter )",
+          "marks": "8 marks",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "4-4-2016"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "1b34ffb5204a",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 02/Textual Comprehension and Recitation [slg-108].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-16T21:46:06",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination , Second Semester -2016\nSchool of languages\nM.A Integrated (German)\nSLG-108\nTextual Comprehension and Recitation\n2 Hours\n30\nSection A\nQ1. Bilden Sie Sätze vergessen, die Tasche, geben, die Zeit, bekommen, gesund, das Konzert, vorlesen, mutig, erzählen, der Streit, bleiben, schrecklich, das Wetter, die Zeitung, wirklich, die Wohnung, begabt, denken, der Brief\nQ2. Was passt? 1. Guten Abend, wir haben einen Tisch reserviert. 2. Sie möchten bestellen? 3. Ja, richtig, kommen Sie bitte mit. 4. Das macht 26 Euro 50. 5. Ja, bitte. Also, ich nehme eine Suppe und ein Mineralwasser. 6. Guten Appetit! 7. Ja, alles zusammen bitte! 8. Und schmeckt’s ? 9. Danke, gleichfalls. 10. Sie möchten zahlen? 11. Mm, ja lecker! 12. Hier sind 30 Euro.\nSection B\nQ1. Was machen Sie ?\n1. Wenn ich krank bin, ___________________________\n2. Wenn ich eine Erkältung habe, ___________________________\n3. Wenn ich Geburtstag habe, ___________________________\n4. Wenn ich ins Restaurant gehe, ___________________________\n5. Wenn ich nervös bin, ___________________________\nQ2. Wie lernen Sie Deutsch? Welche Lerntechniken benutzen Sie?\nSection C\nQ1. Diktat ( 16 Wörter )"
+}

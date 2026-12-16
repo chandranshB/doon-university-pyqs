@@ -1,0 +1,202 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, 2015",
+  "academic_year": null,
+  "school_department": "School of Environment & Natural Resources",
+  "program": "PhD (Environmental Studies), 1st Semester",
+  "course_code": "EES–618",
+  "course_title": "Analytical Techniques and Instrumentation",
+  "time_allowed": "3 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt All Questions from Sections A,B,C.",
+    "Note: WRITE CLEARLY YOUR QUESTION NUMBER WHILE ANSWERING TO IT."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A (Short Answer Type Questions/ to be answered in about max 50 words).",
+      "subheading": null,
+      "instructions": "Attempt any TEN questions.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Name a classical separation technique.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Write the name of a Complexing agent.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "The intensity of transmitted light is observed in ............ technique.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "The conductance C, of a salt solution ............ with its dilution.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "According to Beer’s law the Absorbance (4) ............ with an increase in concentration.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "The flame test is a ............ technique.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "The ‘Glass Electrode’ is used for.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "How can you correct a determinate error?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "Calculate the weight of Na present in 50.0 g of Na2SO4.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "What is the use of Calomel electrode?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "11",
+          "text": "Which metals can be analysed with a flame photometer.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B (Medium Answer Type Questions to be answered in about 100 words).",
+      "subheading": null,
+      "instructions": "Attempt any FIVE questions.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is the difference between Precision and Accuracy?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is the difference between Qualitative and Quantitative Analytical technique? Explain with examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "The tin and zinc contents of a brass sample are analyzed with the following results: (a) Zn: 33.27, 33.37, and 33.34% and (b) Sn: 0.022, 0.025 and 0.026%. Calculate the standard deviation in each analysis.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "A 26 g sample of plant tissue was analyzed and found to contain 5 μg of Iron. What is the concentration of Iron in the plant in ppm and in ppb?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Draw a neat diagram, with labels, of Glass electrode.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Draw a titration curve between a weak acid and Strong Base.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C (Large Answer Type Questions to be answered in about 150 words).",
+      "subheading": null,
+      "instructions": "Attempt any two questions.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is Conductometry, and what are the factors affected the conductance of a solution?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What are the main characteristics of UV-Visible Spectrophotometry? Please draw its instrumentation and give two applications.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is a photometric technique? Please draw the instrumentation of Nephelometry and Turbidimetry, and give two main differences between them.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "23-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "6009b82d5c22",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 01/Analytical Techniques and Instrumentation [ees-618].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-16T22:10:11",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, 2015\nSchool of Environment & Natural Resources\nPhD (Environmental Studies), 1st Semester\nEES–618\nAnalytical Techniques and Instrumentation\n3 Hours\n30\nAttempt All Questions from Sections A,B,C.\nNote: WRITE CLEARLY YOUR QUESTION NUMBER WHILE ANSWERING TO IT.\nSECTION: A (Short Answer Type Questions/ to be answered in about max 50 words).\nAttempt any TEN questions.\n1 Name a classical separation technique.\n2 Write the name of a Complexing agent.\n3 The intensity of transmitted light is observed in ............ technique.\n4 The conductance C, of a salt solution ............ with its dilution.\n5 According to Beer’s law the Absorbance (4) ............ with an increase in concentration.\n6 The flame test is a ............ technique.\n7 The ‘Glass Electrode’ is used for.\n8 How can you correct a determinate error?\n9 Calculate the weight of Na present in 50.0 g of Na2SO4.\n10 What is the use of Calomel electrode?\n11 Which metals can be analysed with a flame photometer.\nSECTION: B (Medium Answer Type Questions to be answered in about 100 words).\nAttempt any FIVE questions.\n1 What is the difference between Precision and Accuracy?\n2 What is the difference between Qualitative and Quantitative Analytical technique? Explain with examples.\n3 The tin and zinc contents of a brass sample are analyzed with the following results: (a) Zn: 33.27, 33.37, and 33.34% and (b) Sn: 0.022, 0.025 and 0.026%. Calculate the standard deviation in each analysis.\n4 A 26 g sample of plant tissue was analyzed and found to contain 5 μg of Iron. What is the concentration of Iron in the plant in ppm and in ppb?\n5 Draw a neat diagram, with labels, of Glass electrode.\n6 Draw a titration curve between a weak acid and Strong Base.\nSECTION: C (Large Answer Type Questions to be answered in about 150 words).\nAttempt any two questions.\n1 What is Conductometry, and what are the factors affected the conductance of a solution?\n2 What are the main characteristics of UV-Visible Spectrophotometry? Please draw its instrumentation and give two applications.\n3 What is a photometric technique? Please draw the instrumentation of Nephelometry and Turbidimetry, and give two main differences between them."
+}

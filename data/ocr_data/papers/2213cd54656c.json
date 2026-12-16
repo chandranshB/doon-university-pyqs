@@ -1,0 +1,180 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, 2015",
+  "academic_year": null,
+  "school_department": "School of Environment & Natural Resources",
+  "program": "M.Tech. (Environmental Technology)",
+  "course_code": "ETC – 540",
+  "course_title": "Air Pollution and its control",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt Questions from All Sections: A, B, C"
+  ],
+  "sections": [
+    {
+      "heading": "Section : A",
+      "subheading": null,
+      "instructions": "(Questions to be answered in about 150 words (Marks:2x 5=10) Attempt any five Questions",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What are various precursors and their role in Ozone formation?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Define criteria pollutants for ambient air quality standards in India?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Differentiate thermal and fuel NOx emission form vehicles?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Define RSPM, PM10, fine and ultrafine fraction?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What do you understand by the term “Mixing height”?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Calculate the temperature of a Place at altitude of 2700 mt if environmental lapse rate is 6.5°C/ Km and ground temperature is 25°C at 300 mt?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Discuss about Volkswagen controversy in USA?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section : B",
+      "subheading": null,
+      "instructions": "(Questions to be answered in about 250 words (Marks:5x4=20)Attempt any 4 Questions.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Discuss chronic and acute health effects of various air pollutants on human health?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Discuss Gaussian plume model with Equation for concentration at ground?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Suppose the following atmospheric altitude versus temperature data have been collected. How high would you expect a plume to rise if it is emitted at 21°C from a 100m stack if it rises at the dry adiabatic lapse rate?",
+          "marks": null,
+          "table_markdown": "| Altitude(m) | 0 | 100 | 200 | 300 | 400 | 500 | 600 | 700 |\n| Temp (°C) | 20 | 18 | 16 | 15 | 14.5 | 16 | 17 | 18 |",
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Describe various measures taken by Supreme Court of India and NGT for curtailing air pollution in Delhi?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Discuss various chemical and optical properties of aerosol?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Describe the sick building syndrome and their control features & quality criteria.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Differentiate Gasoline and Diesel fuel characteristics with reference to pollutants emission from vehicle engine?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section : C",
+      "subheading": null,
+      "instructions": "(Questions to be answered in about 750 words (Marks:10x 2=20)Attempt any TWO Question.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Give detail account on various available control measures with labelled diagram of control technologies for fine particulate matter?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Discuss various methods of sampling and analysis of fine particulate matter in air?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Discuss in details about air pollution prevention and control act of India?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "14-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "2213cd54656c",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 01/Air Pollution and Its Control [etc-540].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-16T22:00:04",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, 2015\nSchool of Environment & Natural Resources\nM.Tech. (Environmental Technology)\nETC – 540\nAir Pollution and its control\n3 Hours\n50\nNote: Attempt Questions from All Sections: A, B, C\nSection : A\n(Questions to be answered in about 150 words (Marks:2x 5=10) Attempt any five Questions\n1 What are various precursors and their role in Ozone formation?\n2 Define criteria pollutants for ambient air quality standards in India?\n3 Differentiate thermal and fuel NOx emission form vehicles?\n4 Define RSPM, PM10, fine and ultrafine fraction?\n5 What do you understand by the term “Mixing height”?\n6 Calculate the temperature of a Place at altitude of 2700 mt if environmental lapse rate is 6.5°C/ Km and ground temperature is 25°C at 300 mt?\n7 Discuss about Volkswagen controversy in USA?\nSection : B\n(Questions to be answered in about 250 words (Marks:5x4=20)Attempt any 4 Questions.\n1 Discuss chronic and acute health effects of various air pollutants on human health?\n2 Discuss Gaussian plume model with Equation for concentration at ground?\n3 Suppose the following atmospheric altitude versus temperature data have been collected. How high would you expect a plume to rise if it is emitted at 21°C from a 100m stack if it rises at the dry adiabatic lapse rate?\n| Altitude(m) | 0 | 100 | 200 | 300 | 400 | 500 | 600 | 700 |\n| Temp (°C) | 20 | 18 | 16 | 15 | 14.5 | 16 | 17 | 18 |\n4 Describe various measures taken by Supreme Court of India and NGT for curtailing air pollution in Delhi?\n5 Discuss various chemical and optical properties of aerosol?\n6 Describe the sick building syndrome and their control features & quality criteria.\n7 Differentiate Gasoline and Diesel fuel characteristics with reference to pollutants emission from vehicle engine?\nSection : C\n(Questions to be answered in about 750 words (Marks:10x 2=20)Attempt any TWO Question.\n1 Give detail account on various available control measures with labelled diagram of control technologies for fine particulate matter?\n2 Discuss various methods of sampling and analysis of fine particulate matter in air?\n3 Discuss in details about air pollution prevention and control act of India?"
+}

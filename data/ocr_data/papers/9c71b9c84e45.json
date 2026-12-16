@@ -1,0 +1,53 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Term Examination, Sixth Semester; 2013",
+  "academic_year": "2013",
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated (German)",
+  "course_code": "SLG-307",
+  "course_title": "Tourism & Translation",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION-A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Übersetzen Sie sich auf Englisch!\n\nVom Landwirtschaft und Kultur\n\nMecklenburg-Vorpommern Reichtum ist das Land: Jahrhundertlang lebte die Bevölkerung vor allem von der Landwirtschaft. Industrieunternehmen siedelten sich fast ausschließlich an der Küste in den Städten an. Mit der deutsch-deutschen Wiedervereinigung kam es unter anderem aufgrund von Flächenstilllegungen in der Landwirtschaft und dem Zusammenbruch von Industriebetrieben wie Werften zu großen wirtschaftlichen Problemen. Nun setzt das Land verstärkt auf den Tourismus – mit Erfolg: Schließlich hat Mecklenburg-Vorpommern nicht nur landschaftlich, sondern auch kulturell einiges zu bieten.\n\nIn der herrlich gelegenen Landeshauptstadt Schwerin lohnt die Besichtigung des Schlosses, das Sitz des Landtags auf der Schloßinsel im Schweriner See ist. Das Staatliche Museum zeigt Werke von so bekannten Künstlern wie Max Liebermann und Lucas Cranach. In Rostock, der größten Stadt des Landes, ist dort, wo ältere Bürgerhäuser erhalten sind, noch als Flair der reichen Hansestadt zu spüren; ähnlich, nur beschaulicher auch in Wismar. Stralsund ist berühmt für seine historischen Backsteinbauten im barocken und gotischen Stil – die Altstadt der am Wasser liegenden Siedlung steht unter Denkmalschutz. Die Hansestadt liegt direkt am Rügendamm, der Verbindung der Insel mit dem Festland. Auch auf Rügen gibt es einige sehenswerte Denkmäler. Das Jagdschloss Granitz, das Mitte des 19. Jahrhunderts gebaut wurde, und das Schloss Putbus aus dem Jahr 1810 mit seinem herrlichen park lohnten zum Beispiel den Besuch. Sehr beliebt bei Urlaubern ist die Insel Usedom, deren gut restaurierte Kurhotels und Brücken von einer alten bürgerlichen Badekultur zeugen.",
+          "marks": "(1x 30 = 30)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "(10)",
+    "3-4-2013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "9c71b9c84e45",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 06/Tourism and Traslation [slg-307(2013)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-16T21:47:51",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Term Examination, Sixth Semester; 2013\n2013\nSchool of Languages\nM.A. Integrated (German)\nSLG-307\nTourism & Translation\n2 Hours\n30\nSECTION-A\n1 Übersetzen Sie sich auf Englisch!\n\nVom Landwirtschaft und Kultur\n\nMecklenburg-Vorpommern Reichtum ist das Land: Jahrhundertlang lebte die Bevölkerung vor allem von der Landwirtschaft. Industrieunternehmen siedelten sich fast ausschließlich an der Küste in den Städten an. Mit der deutsch-deutschen Wiedervereinigung kam es unter anderem aufgrund von Flächenstilllegungen in der Landwirtschaft und dem Zusammenbruch von Industriebetrieben wie Werften zu großen wirtschaftlichen Problemen. Nun setzt das Land verstärkt auf den Tourismus – mit Erfolg: Schließlich hat Mecklenburg-Vorpommern nicht nur landschaftlich, sondern auch kulturell einiges zu bieten.\n\nIn der herrlich gelegenen Landeshauptstadt Schwerin lohnt die Besichtigung des Schlosses, das Sitz des Landtags auf der Schloßinsel im Schweriner See ist. Das Staatliche Museum zeigt Werke von so bekannten Künstlern wie Max Liebermann und Lucas Cranach. In Rostock, der größten Stadt des Landes, ist dort, wo ältere Bürgerhäuser erhalten sind, noch als Flair der reichen Hansestadt zu spüren; ähnlich, nur beschaulicher auch in Wismar. Stralsund ist berühmt für seine historischen Backsteinbauten im barocken und gotischen Stil – die Altstadt der am Wasser liegenden Siedlung steht unter Denkmalschutz. Die Hansestadt liegt direkt am Rügendamm, der Verbindung der Insel mit dem Festland. Auch auf Rügen gibt es einige sehenswerte Denkmäler. Das Jagdschloss Granitz, das Mitte des 19. Jahrhunderts gebaut wurde, und das Schloss Putbus aus dem Jahr 1810 mit seinem herrlichen park lohnten zum Beispiel den Besuch. Sehr beliebt bei Urlaubern ist die Insel Usedom, deren gut restaurierte Kurhotels und Brücken von einer alten bürgerlichen Badekultur zeugen."
+}

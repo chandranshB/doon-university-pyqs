@@ -1,0 +1,129 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, Second Semester, 2015",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "2-Year M.A. Communication (Specialisation) Development Communication & Media Studies",
+  "course_code": "COMM-622",
+  "course_title": "Global Communication",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Attempt any three questions. Each question carries 5 marks. (200-250 words each) (Marks: 5X3=15)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write a note on convergence of corporate interests in the context of convergence media.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Media ownership patterns in India have undergone a massive change in last few years. Discuss.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Write a brief note on the possible future of media in the context of internet.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Discuss the relationship between media and social change with examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "The concept of media imperialism is developed within a broader analysis of cultural imperialism. Comment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(Attempt any two questions. Each question carries 10 marks. (400-500 words each) (Marks: 10X2=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "There is an ongoing process of emergence of de facto global governance without a global government. Discuss this in the context of the concept of 'network society.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Media and cultural forms which originated in America have come to symbolise social and cultural modernisation. Comment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Mass media can be an instrument for political propaganda and shape the worldview of citizens. Discuss.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "Attempt only one question. The question carries 15 marks. (600 words minimum) (Marks: 15X1=15)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Global circulation of media products shows disparities in the volume and economic values of such products. Examine this in the context of various historical, geo-political, economic and cultural factors that determine the international information flow.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Discuss the role of media in international politics. Also refer to Noam Chomsky's thesis of manufacturing consent in this context.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "14-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "99532435700d",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 02/Global Communication [comm-622].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-16T21:45:28",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, Second Semester, 2015\nSchool of Communication\n2-Year M.A. Communication (Specialisation) Development Communication & Media Studies\nCOMM-622\nGlobal Communication\n3 Hours\n50\nSECTION: A\nAttempt any three questions. Each question carries 5 marks. (200-250 words each) (Marks: 5X3=15)\n1 Write a note on convergence of corporate interests in the context of convergence media.\n2 Media ownership patterns in India have undergone a massive change in last few years. Discuss.\n3 Write a brief note on the possible future of media in the context of internet.\n4 Discuss the relationship between media and social change with examples.\n5 The concept of media imperialism is developed within a broader analysis of cultural imperialism. Comment.\nSECTION: B\n(Attempt any two questions. Each question carries 10 marks. (400-500 words each) (Marks: 10X2=20)\n1 There is an ongoing process of emergence of de facto global governance without a global government. Discuss this in the context of the concept of 'network society.\n2 Media and cultural forms which originated in America have come to symbolise social and cultural modernisation. Comment.\n3 Mass media can be an instrument for political propaganda and shape the worldview of citizens. Discuss.\nSECTION: C\nAttempt only one question. The question carries 15 marks. (600 words minimum) (Marks: 15X1=15)\n1 Global circulation of media products shows disparities in the volume and economic values of such products. Examine this in the context of various historical, geo-political, economic and cultural factors that determine the international information flow.\n2 Discuss the role of media in international politics. Also refer to Noam Chomsky's thesis of manufacturing consent in this context."
+}

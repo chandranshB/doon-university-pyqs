@@ -1,0 +1,99 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Mid Semester Examination",
+  "academic_year": "2017",
+  "school_department": "School of Management",
+  "program": "IMBA-IV Semester",
+  "course_code": "IMBA-401",
+  "course_title": "Quantitative Techniques",
+  "time_allowed": null,
+  "max_marks": null,
+  "general_instructions": [
+    "Attempt any 4 Questions: All questions carry equal Marks"
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "Define any two of the following:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Poissen Distribution",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Length of the System",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Degenerate Solution",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q2",
+          "text": "What is the importance of quantitative analysis in Business Decision Making.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3",
+          "text": "A Firm produces three A, B and C. It uses two types of raw materials I and II of which 5,000 and 7,500 units, respectively, The raw material requirements per unit of the products are given below:\n\nThe labour time for each unit of product A is twice as that of product B and Three times that of product C. The entire labour force of the firm can produce the equivalent of 3,000 units. The minimum demand for the three products is 600, 650 and 500 units respectively. Also the ratio of the number of units produced must be equal to 2 : 3 : 4. Assuming the profits per units of A, B and C are 50, 50 and 80, respectively, formulate the problem as a linear programming problem in order to determine the number of units of each product which will maximise the profit.",
+          "marks": null,
+          "table_markdown": "| Requirement per Unit of Product | | | | |\n|---|---|---|---|---|\n| Raw Material | A | B | C | |\n| I | 3 | 4 | 5 | |\n| II | 5 | 3 | 5 | |",
+          "subquestions": []
+        },
+        {
+          "num": "Q4",
+          "text": "Solve graphically: Minimise Subject to Z = 6x1+14x2\n5x1+ 4x2 ≥ 60\n3x1+ 7x2 ≤ 84\nx1+2x2 ≥ 18\nx1, x2 ≥ 0",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q5",
+          "text": "Maximise Subject to Z= 40x1+35x2 Profit\n2x1+3x2 ≤ 60 Raw Material\n4x1+3x2 ≤ 96 Labour Hours Constraint",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "20-3-17",
+    "March 2017"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 0,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "7d30cdf45d6a",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 04/Quantitative Techniques [IMBA 401].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-16T21:58:26",
+  "plain_text": "Doon University\nMid Semester Examination\n2017\nSchool of Management\nIMBA-IV Semester\nIMBA-401\nQuantitative Techniques\nAttempt any 4 Questions: All questions carry equal Marks\nQ1 Define any two of the following:\n(a) Poissen Distribution\n(b) Length of the System\n(c) Degenerate Solution\nQ2 What is the importance of quantitative analysis in Business Decision Making.\nQ3 A Firm produces three A, B and C. It uses two types of raw materials I and II of which 5,000 and 7,500 units, respectively, The raw material requirements per unit of the products are given below:\n\nThe labour time for each unit of product A is twice as that of product B and Three times that of product C. The entire labour force of the firm can produce the equivalent of 3,000 units. The minimum demand for the three products is 600, 650 and 500 units respectively. Also the ratio of the number of units produced must be equal to 2 : 3 : 4. Assuming the profits per units of A, B and C are 50, 50 and 80, respectively, formulate the problem as a linear programming problem in order to determine the number of units of each product which will maximise the profit.\n| Requirement per Unit of Product | | | | |\n|---|---|---|---|---|\n| Raw Material | A | B | C | |\n| I | 3 | 4 | 5 | |\n| II | 5 | 3 | 5 | |\nQ4 Solve graphically: Minimise Subject to Z = 6x1+14x2\n5x1+ 4x2 ≥ 60\n3x1+ 7x2 ≤ 84\nx1+2x2 ≥ 18\nx1, x2 ≥ 0\nQ5 Maximise Subject to Z= 40x1+35x2 Profit\n2x1+3x2 ≤ 60 Raw Material\n4x1+3x2 ≤ 96 Labour Hours Constraint"
+}

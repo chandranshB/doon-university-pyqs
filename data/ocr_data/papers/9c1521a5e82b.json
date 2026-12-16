@@ -1,0 +1,248 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Term Examination, First Semester, 2014",
+  "academic_year": "2014",
+  "school_department": "School of Management",
+  "program": null,
+  "course_code": "MMS-507",
+  "course_title": "Business Communication",
+  "time_allowed": "90 minutes",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt Questions from All Sections."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Attempt all questions. (Marks: 1*7=7)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Communication starts with :",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Message",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Sender",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Channel",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Feedback",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2.",
+          "text": "The most basic type of listening is known as :",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Discriminative listening",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Comprehension listening",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Appreciative listening",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Evaluative listening",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3.",
+          "text": "One advantage of telephone communication is :",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Good for problem solving",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Permits use of some non-verbal cues",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Conveying large amount of information",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Keeping a permanent record",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "4.",
+          "text": "Wrong decoding means :",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Badly worded message",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Message sent to wrong receiver",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Interpreted meaning is different from intended message",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Message sent by wrong sender What is grapevine in communication?",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "5.",
+          "text": "Which of the following indicates the correct sequence of the elements of communication in the communication process?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A.",
+              "text": "Sender, Receiver, Channel, Message, Feedback",
+              "marks": null
+            },
+            {
+              "label": "B.",
+              "text": "Receiver, Feedback, Sender, Message, Channel",
+              "marks": null
+            },
+            {
+              "label": "C.",
+              "text": "Sender, Channel, Message, feedback, Receiver",
+              "marks": null
+            },
+            {
+              "label": "D.",
+              "text": "Sender, Message, Channel, Reciever, Feedback",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "6.",
+          "text": "What is noise in communication?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "What is the back-burner myth in communication?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "2.",
+          "text": "Write short notes on any three of the following:",
+          "marks": "(Marks: 3*5=15)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "essentials of effective listening",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Listening process",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "purpose of business communication",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "stages of phone call",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "3.",
+          "text": "Answer the following question. Define listening. What are the different types of listening? Explain. OR Define communication. What are the barriers to effective communication? Explain.",
+          "marks": "(Marks: 1*8=8)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "9c1521a5e82b",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 01/Business Communication [mms-507(2014)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-16T22:30:15",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Term Examination, First Semester, 2014\n2014\nSchool of Management\nMMS-507\nBusiness Communication\n90 minutes\n30\nNote: Attempt Questions from All Sections.\nSECTION: A\nAttempt all questions. (Marks: 1*7=7)\n1. Communication starts with :\na) Message\nb) Sender\nc) Channel\nd) Feedback\n2. The most basic type of listening is known as :\na) Discriminative listening\nb) Comprehension listening\nc) Appreciative listening\nd) Evaluative listening\n3. One advantage of telephone communication is :\na) Good for problem solving\nb) Permits use of some non-verbal cues\nc) Conveying large amount of information\nd) Keeping a permanent record\n4. Wrong decoding means :\na) Badly worded message\nb) Message sent to wrong receiver\nc) Interpreted meaning is different from intended message\nd) Message sent by wrong sender What is grapevine in communication?\n5. Which of the following indicates the correct sequence of the elements of communication in the communication process?\nA. Sender, Receiver, Channel, Message, Feedback\nB. Receiver, Feedback, Sender, Message, Channel\nC. Sender, Channel, Message, feedback, Receiver\nD. Sender, Message, Channel, Reciever, Feedback\n6. What is noise in communication?\n7. What is the back-burner myth in communication?\nSECTION B\n2. Write short notes on any three of the following:\na) essentials of effective listening\nb) Listening process\nc) purpose of business communication\nd) stages of phone call\nSECTION C\n3. Answer the following question. Define listening. What are the different types of listening? Explain. OR Define communication. What are the barriers to effective communication? Explain."
+}
