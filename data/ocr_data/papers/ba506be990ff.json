@@ -1,0 +1,175 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2014, Third Semester",
+  "academic_year": null,
+  "school_department": null,
+  "program": "M. Tech. (Environmental Technology)",
+  "course_code": "ETC- 582",
+  "course_title": "Technical and Scientific Writing",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Answer in about max 100 words).",
+      "instructions": "Attempt any EIGHT questions. (Marks: 1.25 x 8 = 10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "In scientific community what are the reasons to be a good writer.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Clear the statement that “paper needs clear receipt of the work of a scientist”",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Why accessibility and readability is very important in publishing any paper.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "What should be included in introduction part of a manuscript?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "What are the main criterions to select an appropriate journal for publishing a paper?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Write names of popular standardized reporting guidelines.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "What are the responsibilities of an author and co-authors?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "What is the importance of statistical analysis in a research paper?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9.",
+          "text": "What you will prefer “active voice” or “passive voice” in a scientific writing and why.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10.",
+          "text": "What part of scientific manuscript should be written in passive voice and why.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Answer in about 300 words).",
+      "instructions": "Attempt FOUR questions. (Marks: 3 x 4 = 12)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Writing is a time management activity in career of any scientist. Elaborate the statement with suitable example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What are the three basic aspects to effective scientific writing?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Discuss different steps involved in writing a research paper.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Describe the uniform requirements for manuscript preparation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Discuss CONSORT guideline of manuscript preparation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Answer in about 150 words).",
+      "instructions": "(Marks: 2 x 4 = 8)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Make changes in following sentences-using general grammar and scientific writing rules:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "“The World Metrology Organization reports that approximately two-thirds of the hurricanes are found in tropical countries, and estimates that the number of hurricanes in these countries will double in the next 25 year”.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "ba506be990ff",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/M.Tech/Semester 03/Technical and Scientific Writing [etc-582].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-16T02:11:35",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2014, Third Semester\nM. Tech. (Environmental Technology)\nETC- 582\nTechnical and Scientific Writing\n2 Hours\n30\nSECTION: A\n(Answer in about max 100 words).\nAttempt any EIGHT questions. (Marks: 1.25 x 8 = 10)\n1. In scientific community what are the reasons to be a good writer.\n2. Clear the statement that “paper needs clear receipt of the work of a scientist”\n3. Why accessibility and readability is very important in publishing any paper.\n4. What should be included in introduction part of a manuscript?\n5. What are the main criterions to select an appropriate journal for publishing a paper?\n6. Write names of popular standardized reporting guidelines.\n7. What are the responsibilities of an author and co-authors?\n8. What is the importance of statistical analysis in a research paper?\n9. What you will prefer “active voice” or “passive voice” in a scientific writing and why.\n10. What part of scientific manuscript should be written in passive voice and why.\nSECTION: B\n(Answer in about 300 words).\nAttempt FOUR questions. (Marks: 3 x 4 = 12)\n1. Writing is a time management activity in career of any scientist. Elaborate the statement with suitable example.\n2. What are the three basic aspects to effective scientific writing?\n3. Discuss different steps involved in writing a research paper.\n4. Describe the uniform requirements for manuscript preparation.\n5. Discuss CONSORT guideline of manuscript preparation.\nSECTION: C\n(Answer in about 150 words).\n(Marks: 2 x 4 = 8)\n1. Make changes in following sentences-using general grammar and scientific writing rules:\na. “The World Metrology Organization reports that approximately two-thirds of the hurricanes are found in tropical countries, and estimates that the number of hurricanes in these countries will double in the next 25 year”."
+}

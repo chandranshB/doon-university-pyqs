@@ -1,0 +1,178 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Final Examination, First Semester, 2015",
+  "academic_year": "2015",
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated (Chinese)",
+  "course_code": "SLC – 205",
+  "course_title": "Contemporary China (1949 onwards)",
+  "time_allowed": "3 hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt all Questions from Section A, B and C"
+  ],
+  "sections": [
+    {
+      "heading": "Section – A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "In Mao’s view, why the “Thought Reform” was necessary to build socialism in China?",
+          "marks": "(Marks 10x1=10)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – B",
+      "subheading": null,
+      "instructions": "(Attempt all Questions) (300 words each)",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Discuss, how Mao’s thesis of “Agrarian Socialism” clashed with Liu Shaoqi’s thesis of “Industrial Development”?",
+          "marks": "(Marks 10x1=10)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "The Cultural Revolution was a “Decade of Disaster”, Why? Do you agree with it or not.",
+          "marks": "(Marks 10x1=10)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Write short notes on the following topics",
+          "marks": "2.5x4=10",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "The CPC’s 9th Party Congress (1969)",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Mao’s Thesis of Permanent Revolution",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Mao’s socialist education movement",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "The Lin Biao affair: Mao versus Lin Biao (1971)",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.2",
+          "text": "Write the correct answer in your answer sheet.",
+          "marks": "(Marks 1x10=10)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Who said, “To day Chinese people have stood up”?",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Mao’s main domain was peasantry or Industrial worker?",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Liu Shaoqi was pro Soviet Union or anti Soviet Union.?",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Which year was China’s First Five Year plan declared?",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "Who were the Red Guards?",
+              "marks": null
+            },
+            {
+              "label": "6.",
+              "text": "Which Year the Sino-Soviet treaty of friendship, between Soviet Union and China was signed?- signed?",
+              "marks": null
+            },
+            {
+              "label": "7.",
+              "text": "What was the period of the Second Five Year plan to China?",
+              "marks": null
+            },
+            {
+              "label": "8.",
+              "text": "Which year was held the famous LuShan Conference in China?",
+              "marks": null
+            },
+            {
+              "label": "9.",
+              "text": "Who identified the Cultural Revolution as a “Decade of Disaster”?",
+              "marks": null
+            },
+            {
+              "label": "10.",
+              "text": "The Gang of Four supported Mao’s Thesis of Permanent Revolution or opposed it?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "location": "question",
+      "printed_text": "China was",
+      "corrected_text": "signed?",
+      "kind": "struck_through",
+      "likely_intent": "genuine_correction"
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "17-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "minor_errata",
+    "score": 94,
+    "accounted_marks": 330,
+    "declared_max_marks": 50,
+    "header_errata": [
+      "'China was' corrected to 'signed?' in scan (question)"
+    ],
+    "warnings": []
+  },
+  "id": "18bdea0b1955",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 01/Contemporary China (1949 Onwards) [slc-205]_1122.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-16T01:44:46",
+  "plain_text": "Doon University\nFinal Examination, First Semester, 2015\n2015\nSchool of Languages\nM.A. Integrated (Chinese)\nSLC – 205\nContemporary China (1949 onwards)\n3 hours\n50\nAttempt all Questions from Section A, B and C\nSection – A\nQ.1 In Mao’s view, why the “Thought Reform” was necessary to build socialism in China?\nSection – B\n(Attempt all Questions) (300 words each)\nQ.1 Discuss, how Mao’s thesis of “Agrarian Socialism” clashed with Liu Shaoqi’s thesis of “Industrial Development”?\nQ.2 The Cultural Revolution was a “Decade of Disaster”, Why? Do you agree with it or not.\nSection – C\nQ.1 Write short notes on the following topics\n1. The CPC’s 9th Party Congress (1969)\n2. Mao’s Thesis of Permanent Revolution\n3. Mao’s socialist education movement\n4. The Lin Biao affair: Mao versus Lin Biao (1971)\nQ.2 Write the correct answer in your answer sheet.\n1. Who said, “To day Chinese people have stood up”?\n2. Mao’s main domain was peasantry or Industrial worker?\n3. Liu Shaoqi was pro Soviet Union or anti Soviet Union.?\n4. Which year was China’s First Five Year plan declared?\n5. Who were the Red Guards?\n6. Which Year the Sino-Soviet treaty of friendship, between Soviet Union and China was signed?- signed?\n7. What was the period of the Second Five Year plan to China?\n8. Which year was held the famous LuShan Conference in China?\n9. Who identified the Cultural Revolution as a “Decade of Disaster”?\n10. The Gang of Four supported Mao’s Thesis of Permanent Revolution or opposed it?"
+}

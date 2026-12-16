@@ -1,0 +1,201 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, First Semester, 2012",
+  "academic_year": null,
+  "school_department": "School of Social Sciences",
+  "program": "M.Sc. Integrated Economics",
+  "course_code": "SSE –150",
+  "course_title": "Statistical Package-SPSS",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "Short Answer Type Questions/ to be answered in about 75 words. Attempt ALL Questions.",
+      "instructions": "(Marks: 2x10=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is data view and variable view of SPSS?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is full form of SPSS and extension of output window file of SPSS?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What are missing values and outliers?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is list wise and pair wise deletion?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What is Quartile and interquartile range?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Why we make scatter plots?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "When do we plot bar graph and histograms?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "What is pearons correlation coefficient?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "What is spearman's correlation coefficient?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "Difference between correlation and regression?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "Short Answer Type Questions to be answered in about 250 words.",
+      "instructions": "(Marks: 4x5=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "How can we deal with missing values in data?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "How can we find ouliers and how to deal with them ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is mahalanobis distance and how to find it in SPSS ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Describe components of a box whisker plot-in SPSS?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What is coefficient of determination and what does it infer?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "Long Answer Type Questions to be answered in about 750 words. Attempt any ONE Question.",
+      "instructions": "(Marks: 10x1=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Describe in detail how to create and import data in SPSS from excel and text file.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Describe in detail descriptive statistical analysis on SPSS.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Describe in detail Graph plotting and Analysis on SPSS.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Describe in detail procedure for running correlations on SPSS and their interpretations.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Describe in detail procedure for running linear regression on SPSS.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "7/12/2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "d81abd509988",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 01/Statistical Package-SPSS [sse-150].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-16T01:47:16",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, First Semester, 2012\nSchool of Social Sciences\nM.Sc. Integrated Economics\nSSE –150\nStatistical Package-SPSS\n3 Hours\n50\nNote: Attempt All Questions from Sections A,B,C.\nSECTION: A\nShort Answer Type Questions/ to be answered in about 75 words. Attempt ALL Questions.\n(Marks: 2x10=20)\n1 What is data view and variable view of SPSS?\n2 What is full form of SPSS and extension of output window file of SPSS?\n3 What are missing values and outliers?\n4 What is list wise and pair wise deletion?\n5 What is Quartile and interquartile range?\n6 Why we make scatter plots?\n7 When do we plot bar graph and histograms?\n8 What is pearons correlation coefficient?\n9 What is spearman's correlation coefficient?\n10 Difference between correlation and regression?\nSECTION: B\nShort Answer Type Questions to be answered in about 250 words.\n(Marks: 4x5=20)\n1 How can we deal with missing values in data?\n2 How can we find ouliers and how to deal with them ?\n3 What is mahalanobis distance and how to find it in SPSS ?\n4 Describe components of a box whisker plot-in SPSS?\n5 What is coefficient of determination and what does it infer?\nSECTION: C\nLong Answer Type Questions to be answered in about 750 words. Attempt any ONE Question.\n(Marks: 10x1=10)\n1 Describe in detail how to create and import data in SPSS from excel and text file.\n2 Describe in detail descriptive statistical analysis on SPSS.\n3 Describe in detail Graph plotting and Analysis on SPSS.\n4 Describe in detail procedure for running correlations on SPSS and their interpretations.\n5 Describe in detail procedure for running linear regression on SPSS."
+}

@@ -1,0 +1,158 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Fifth Semester; 2012",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated (Chinese, German, Spanish)",
+  "course_code": "SSG–101",
+  "course_title": "English Language Literature and Applications.",
+  "time_allowed": "3Hrs",
+  "max_marks": "50",
+  "general_instructions": [
+    "All questions are compulsory. Marks will be awarded for correct usage of grammar, sentence construction, spellings and apt vocabulary."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "(Marks: 10)",
+      "questions": [
+        {
+          "num": "I",
+          "text": "Correct the following sentences and underline the part which contains the error, also mention the incorrect usage.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "i)",
+              "text": "Never before I had met a kind hearted person like him.",
+              "marks": null
+            },
+            {
+              "label": "ii)",
+              "text": "Don’t meddle with my affairs.",
+              "marks": null
+            },
+            {
+              "label": "iii)",
+              "text": "The gram is an unit of weight.",
+              "marks": null
+            },
+            {
+              "label": "iv)",
+              "text": "Hardly he had arrived there when the house caught fire.",
+              "marks": null
+            },
+            {
+              "label": "v)",
+              "text": "He talks as if he is the Prime Minister of the country.",
+              "marks": null
+            },
+            {
+              "label": "vi)",
+              "text": "John is resembled by his father.",
+              "marks": null
+            },
+            {
+              "label": "vii)",
+              "text": "Let me congratulate you for your grand success in the election.",
+              "marks": null
+            },
+            {
+              "label": "viii)",
+              "text": "She took insult at this.",
+              "marks": null
+            },
+            {
+              "label": "ix)",
+              "text": "John is my cousin brother.",
+              "marks": null
+            },
+            {
+              "label": "x)",
+              "text": "These all flowers are beautiful.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "II",
+          "text": "Write an official letter on any one of the given topics.",
+          "marks": "(Marks: 10)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Write a letter to the Manager of the Bank, mentioning that you have not received the vital documents at your postal address even after one month. Give the details of your documents and the loss caused to your business.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Write a letter to the VC, Registrar or HOD of your School, mentioning that due to a severe illness you shall be unable to attend your classes for a considerable period of time. Provide the required details and documents.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "III",
+          "text": "Write how you would prepare a PPT and present it before an audience.",
+          "marks": "(Marks: 10)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "IV",
+          "text": "Write the points or aspects you would keep in mind while preparing the Critical Appreciation of a movie",
+          "marks": "(Marks: 10)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "V",
+          "text": "Write the Critical Appreciation of the movie “ Capitalism a love story”, by Michael Moore.",
+          "marks": "(Marks: 10)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "17/12/2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "fcb116717a90",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 05/English Language,Literature and Applications [ssg-101].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-16T01:53:22",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Fifth Semester; 2012\nSchool of Languages\nM.A. Integrated (Chinese, German, Spanish)\nSSG–101\nEnglish Language Literature and Applications.\n3Hrs\n50\nAll questions are compulsory. Marks will be awarded for correct usage of grammar, sentence construction, spellings and apt vocabulary.\nSECTION A\n(Marks: 10)\nI Correct the following sentences and underline the part which contains the error, also mention the incorrect usage.\ni) Never before I had met a kind hearted person like him.\nii) Don’t meddle with my affairs.\niii) The gram is an unit of weight.\niv) Hardly he had arrived there when the house caught fire.\nv) He talks as if he is the Prime Minister of the country.\nvi) John is resembled by his father.\nvii) Let me congratulate you for your grand success in the election.\nviii) She took insult at this.\nix) John is my cousin brother.\nx) These all flowers are beautiful.\nSECTION B\nII Write an official letter on any one of the given topics.\na) Write a letter to the Manager of the Bank, mentioning that you have not received the vital documents at your postal address even after one month. Give the details of your documents and the loss caused to your business.\nb) Write a letter to the VC, Registrar or HOD of your School, mentioning that due to a severe illness you shall be unable to attend your classes for a considerable period of time. Provide the required details and documents.\nIII Write how you would prepare a PPT and present it before an audience.\nSECTION C\nIV Write the points or aspects you would keep in mind while preparing the Critical Appreciation of a movie\nV Write the Critical Appreciation of the movie “ Capitalism a love story”, by Michael Moore."
+}

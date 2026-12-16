@@ -1,0 +1,154 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Mid Semester Examination, March 2017",
+  "academic_year": null,
+  "school_department": "DEPARTMENT OF FRENCH AND FRANCOPHONE STUDIES",
+  "program": "B.A.(hons.) First Year",
+  "course_code": "SLF–108",
+  "course_title": "Life in France and Francophone Countries II",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All the Sections."
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "A.1. Answer the following questions (1 mark x 10 = 10 marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Name any two writers from Quebec.",
+          "marks": "(1)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is the capital of Switzerland?",
+          "marks": "(1)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Where is the headquarters of Organisation Internationale de la Francophonie?",
+          "marks": "(1)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Who is the Secretary-General of Organisation Internationale de la Francophonie?",
+          "marks": "(1)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "_______________ is the Francophone region of Belgium.",
+          "marks": "(1)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Henri Michaux was originally from which country?",
+          "marks": "(1)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "What is the difference between Francophonie and Francophone?",
+          "marks": "(1)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Name any ten countries where French is an official language.",
+          "marks": "(2)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "Which poet is considered as poète nationale de Québec ?",
+          "marks": "(1)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "B.1",
+          "text": "Write short notes on any two of the following.",
+          "marks": "(5 marks x 2 = 10 marks)",
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Luxembourg and Monaco",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Organisation Internationale de la Francophonie",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "French language in Belgium",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "C.1",
+          "text": "Quiet Revolution was a historic period in Quebec's history. Comment.",
+          "marks": "(10 marks)",
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "23/3/17"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 16,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 16 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "5b7a9bce51be",
+  "source_path": "01_Question_Papers (PYQs)/Department of French and Francophone Studies/Semester 02/Life in France and Francophone countries II [SLF 108].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-16T01:39:16",
+  "plain_text": "Doon University\nMid Semester Examination, March 2017\nDEPARTMENT OF FRENCH AND FRANCOPHONE STUDIES\nB.A.(hons.) First Year\nSLF–108\nLife in France and Francophone Countries II\n2 hours\n30\nNote: Attempt All the Sections.\nSection A\nA.1. Answer the following questions (1 mark x 10 = 10 marks)\n1 Name any two writers from Quebec.\n2 What is the capital of Switzerland?\n3 Where is the headquarters of Organisation Internationale de la Francophonie?\n4 Who is the Secretary-General of Organisation Internationale de la Francophonie?\n5 _______________ is the Francophone region of Belgium.\n6 Henri Michaux was originally from which country?\n7 What is the difference between Francophonie and Francophone?\n8 Name any ten countries where French is an official language.\n9 Which poet is considered as poète nationale de Québec ?\nSection B\nB.1 Write short notes on any two of the following.\n1. Luxembourg and Monaco\n2. Organisation Internationale de la Francophonie\n3. French language in Belgium\nSection C\nC.1 Quiet Revolution was a historic period in Quebec's history. Comment."
+}

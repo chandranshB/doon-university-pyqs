@@ -1,0 +1,157 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, Tenth Semester, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Languages",
+  "program": "M.A. (5 years integrated) in German",
+  "course_code": "SLG-507",
+  "course_title": "Texts of German Literature – II",
+  "time_allowed": "3 hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "(2X5=10) Beantworten Sie alle Fragen. Jede Frage trägt jeweils zwei (2) Punkte.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Welche drei Erzählsituationen kennen Sie?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Wie heißen die zwei klassischen Dramentypen?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Wann und von wem wurde der Roman Die Heimkehr geschrieben?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Welche zwei Erzähl- bzw. Handlungsebenen gibt es in einer Novelle?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Das Hörspiel ist an das Medium ________ gebunden und auf das ________ begrenzt.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "(5X4=20) Beantworten Sie beliebige vier (4) der folgenden Fragen. Jede Frage trägt fünf (5) Punkte.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Beschreiben Sie die Charakteristiken des Großstadtromans.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Worauf deutet der Titel der Novelle Der geteilte Himmel von Christa Wolf?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Wie unterscheidet sich das Erzählen im Alltag vom Erzählen in der Literatur?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Gehen Sie kurz auf die Erfolgsgeschichte des Romans Die Glut ein. Was soll ‚Glut‘ in der gegebenen Handlung bedeuten?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Inwiefern spielt die Entdeckung der Currywurst eine Rolle in der gleichnamigen Novelle? Was wird sonst auf der anderen Handlungsebene erzählt?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Welchen epischen Text von Günter Grass haben Sie neulich kennengelernt? Fassen Sie kurz die Handlung dieses Textes in Ihren eigenen Worten zusammen.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "(10X2=20) Beantworten Sie beliebige zwei (2) der folgenden Fragen. Jede Frage trägt zehn (10) Punkte.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Welche Typen des Romans haben Sie kennengelernt? Gehen Sie zumindest auf fünf Typen des Romans mit treffenden Beispielen ein.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Was hat Ihnen das Studium der Literatur in ihren verschiedenen Formen/ Gattungen beigebracht? Welche Gattung gefällt Ihnen am meisten und warum?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Erörtern Sie die Position und Geschichte des Hörspiels. Nennen Sie einige Hörspiele, die Sie kennen und zeigen Sie, welcher klassisch-literarischen Gattung das Hörspiel im Sinne der Erzählsituation am meisten verwandt ist.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "27/5/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "813bd4303b18",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 10/Texts of German Literature-II [slg-507]_621.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-16T01:45:18",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, Tenth Semester, 2016\n2016\nSchool of Languages\nM.A. (5 years integrated) in German\nSLG-507\nTexts of German Literature – II\n3 hours\n50\nSection A\n(2X5=10) Beantworten Sie alle Fragen. Jede Frage trägt jeweils zwei (2) Punkte.\n1 Welche drei Erzählsituationen kennen Sie?\n2 Wie heißen die zwei klassischen Dramentypen?\n3 Wann und von wem wurde der Roman Die Heimkehr geschrieben?\n4 Welche zwei Erzähl- bzw. Handlungsebenen gibt es in einer Novelle?\n5 Das Hörspiel ist an das Medium ________ gebunden und auf das ________ begrenzt.\nSection B\n(5X4=20) Beantworten Sie beliebige vier (4) der folgenden Fragen. Jede Frage trägt fünf (5) Punkte.\n1 Beschreiben Sie die Charakteristiken des Großstadtromans.\n2 Worauf deutet der Titel der Novelle Der geteilte Himmel von Christa Wolf?\n3 Wie unterscheidet sich das Erzählen im Alltag vom Erzählen in der Literatur?\n4 Gehen Sie kurz auf die Erfolgsgeschichte des Romans Die Glut ein. Was soll ‚Glut‘ in der gegebenen Handlung bedeuten?\n5 Inwiefern spielt die Entdeckung der Currywurst eine Rolle in der gleichnamigen Novelle? Was wird sonst auf der anderen Handlungsebene erzählt?\n6 Welchen epischen Text von Günter Grass haben Sie neulich kennengelernt? Fassen Sie kurz die Handlung dieses Textes in Ihren eigenen Worten zusammen.\nSection C\n(10X2=20) Beantworten Sie beliebige zwei (2) der folgenden Fragen. Jede Frage trägt zehn (10) Punkte.\n1 Welche Typen des Romans haben Sie kennengelernt? Gehen Sie zumindest auf fünf Typen des Romans mit treffenden Beispielen ein.\n2 Was hat Ihnen das Studium der Literatur in ihren verschiedenen Formen/ Gattungen beigebracht? Welche Gattung gefällt Ihnen am meisten und warum?\n3 Erörtern Sie die Position und Geschichte des Hörspiels. Nennen Sie einige Hörspiele, die Sie kennen und zeigen Sie, welcher klassisch-literarischen Gattung das Hörspiel im Sinne der Erzählsituation am meisten verwandt ist."
+}

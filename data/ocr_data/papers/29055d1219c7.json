@@ -1,0 +1,158 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, First Semester, 2016",
+  "academic_year": null,
+  "school_department": "Department of Physics, School of Physical Sciences",
+  "program": "M.Sc. Physics 2 Year Programme",
+  "course_code": "PHC-402",
+  "course_title": "Classical Mechanics",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "1) All questions are compulsory. Read the questions carefully and attempt each part.",
+    "2) Number the questions and their sub parts properly.",
+    "3) Write proper units wherever applicable."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Marks: 4 x 2.5 = 10",
+      "questions": [
+        {
+          "num": "1)",
+          "text": "What is the relation between the Hamiltonian in two system of coordinates that are related by canonical transformations?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "Classify the different types of constraints based on dependence on velocity and time?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3)",
+          "text": "Use Poisson brackets to check whether the following transformation is canonical: $q = P + iaQ , p = \\frac{P-iaQ}{2ia}$",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4)",
+          "text": "At what speed does a meter stick move if its length is observed to shrink to 0.5m?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Marks: 4 x 4 = 16",
+      "questions": [
+        {
+          "num": "5)",
+          "text": "Consider a function f(q, p) of the coordinates q and momenta p. Use the Hamilton's equations to show that the time derivative of f can be written as : $\\frac{df}{dt} = \\frac{\\partial f}{\\partial q}\\frac{\\partial H}{\\partial p} - \\frac{\\partial f}{\\partial p}\\frac{\\partial H}{\\partial q}$",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6)",
+          "text": "Consider a Cartesian coordinate x and the corresponding Lagrangian $L = \\frac{m\\dot{x}^2}{2} - V(x)$. Show that is x depends on another coordinate q and t, that is x = x(q, t), then L(q, $\\dot{q}$, t) gives a Hamiltonian H that has the form, $H = T + V - m \\left( \\left(\\frac{\\partial x}{\\partial q}\\right)\\left(\\frac{\\partial x}{\\partial t}\\right)\\dot{q} + \\left(\\frac{\\partial x}{\\partial t}\\right)^2 \\right)$ Here T is the Kinetic energy of the body.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7)",
+          "text": "Check whether the following transformations are Canonical:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "$Q = \\ln(\\frac{1}{q} \\sin p), P = q \\cot p$",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "$Q = \\sqrt{2q} e^t \\cos p, P = \\sqrt{2q} e^t \\sin p$",
+              "marks": "(2+2)"
+            }
+          ]
+        },
+        {
+          "num": "8)",
+          "text": "What are cyclic or ignorable coordinates? Show what special condition is satisfied by the generalized momenta corresponding to the cyclic coordinates using suitable equations? What is their special significance in canonical transformations?",
+          "marks": "(1+2+1)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "Marks: 4 x 6 = 24",
+      "questions": [
+        {
+          "num": "9)",
+          "text": "State and prove the Liouville's theorem.",
+          "marks": "(1+5)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10)",
+          "text": "Derive the Hamilton-Jacobi equation. Write the equation that connects the Hamilton's principle function and the Hamilton's characteristic function, indicating clearly the arguments for each of the two functions.",
+          "marks": "(4+2)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "11)",
+          "text": "For the case of 1D Harmonic oscillator, show how to use the action-angle variables to obtain the frequency of oscillation for the system.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "12)",
+          "text": "Using Hamilton's equation of motion, show that the Hamiltonian $H = \\frac{p^2}{2m} e^{-rt} + \\frac{1}{2} m w^2 x^2 e^{rt}$ leads to the equation of motion of a damped harmonic oscillator $\\ddot{x} + r\\dot{x} + w^2 x = 0$.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "7-12-16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "29055d1219c7",
+  "source_path": "01_Question_Papers (PYQs)/Department of Physics/M.Sc- Integrated Physics/Semester 01/Classical Mechanics [phc402].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-16T01:43:02",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, First Semester, 2016\nDepartment of Physics, School of Physical Sciences\nM.Sc. Physics 2 Year Programme\nPHC-402\nClassical Mechanics\n3 Hours\n50\n1) All questions are compulsory. Read the questions carefully and attempt each part.\n2) Number the questions and their sub parts properly.\n3) Write proper units wherever applicable.\nSECTION: A\nMarks: 4 x 2.5 = 10\n1) What is the relation between the Hamiltonian in two system of coordinates that are related by canonical transformations?\n2) Classify the different types of constraints based on dependence on velocity and time?\n3) Use Poisson brackets to check whether the following transformation is canonical: $q = P + iaQ , p = \\frac{P-iaQ}{2ia}$\n4) At what speed does a meter stick move if its length is observed to shrink to 0.5m?\nSECTION: B\nMarks: 4 x 4 = 16\n5) Consider a function f(q, p) of the coordinates q and momenta p. Use the Hamilton's equations to show that the time derivative of f can be written as : $\\frac{df}{dt} = \\frac{\\partial f}{\\partial q}\\frac{\\partial H}{\\partial p} - \\frac{\\partial f}{\\partial p}\\frac{\\partial H}{\\partial q}$\n6) Consider a Cartesian coordinate x and the corresponding Lagrangian $L = \\frac{m\\dot{x}^2}{2} - V(x)$. Show that is x depends on another coordinate q and t, that is x = x(q, t), then L(q, $\\dot{q}$, t) gives a Hamiltonian H that has the form, $H = T + V - m \\left( \\left(\\frac{\\partial x}{\\partial q}\\right)\\left(\\frac{\\partial x}{\\partial t}\\right)\\dot{q} + \\left(\\frac{\\partial x}{\\partial t}\\right)^2 \\right)$ Here T is the Kinetic energy of the body.\n7) Check whether the following transformations are Canonical:\na. $Q = \\ln(\\frac{1}{q} \\sin p), P = q \\cot p$\nb. $Q = \\sqrt{2q} e^t \\cos p, P = \\sqrt{2q} e^t \\sin p$\n8) What are cyclic or ignorable coordinates? Show what special condition is satisfied by the generalized momenta corresponding to the cyclic coordinates using suitable equations? What is their special significance in canonical transformations?\nSECTION: C\nMarks: 4 x 6 = 24\n9) State and prove the Liouville's theorem.\n10) Derive the Hamilton-Jacobi equation. Write the equation that connects the Hamilton's principle function and the Hamilton's characteristic function, indicating clearly the arguments for each of the two functions.\n11) For the case of 1D Harmonic oscillator, show how to use the action-angle variables to obtain the frequency of oscillation for the system.\n12) Using Hamilton's equation of motion, show that the Hamiltonian $H = \\frac{p^2}{2m} e^{-rt} + \\frac{1}{2} m w^2 x^2 e^{rt}$ leads to the equation of motion of a damped harmonic oscillator $\\ddot{x} + r\\dot{x} + w^2 x = 0$."
+}

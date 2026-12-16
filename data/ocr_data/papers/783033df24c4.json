@@ -1,0 +1,156 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Mid-Semester Examination 2015-16",
+  "academic_year": "2015-16",
+  "school_department": "Department of Mathematics, SOPS, Doon University Dehradun",
+  "program": "Integrated M.Sc.-I (Second Semester)",
+  "course_code": "MAG-152",
+  "course_title": "Generic Course-II, Econometrics",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "(i) Attempt All Questions from Sections A,B,C (ii) Do neat & clean work."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "Attempt ALL: (1x6=6)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "If Y = b, where b is a constant, what is Cov (X,Y)?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "If Y = V + W, what is Var (Y)?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Which probability distribution is used to test for differences between two population variances?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "If we are testing for the difference between the means of two related samples with samples of n1 = 20 and n2 = 20, what is the number of degrees of freedom?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What is the standard deviation of a binomial distribution where n = 16 and p = 0.20?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "At a certain intersection, the light for eastbound traffic is red for 15 seconds, yellow for 5 seconds, and green for 30 seconds. Find the probability that out of the next eight eastbound cars that arrive randomly at the light, exactly three will be stopped by a red light.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Attempt ALL: (3x4=12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Derive the least squares approximations of the type ax^2 + bx + c to the function 2x at the points xi = 0, 1, 2, 3, 4.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "If z = ax + by and r is the correlation co-efficient between x and y, show that $\\sigma_z^2 = a^2\\sigma_x^2 + b^2\\sigma_y^2 + 2ab r \\sigma_x \\sigma_y$",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "The following results were obtained from marks in Applied Mechanics and Engineering Mathematics in an examination: Find both the regression equations. Also estimate the value of y for x = 30.",
+          "marks": null,
+          "table_markdown": "| | Applied Mechanics (x) | Engineering Mathematics (y) |\n|---|---|---|\n| Mean | 47.5 | 39.5 |\n| Standard Deviation | 16.8 | 10.8 |\n| | r = 0.95. | |",
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "The average no. of articles produced by two machines per day are 200 and 250 with standard deviations 20 and 25 respectively on the basis of records of 25 days production. Can you regard both the machines equally efficient at 5% level of significance?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": "Attempt ALL: (6x2=12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Out of 800 families with 4 children each, how many families would be expected to have (i) at least one boy (ii) no girl (iii) at most two girls? Assume equal probabilities for boys and girls.",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Out of 800 families with 5 children each, how many would you expect to have (i) 3 boys (ii) 5 girls (iii) either 2 or 3 boys? Assume equal probabilities for boys and girls.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "text": "The income of a group of 10,000 persons was found to be normally distributed with mean ₹ 750 p.m. and standard deviation of ₹ 50. Show that, of this group, about 95% had income exceeding ₹ 668 and only 5% had income exceeding ₹ 832. Also find the lowest income among the richest 100.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "1-4-2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "783033df24c4",
+  "source_path": "01_Question_Papers (PYQs)/Department of Mathematics/M.Sc- Integrated Mathematics/Semester 02/Econometrics [mag-152].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-16T01:41:48",
+  "plain_text": "Doon University\nMid-Semester Examination 2015-16\n2015-16\nDepartment of Mathematics, SOPS, Doon University Dehradun\nIntegrated M.Sc.-I (Second Semester)\nMAG-152\nGeneric Course-II, Econometrics\n2 Hours\n30\n(i) Attempt All Questions from Sections A,B,C (ii) Do neat & clean work.\nSECTION A\nAttempt ALL: (1x6=6)\n1 If Y = b, where b is a constant, what is Cov (X,Y)?\n2 If Y = V + W, what is Var (Y)?\n3 Which probability distribution is used to test for differences between two population variances?\n4 If we are testing for the difference between the means of two related samples with samples of n1 = 20 and n2 = 20, what is the number of degrees of freedom?\n5 What is the standard deviation of a binomial distribution where n = 16 and p = 0.20?\n6 At a certain intersection, the light for eastbound traffic is red for 15 seconds, yellow for 5 seconds, and green for 30 seconds. Find the probability that out of the next eight eastbound cars that arrive randomly at the light, exactly three will be stopped by a red light.\nSECTION: B\nAttempt ALL: (3x4=12)\n1 Derive the least squares approximations of the type ax^2 + bx + c to the function 2x at the points xi = 0, 1, 2, 3, 4.\n2 If z = ax + by and r is the correlation co-efficient between x and y, show that $\\sigma_z^2 = a^2\\sigma_x^2 + b^2\\sigma_y^2 + 2ab r \\sigma_x \\sigma_y$\n3 The following results were obtained from marks in Applied Mechanics and Engineering Mathematics in an examination: Find both the regression equations. Also estimate the value of y for x = 30.\n| | Applied Mechanics (x) | Engineering Mathematics (y) |\n|---|---|---|\n| Mean | 47.5 | 39.5 |\n| Standard Deviation | 16.8 | 10.8 |\n| | r = 0.95. | |\n4 The average no. of articles produced by two machines per day are 200 and 250 with standard deviations 20 and 25 respectively on the basis of records of 25 days production. Can you regard both the machines equally efficient at 5% level of significance?\nSECTION C\nAttempt ALL: (6x2=12)\n1\n(a) Out of 800 families with 4 children each, how many families would be expected to have (i) at least one boy (ii) no girl (iii) at most two girls? Assume equal probabilities for boys and girls.\n(b) Out of 800 families with 5 children each, how many would you expect to have (i) 3 boys (ii) 5 girls (iii) either 2 or 3 boys? Assume equal probabilities for boys and girls.\n2 The income of a group of 10,000 persons was found to be normally distributed with mean ₹ 750 p.m. and standard deviation of ₹ 50. Show that, of this group, about 95% had income exceeding ₹ 668 and only 5% had income exceeding ₹ 832. Also find the lowest income among the richest 100."
+}

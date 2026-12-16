@@ -1,0 +1,150 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, II Semester, 2013",
+  "academic_year": "2013",
+  "school_department": "School of Social Sciences",
+  "program": "MSc Economics",
+  "course_code": "SSEI 150",
+  "course_title": "Microeconomics II",
+  "time_allowed": "3 hrs.",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": null,
+      "instructions": "All questions are compulsory and carry equal marks. (Marks: 5x2=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Who propounded the revealed preference theory? State the theory of revealed preferences.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Show that the Cobb-Douglas production function is a linear homogenous production function.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Is collusion possible in a two person zero-sum game? Explain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is the basic difference between partial equilibrium and general equilibrium?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Write the demand functions each for a public good and a private good. What is measured along the vertical axis while drawing the demand function for a public good?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": null,
+      "instructions": "Answer any FOUR. (Marks: 4x5=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is a linear expenditure function? Explain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Which method of production is widely used in India? Mathematically show for a Cobb-Douglas production function that the elasticity of substitution is equal to one.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What do you mean by a strategy in a game theory? Discuss with suitable example how a saddle point is arrived at in a two person zero sum game.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What do you mean by production possibility? What is the shape of a production possibility frontier? Explain how we arrive at the particular shape with the help of graphical analysis.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Discuss how the government may play a role in reducing exploitation of consumer by a monopoly.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C",
+      "subheading": null,
+      "instructions": "Answer any TWO. (Marks: 2x10=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Assume that an economy comprises of two consumers A and B consuming only two commodities X and Y. Diagrammatically show the preferences of the two consumers. Discuss the process of exchange that may take place between these two consumers. (Hint: Use the Edgeworth Box Diagram)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Discuss Walrasian General equilibrium Analysis stating the existence, uniqueness and stability problem of equilibrium. Use suitable diagrams to explain your answer.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What do you mean by long run? Show that under perfect competition a firm will earn normal profits in the long run. Explain diagrammatically.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "1b93f8bd72cd",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 02/Microeconomics-II [ssei-150(2013)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-16T01:47:58",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, II Semester, 2013\n2013\nSchool of Social Sciences\nMSc Economics\nSSEI 150\nMicroeconomics II\n3 hrs.\n50\nNote: Attempt All Questions from Sections A,B,C.\nSECTION : A\nAll questions are compulsory and carry equal marks. (Marks: 5x2=10)\n1 Who propounded the revealed preference theory? State the theory of revealed preferences.\n2 Show that the Cobb-Douglas production function is a linear homogenous production function.\n3 Is collusion possible in a two person zero-sum game? Explain.\n4 What is the basic difference between partial equilibrium and general equilibrium?\n5 Write the demand functions each for a public good and a private good. What is measured along the vertical axis while drawing the demand function for a public good?\nSECTION : B\nAnswer any FOUR. (Marks: 4x5=20)\n1 What is a linear expenditure function? Explain.\n2 Which method of production is widely used in India? Mathematically show for a Cobb-Douglas production function that the elasticity of substitution is equal to one.\n3 What do you mean by a strategy in a game theory? Discuss with suitable example how a saddle point is arrived at in a two person zero sum game.\n4 What do you mean by production possibility? What is the shape of a production possibility frontier? Explain how we arrive at the particular shape with the help of graphical analysis.\n5 Discuss how the government may play a role in reducing exploitation of consumer by a monopoly.\nSECTION : C\nAnswer any TWO. (Marks: 2x10=20)\n1 Assume that an economy comprises of two consumers A and B consuming only two commodities X and Y. Diagrammatically show the preferences of the two consumers. Discuss the process of exchange that may take place between these two consumers. (Hint: Use the Edgeworth Box Diagram)\n2 Discuss Walrasian General equilibrium Analysis stating the existence, uniqueness and stability problem of equilibrium. Use suitable diagrams to explain your answer.\n3 What do you mean by long run? Show that under perfect competition a firm will earn normal profits in the long run. Explain diagrammatically."
+}

@@ -1,0 +1,222 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Ph.D. First Semester Final Examination, 2015",
+  "academic_year": "2015",
+  "school_department": "School of Environment & Natural Resources",
+  "program": "Ph.D. First Semester",
+  "course_code": "EES – 514",
+  "course_title": "GEOMATICS",
+  "time_allowed": "3 Hour",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": "( Short Answer Type Questions/ to be answered in about 25/75/150 words.",
+      "instructions": "Attempt any 10 Questions. (Marks: 1x 10=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is Rayleigh scattering",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is “Bhuvan” in context of space technology?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Describe- map elements.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Define the term; ISRO, CSSTEAP, DOS and SAC?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What is the difference between visual and digital data interpretation?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Define point, line polygon?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "What is the difference between platforms and sensors",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Name one image enhancement technique?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "Name one high pass filter?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "Define NDVI?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "11",
+          "text": "Name one unsupervised image classification technique?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "12",
+          "text": "What is IFOV?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Short Answer Type Questions to be answered in about 75-150 words.",
+      "instructions": "Attempt any 2 questions (Marks: 2x5=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is electromagnetic spectrum? Which part of this can be used in passive remote sensing?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain geostationary orbit and satellite?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is spectral signature? Define the characteristic curve.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Define the application of GPS in Remote Sensing.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Define spatial resolution of a sensor?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "What do you understand by radiometric resolution of a sensor?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "When do we use histogram equalization technique?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "What is image histogram and define its importance?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Long Answer Type Questions to be answered in about 750 words.",
+      "instructions": "Attempt any two Questions. (Marks: 5 x 2 =10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain in detail the thermal remote sensing? Or explain linear and non linear image enhancement techniques.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "How Rs and GIS can be used in Disaster Management explain with example? Or explain the three types of supervised classification techniques?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain image filtering? Name two low pass filters?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "813af0761152",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 01/Geomatics [ees-514].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-16T02:12:54",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nPh.D. First Semester Final Examination, 2015\n2015\nSchool of Environment & Natural Resources\nPh.D. First Semester\nEES – 514\nGEOMATICS\n3 Hour\n30\nNote: Attempt All Questions from Sections A,B,C.\nSECTION : A\n( Short Answer Type Questions/ to be answered in about 25/75/150 words.\nAttempt any 10 Questions. (Marks: 1x 10=10)\n1 What is Rayleigh scattering\n2 What is “Bhuvan” in context of space technology?\n3 Describe- map elements.\n4 Define the term; ISRO, CSSTEAP, DOS and SAC?\n5 What is the difference between visual and digital data interpretation?\n6 Define point, line polygon?\n7 What is the difference between platforms and sensors\n8 Name one image enhancement technique?\n9 Name one high pass filter?\n10 Define NDVI?\n11 Name one unsupervised image classification technique?\n12 What is IFOV?\nSECTION: B\n(Short Answer Type Questions to be answered in about 75-150 words.\nAttempt any 2 questions (Marks: 2x5=10)\n1 What is electromagnetic spectrum? Which part of this can be used in passive remote sensing?\n2 Explain geostationary orbit and satellite?\n3 What is spectral signature? Define the characteristic curve.\n4 Define the application of GPS in Remote Sensing.\n5 Define spatial resolution of a sensor?\n6 What do you understand by radiometric resolution of a sensor?\n7 When do we use histogram equalization technique?\n8 What is image histogram and define its importance?\nSECTION: C\n(Long Answer Type Questions to be answered in about 750 words.\nAttempt any two Questions. (Marks: 5 x 2 =10)\n1 Explain in detail the thermal remote sensing? Or explain linear and non linear image enhancement techniques.\n2 How Rs and GIS can be used in Disaster Management explain with example? Or explain the three types of supervised classification techniques?\n3 Explain image filtering? Name two low pass filters?"
+}

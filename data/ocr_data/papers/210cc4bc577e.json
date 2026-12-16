@@ -1,0 +1,208 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final-Semester Examination, 2015",
+  "academic_year": null,
+  "school_department": "School of Environment & Natural Resources",
+  "program": "M.Tech. (Environmental Technology), 1st Semester",
+  "course_code": "ETC-550",
+  "course_title": "Basic Instrumentation in Environmental Science and Engineering",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: WRITE CLEARLY YOUR QUESTION NUMBER WHILE ANSERING TO IT."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Short Answer Type Questions/ to be answered in about max 50 words).",
+      "instructions": "Attempt any TEN questions. (Marks: 1x10=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Define the F test.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is the Student t-test?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is the angle between incident and observed light in Turbidimetry?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is the effect of dilution on the Specific conductance?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What are the differences between reference and Indicator electrodes?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "What are the Potentiometric titrations?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "How can we avoid/reduce chemical interferences in AAS?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "What is the Photomultiplier?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "Write two applications of mass Spectrophotometer.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "The sample holders in IR spectroscopy are made of..........?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "11",
+          "text": "What is the use of NMR technique?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "12",
+          "text": "What is the use on an Ion exchange resin in your lab?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Short Answer Type Questions to be answered in about 150 words).",
+      "instructions": "Attempt any FIVE questions. (Marks: 4x5=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Compare Standard Deviation with a Standard deviation of the mean.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Write the principle, instrumentation and application of Nephelometry.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Write a detailed note on Ion selective electrodes (ISE).",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Compare Flame photometer with atomic absorption Spectrophotometer.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Draw the instrumentation of a Mass Spectrophotometer.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Compare the advantages and limitations of an Analytical Method.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Medium Answer Type Questions to be answered in about 300 words).",
+      "instructions": "Attempt any TWO questions. Explain in detail. (Marks: 5x2=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Atomic emission spectroscopy",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Infra Red Spectroscopy",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "UV-Vis Spectrophotometry",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "23-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "210cc4bc577e",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 01/Basic Instrumentation In Environment Science and Engineering [etc-550].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-16T01:40:28",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal-Semester Examination, 2015\nSchool of Environment & Natural Resources\nM.Tech. (Environmental Technology), 1st Semester\nETC-550\nBasic Instrumentation in Environmental Science and Engineering\n3 Hours\n50\nNote: WRITE CLEARLY YOUR QUESTION NUMBER WHILE ANSERING TO IT.\nSECTION: A\n(Short Answer Type Questions/ to be answered in about max 50 words).\nAttempt any TEN questions. (Marks: 1x10=20)\n1 Define the F test.\n2 What is the Student t-test?\n3 What is the angle between incident and observed light in Turbidimetry?\n4 What is the effect of dilution on the Specific conductance?\n5 What are the differences between reference and Indicator electrodes?\n6 What are the Potentiometric titrations?\n7 How can we avoid/reduce chemical interferences in AAS?\n8 What is the Photomultiplier?\n9 Write two applications of mass Spectrophotometer.\n10 The sample holders in IR spectroscopy are made of..........?\n11 What is the use of NMR technique?\n12 What is the use on an Ion exchange resin in your lab?\nSECTION: B\n(Short Answer Type Questions to be answered in about 150 words).\nAttempt any FIVE questions. (Marks: 4x5=20)\n1 Compare Standard Deviation with a Standard deviation of the mean.\n2 Write the principle, instrumentation and application of Nephelometry.\n3 Write a detailed note on Ion selective electrodes (ISE).\n4 Compare Flame photometer with atomic absorption Spectrophotometer.\n5 Draw the instrumentation of a Mass Spectrophotometer.\n6 Compare the advantages and limitations of an Analytical Method.\nSECTION: C\n(Medium Answer Type Questions to be answered in about 300 words).\nAttempt any TWO questions. Explain in detail. (Marks: 5x2=10)\n1 Atomic emission spectroscopy\n2 Infra Red Spectroscopy\n3 UV-Vis Spectrophotometry"
+}

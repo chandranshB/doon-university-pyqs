@@ -1,0 +1,129 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, December, 2016",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "2-Year M.A.- Communication (Specialisation) Development Communication & Media Studies",
+  "course_code": "COMM-623",
+  "course_title": "Media Technologies and Public Policies",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Attempt any three questions. Each question carries 5 marks. (200-250 words each) (Marks: 5X3=15)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "List out the key regulations of the Cable Networks Act, 1995.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "The internet blurs the distinction between individual and mass audience. Comment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What are the main provisions of the Information Technology Act, 2008?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What role did radio play in the politics of the Unites States in 1920s?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Media technologies both enable and limit human action. Discuss.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(Attempt any two questions. Each question carries 10 marks. (400-500 words each) (Marks: 10X2=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What are the salient features of radio legislation in India? How can one improve the functioning of the community radio stations?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "In the post cold war era, media technologies have been used as weapons during war times. Comment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "The Supreme Court in a landmark judgement in 1995 held that airwaves or frequencies are public properties. Comment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "Attempt only one question. The question carries 15 marks. (600 words minimum) (Marks: 15X1=15)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What are the challenges in the implementation of the Digital India Plan? Can demonetization drive India smoothly towards a digital economy?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Has broadcast regulation and a comprehensive media policy in this regard been successful in India given that a plethora of guidelines have been formed for different media activities in the country?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "6/12/16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "fa7e1b539667",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 03/Media Technologies and Public Policies [comm 623].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-16T01:37:19",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, December, 2016\nSchool of Communication\n2-Year M.A.- Communication (Specialisation) Development Communication & Media Studies\nCOMM-623\nMedia Technologies and Public Policies\n3 Hours\n50\nSECTION: A\nAttempt any three questions. Each question carries 5 marks. (200-250 words each) (Marks: 5X3=15)\n1 List out the key regulations of the Cable Networks Act, 1995.\n2 The internet blurs the distinction between individual and mass audience. Comment.\n3 What are the main provisions of the Information Technology Act, 2008?\n4 What role did radio play in the politics of the Unites States in 1920s?\n5 Media technologies both enable and limit human action. Discuss.\nSECTION: B\n(Attempt any two questions. Each question carries 10 marks. (400-500 words each) (Marks: 10X2=20)\n1 What are the salient features of radio legislation in India? How can one improve the functioning of the community radio stations?\n2 In the post cold war era, media technologies have been used as weapons during war times. Comment.\n3 The Supreme Court in a landmark judgement in 1995 held that airwaves or frequencies are public properties. Comment.\nSECTION: C\nAttempt only one question. The question carries 15 marks. (600 words minimum) (Marks: 15X1=15)\n1 What are the challenges in the implementation of the Digital India Plan? Can demonetization drive India smoothly towards a digital economy?\n2 Has broadcast regulation and a comprehensive media policy in this regard been successful in India given that a plethora of guidelines have been formed for different media activities in the country?"
+}

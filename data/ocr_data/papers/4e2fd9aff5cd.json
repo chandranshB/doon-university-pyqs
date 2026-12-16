@@ -1,0 +1,139 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Second Semester, 2016-17",
+  "academic_year": "2016-17",
+  "school_department": "School of Physical Sciences",
+  "program": "M.Sc. Physics (Optoelectronics)",
+  "course_code": "PHC-453",
+  "course_title": "Solid State Physics",
+  "time_allowed": "2Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt All Questions from Sections A, B, C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Marks: 2 X 3=6)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Solve the following:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "If a crystal plane makes intercepts of 2, 3,∞ units on crystallographic axis a, b and What will be the Miller indices of the plane?",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "For a cubic crystal lattice, what do the following represent? <101> (b) [110] (c) (101) (d) {100}",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2.",
+          "text": "What do you understand by Madelung constant? Calculate the Madelung constant in a linear chain of ions.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "(a)What is non directional bonding? Write down the lattice parameters for trigonal crystal structure. (b) Draw [1, 1/2, 1] in (110), (101) and [1̄10]",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Marks: 4 X 3=12)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "4.",
+          "text": "A beam of X-rays incident on Na crystal. If the difference between the incident and scattered wave vectors is K = h x̂ + k ŷ + l ẑ, where x̂, ŷ, ẑ are the unit vectors of the associated cubic lattice:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Determine which X-ray reflections will be observed for Na.",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Write down the extinction rule for the allowed reflections.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "5.",
+          "text": "Consider a BCC crystal structure with lattice constant a. Determine (a) Miller indices of (100) (b) Number of atoms per unit area in (111).",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "The potential energy between the two adjacent atoms may be represented by V = -A/r + B/r^n . Calculate the binding energy at equilibrium. Explain the concept of attractive and repulsion energy with respect to that.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Marks: 6 X 2=12)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "7.",
+          "text": "(a) Define the term reciprocal lattice and explain its relation to Bragg reflection. (b) A FCC lattice is formed by atoms having radius r. Obtain an expression, in terms of r, for the areal density of atoms for (111) plane.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "(a)What is Brillouin Zone (BZ). Explain in detail about I<sup>st</sup>, II<sup>nd</sup> and III<sup>rd</sup> BZ. (b) The density and the molar mass of a bivalent sample of volume V = 4 x 10<sup>-6</sup> m<sup>3</sup> are 1.7 x 10<sup>3</sup> kg/m<sup>3</sup> and 24.0 x 10<sup>-3</sup> kg/mol, respectively. Calculate the number of conduction electrons in the sample (N= 6.023 x 10<sup>23</sup>/ mol)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "23/3/17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "4e2fd9aff5cd",
+  "source_path": "01_Question_Papers (PYQs)/Department of Physics/M.Sc- Integrated Physics/Semester 02/Solid State Physics [PHC 453].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-16T02:10:11",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Second Semester, 2016-17\n2016-17\nSchool of Physical Sciences\nM.Sc. Physics (Optoelectronics)\nPHC-453\nSolid State Physics\n2Hours\n30\nAttempt All Questions from Sections A, B, C.\nSECTION: A\n(Marks: 2 X 3=6)\n1. Solve the following:\n(a) If a crystal plane makes intercepts of 2, 3,∞ units on crystallographic axis a, b and What will be the Miller indices of the plane?\n(b) For a cubic crystal lattice, what do the following represent? <101> (b) [110] (c) (101) (d) {100}\n2. What do you understand by Madelung constant? Calculate the Madelung constant in a linear chain of ions.\n3. (a)What is non directional bonding? Write down the lattice parameters for trigonal crystal structure. (b) Draw [1, 1/2, 1] in (110), (101) and [1̄10]\nSECTION: B\n(Marks: 4 X 3=12)\n4. A beam of X-rays incident on Na crystal. If the difference between the incident and scattered wave vectors is K = h x̂ + k ŷ + l ẑ, where x̂, ŷ, ẑ are the unit vectors of the associated cubic lattice:\n(a) Determine which X-ray reflections will be observed for Na.\n(b) Write down the extinction rule for the allowed reflections.\n5. Consider a BCC crystal structure with lattice constant a. Determine (a) Miller indices of (100) (b) Number of atoms per unit area in (111).\n6. The potential energy between the two adjacent atoms may be represented by V = -A/r + B/r^n . Calculate the binding energy at equilibrium. Explain the concept of attractive and repulsion energy with respect to that.\nSECTION: C\n(Marks: 6 X 2=12)\n7. (a) Define the term reciprocal lattice and explain its relation to Bragg reflection. (b) A FCC lattice is formed by atoms having radius r. Obtain an expression, in terms of r, for the areal density of atoms for (111) plane.\n8. (a)What is Brillouin Zone (BZ). Explain in detail about I<sup>st</sup>, II<sup>nd</sup> and III<sup>rd</sup> BZ. (b) The density and the molar mass of a bivalent sample of volume V = 4 x 10<sup>-6</sup> m<sup>3</sup> are 1.7 x 10<sup>3</sup> kg/m<sup>3</sup> and 24.0 x 10<sup>-3</sup> kg/mol, respectively. Calculate the number of conduction electrons in the sample (N= 6.023 x 10<sup>23</sup>/ mol)"
+}

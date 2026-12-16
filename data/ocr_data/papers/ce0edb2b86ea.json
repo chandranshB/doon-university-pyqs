@@ -1,0 +1,148 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2014, First Semester",
+  "academic_year": "2014",
+  "school_department": null,
+  "program": "M. Tech. (Environmental Technology)",
+  "course_code": "ETC 530",
+  "course_title": "Solid and Hazardous Waste Management",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Answer in about max 100 words).",
+      "instructions": "Attempt any EIGHT questions. (Marks: 1.25 x 8 = 10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Define P2 and R3 strategies for solid waste management.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "In waste management and policy planning the role of stakeholders is very important. Taking this in account, identify major stakeholders involved in MSW management system in your home town/city.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Write names of major waste-to-energy technologies available worldwide.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is composting and also mention optimum ranges of pH, moisture, temperature and C: N rations required for solid waste composting.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What are the end products of aerobic and anaerobic composting?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "What is integrated solid waste management (IWM) system also discuss the waste management hierarchy system.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Draw the flow of materials in MSW management system of Class-I and Class-II city in India.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Differentiate-between-Reuse-and-Recycling",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "Write names of industrial-scale waste-to-energy plants working in India.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "Write about primary and secondary waste collection facilities in India cities.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Answer in about 300 words).",
+      "instructions": "Attempt ALL questions. (Marks: 5 x 4 =20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "“Waste is environmental, social, economic and resource problem”. Elaborate the statement with suitable examples/case studies.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Elaborate the linkage between globalization and waste management.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Write purpose of Resource Conservation and Recovery Act (RCRA). Also discuss the changes in waste management hierarchy after implementation of this Law.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Discuss waste collection system in India.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "ce0edb2b86ea",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/M.Tech/Semester 01/Solid And Hazardous Waste Management [etc-530].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-16T01:46:50",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2014, First Semester\n2014\nM. Tech. (Environmental Technology)\nETC 530\nSolid and Hazardous Waste Management\n2 Hours\n30\nSECTION: A\n(Answer in about max 100 words).\nAttempt any EIGHT questions. (Marks: 1.25 x 8 = 10)\n1 Define P2 and R3 strategies for solid waste management.\n2 In waste management and policy planning the role of stakeholders is very important. Taking this in account, identify major stakeholders involved in MSW management system in your home town/city.\n3 Write names of major waste-to-energy technologies available worldwide.\n4 What is composting and also mention optimum ranges of pH, moisture, temperature and C: N rations required for solid waste composting.\n5 What are the end products of aerobic and anaerobic composting?\n6 What is integrated solid waste management (IWM) system also discuss the waste management hierarchy system.\n7 Draw the flow of materials in MSW management system of Class-I and Class-II city in India.\n8 Differentiate-between-Reuse-and-Recycling\n9 Write names of industrial-scale waste-to-energy plants working in India.\n10 Write about primary and secondary waste collection facilities in India cities.\nSECTION: B\n(Answer in about 300 words).\nAttempt ALL questions. (Marks: 5 x 4 =20)\n1 “Waste is environmental, social, economic and resource problem”. Elaborate the statement with suitable examples/case studies.\n2 Elaborate the linkage between globalization and waste management.\n3 Write purpose of Resource Conservation and Recovery Act (RCRA). Also discuss the changes in waste management hierarchy after implementation of this Law.\n4 Discuss waste collection system in India."
+}

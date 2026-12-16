@@ -1,0 +1,213 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, First Semester, 2012",
+  "academic_year": null,
+  "school_department": "School of Environment & Natural Resources",
+  "program": "M.Sc. (Natural Resource Management)",
+  "course_code": "ENR – 511",
+  "course_title": "Land and Water Resources",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt Questions from All Sections: A, B, C"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A . Attempt any FIVE Questions (Short Answer Type Questions.)",
+      "subheading": null,
+      "instructions": "(Marks: 5x2=10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What is non Soil area and - in-situ soil?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What is V shape valley and aquifer",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What is longitude and latitude and scale of the map",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "What is geoid and mean sea level",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "what are Inner planets and outer planets",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "What is syncloronium and anticloronium",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "What is dip, strike, fold and fault",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "What are Biosphere Reserve and Bio-geographic zones?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B. Attempt any FOUR Questions.",
+      "subheading": null,
+      "instructions": "(Marks: 4x3= 12)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Define with sketch the artesian well?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What are the factors controlling soil formation?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What is half life period?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "What is Darcy's law?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Describe the figures below with annotations?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "What do you mean by water conservation",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C Attempt any FOUR Questions.",
+      "subheading": null,
+      "instructions": "(Marks: 4x 7= 28)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What are fundamental Regularities and Interior of earth with sketch?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Explain in detail geological /geotechnical investigations are required for engineering projects",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Explain in detail the importance of Himalayan glaciers and stream discharge?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Describe in detail the geological work of Atmosphere.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Describe erosion, weathering, denudation, attrition, deflation, striation and intrusion.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [],
+          "figures": [
+            {
+              "path": "data/ocr_data/figures/9b0fb1968fd4_p1_f1.jpg",
+              "caption": "Diagram of concentric circles with arrows (likely artesian well cross-section)"
+            },
+            {
+              "path": "data/ocr_data/figures/9b0fb1968fd4_p1_f2.jpg",
+              "caption": "Line graph with arrows indicating flow or stages"
+            }
+          ]
+        },
+        {
+          "num": "6.",
+          "text": "Describe the recent hypothesis of mountain building and upheaval of Himalayas.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": true,
+  "diagram_notes": [
+    "Figures printed below Section B Question 5 for annotation."
+  ],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "19/12/2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "9b0fb1968fd4",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 01/Land and Water Resources [enr-511].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-16T01:51:58",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, First Semester, 2012\nSchool of Environment & Natural Resources\nM.Sc. (Natural Resource Management)\nENR – 511\nLand and Water Resources\n3 Hours\n50\nNote: Attempt Questions from All Sections: A, B, C\nSECTION: A . Attempt any FIVE Questions (Short Answer Type Questions.)\n(Marks: 5x2=10)\n1. What is non Soil area and - in-situ soil?\n2. What is V shape valley and aquifer\n3. What is longitude and latitude and scale of the map\n4. What is geoid and mean sea level\n5. what are Inner planets and outer planets\n6. What is syncloronium and anticloronium\n7. What is dip, strike, fold and fault\n8. What are Biosphere Reserve and Bio-geographic zones?\nSECTION: B. Attempt any FOUR Questions.\n(Marks: 4x3= 12)\n1. Define with sketch the artesian well?\n2. What are the factors controlling soil formation?\n3. What is half life period?\n4. What is Darcy's law?\n5. Describe the figures below with annotations?\n6. What do you mean by water conservation\nSECTION: C Attempt any FOUR Questions.\n(Marks: 4x 7= 28)\n1. What are fundamental Regularities and Interior of earth with sketch?\n2. Explain in detail geological /geotechnical investigations are required for engineering projects\n3. Explain in detail the importance of Himalayan glaciers and stream discharge?\n4. Describe in detail the geological work of Atmosphere.\n5. Describe erosion, weathering, denudation, attrition, deflation, striation and intrusion.\n6. Describe the recent hypothesis of mountain building and upheaval of Himalayas."
+}

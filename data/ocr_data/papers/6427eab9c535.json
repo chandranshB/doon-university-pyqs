@@ -1,0 +1,152 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, First Semester; 2012",
+  "academic_year": "2012",
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated (German)",
+  "course_code": "SLG-105",
+  "course_title": "India and Germany since 1947",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt Questions from all the three Sections A, B & C."
+  ],
+  "sections": [
+    {
+      "heading": "Section: A",
+      "subheading": null,
+      "instructions": "(Marks: 2X5 = 10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is Basic Law?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What are the full-forms of FRG & GDR?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is Gymnasium?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What does SME stand for?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "In Germany, Bavaria is the largest province, whereas ______ with capital ______ is the smallest.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section:-B",
+      "subheading": null,
+      "instructions": "Answer any four of the following question: (Marks: 5X4 = 20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "How are the SMEs important for the German and the Indian economy?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "To what extent are the provisions of primary education in India and Germany different from each other?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is the importance of the year 1989/1990 in German history?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "How is the German Chancellor different from the Indian Prime Minister in terms of her/his election as well as roles and responsibilities?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "How were the two German states formed after the Second World War?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section:",
+      "subheading": null,
+      "instructions": "Answer any two of the following questions: (Marks: 10X2 =20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Why was the Berlin Wall constructed and how did it collapse?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Present a picture of the multi party political system of Germany. Show its similarities with the Indian system.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What are the institutions of higher education in Germany? Present a comprehensive picture of higher education in Germany while comparing it with the Indian system.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "12/12/2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "6427eab9c535",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 01/India and Germany Since 1947 [slg-105].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-16T02:14:00",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, First Semester; 2012\n2012\nSchool of Languages\nM.A. Integrated (German)\nSLG-105\nIndia and Germany since 1947\n3 Hours\n50\nNote: Attempt Questions from all the three Sections A, B & C.\nSection: A\n(Marks: 2X5 = 10)\n1 What is Basic Law?\n2 What are the full-forms of FRG & GDR?\n3 What is Gymnasium?\n4 What does SME stand for?\n5 In Germany, Bavaria is the largest province, whereas ______ with capital ______ is the smallest.\nSection:-B\nAnswer any four of the following question: (Marks: 5X4 = 20)\n1 How are the SMEs important for the German and the Indian economy?\n2 To what extent are the provisions of primary education in India and Germany different from each other?\n3 What is the importance of the year 1989/1990 in German history?\n4 How is the German Chancellor different from the Indian Prime Minister in terms of her/his election as well as roles and responsibilities?\n5 How were the two German states formed after the Second World War?\nSection:\nAnswer any two of the following questions: (Marks: 10X2 =20)\n1 Why was the Berlin Wall constructed and how did it collapse?\n2 Present a picture of the multi party political system of Germany. Show its similarities with the Indian system.\n3 What are the institutions of higher education in Germany? Present a comprehensive picture of higher education in Germany while comparing it with the Indian system."
+}

@@ -1,0 +1,189 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Third Semester; 2012",
+  "academic_year": "2012",
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated Spanish",
+  "course_code": "SLS-201",
+  "course_title": "Introduction to Literature (Focus on Spain)",
+  "time_allowed": "3 hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Attempt any 10. (Marks: 10x1=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Feijoo pertenece a:",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Renacimiento",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Romanticismo",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Ilustración",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "text": "¿Cuál es el género más usado en el periodo de la Ilustración?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "¿Quién fue el mayor exponente de la poesía renacentista?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Nombra una de las tres tragedias de Lorca.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Define la contrarreforma.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Da el nombre de un exponente de la poesía romántica.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "¿Qué significa Carpe Diem?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "La literatura _______ trata de expresar los prodigios que algunos privilegiados experimentan en su propia alma al entrar en comunicación con Dios.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "¿Quién escribió “¿Qué es la poesía?” dices mientras clavas, mi pupila con tu pupila azul. “¿Qué es la poesía?”, ¿y tú me lo preguntas? Poesía... eres tú!",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "¿Qué es la literatura de exilio?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "11",
+          "text": "Federico García Lorca pertenece a Generación de ______. (27/98)",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt any four. Comenta sobre los siguientes. (Marks: 4x5=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "El género literario de La Celestina",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Conceptismo y Culteranismo",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "La Soledad como tema en el movimiento del Romanticismo",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Las distintas filosofías en Europa que afectaron el Realismo.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "El Teatro Nacional del Siglo de Oro.",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Attempt any two. (Marks: 2x10=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explica el carácter de Celestina. ¿Cómo se justifica el cambio del título de la obra de Rojas de ‘Tragicomedia de Calisto y Melibea’ a ‘La Celestina’?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Haz un comentario acerca de la ‘ideología del Renacimiento’.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explica el siempre presente sentimiento de pesimismo en el Barroco en respecto a la política, la historia, la economía, la demografía y la sociedad. ¿Cómo reaccionan los intelectuales a este pesimismo?",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "5/12/2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "9be849fb1a2b",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 03/Introduction to Literature(Focus on Spain) [sls-201].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-16T01:50:26",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Third Semester; 2012\n2012\nSchool of Languages\nM.A. Integrated Spanish\nSLS-201\nIntroduction to Literature (Focus on Spain)\n3 hours\n50\nSection A\nAttempt any 10. (Marks: 10x1=10)\n1 Feijoo pertenece a:\na) Renacimiento\nb) Romanticismo\nc) Ilustración\n2 ¿Cuál es el género más usado en el periodo de la Ilustración?\n3 ¿Quién fue el mayor exponente de la poesía renacentista?\n4 Nombra una de las tres tragedias de Lorca.\n5 Define la contrarreforma.\n6 Da el nombre de un exponente de la poesía romántica.\n7 ¿Qué significa Carpe Diem?\n8 La literatura _______ trata de expresar los prodigios que algunos privilegiados experimentan en su propia alma al entrar en comunicación con Dios.\n9 ¿Quién escribió “¿Qué es la poesía?” dices mientras clavas, mi pupila con tu pupila azul. “¿Qué es la poesía?”, ¿y tú me lo preguntas? Poesía... eres tú!\n10 ¿Qué es la literatura de exilio?\n11 Federico García Lorca pertenece a Generación de ______. (27/98)\nSection B\nAttempt any four. Comenta sobre los siguientes. (Marks: 4x5=20)\n1 El género literario de La Celestina\n2 Conceptismo y Culteranismo\n3 La Soledad como tema en el movimiento del Romanticismo\n4 Las distintas filosofías en Europa que afectaron el Realismo.\n5 El Teatro Nacional del Siglo de Oro.\nSection C\nAttempt any two. (Marks: 2x10=20)\n1 Explica el carácter de Celestina. ¿Cómo se justifica el cambio del título de la obra de Rojas de ‘Tragicomedia de Calisto y Melibea’ a ‘La Celestina’?\n2 Haz un comentario acerca de la ‘ideología del Renacimiento’.\n3 Explica el siempre presente sentimiento de pesimismo en el Barroco en respecto a la política, la historia, la economía, la demografía y la sociedad. ¿Cómo reaccionan los intelectuales a este pesimismo?"
+}
