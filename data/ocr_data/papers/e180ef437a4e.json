@@ -1,0 +1,171 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Final Examination, 2016",
+  "academic_year": null,
+  "school_department": "School of Social Science",
+  "program": "MSc Semester – II (Economics)",
+  "course_code": "SSEI -150",
+  "course_title": "Microeconomics",
+  "time_allowed": "3hrs",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section - A",
+      "subheading": null,
+      "instructions": "Attempt all questions (5x2 = 10 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is meant by a ‘maximin strategy’?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain any two cases which violate the premises of indifference curve approach.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain the concept of elasticity of substitution.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Define public goods with the help of suitable examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "How does the principal-agent problem arise? Give example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - B",
+      "subheading": null,
+      "instructions": "Attempt any five questions (4x5=20 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "How is general equilibrium approach different from partial equilibrium approach?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is Pareto-optimality? Explain the three marginal conditions that must be satisfied for the attainment of Pareto efficient situation in an economy.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain ‘Bilateral Monopoly’.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Explain the model developed by Chamberlin that assumes that the number of firms in the industry is optimal and long-run equilibrium is reached through price adjustments of the existing firms.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "State the features of perfect competition. And also explain the short run equilibrium of the industry.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Explain the oligopoly model when dominant-firm is the price leader.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - C",
+      "subheading": null,
+      "instructions": "Attempt any four questions. (5x4=20 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain the cartels aiming at joint profit maximisation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain Cournot’s Duopoly Model with the help of reaction curves approach.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "In the long run the monopolist has the time to expand his plant, or to use his existing plant at any level which will maximise his profit. With entry blocked, however, it is not necessary for the monopolist to reach an optimal scale. The size of his plant and the degree of utilization of any given plant size depend entirely on market demand. Explain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "What is 'revealed preference hypotheses'? How does it help in establishing the law of demand?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Show the choice of optimal combination of factors of production by a firm where it minimises its cost for a given level of output.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "3015/2016"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "e180ef437a4e",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 02/Microeconomics [ssei-150]_697.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-16T13:18:04",
+  "plain_text": "Doon University, Dehradun\nFinal Examination, 2016\nSchool of Social Science\nMSc Semester – II (Economics)\nSSEI -150\nMicroeconomics\n3hrs\n50\nSection - A\nAttempt all questions (5x2 = 10 Marks)\n1 What is meant by a ‘maximin strategy’?\n2 Explain any two cases which violate the premises of indifference curve approach.\n3 Explain the concept of elasticity of substitution.\n4 Define public goods with the help of suitable examples.\n5 How does the principal-agent problem arise? Give example.\nSection - B\nAttempt any five questions (4x5=20 Marks)\n1 How is general equilibrium approach different from partial equilibrium approach?\n2 What is Pareto-optimality? Explain the three marginal conditions that must be satisfied for the attainment of Pareto efficient situation in an economy.\n3 Explain ‘Bilateral Monopoly’.\n4 Explain the model developed by Chamberlin that assumes that the number of firms in the industry is optimal and long-run equilibrium is reached through price adjustments of the existing firms.\n5 State the features of perfect competition. And also explain the short run equilibrium of the industry.\n6 Explain the oligopoly model when dominant-firm is the price leader.\nSection - C\nAttempt any four questions. (5x4=20 Marks)\n1 Explain the cartels aiming at joint profit maximisation.\n2 Explain Cournot’s Duopoly Model with the help of reaction curves approach.\n3. In the long run the monopolist has the time to expand his plant, or to use his existing plant at any level which will maximise his profit. With entry blocked, however, it is not necessary for the monopolist to reach an optimal scale. The size of his plant and the degree of utilization of any given plant size depend entirely on market demand. Explain.\n4. What is 'revealed preference hypotheses'? How does it help in establishing the law of demand?\n5. Show the choice of optimal combination of factors of production by a firm where it minimises its cost for a given level of output."
+}

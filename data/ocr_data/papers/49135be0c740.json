@@ -1,0 +1,206 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Semester Examination, 2017 (Semester- VI)",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "MA Integrated Chinese",
+  "course_code": "SLC- 305",
+  "course_title": "Selected Readings-IV",
+  "time_allowed": "2hrs",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section –A",
+      "subheading": null,
+      "instructions": "回答任何四个问题 (5*3=15)",
+      "questions": [
+        {
+          "num": "a",
+          "text": "在小学老师中，作者对谁的印象最深为什么？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "b",
+          "text": "作者日后的成功与他自己的努力也有着密切的关系。读完作者幼年的求学经历你有什么感想？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "c",
+          "text": "真正的奇迹出现在第四年，请描述一下那一年的情形。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "d",
+          "text": "为了使池塘不再空荡荡，作者做了些什么？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section -B",
+      "subheading": null,
+      "instructions": "完成下列成语或固定格式，并任选其中五个造句 ( 5*1=5 )",
+      "questions": [
+        {
+          "num": "a",
+          "text": "接__而__",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "b",
+          "text": "__离破__",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "c",
+          "text": "__人口",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "d",
+          "text": "__生中",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "e",
+          "text": "__涂.立__见__",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section–C",
+      "subheading": null,
+      "instructions": "用指定词语完成句子 (5*1=5)",
+      "questions": [
+        {
+          "num": "a",
+          "text": "从某种意义上说，__________。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "b",
+          "text": "错误的性质不同，__________。（分别）",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "c",
+          "text": "__________，难道人还不如动物吗！（尚且）",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "d",
+          "text": "这两个国家是近邻，______。（将近）",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "e",
+          "text": "手术做的很成功，______。（恢复）",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "f",
+          "text": "他虽然是一个普通的清洁工人，______。（境界）",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "辨析词义，选择适当词语天空（5*1=5）",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "a",
+          "text": "我们应该很好地利用这些植物的观赏______，美化环境。（价值/价格）",
+          "marks": "1",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "b",
+          "text": "我们______推敲地所说过的话，也没发现有什么漏洞。（反复/重复）",
+          "marks": "1",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "c",
+          "text": "都怪我家教不严，______没一个女有教养。（以致/以致）",
+          "marks": "1",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "d",
+          "text": "今年的夏天，天气______闷热，而荷花则开得特欢。（异常/反常）",
+          "marks": "1",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "e",
+          "text": "针对走私活动日益猖",
+          "marks": "1",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24-3-17"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "49135be0c740",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 04/Selected Reading- IV [SLC 305]_1381.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-16T13:25:44",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Semester Examination, 2017 (Semester- VI)\nSchool of Languages\nMA Integrated Chinese\nSLC- 305\nSelected Readings-IV\n2hrs\n30\nSection –A\n回答任何四个问题 (5*3=15)\na 在小学老师中，作者对谁的印象最深为什么？\nb 作者日后的成功与他自己的努力也有着密切的关系。读完作者幼年的求学经历你有什么感想？\nc 真正的奇迹出现在第四年，请描述一下那一年的情形。\nd 为了使池塘不再空荡荡，作者做了些什么？\nSection -B\n完成下列成语或固定格式，并任选其中五个造句 ( 5*1=5 )\na 接__而__\nb __离破__\nc __人口\nd __生中\ne __涂.立__见__\nSection–C\n用指定词语完成句子 (5*1=5)\na 从某种意义上说，__________。\nb 错误的性质不同，__________。（分别）\nc __________，难道人还不如动物吗！（尚且）\nd 这两个国家是近邻，______。（将近）\ne 手术做的很成功，______。（恢复）\nf 他虽然是一个普通的清洁工人，______。（境界）\n辨析词义，选择适当词语天空（5*1=5）\na 我们应该很好地利用这些植物的观赏______，美化环境。（价值/价格）\nb 我们______推敲地所说过的话，也没发现有什么漏洞。（反复/重复）\nc 都怪我家教不严，______没一个女有教养。（以致/以致）\nd 今年的夏天，天气______闷热，而荷花则开得特欢。（异常/反常）\ne 针对走私活动日益猖"
+}

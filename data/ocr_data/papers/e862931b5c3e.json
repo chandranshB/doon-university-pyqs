@@ -1,0 +1,170 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, First Semester",
+  "academic_year": "2016-17",
+  "school_department": "School of Physical Sciences",
+  "program": "MSc Physics two year programme",
+  "course_code": "PHC-405",
+  "course_title": "Electronics",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A Attempt all questions.",
+      "subheading": null,
+      "instructions": "(Marks: 2X7=14)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "An opamp has a slew rate of 8V/μ sec. Find the full power band width for output sine wave of peak value 10V.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "In an encoder to transform a decimal number into binary code, show the connections to the Y1 or to the line W6.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Describe programming methods of different types of ROM.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Draw circuit of 4 bit binary ladder digital to analog counter.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Draw circuit of a Hartley oscillator.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Define and give truth table of a tristate inverter circuit.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Draw block diagram of mod 6 synchronous (parallel) counter.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B Attempt any three questions.",
+      "subheading": null,
+      "instructions": "(Marks: 5X3=15)",
+      "questions": [
+        {
+          "num": "8",
+          "text": "Draw circuit of 3 bit shift counter and explain its working. What are illegal states?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "Draw circuit of a regenerative comparator (Schmitt Trigger) and explain its operation and transfer characteristics.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "A 10V zener diode along with a series resistance is connected across a 40 V supply. Calculate the minimum value of the resistance required, if maximum zener current is 50 mA.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "11",
+          "text": "Why is it desirable for an opamp to have a high CMRR? Calculate the output voltage of an opamp having CMRR= 10^3, it the two inputs are 1mV and 0.9 mV and the open loop gain is 10^5.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C Attempt any three questions.",
+      "subheading": null,
+      "instructions": "(Marks: 7X3=21)",
+      "questions": [
+        {
+          "num": "12",
+          "text": "Draw circuit of mod-10 counter in two ways and give their states.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "13",
+          "text": "Using a comparator and an integrator, draw the systems of triangular wave generator. Explain its working and derive an expression for its time period.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "14",
+          "text": "Draw block diagram of successive approx type A/D converter and explain its working.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "OR",
+              "text": "Draw block diagram using opamp to solve the following differential equation: \\n \\frac{d^2v}{dt^2} + K_1 \\frac{dv}{dt} + K_2v + K_3 = 0",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "15",
+          "text": "State Barkhausen criteria for sustained oscillations. Draw circuit of Wien's bridge oscillator using opamp. Obtain its conditions of oscillation and frequency of oscillation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "5/12/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "e862931b5c3e",
+  "source_path": "01_Question_Papers (PYQs)/Department of Physics/M.Sc- Integrated Physics/Semester 01/Electronics [phc504].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-16T13:33:18",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, First Semester\n2016-17\nSchool of Physical Sciences\nMSc Physics two year programme\nPHC-405\nElectronics\n3 Hours\n50\nSECTION: A Attempt all questions.\n(Marks: 2X7=14)\n1 An opamp has a slew rate of 8V/μ sec. Find the full power band width for output sine wave of peak value 10V.\n2 In an encoder to transform a decimal number into binary code, show the connections to the Y1 or to the line W6.\n3 Describe programming methods of different types of ROM.\n4 Draw circuit of 4 bit binary ladder digital to analog counter.\n5 Draw circuit of a Hartley oscillator.\n6 Define and give truth table of a tristate inverter circuit.\n7 Draw block diagram of mod 6 synchronous (parallel) counter.\nSECTION: B Attempt any three questions.\n(Marks: 5X3=15)\n8 Draw circuit of 3 bit shift counter and explain its working. What are illegal states?\n9 Draw circuit of a regenerative comparator (Schmitt Trigger) and explain its operation and transfer characteristics.\n10 A 10V zener diode along with a series resistance is connected across a 40 V supply. Calculate the minimum value of the resistance required, if maximum zener current is 50 mA.\n11 Why is it desirable for an opamp to have a high CMRR? Calculate the output voltage of an opamp having CMRR= 10^3, it the two inputs are 1mV and 0.9 mV and the open loop gain is 10^5.\nSECTION: C Attempt any three questions.\n(Marks: 7X3=21)\n12 Draw circuit of mod-10 counter in two ways and give their states.\n13 Using a comparator and an integrator, draw the systems of triangular wave generator. Explain its working and derive an expression for its time period.\n14 Draw block diagram of successive approx type A/D converter and explain its working.\nOR Draw block diagram using opamp to solve the following differential equation: \\n \\frac{d^2v}{dt^2} + K_1 \\frac{dv}{dt} + K_2v + K_3 = 0\n15 State Barkhausen criteria for sustained oscillations. Draw circuit of Wien's bridge oscillator using opamp. Obtain its conditions of oscillation and frequency of oscillation."
+}

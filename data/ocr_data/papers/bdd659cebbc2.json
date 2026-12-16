@@ -1,0 +1,194 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, First Semester, 2012",
+  "academic_year": null,
+  "school_department": "School of Environment & Natural Resources",
+  "program": "M.Sc. (Environmental Studies)",
+  "course_code": "EES – 521",
+  "course_title": "Earth and its Processes",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt Questions from All Sections: A, B, C"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A (Short Answer Type Questions) Attempt any FIVE Questions",
+      "subheading": null,
+      "instructions": "(Marks: 5x2=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is compressive and tensional stress?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is the cause of river meandering?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Why joints originated in the rock body?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Describe fold and fault?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What is the composition of earth, define with sketch?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Define rift valley, drag fold and recumbent fold",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Define with illustrations anticline, syncline, axial plain, limbs, crest &old rocks.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "What are in-situ and ex-situ soils?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B. Attempt any FOUR Questions.",
+      "subheading": null,
+      "instructions": "(Marks: 4x3= 12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What are the factors controlling stream flow?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Discuss with illustrations the landforms created by any one of natural agencies?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is the significance of studying stress and strain in rock strata?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is physical and chemical weathering?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What is the role of Atmosphere in Biosphere?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C. Attempt any FOUR Questions",
+      "subheading": null,
+      "instructions": "(Marks: 4x 7= 28)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What are the important indicators and techniques to identify faults in the field?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is stream discharge? Why is it important to study stream discharge?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is the difference among cracks, joints, lineaments and faults? What are the causes resulting those?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Describe Geological problems in major engineering projects?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Describe any one of the methods for geological investigation?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Explain one of the latest theories for mountain building and Indian mountain systems.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "15/12/2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "bdd659cebbc2",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 01/Earth and its Processes [ees-521].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-16T13:38:08",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, First Semester, 2012\nSchool of Environment & Natural Resources\nM.Sc. (Environmental Studies)\nEES – 521\nEarth and its Processes\n3 Hours\n50\nNote: Attempt Questions from All Sections: A, B, C\nSECTION: A (Short Answer Type Questions) Attempt any FIVE Questions\n(Marks: 5x2=10)\n1 What is compressive and tensional stress?\n2 What is the cause of river meandering?\n3 Why joints originated in the rock body?\n4 Describe fold and fault?\n5 What is the composition of earth, define with sketch?\n6 Define rift valley, drag fold and recumbent fold\n7 Define with illustrations anticline, syncline, axial plain, limbs, crest &old rocks.\n8 What are in-situ and ex-situ soils?\nSECTION: B. Attempt any FOUR Questions.\n(Marks: 4x3= 12)\n1 What are the factors controlling stream flow?\n2 Discuss with illustrations the landforms created by any one of natural agencies?\n3 What is the significance of studying stress and strain in rock strata?\n4 What is physical and chemical weathering?\n5 What is the role of Atmosphere in Biosphere?\nSECTION: C. Attempt any FOUR Questions\n(Marks: 4x 7= 28)\n1 What are the important indicators and techniques to identify faults in the field?\n2 What is stream discharge? Why is it important to study stream discharge?\n3 What is the difference among cracks, joints, lineaments and faults? What are the causes resulting those?\n4 Describe Geological problems in major engineering projects?\n5 Describe any one of the methods for geological investigation?\n6 Explain one of the latest theories for mountain building and Indian mountain systems."
+}

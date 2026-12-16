@@ -1,0 +1,194 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Examination, First Semester, 2012",
+  "academic_year": "2012",
+  "school_department": "School of Environment & Natural Resources",
+  "program": "M.Sc. (Environmental Studies)",
+  "course_code": "EES – 517",
+  "course_title": "Environmental Chemistry",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A, B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": null,
+      "instructions": "Short Answer Type Questions. Attempt all Questions. (Marks: 1.5x8=12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is chemical formula of Potash alum?Which property is responsible for cleaning water?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is rate of reaction?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Differentiate between acidity and basicity.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Define the term pE and pH.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What type of bonds are responsible for formation of water molecule?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Calculate the Equivalent mass of H2 SO4",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "What are polynuclear aromatic hydrocarbons?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Write short note on COD.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Short Answer Type Questions to be answered in about. Attempt any FIVE Questions. (Marks: 4x 5=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is acid rain? How it is caused?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is the chemical fate and pathway of methane in the atmosphere?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What are the major ions present in sea water and freshwater and how do they differ in concentration?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is green chemistry? Discuss the characteristics of green compounds .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What is soil profile? Discuss major classes of organic compounds in soil?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Illustrate carbon cycle with the help of diagram.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Explain Gibb,s Free Energy . Derive equation for free energy.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "(Long Answer Type Questions to be answered in about 750 words. Attempt any Two Questions). (Marks: 9x2=18)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Discuss in detail chemistry of stratosphere.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Give a detailed account of chemistry of water?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Discuss in detail the structure and chemical composition of atmosphere.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Calculate the volume of hydrogen liberated at STP when 500cm³ of 0.5 N sulphuric acid reacts with excess of zinc.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "19/12/2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "2374ab2bbd00",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 01/Environmental Chemistry [ees-517].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-16T13:17:01",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Examination, First Semester, 2012\n2012\nSchool of Environment & Natural Resources\nM.Sc. (Environmental Studies)\nEES – 517\nEnvironmental Chemistry\n3 Hours\n50\nNote: Attempt All Questions from Sections A, B,C.\nSECTION : A\nShort Answer Type Questions. Attempt all Questions. (Marks: 1.5x8=12)\n1 What is chemical formula of Potash alum?Which property is responsible for cleaning water?\n2 What is rate of reaction?\n3 Differentiate between acidity and basicity.\n4 Define the term pE and pH.\n5 What type of bonds are responsible for formation of water molecule?\n6 Calculate the Equivalent mass of H2 SO4\n7 What are polynuclear aromatic hydrocarbons?\n8 Write short note on COD.\nSECTION: B\nShort Answer Type Questions to be answered in about. Attempt any FIVE Questions. (Marks: 4x 5=20)\n1 What is acid rain? How it is caused?\n2 What is the chemical fate and pathway of methane in the atmosphere?\n3 What are the major ions present in sea water and freshwater and how do they differ in concentration?\n4 What is green chemistry? Discuss the characteristics of green compounds .\n5 What is soil profile? Discuss major classes of organic compounds in soil?\n6 Illustrate carbon cycle with the help of diagram.\n7 Explain Gibb,s Free Energy . Derive equation for free energy.\nSECTION: C\n(Long Answer Type Questions to be answered in about 750 words. Attempt any Two Questions). (Marks: 9x2=18)\n1 Discuss in detail chemistry of stratosphere.\n2 Give a detailed account of chemistry of water?\n3 Discuss in detail the structure and chemical composition of atmosphere.\n4 Calculate the volume of hydrogen liberated at STP when 500cm³ of 0.5 N sulphuric acid reacts with excess of zinc."
+}

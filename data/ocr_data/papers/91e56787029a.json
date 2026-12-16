@@ -1,0 +1,148 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, 2015, First Sem.",
+  "academic_year": "2015",
+  "school_department": "School of Environment & Natural Resources (M.Sc.) EVS + NRM",
+  "program": "M.Sc. EVS + NRM",
+  "course_code": "EES - 521",
+  "course_title": "Earth Surface & its Processes",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A, B, C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": "( Short Answer Type Questions/ to be answered in about 25/50/75/150 words. Attempt any FIVE Questions.)",
+      "instructions": "(Marks: 3 x 5=15)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Define Denudation, weathering and erosion?",
+          "marks": null
+        },
+        {
+          "num": "2.",
+          "text": "Define thermal effect or frost action?",
+          "marks": null
+        },
+        {
+          "num": "3.",
+          "text": "What is hydration hydrolysis and reduction?",
+          "marks": null
+        },
+        {
+          "num": "4.",
+          "text": "Geologically what is stress and strain why it is important?",
+          "marks": null
+        },
+        {
+          "num": "5.",
+          "text": "List out the Salient features of drainage system?",
+          "marks": null
+        },
+        {
+          "num": "6.",
+          "text": "What is sill and dyke explain with diagram?",
+          "marks": null
+        },
+        {
+          "num": "7.",
+          "text": "What is horst and graben or what is stream discharge?",
+          "marks": null
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": "( Short Answer Type Questions to be answered in about 75/100/250 words. Attempt any 5 Questions)",
+      "instructions": "(Marks: 4x 5=20)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Define normal cycle of river erosion?",
+          "marks": null
+        },
+        {
+          "num": "2.",
+          "text": "Explain the mostly accepted theory about mountain building?",
+          "marks": null
+        },
+        {
+          "num": "3.",
+          "text": "Explain Indian mountain system or engineering consideration for ground water?",
+          "marks": null
+        },
+        {
+          "num": "4.",
+          "text": "What is lake, volcano and their origin?",
+          "marks": null
+        },
+        {
+          "num": "5.",
+          "text": "Explain the sources of ground water?",
+          "marks": null
+        },
+        {
+          "num": "6.",
+          "text": "Explain with diagram the artesian well and perched water level?",
+          "marks": null
+        },
+        {
+          "num": "7.",
+          "text": "Explain the geological work of glaciers.",
+          "marks": null
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C",
+      "subheading": "( Long Answer Type Questions to be answered in about 750 words. Attempt any two Questions.)",
+      "instructions": "(Marks: 7.5 x 2=15)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Explain porosity, permeability and zone of ground water movement with diagram ?",
+          "marks": null
+        },
+        {
+          "num": "2.",
+          "text": "Explain one method of ground water exploration or Why study of earth and its processes is important in environmental sciences.",
+          "marks": null
+        },
+        {
+          "num": "3.",
+          "text": "Explain chemical (erosion and depositional) works of ground water?",
+          "marks": null
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "19-12-2015",
+    "First Sem.",
+    "EVS + NRM"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "91e56787029a",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 01/Earth Surface and its Processes [ees-521].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-16T13:16:10",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, 2015, First Sem.\n2015\nSchool of Environment & Natural Resources (M.Sc.) EVS + NRM\nM.Sc. EVS + NRM\nEES - 521\nEarth Surface & its Processes\n3Hours\n50\nNote: Attempt All Questions from Sections A, B, C.\nSECTION : A\n( Short Answer Type Questions/ to be answered in about 25/50/75/150 words. Attempt any FIVE Questions.)\n(Marks: 3 x 5=15)\n1. Define Denudation, weathering and erosion?\n2. Define thermal effect or frost action?\n3. What is hydration hydrolysis and reduction?\n4. Geologically what is stress and strain why it is important?\n5. List out the Salient features of drainage system?\n6. What is sill and dyke explain with diagram?\n7. What is horst and graben or what is stream discharge?\nSECTION : B\n( Short Answer Type Questions to be answered in about 75/100/250 words. Attempt any 5 Questions)\n(Marks: 4x 5=20)\n1. Define normal cycle of river erosion?\n2. Explain the mostly accepted theory about mountain building?\n3. Explain Indian mountain system or engineering consideration for ground water?\n4. What is lake, volcano and their origin?\n5. Explain the sources of ground water?\n6. Explain with diagram the artesian well and perched water level?\n7. Explain the geological work of glaciers.\nSECTION : C\n( Long Answer Type Questions to be answered in about 750 words. Attempt any two Questions.)\n(Marks: 7.5 x 2=15)\n1. Explain porosity, permeability and zone of ground water movement with diagram ?\n2. Explain one method of ground water exploration or Why study of earth and its processes is important in environmental sciences.\n3. Explain chemical (erosion and depositional) works of ground water?"
+}

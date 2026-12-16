@@ -1,0 +1,145 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Third Semester, 2012",
+  "academic_year": null,
+  "school_department": "School of Environment & Natural Resources",
+  "program": "MSc Environmental Sciences (Environmental Studies & Natural Resource Management)",
+  "course_code": "EES – 710",
+  "course_title": "Research Methods",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt questions from All Sections: A, B , C."
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Attempt all Questions (Short Questions to be answered in up to 150 words) (2 x 6 = 12 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Role of Stakeholders in research priority setting.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Project Cycle Management (PCM) .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Objective Analysis and Objective Tree",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Infrastructure/Equipments and materials required for conducting the Stakeholder Workshop",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Research Design",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "What-are-the-main-stages-in-writing-the-first-draft-of-the-report?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt THREE Questions (Short Questions to be answered in up to 350 words) (6 x 3 = 18 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is a Research Problem and how is it selected? Give details with appropriate examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What are the important aspects of Presentation and Structuring of a Scientific Report? Give details.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Write detailed notes on any Three: Objectives of Research, Research Methods vs. Research Methodology, Criteria of good research, Research Plan",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Attempt TWO Questions (Long Questions to be answered in up to 750 words) (10 x 2 = 20 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Describe Multidimensional Method of research prioritization. What are its advantages over other methods.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Give techniques involved in defining the research problem. Give suitable examples wherever possible.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What do you understand by Logical Framework Approach (LFA) of Research? What are the advantages of using LFA and who should be involved in the process?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "6/12/2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "83d7aa0ac65b",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 03/Research Methods [ees-710].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-16T13:34:16",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Third Semester, 2012\nSchool of Environment & Natural Resources\nMSc Environmental Sciences (Environmental Studies & Natural Resource Management)\nEES – 710\nResearch Methods\n3 Hours\n50\nNote: Attempt questions from All Sections: A, B , C.\nSection A\nAttempt all Questions (Short Questions to be answered in up to 150 words) (2 x 6 = 12 Marks)\n1 Role of Stakeholders in research priority setting.\n2 Project Cycle Management (PCM) .\n3 Objective Analysis and Objective Tree\n4 Infrastructure/Equipments and materials required for conducting the Stakeholder Workshop\n5 Research Design\n6 What-are-the-main-stages-in-writing-the-first-draft-of-the-report?\nSection B\nAttempt THREE Questions (Short Questions to be answered in up to 350 words) (6 x 3 = 18 Marks)\n1 What is a Research Problem and how is it selected? Give details with appropriate examples.\n2 What are the important aspects of Presentation and Structuring of a Scientific Report? Give details.\n3 Write detailed notes on any Three: Objectives of Research, Research Methods vs. Research Methodology, Criteria of good research, Research Plan\nSection C\nAttempt TWO Questions (Long Questions to be answered in up to 750 words) (10 x 2 = 20 Marks)\n1 Describe Multidimensional Method of research prioritization. What are its advantages over other methods.\n2 Give techniques involved in defining the research problem. Give suitable examples wherever possible.\n3 What do you understand by Logical Framework Approach (LFA) of Research? What are the advantages of using LFA and who should be involved in the process?"
+}

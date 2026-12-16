@@ -1,0 +1,187 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination, Second Semester-2013",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated, Spanish",
+  "course_code": "SLS 109",
+  "course_title": "Introduction to Appreciation of LAm Literature",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION- A",
+      "subheading": null,
+      "instructions": "Answer in one sentence. (Marks: 1x5=5)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "The sacred book of the Mayans is called as:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Where is Pablo Neruda from?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "To which country does Horacio Quiroga pertain?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Name the major exponent of Magic Realism.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Why are Pablo Neruda's odes so peculiar?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION- B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Answer the questions that follow the text.\n\"(...) deshaces\ntu globo de frescura\nen la consumación\nferviente de la olla,\ny el jirón de cristal\nal calor encendido\ndel aceite\nse transforma en rizada\npluma de oro. (...)\"\n\"(...) Pero al alcance\nde las manos del pueblo,\nregada con aceite,\nespolvoreada\ncon un poco de sal,\nmatas el hambre\ndel jornalero en el\nduro camino. (...)\"\n\"(...) Estrella de los pobres,\nhada madrina\nenvuelta en delicado\npapel, sales del suelo,\neterna, intacta, pura\ncomo semilla de astro,\ny al cortarte\nel cuchillo en la cocina\nsube la única lágrima\nsin pena. (...)\"",
+          "marks": "(Marks: 1+1+1+2=5).",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Identify the texts.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Explain the author's comparison of onion to ‘rizada pluma de oro’?",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "What does ‘jornalero’ mean?",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "What are the different phrases in the text given to you that show the onion's ability to serve the poor?",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "text": "Read the fragment and answer the questions that follow. \"They looked at him so long and so closely that Pelayo and Elisenda very soon overcame their surprise and in the end found him familiar.\"",
+          "marks": "(Marks: 1+0.5+2+2=7.5)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "i.",
+              "text": "Identify the text.",
+              "marks": null
+            },
+            {
+              "label": "ii.",
+              "text": "To whom is ‘him’ referred?",
+              "marks": null
+            },
+            {
+              "label": "iii.",
+              "text": "How does this story question the wisdom of the church?",
+              "marks": null
+            },
+            {
+              "label": "iv.",
+              "text": "Who is Elisenda? What kind of a person is she? Who does she represent?",
+              "marks": null
+            },
+            {
+              "label": "v.",
+              "text": "What is so peculiar about the title?",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "text": "Read the fragment and answer the questions that follow. \"Nothing can compare with the color of the complexion and anguish in his eyes. The man still has not called to his son. Even though his heart clamors for him to shout, his mouth continues to be mute.\"",
+          "marks": "(Marks: 0.5+1+1=2.5)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Identify the text.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Where is the man? Why is there anguish in his eyes?",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Why has the man still not called to his son?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION- C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "ANALYZE the story “A Very Old Man with Enormous Wings” in not more than 500 words. Please don’t summarize the story.",
+          "marks": "(Marks: 10)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "4.4.2013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 17.5,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 17 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "bf476f89771e",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 02/Introduction to Appreciation of LAm Literature [sls-109(2013)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-16T13:28:45",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination, Second Semester-2013\nSchool of Languages\nM.A. Integrated, Spanish\nSLS 109\nIntroduction to Appreciation of LAm Literature\n2 Hours\n30\nSECTION- A\nAnswer in one sentence. (Marks: 1x5=5)\n1 The sacred book of the Mayans is called as:\n2 Where is Pablo Neruda from?\n3 To which country does Horacio Quiroga pertain?\n4 Name the major exponent of Magic Realism.\n5 Why are Pablo Neruda's odes so peculiar?\nSECTION- B\n1 Answer the questions that follow the text.\n\"(...) deshaces\ntu globo de frescura\nen la consumación\nferviente de la olla,\ny el jirón de cristal\nal calor encendido\ndel aceite\nse transforma en rizada\npluma de oro. (...)\"\n\"(...) Pero al alcance\nde las manos del pueblo,\nregada con aceite,\nespolvoreada\ncon un poco de sal,\nmatas el hambre\ndel jornalero en el\nduro camino. (...)\"\n\"(...) Estrella de los pobres,\nhada madrina\nenvuelta en delicado\npapel, sales del suelo,\neterna, intacta, pura\ncomo semilla de astro,\ny al cortarte\nel cuchillo en la cocina\nsube la única lágrima\nsin pena. (...)\"\na) Identify the texts.\nb) Explain the author's comparison of onion to ‘rizada pluma de oro’?\nc) What does ‘jornalero’ mean?\nc) What are the different phrases in the text given to you that show the onion's ability to serve the poor?\n2 Read the fragment and answer the questions that follow. \"They looked at him so long and so closely that Pelayo and Elisenda very soon overcame their surprise and in the end found him familiar.\"\ni. Identify the text.\nii. To whom is ‘him’ referred?\niii. How does this story question the wisdom of the church?\niv. Who is Elisenda? What kind of a person is she? Who does she represent?\nv. What is so peculiar about the title?\n2 Read the fragment and answer the questions that follow. \"Nothing can compare with the color of the complexion and anguish in his eyes. The man still has not called to his son. Even though his heart clamors for him to shout, his mouth continues to be mute.\"\na) Identify the text.\nb) Where is the man? Why is there anguish in his eyes?\nc) Why has the man still not called to his son?\nSECTION- C\n1 ANALYZE the story “A Very Old Man with Enormous Wings” in not more than 500 words. Please don’t summarize the story."
+}

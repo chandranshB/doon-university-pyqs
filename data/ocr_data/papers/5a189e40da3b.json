@@ -1,0 +1,121 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Term Examination, 2017",
+  "academic_year": null,
+  "school_department": "Department of Spanish Studies",
+  "program": "M.A. Integrated Spanish Semester X",
+  "course_code": "SLS- 507",
+  "course_title": "Latin American Literature- II (Focus on XX Century)",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt all questions from Section A, B and C"
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "(Marks: 2x4 8)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Completa las siguientes frases Escrito por el escritor uruguayo............ Ariel tiene sus personajes principales tomados de la obra del dramaturgo inglés............",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Buscad las parejas adecuadas",
+          "marks": null,
+          "table_markdown": "| a. Julián del Casal | 1. Chile |\n| b. José Asunción Silva | 2. Colombia |\n| c. Pluma y Lápiz | 3. México |\n| d. Revista moderna | 4. Cuba |",
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "El movimiento cultural-literario del vanguardismo fue influido por el movimiento europeo similar con el mismo nombre y que tenía sus manifestaciones artísticas con varios “ismos” como..........., y............",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Algunas manifestaciones latinoamericanas del vanguardismo eran:.............. y............ etc.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "(Marks: 5x2=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "¿A qué contextos históricos-culturales de su época respondía Ariel? Comparte tus reflexiones.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "¿En qué consistía el Modernismo literario en América Latina? ¿Cuáles fueron sus componentes estéticos? ¿Quiénes fueron sus poetas representativos?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": "(Marks: 12x1=12)",
+      "instructions": "Responde a una de estas preguntas",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Ariel surgió como respuesta cultural-espiritual al ambiente de crisis a varios niveles en el continente latinoamericano. ¿Es cierto, esto? Elabora tu respuesta",
+          "marks": "12",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "O",
+              "text": "Detalla el Modernismo como un fenómeno cultural-literario en América Latina con referencia a algún texto/poeta.",
+              "marks": null
+            },
+            {
+              "label": "O",
+              "text": "Comparte las impresiones que tienes del conjunto de “ismos” que constituyen el vanguardismo en Europa y las expresiones del mismo que surgen en Latinoamérica.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "22/3/17"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "5a189e40da3b",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 10/Latin American Literature-II( Focus on XX Century) [SLS 507].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-16T13:37:22",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Term Examination, 2017\nDepartment of Spanish Studies\nM.A. Integrated Spanish Semester X\nSLS- 507\nLatin American Literature- II (Focus on XX Century)\n2 hours\n30\nAttempt all questions from Section A, B and C\nSection A\n(Marks: 2x4 8)\n1 Completa las siguientes frases Escrito por el escritor uruguayo............ Ariel tiene sus personajes principales tomados de la obra del dramaturgo inglés............\n2 Buscad las parejas adecuadas\n| a. Julián del Casal | 1. Chile |\n| b. José Asunción Silva | 2. Colombia |\n| c. Pluma y Lápiz | 3. México |\n| d. Revista moderna | 4. Cuba |\n3 El movimiento cultural-literario del vanguardismo fue influido por el movimiento europeo similar con el mismo nombre y que tenía sus manifestaciones artísticas con varios “ismos” como..........., y............\n4 Algunas manifestaciones latinoamericanas del vanguardismo eran:.............. y............ etc.\nSection B\n(Marks: 5x2=10)\n1 ¿A qué contextos históricos-culturales de su época respondía Ariel? Comparte tus reflexiones.\n2 ¿En qué consistía el Modernismo literario en América Latina? ¿Cuáles fueron sus componentes estéticos? ¿Quiénes fueron sus poetas representativos?\nSection C\n(Marks: 12x1=12)\nResponde a una de estas preguntas\n1 Ariel surgió como respuesta cultural-espiritual al ambiente de crisis a varios niveles en el continente latinoamericano. ¿Es cierto, esto? Elabora tu respuesta\nO Detalla el Modernismo como un fenómeno cultural-literario en América Latina con referencia a algún texto/poeta.\nO Comparte las impresiones que tienes del conjunto de “ismos” que constituyen el vanguardismo en Europa y las expresiones del mismo que surgen en Latinoamérica."
+}

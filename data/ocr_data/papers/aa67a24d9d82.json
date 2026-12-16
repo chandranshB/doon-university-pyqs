@@ -1,0 +1,367 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Examination , First Semester, 2016-2017",
+  "academic_year": null,
+  "school_department": "School of Physical Sciences, MSc. Integrated (Physics, Chemistry, Mathematics & Computer Sciences)",
+  "program": null,
+  "course_code": "EES-110",
+  "course_title": "Environmental Studies",
+  "time_allowed": "2:00 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt Questions from all sections :A,B,C"
+  ],
+  "sections": [
+    {
+      "heading": "Section A : Objective type questions (attempt all)",
+      "subheading": null,
+      "instructions": "(10x0.5=5)",
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "Common energy source in Indian village is-",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "electricity",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "coal",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "sun",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "wood",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q2",
+          "text": "Which of the following is nonpoint source of water pollution ?",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Industries",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "sewage treatment plants",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "urban & suburban lands",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "all",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q3",
+          "text": "Which of the following is an example of impact of developmental activities on the hydrosphere ?",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "air pollution",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "water pollution",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "burning of fossil fuel",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "none",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q4",
+          "text": "Global atmospheric temperatures are likely to be increased due to –",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "burning of fossil fuel",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "water pollution",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "soil erosion",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "none",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q5",
+          "text": "Primary component in Biogeochemical cycle is",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Human beings",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "large animals",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "water",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "plants and microbes",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q6",
+          "text": "Which of the following National Parks do not have tigers as their main wildlife –",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Gir",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Corbett",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Dudwa",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Ranthambore",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q7",
+          "text": "Function of ecosystem is-",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "flow of chemical nutrients",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "flow of various gases",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "flow of water",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "none",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q8",
+          "text": "Western Ghats are very rich in endemic species of –",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Birds",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Lions",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Amphibians",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Turtles",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q9",
+          "text": "Gross primary productivity is highest in-",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Open oceans",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "wet tropical forests",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "agroecosystems",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "grasslands",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q10",
+          "text": "Kaziranga National Park is famous for –",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Hangul",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Tiger",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Elephant",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "One-horned rhino",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B : Attempt any three questions .",
+      "subheading": null,
+      "instructions": "(3x5=15)",
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "Define environmental pollution . How will you classify the pollutants?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2",
+          "text": "What are the main objectives of conservation of biodiversity? What are the major threat to biodiversity?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3",
+          "text": "Briefly describe the green house effect. What are the major consequences of global warming?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4",
+          "text": "What are natural resources ?How will you classify natural resources ?",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C : Attempt any one question .",
+      "subheading": null,
+      "instructions": "(1x10=10)",
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "Is ozone useful or harmful to us ? Discuss briefly . What are the major gases responsible for ozone layer depletion ? Explain the phenomenon of ozone layer depletion and its impacts.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2",
+          "text": "Give classification of solid-wastes.-How can the solid waste be managed? Justify the statement ‘A developing country cannot afford wastage of waste materials ’.",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "12/12/16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "aa67a24d9d82",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 01/Environmental Studies [ees110].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-16T12:58:48",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Examination , First Semester, 2016-2017\nSchool of Physical Sciences, MSc. Integrated (Physics, Chemistry, Mathematics & Computer Sciences)\nEES-110\nEnvironmental Studies\n2:00 hours\n30\nNote: Attempt Questions from all sections :A,B,C\nSection A : Objective type questions (attempt all)\n(10x0.5=5)\nQ1 Common energy source in Indian village is-\na) electricity\nb) coal\nc) sun\nd) wood\nQ2 Which of the following is nonpoint source of water pollution ?\na) Industries\nb) sewage treatment plants\nc) urban & suburban lands\nd) all\nQ3 Which of the following is an example of impact of developmental activities on the hydrosphere ?\na) air pollution\nb) water pollution\nc) burning of fossil fuel\nd) none\nQ4 Global atmospheric temperatures are likely to be increased due to –\na) burning of fossil fuel\nb) water pollution\nc) soil erosion\nd) none\nQ5 Primary component in Biogeochemical cycle is\na) Human beings\nb) large animals\nc) water\nd) plants and microbes\nQ6 Which of the following National Parks do not have tigers as their main wildlife –\na) Gir\nb) Corbett\nc) Dudwa\nd) Ranthambore\nQ7 Function of ecosystem is-\na) flow of chemical nutrients\nb) flow of various gases\nc) flow of water\nd) none\nQ8 Western Ghats are very rich in endemic species of –\na) Birds\nb) Lions\nc) Amphibians\nd) Turtles\nQ9 Gross primary productivity is highest in-\na) Open oceans\nb) wet tropical forests\nc) agroecosystems\nd) grasslands\nQ10 Kaziranga National Park is famous for –\na) Hangul\nb) Tiger\nc) Elephant\nd) One-horned rhino\nSECTION B : Attempt any three questions .\n(3x5=15)\nQ1 Define environmental pollution . How will you classify the pollutants?\nQ2 What are the main objectives of conservation of biodiversity? What are the major threat to biodiversity?\nQ3 Briefly describe the green house effect. What are the major consequences of global warming?\nQ4 What are natural resources ?How will you classify natural resources ?\nSECTION C : Attempt any one question .\n(1x10=10)\nQ1 Is ozone useful or harmful to us ? Discuss briefly . What are the major gases responsible for ozone layer depletion ? Explain the phenomenon of ozone layer depletion and its impacts.\nQ2 Give classification of solid-wastes.-How can the solid waste be managed? Justify the statement ‘A developing country cannot afford wastage of waste materials ’."
+}

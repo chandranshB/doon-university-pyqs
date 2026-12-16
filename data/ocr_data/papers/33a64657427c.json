@@ -1,0 +1,147 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Mid-term Examination, 2017",
+  "academic_year": null,
+  "school_department": "School of Social Science",
+  "program": "MSc Semester – 2nd (Economics)",
+  "course_code": "SSEI -152",
+  "course_title": "Mathematical Economics-II",
+  "time_allowed": "2hrs",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section - A",
+      "subheading": null,
+      "instructions": "Attempt all questions (5x2 = 10 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Find x and y if",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "If A=[ 2 5 / 1 3 ] and B=[ 1 -1 / -3 2 ], find AB and BA.. is AB=BA?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Find h'(x) when h(x) = (x² - x).(5x⁴ + x²)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Find y' when y = √(x² + 1)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Find ∫(4x³ + 3x² - 2x + 5)dx",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - B",
+      "subheading": null,
+      "instructions": "Attempt any two questions (2x4=8 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Three persons buy cold drinks of different brands A,B,C. The first person buys 12 bottles of A, 5 bottles of B, 3 bottles of c. The second person buys 4 bottles of A, 6 bottles of B, and 10 bottles of C. The third person buys 6 bottles of A, 7 bottles of B and 9 bottles of C. Represent the information in the form of a matrix. If each bottle of brand A costs Rs. 4, each bottle of B costs Rs.5 and each bottle of C costs Rs. 6 then using matrix operations find the total sum of money spent individually by the three persons for the purchase of cold drinks.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Show that | a h g / h b f / g f c | = abc - af² - bg² - ch² + 2fgh",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Find ∂²u/∂x², ∂²u/∂x∂y, ∂²u/∂y∂x, ∂²u/∂y² for the function: u = ax³ + hx²y + by³",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section-C",
+      "subheading": null,
+      "instructions": "Attempt any Two questions (2x6=12marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Determine the consumer surplus and producer surplus under pure competition for the demand function p=36-x² and supply function p=6 + x²/4, where p is the price and x is quantity.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Differentiate:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "\\frac{1}{\\sqrt{x^2+a^2}+\\sqrt{x^2+b^2}} w.r.t.x",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "\\frac{(x+1)(2x-1)}{(x-3)}",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3",
+          "text": "Solve the following linear equations using determinants:\n2x + y - z = 3\nx + y + z = 1\nx - 2y - 3z = 4",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "21-3-17"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "33a64657427c",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 02/Mathematical Economics-II [SSEi 152].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-16T13:42:39",
+  "plain_text": "Doon University, Dehradun\nMid-term Examination, 2017\nSchool of Social Science\nMSc Semester – 2nd (Economics)\nSSEI -152\nMathematical Economics-II\n2hrs\n30\nSection - A\nAttempt all questions (5x2 = 10 Marks)\n1 Find x and y if\n2 If A=[ 2 5 / 1 3 ] and B=[ 1 -1 / -3 2 ], find AB and BA.. is AB=BA?\n3 Find h'(x) when h(x) = (x² - x).(5x⁴ + x²)\n4 Find y' when y = √(x² + 1)\n5 Find ∫(4x³ + 3x² - 2x + 5)dx\nSection - B\nAttempt any two questions (2x4=8 Marks)\n1 Three persons buy cold drinks of different brands A,B,C. The first person buys 12 bottles of A, 5 bottles of B, 3 bottles of c. The second person buys 4 bottles of A, 6 bottles of B, and 10 bottles of C. The third person buys 6 bottles of A, 7 bottles of B and 9 bottles of C. Represent the information in the form of a matrix. If each bottle of brand A costs Rs. 4, each bottle of B costs Rs.5 and each bottle of C costs Rs. 6 then using matrix operations find the total sum of money spent individually by the three persons for the purchase of cold drinks.\n2 Show that | a h g / h b f / g f c | = abc - af² - bg² - ch² + 2fgh\n3 Find ∂²u/∂x², ∂²u/∂x∂y, ∂²u/∂y∂x, ∂²u/∂y² for the function: u = ax³ + hx²y + by³\nSection-C\nAttempt any Two questions (2x6=12marks)\n1 Determine the consumer surplus and producer surplus under pure competition for the demand function p=36-x² and supply function p=6 + x²/4, where p is the price and x is quantity.\n2 Differentiate:\n(a) \\frac{1}{\\sqrt{x^2+a^2}+\\sqrt{x^2+b^2}} w.r.t.x\n(b) \\frac{(x+1)(2x-1)}{(x-3)}\n3 Solve the following linear equations using determinants:\n2x + y - z = 3\nx + y + z = 1\nx - 2y - 3z = 4"
+}
