@@ -1,0 +1,199 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Sixth Semester; 2013",
+  "academic_year": "2013",
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated (Chinese)",
+  "course_code": "SLC-305",
+  "course_title": "Selected Readings-IV",
+  "time_allowed": null,
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION-A",
+      "subheading": null,
+      "instructions": "造句： ( 1x10=10 Marks )",
+      "questions": [
+        {
+          "num": "1",
+          "text": "由此可见",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "并非",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "充实",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "有。。。有。。。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "虽说",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "之所以。。。是因为。。。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "与其。。。不如。。。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "不是。。。就是。。。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "忽。。。忽。。。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "相继",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION-B",
+      "subheading": null,
+      "instructions": "根据课文内容回答问题：（ 可选四题 ） ( 5x4=20Marks )",
+      "questions": [
+        {
+          "num": "1",
+          "text": "现在电话的通话方式有了什么变化？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "那位影迷向明星提了哪些问题？明星是怎么回答的？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "方增当工人后为什么向工厂提出辞职？辞职后他的生意做得怎么样？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "回到北京以后，方增为什么常去医院？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "司机在什么情况下决定离婚的？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "离婚以后他们的关系怎么样？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION-C",
+      "subheading": "论述问题 :",
+      "instructions": "( 5x4=20Marks )",
+      "questions": [
+        {
+          "num": "1",
+          "text": "写一写陕北姑娘课文的读后感。主要要讨论故事的背景以及你个人对司机作出的决定的看法。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "住宅电话已成为家庭的“宠物”了，请你用自己的理解，解释这句话，并谈一谈你个人对中国的电话消费热现象的看法。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "干得好不如嫁得好与嫁得好不如干的好的争论，反映了当代女性在工作事业与家庭生活这两者之间感到的困惑，也反映了社会与个人、理想与现实之间的矛盾，体现了她们不同的幸福观、价值观。讨论一下，你对这个争论的观点，谈一谈你的立场？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "吸毒感觉是求生不得，求死无门。戒毒最有效的办法是------别沾它。你对这一点表达自己的意见。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "27-5-015"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "77d2ab094292",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 06/Selected Readings- IV [slc-305(2013)]_220.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-17T02:23:40",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Sixth Semester; 2013\n2013\nSchool of Languages\nM.A. Integrated (Chinese)\nSLC-305\nSelected Readings-IV\n50\nSECTION-A\n造句： ( 1x10=10 Marks )\n1 由此可见\n2 并非\n3 充实\n4 有。。。有。。。\n5 虽说\n6 之所以。。。是因为。。。\n7 与其。。。不如。。。\n8 不是。。。就是。。。\n9 忽。。。忽。。。\n10 相继\nSECTION-B\n根据课文内容回答问题：（ 可选四题 ） ( 5x4=20Marks )\n1 现在电话的通话方式有了什么变化？\n2 那位影迷向明星提了哪些问题？明星是怎么回答的？\n3 方增当工人后为什么向工厂提出辞职？辞职后他的生意做得怎么样？\n4 回到北京以后，方增为什么常去医院？\n5 司机在什么情况下决定离婚的？\n6 离婚以后他们的关系怎么样？\nSECTION-C\n论述问题 :\n( 5x4=20Marks )\n1 写一写陕北姑娘课文的读后感。主要要讨论故事的背景以及你个人对司机作出的决定的看法。\n2 住宅电话已成为家庭的“宠物”了，请你用自己的理解，解释这句话，并谈一谈你个人对中国的电话消费热现象的看法。\n3 干得好不如嫁得好与嫁得好不如干的好的争论，反映了当代女性在工作事业与家庭生活这两者之间感到的困惑，也反映了社会与个人、理想与现实之间的矛盾，体现了她们不同的幸福观、价值观。讨论一下，你对这个争论的观点，谈一谈你的立场？\n4 吸毒感觉是求生不得，求死无门。戒毒最有效的办法是------别沾它。你对这一点表达自己的意见。"
+}

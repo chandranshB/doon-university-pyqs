@@ -1,0 +1,170 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Semester II ,2013",
+  "academic_year": "2013",
+  "school_department": "School of Social Sciences",
+  "program": "M.Sc. (Integrated) Economics,",
+  "course_code": "SSE 148 / SSE153",
+  "course_title": "Statistics II",
+  "time_allowed": "3 hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt Questions from Sections A, B, C."
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Write short notes(any five)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Type II error",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Critical value",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Null Hypothesis",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Point estimate",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Quota sampling",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Random variable",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Answer all the questions:",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Explain the desirable properties of an estimator",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "(a)Is there any fallacy in the statement that the “mean of Binomial distribution is 20 and its standard deviation is 4.\n(b)The probability that a University student will be getting a masters degree is 0.4.\nDetermine the probability that out of 5 students of MA course (a) none, (b) one and (c)at least one will be a masters.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Is there any fallacy in the statement that the “mean of Binomial distribution is 20 and its standard deviation is 4.",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "The probability that a University student will be getting a masters degree is 0.4.\nDetermine the probability that out of 5 students of MA course (a) none, (b) one and (c)at least one will be a masters.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3.",
+          "text": "The following results are obtained from a sample of 10 boxes of chocolates. Mean weight of contents =490 gms, Standard deviation =9gms. Can you make any conclusion that the sample was collected from a population having mean greater than 500 gms.[Given for d.o.f 9 t_0.5= 1.833 , t_0.25 =2.262 , t_0.1= 2.821 , t_0.05= 3.250 ]",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "The table given below shows the data obtained from 2000 samples from Kota area during the period of occurrence of small pox.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "unmarked",
+          "text": "Use a suitable test to understand whether there is any significant relation between inoculation and attack of small pox.Use the test for 5% level of significance[Given F05=18.50 , χ²05 = 3.841for dof 1].",
+          "marks": null,
+          "table_markdown": "| | Attacked | Not Attacked | Total |\n|---|---|---|---|\n| Inoculated | 31 | 469 | 500 |\n| Not Inoculated | 185 | 1315 | 1500 |",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C.",
+      "subheading": null,
+      "instructions": "Answer any two of following questions [10X2=20 marks]",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Derive the Mean and Variance of the Poisson distribution",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is a Normal Distribution? Discuss the properties of a Normal Distribution.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Derive the Poisson distribution from Binomial distribution.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 20,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 20 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "d7a0c8fdf279",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 02/Statistics-II [sse-148(2013)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-17T02:54:19",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Semester II ,2013\n2013\nSchool of Social Sciences\nM.Sc. (Integrated) Economics,\nSSE 148 / SSE153\nStatistics II\n3 hours\n50\nAttempt Questions from Sections A, B, C.\nSection A\nWrite short notes(any five)\n1. Type II error\n2. Critical value\n3. Null Hypothesis\n4. Point estimate\n5. Quota sampling\n6. Random variable\nSection B\nAnswer all the questions:\n1. Explain the desirable properties of an estimator\n2. (a)Is there any fallacy in the statement that the “mean of Binomial distribution is 20 and its standard deviation is 4.\n(b)The probability that a University student will be getting a masters degree is 0.4.\nDetermine the probability that out of 5 students of MA course (a) none, (b) one and (c)at least one will be a masters.\n(a) Is there any fallacy in the statement that the “mean of Binomial distribution is 20 and its standard deviation is 4.\n(b) The probability that a University student will be getting a masters degree is 0.4.\nDetermine the probability that out of 5 students of MA course (a) none, (b) one and (c)at least one will be a masters.\n3. The following results are obtained from a sample of 10 boxes of chocolates. Mean weight of contents =490 gms, Standard deviation =9gms. Can you make any conclusion that the sample was collected from a population having mean greater than 500 gms.[Given for d.o.f 9 t_0.5= 1.833 , t_0.25 =2.262 , t_0.1= 2.821 , t_0.05= 3.250 ]\n4. The table given below shows the data obtained from 2000 samples from Kota area during the period of occurrence of small pox.\nunmarked Use a suitable test to understand whether there is any significant relation between inoculation and attack of small pox.Use the test for 5% level of significance[Given F05=18.50 , χ²05 = 3.841for dof 1].\n| | Attacked | Not Attacked | Total |\n|---|---|---|---|\n| Inoculated | 31 | 469 | 500 |\n| Not Inoculated | 185 | 1315 | 1500 |\nSection C.\nAnswer any two of following questions [10X2=20 marks]\n1 Derive the Mean and Variance of the Poisson distribution\n2 What is a Normal Distribution? Discuss the properties of a Normal Distribution.\n3 Derive the Poisson distribution from Binomial distribution."
+}

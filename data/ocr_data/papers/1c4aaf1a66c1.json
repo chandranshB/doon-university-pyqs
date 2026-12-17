@@ -1,0 +1,408 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Term Examination , Second Semester,2016-2017",
+  "academic_year": "2016-2017",
+  "school_department": "School of Communication",
+  "program": "MA integrated",
+  "course_code": "COMM-155",
+  "course_title": "Environmental Studies",
+  "time_allowed": "2:00 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt Questions from all sections :A.B.C"
+  ],
+  "sections": [
+    {
+      "heading": "Section A : Objective type questions (attempt all)",
+      "subheading": null,
+      "instructions": "(10x0.5=5)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "The zone of biosphere reserve which is legally protected , where human activity is not permitted-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "buffer zone",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "manipulation zone",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "core zone",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "none",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q2.",
+          "text": "Species which are restricted only to a particular area are known as –",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Rare",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Endemic",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Vulnerable",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Exotic",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q3.",
+          "text": "Which of the following conceptual spheres of the environment is having the least storage capacity for living matter?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Atmosphere",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Hydrosphere",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Lithosphere",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Biosphere",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q4.",
+          "text": "Earth’s environment is mainly influenced by which forms of solar energy",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Light & heat",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "X-rays& Y- rays",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "UV radiations",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "low & high frequency radiations",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q5.",
+          "text": "Primary component in Biogeochemical cycle is",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Human beings",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "large animals",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "water",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "plants and microbes",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q6.",
+          "text": "Which of the following National Parks do not have tigers as their main wildlife –",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Gir",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Corbett",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Dudwa",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Ranthambore",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q7.",
+          "text": "Function of ecosystem is-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "flow of chemical nutrients",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "flow of various gases",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "flow of water",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "none",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q8.",
+          "text": "Western Ghats are very rich in endemic species of –",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Birds",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Lions",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Amphibians",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Turtles",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q9.",
+          "text": "Hot spots are regions of high-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Rarity",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "endemism",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "critically endangered population",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "diversity",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q10 .",
+          "text": "Among the ecosystem mentioned below ,where can one find maximum biodiversity?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Desert",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "mangrove forest",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "coral reefs",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "alpine meadows",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B : Attempt all questions .",
+      "subheading": null,
+      "instructions": "(3x5=15)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Define food web . Why is the concept of food web is more real ecologically than the concept of a simple food chain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Describe the energy flow in an ecosystem . “The flow of energy is one way and continuous in an ecosystem.” Justify",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Write note on –",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Pond ecosystem",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Indirect values of biodiversity",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C : Attempt any one question .",
+      "subheading": null,
+      "instructions": "(1x10=10)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "What are the main objectives of conservation of biodiversity? Discuss the strategies for conservation of biodiversity.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Explain them with suitable example –",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Endangered species",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Nitrogen cycle",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Biosphere reserves",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Ecological pyramids",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "21-3-17"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "1c4aaf1a66c1",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 02/Environmental Studies [COMM 155].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-17T02:18:19",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Term Examination , Second Semester,2016-2017\n2016-2017\nSchool of Communication\nMA integrated\nCOMM-155\nEnvironmental Studies\n2:00 hours\n30\nNote: Attempt Questions from all sections :A.B.C\nSection A : Objective type questions (attempt all)\n(10x0.5=5)\nQ1. The zone of biosphere reserve which is legally protected , where human activity is not permitted-\na) buffer zone\nb) manipulation zone\nc) core zone\nd) none\nQ2. Species which are restricted only to a particular area are known as –\na) Rare\nb) Endemic\nc) Vulnerable\nd) Exotic\nQ3. Which of the following conceptual spheres of the environment is having the least storage capacity for living matter?\na) Atmosphere\nb) Hydrosphere\nc) Lithosphere\nd) Biosphere\nQ4. Earth’s environment is mainly influenced by which forms of solar energy\na) Light & heat\nb) X-rays& Y- rays\nc) UV radiations\nd) low & high frequency radiations\nQ5. Primary component in Biogeochemical cycle is\na) Human beings\nb) large animals\nc) water\nd) plants and microbes\nQ6. Which of the following National Parks do not have tigers as their main wildlife –\na) Gir\nb) Corbett\nc) Dudwa\nd) Ranthambore\nQ7. Function of ecosystem is-\na) flow of chemical nutrients\nb) flow of various gases\nc) flow of water\nd) none\nQ8. Western Ghats are very rich in endemic species of –\na) Birds\nb) Lions\nc) Amphibians\nd) Turtles\nQ9. Hot spots are regions of high-\na) Rarity\nb) endemism\nc) critically endangered population\nd) diversity\nQ10 . Among the ecosystem mentioned below ,where can one find maximum biodiversity?\na) Desert\nb) mangrove forest\nc) coral reefs\nd) alpine meadows\nSECTION B : Attempt all questions .\n(3x5=15)\nQ1. Define food web . Why is the concept of food web is more real ecologically than the concept of a simple food chain.\nQ2. Describe the energy flow in an ecosystem . “The flow of energy is one way and continuous in an ecosystem.” Justify\nQ3. Write note on –\na) Pond ecosystem\nb) Indirect values of biodiversity\nSECTION C : Attempt any one question .\n(1x10=10)\nQ1. What are the main objectives of conservation of biodiversity? Discuss the strategies for conservation of biodiversity.\nQ2. Explain them with suitable example –\na) Endangered species\nb) Nitrogen cycle\nc) Biosphere reserves\nd) Ecological pyramids"
+}

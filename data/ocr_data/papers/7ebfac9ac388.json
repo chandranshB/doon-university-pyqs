@@ -1,0 +1,98 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "Mid Semester Examination, First Semester, 2014",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "B.A. (Hons.) 1st year",
+  "course_code": "SLF – 101",
+  "course_title": "French through Communicative Approach – I",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A, B and C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A (Compréhension orale)",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1)",
+          "text": "Ecoutez les dialogues et complétez avec les nombres/mots qui manquent.",
+          "marks": "5 x 1 = 5",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A)",
+              "text": "Le train ............... n° ............... à destination de Montpellier partira avec 4 minutes de retard de la voie ...............",
+              "marks": null
+            },
+            {
+              "label": "B)",
+              "text": "Dernier appel pour le vol Air ............... n° 324 à destination de ............... , porte 7B, embarquement immédiat !",
+              "marks": null
+            },
+            {
+              "label": "C)",
+              "text": "Le train ............... n° ............... en provenance de Tournai et à destination de Liège arrive à la voie ...............",
+              "marks": null
+            },
+            {
+              "label": "D)",
+              "text": "- Bonjour, madame. Vous vous appelez comment, ............................ ? - Joséphine Delamotte.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "",
+          "text": "- Excusez-moi, .................................................?\n- D.E.L.A.M.O.T.T.E.\n- ....................................... !\n\nE) - ..........................., Vincent !\n- Salut, Anne ! Comment ........................... ?\n- Très bien, merci ! Et ......................? \n- Oui, ça va ! .......................................\n\n2) Ecoutez les informations et remplissez la fiche d'identité.",
+          "marks": "(Marks : 1 x 5 = 5)",
+          "table_markdown": "| Nom : WERY |\n| Prénom : ................................................... |\n| Née le : 23/02/1987 à ................................................... |\n| Nationalité :................................................... |\n| Profession : ................................................... |\n| Adresse : ................., rue du Corbeau, Namur. |\n| N° de téléphone : ................................................... |\n| Adresse e-mail : ................................................... |",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B et C (Production orale : conversation / viva voce)",
+      "subheading": null,
+      "instructions": "(Marks : 2 x 10 = 20)",
+      "questions": []
+    }
+  ],
+  "corrections": [
+    {
+      "location": "header",
+      "printed_text": "SLF – 101",
+      "corrected_text": null,
+      "kind": "struck_through",
+      "likely_intent": "genuine_correction"
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24/9/204"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "minor_errata",
+    "score": 94,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [
+      "'SLF – 101' struck out in scan (header)"
+    ],
+    "warnings": []
+  },
+  "id": "7ebfac9ac388",
+  "source_path": "01_Question_Papers (PYQs)/Department of French and Francophone Studies/Semester 01/French Through Communicative Approach-I [slf-101(2014)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-17T02:16:12",
+  "plain_text": "DOON UNIVERSITY\nMid Semester Examination, First Semester, 2014\nSchool of Languages\nB.A. (Hons.) 1st year\nSLF – 101\nFrench through Communicative Approach – I\n2 Hours\n30\nNote: Attempt All Questions from Sections A, B and C.\nSECTION A (Compréhension orale)\n1) Ecoutez les dialogues et complétez avec les nombres/mots qui manquent.\nA) Le train ............... n° ............... à destination de Montpellier partira avec 4 minutes de retard de la voie ...............\nB) Dernier appel pour le vol Air ............... n° 324 à destination de ............... , porte 7B, embarquement immédiat !\nC) Le train ............... n° ............... en provenance de Tournai et à destination de Liège arrive à la voie ...............\nD) - Bonjour, madame. Vous vous appelez comment, ............................ ? - Joséphine Delamotte.\n- Excusez-moi, .................................................?\n- D.E.L.A.M.O.T.T.E.\n- ....................................... !\n\nE) - ..........................., Vincent !\n- Salut, Anne ! Comment ........................... ?\n- Très bien, merci ! Et ......................? \n- Oui, ça va ! .......................................\n\n2) Ecoutez les informations et remplissez la fiche d'identité.\n| Nom : WERY |\n| Prénom : ................................................... |\n| Née le : 23/02/1987 à ................................................... |\n| Nationalité :................................................... |\n| Profession : ................................................... |\n| Adresse : ................., rue du Corbeau, Namur. |\n| N° de téléphone : ................................................... |\n| Adresse e-mail : ................................................... |\nSECTION B et C (Production orale : conversation / viva voce)\n(Marks : 2 x 10 = 20)"
+}

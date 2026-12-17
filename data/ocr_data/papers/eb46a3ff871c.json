@@ -1,0 +1,152 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, First Semester, 2012",
+  "academic_year": "2012",
+  "school_department": "School of Environment & Natural Resources",
+  "program": "M.Sc. Environmental Science (Environmental Studies and Natural Resource Management)",
+  "course_code": "EES – 516",
+  "course_title": "Environmental Impact Assessment",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt Questions from All Sections: A, B, C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A ( Very Short Answer Type Questions ) Attempt ALL Questions.",
+      "subheading": null,
+      "instructions": "(Marks: 2x6=12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Soil parameters studied for generating primary data for EIA Report",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Methodology adopted for surveying fauna, especially mammals for the primary data collection",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Why public hearing is considered to be essential in EIA process and who conducts it?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Major Areas on which EMP Report is based?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Significance of Dam Break Analysis in Disaster Management Plan? Which software is used for the Analysis and which are its advantages?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Scoping",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B ( Short Answer Type ) Attempt any THREE Questions.",
+      "subheading": null,
+      "instructions": "( Marks: 6x3= 18)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Give details of flora sampling and phyto-sociological studies conducted for EIA Report.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Why Catchment Area Treatment Plan is necessary for EMP of HE projects? Give details of CAT Plan.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Give an account of different parameters (categories) for prediction of impact and their assessment for preparing the EIA Report.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Write Notes on: R & R Plan, Biodiversity Management Plan, Role of various stakeholders in the EIA process OR EIA Cycle and procedures adopted in India.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C Attempt any TWO Questions",
+      "subheading": null,
+      "instructions": "(Marks: 10x2= 20 )",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Describe in detail the Scoping matrix required for the preparation of EIA Report.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Write an essay on Carrying Capacity indicating its role in Environmental Management Planning.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Give a detailed account of drawbacks of EIA process in Indian System.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "8/12/2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "eb46a3ff871c",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 01/Environmental Impact Assessment [ees-516].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-17T02:04:57",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, First Semester, 2012\n2012\nSchool of Environment & Natural Resources\nM.Sc. Environmental Science (Environmental Studies and Natural Resource Management)\nEES – 516\nEnvironmental Impact Assessment\n3Hours\n50\nNote: Attempt Questions from All Sections: A, B, C.\nSECTION : A ( Very Short Answer Type Questions ) Attempt ALL Questions.\n(Marks: 2x6=12)\n1 Soil parameters studied for generating primary data for EIA Report\n2 Methodology adopted for surveying fauna, especially mammals for the primary data collection\n3 Why public hearing is considered to be essential in EIA process and who conducts it?\n4 Major Areas on which EMP Report is based?\n5 Significance of Dam Break Analysis in Disaster Management Plan? Which software is used for the Analysis and which are its advantages?\n6 Scoping\nSECTION : B ( Short Answer Type ) Attempt any THREE Questions.\n( Marks: 6x3= 18)\n1 Give details of flora sampling and phyto-sociological studies conducted for EIA Report.\n2 Why Catchment Area Treatment Plan is necessary for EMP of HE projects? Give details of CAT Plan.\n3 Give an account of different parameters (categories) for prediction of impact and their assessment for preparing the EIA Report.\n4 Write Notes on: R & R Plan, Biodiversity Management Plan, Role of various stakeholders in the EIA process OR EIA Cycle and procedures adopted in India.\nSECTION : C Attempt any TWO Questions\n(Marks: 10x2= 20 )\n1 Describe in detail the Scoping matrix required for the preparation of EIA Report.\n2 Write an essay on Carrying Capacity indicating its role in Environmental Management Planning.\n3 Give a detailed account of drawbacks of EIA process in Indian System."
+}

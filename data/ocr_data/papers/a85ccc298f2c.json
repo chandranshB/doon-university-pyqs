@@ -1,0 +1,122 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, Fourth Semester 2013",
+  "academic_year": "2013",
+  "school_department": "School of Languages",
+  "program": "M.A. (German)",
+  "course_code": "SLG-305",
+  "course_title": "Themes in German Literature",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Machen Sie eine Tabelle, in der der/die AutorIn und das Erscheinungsjahr den folgenden literarischen Werken entsprechen! (2 X 7 = 14)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Machen Sie eine Tabelle, in der der/die AutorIn und das Erscheinungsjahr den folgenden literarischen Werken entsprechen!",
+          "marks": null,
+          "table_markdown": "| Nr. | Werk | AutorIn | Erscheinungsjahr |\n|---|---|---|---|\n| 1 | Brigitta | Ludwig Tieck | 1797 |\n| 2 | Der blonde Eckbert | Heinrich von Kleist | 1808 |\n| 3 | Der Hessische Landbote | Georg Büchner | 1812 |\n| 4 | Die Judenbuche | Charles Sealsfield | 1833 |\n| 5. | Die Marquise von O... | Brüder Grimm | 1834 |\n| 6 | In der Prärie verirrt | Annette von Droste-Hülshoff | 1842 |\n| 7 | Kinder- und Hausmärchen | Adalbert Stifter | 1844 |",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Beantworten Sie beliebige vier (4) der folgenden Fragen! (4 X 4 = 16)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Welches von den Werken, die Sie gelesen haben, ist ein Kunstmärchen? Was versteht man unter dem Begriff „Kunstmärchen”?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Auf welche möglichen Paare im Leben deutet das Gedicht Die Hälfte des Lebens von Friedrich Schiller hin?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Was für eine Funktion und Wirkung hat das Flugblatt Der Hessische Landbote?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Auf welche Begebenheit in den damaligen USA deutet das literarische Werk In der Prärie verirrt hin? Schildern Sie im Kurzen die geographisch-politische Lage der damaligen USA anhand dieses Werkes!",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Beschreiben Sie kurz den Charakter von der Heldin der Novelle Brigitta!",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "Beantworten Sie beliebige zwei (2) der folgenden Fragen! (10 X 2 = 20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Worum geht es in dem Stück Der böse Geist Lumpazivagabundus von Johann Nestroy? Zeigen Sie, wie sich dieses Stück über die damalige österreichische Politik und Gesellschaft lustig macht und dieselbe noch kritisiert.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Was für einen Symbolcharakter erwirbt der Buchenbaum der Novelle Die Judenbuche? Schildern Sie die Handlung dieser Novelle und gehen Sie auf die historische Bedeutung dieses Symbols auf.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Legen Sie die Handlung der Novelle Die Marquise von O... aus und erläutern Sie ausführlich, welche Probleme in dieser Novelle aufgelistet werden!",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "31-5-013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "a85ccc298f2c",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 04/Themes in German Literature [slg-305(2013)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-17T02:03:41",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, Fourth Semester 2013\n2013\nSchool of Languages\nM.A. (German)\nSLG-305\nThemes in German Literature\n3 Hours\n50\nSECTION: A\nMachen Sie eine Tabelle, in der der/die AutorIn und das Erscheinungsjahr den folgenden literarischen Werken entsprechen! (2 X 7 = 14)\n1 Machen Sie eine Tabelle, in der der/die AutorIn und das Erscheinungsjahr den folgenden literarischen Werken entsprechen!\n| Nr. | Werk | AutorIn | Erscheinungsjahr |\n|---|---|---|---|\n| 1 | Brigitta | Ludwig Tieck | 1797 |\n| 2 | Der blonde Eckbert | Heinrich von Kleist | 1808 |\n| 3 | Der Hessische Landbote | Georg Büchner | 1812 |\n| 4 | Die Judenbuche | Charles Sealsfield | 1833 |\n| 5. | Die Marquise von O... | Brüder Grimm | 1834 |\n| 6 | In der Prärie verirrt | Annette von Droste-Hülshoff | 1842 |\n| 7 | Kinder- und Hausmärchen | Adalbert Stifter | 1844 |\nSECTION: B\nBeantworten Sie beliebige vier (4) der folgenden Fragen! (4 X 4 = 16)\n1 Welches von den Werken, die Sie gelesen haben, ist ein Kunstmärchen? Was versteht man unter dem Begriff „Kunstmärchen”?\n2 Auf welche möglichen Paare im Leben deutet das Gedicht Die Hälfte des Lebens von Friedrich Schiller hin?\n3 Was für eine Funktion und Wirkung hat das Flugblatt Der Hessische Landbote?\n4 Auf welche Begebenheit in den damaligen USA deutet das literarische Werk In der Prärie verirrt hin? Schildern Sie im Kurzen die geographisch-politische Lage der damaligen USA anhand dieses Werkes!\n5 Beschreiben Sie kurz den Charakter von der Heldin der Novelle Brigitta!\nSECTION: C\nBeantworten Sie beliebige zwei (2) der folgenden Fragen! (10 X 2 = 20)\n1 Worum geht es in dem Stück Der böse Geist Lumpazivagabundus von Johann Nestroy? Zeigen Sie, wie sich dieses Stück über die damalige österreichische Politik und Gesellschaft lustig macht und dieselbe noch kritisiert.\n2 Was für einen Symbolcharakter erwirbt der Buchenbaum der Novelle Die Judenbuche? Schildern Sie die Handlung dieser Novelle und gehen Sie auf die historische Bedeutung dieses Symbols auf.\n3 Legen Sie die Handlung der Novelle Die Marquise von O... aus und erläutern Sie ausführlich, welche Probleme in dieser Novelle aufgelistet werden!"
+}

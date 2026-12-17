@@ -1,0 +1,194 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, Third Semester",
+  "academic_year": "2015-16",
+  "school_department": "M.Sc. School of Environment & Natural Resources",
+  "program": null,
+  "course_code": "ENR – 559",
+  "course_title": "Disaster Management",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A, B, C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": null,
+      "instructions": "( Short Answer Type Questions/ to be answered in about 25/50/75/150 words. Attempt seven Questions. (Marks: 7x 2=14)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Why exercise is necessary in any training?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Define the role of 7 desks during disaster?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Define with sketch disaster management cycle?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "List out the causes of forest fire?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What do you mean by Mountain desert?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "What are focus, epicentre and seismic ways?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "What is GPS? how it helps in Rs and GIS?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "What do you mean by Skill, knowledge and Attitude?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "What is ECO DRR?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(Short Answer Type Questions to be answered in about 75/100/250 words. (Attempt any4 Questions) (Marks: 4x 3=12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What do you mean by constraint in Himalayan ecosystem?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What do you mean by table top characteristics?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain the relation between space and disaster management explain with example?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Define the factors affecting vulnerability?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Define The EOC in detail?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Define the post disaster techniques?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C",
+      "subheading": null,
+      "instructions": "( Long Answer Type Questions to be answered in about 750 words. Attempt any three Questions. (Marks: 3x 8=24)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain the impact of developmental projects on Himalayan Environment?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": ". Explain Capacity building for poverty reduction through technology intervention?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What are the probable approaches for Disaster Risk reduction?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Describe in detail; School disaster management plan or CBDM or survival techniques?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "18-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "dedbd4360176",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 03/Disaster Management [enr-559].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-17T02:24:15",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, Third Semester\n2015-16\nM.Sc. School of Environment & Natural Resources\nENR – 559\nDisaster Management\n3Hours\n50\nNote: Attempt All Questions from Sections A, B, C.\nSECTION : A\n( Short Answer Type Questions/ to be answered in about 25/50/75/150 words. Attempt seven Questions. (Marks: 7x 2=14)\n1 Why exercise is necessary in any training?\n2 Define the role of 7 desks during disaster?\n3 Define with sketch disaster management cycle?\n4 List out the causes of forest fire?\n5 What do you mean by Mountain desert?\n6 What are focus, epicentre and seismic ways?\n7 What is GPS? how it helps in Rs and GIS?\n8 What do you mean by Skill, knowledge and Attitude?\n9 What is ECO DRR?\nSECTION: B\n(Short Answer Type Questions to be answered in about 75/100/250 words. (Attempt any4 Questions) (Marks: 4x 3=12)\n1 What do you mean by constraint in Himalayan ecosystem?\n2 What do you mean by table top characteristics?\n3 Explain the relation between space and disaster management explain with example?\n4 Define the factors affecting vulnerability?\n5 Define The EOC in detail?\n6 Define the post disaster techniques?\nSECTION : C\n( Long Answer Type Questions to be answered in about 750 words. Attempt any three Questions. (Marks: 3x 8=24)\n1 Explain the impact of developmental projects on Himalayan Environment?\n2 . Explain Capacity building for poverty reduction through technology intervention?\n3 What are the probable approaches for Disaster Risk reduction?\n4 Describe in detail; School disaster management plan or CBDM or survival techniques?"
+}

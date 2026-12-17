@@ -1,0 +1,117 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Term Examination, 2016",
+  "academic_year": null,
+  "school_department": "School of Management",
+  "program": "IMBA-5 yrs. 2nd Sem.",
+  "course_code": "IMBA 204",
+  "course_title": "Business Statistics",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "(Note: Attempt All Questions from Section A.)"
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "marks= 10",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "The following table gives the frequency, according to the groups of marks obtained by 67 students in an intelligence test. Measure the degree of relationship between age and intelligence test:",
+          "marks": null,
+          "table_markdown": "| | Age in years | | | | |\n|---|---|---|---|---|---|\n| Test marks | 18 | 19 | 20 | 21 | Total |\n| 200-250 | 4 | 4 | 2 | 1 | 11 |\n| 250-300 | 3 | 5 | 4 | 2 | 14 |\n| 300-350 | 2 | 6 | 8 | 5 | 21 |\n| 350-400 | 1 | 4 | 6 | 10 | 21 |\n| Total | 10 | 19 | 20 | 18 | 67 |",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "marks (2.5x2) =5",
+      "questions": [
+        {
+          "num": "2.",
+          "text": "Write short notes on (any two):",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Properties of mean",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Difference between median & Arithmetic Mean",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Range",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Mean Deviation",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": "(Attempt any two Questions)",
+      "instructions": "marks (7.5x2) = 15",
+      "questions": [
+        {
+          "num": "3",
+          "text": "Calculate arithmetic mean and median from the following frequency distribution:",
+          "marks": null,
+          "table_markdown": "| Variable | Frequency | variable | Frequency |\n|---|---|---|---|\n| 10-13 | 8 | 25-28 | 54 |\n| 13-16 | 15 | 28-31 | 36 |\n| 16-19 | 27 | 31-34 | 18 |\n| 19-22 | 51 | 34-37 | 9 |\n| 22-25 | 75 | 37-40 | 7 |",
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What do you understand by central tendency? Discuss the various methods of determining central tendency.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Calculate the mean deviation from the following data:",
+          "marks": null,
+          "table_markdown": "| Class | Frequency | Class | Frequency |\n|---|---|---|---|\n| 0-10 | 5 | 40-50 | 20 |\n| 10-20 | 8 | 50-60 | 14 |\n| 20-30 | 12 | 60-70 | 12 |\n| 30-40 | 15 | 70-80 | 6 |",
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "4-4-2016"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "ae1b7ec47ce0",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 02/Business Statistics [imbs-204].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-17T02:20:29",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Term Examination, 2016\nSchool of Management\nIMBA-5 yrs. 2nd Sem.\nIMBA 204\nBusiness Statistics\n2 Hours\n30\n(Note: Attempt All Questions from Section A.)\nSection A\nmarks= 10\n1. The following table gives the frequency, according to the groups of marks obtained by 67 students in an intelligence test. Measure the degree of relationship between age and intelligence test:\n| | Age in years | | | | |\n|---|---|---|---|---|---|\n| Test marks | 18 | 19 | 20 | 21 | Total |\n| 200-250 | 4 | 4 | 2 | 1 | 11 |\n| 250-300 | 3 | 5 | 4 | 2 | 14 |\n| 300-350 | 2 | 6 | 8 | 5 | 21 |\n| 350-400 | 1 | 4 | 6 | 10 | 21 |\n| Total | 10 | 19 | 20 | 18 | 67 |\nSection B\nmarks (2.5x2) =5\n2. Write short notes on (any two):\na) Properties of mean\nb) Difference between median & Arithmetic Mean\nc) Range\nd) Mean Deviation\nSection C\n(Attempt any two Questions)\nmarks (7.5x2) = 15\n3 Calculate arithmetic mean and median from the following frequency distribution:\n| Variable | Frequency | variable | Frequency |\n|---|---|---|---|\n| 10-13 | 8 | 25-28 | 54 |\n| 13-16 | 15 | 28-31 | 36 |\n| 16-19 | 27 | 31-34 | 18 |\n| 19-22 | 51 | 34-37 | 9 |\n| 22-25 | 75 | 37-40 | 7 |\n4 What do you understand by central tendency? Discuss the various methods of determining central tendency.\n5 Calculate the mean deviation from the following data:\n| Class | Frequency | Class | Frequency |\n|---|---|---|---|\n| 0-10 | 5 | 40-50 | 20 |\n| 10-20 | 8 | 50-60 | 14 |\n| 20-30 | 12 | 60-70 | 12 |\n| 30-40 | 15 | 70-80 | 6 |"
+}

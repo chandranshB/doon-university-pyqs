@@ -1,0 +1,97 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Term Exam, 2015",
+  "academic_year": null,
+  "school_department": "Department of Spanish, School of Languages",
+  "program": "M.A. Integrated Spanish Semester I",
+  "course_code": "LEL-440",
+  "course_title": "Hispanic World",
+  "time_allowed": "2 hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A and B"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "(Marks: 10x2=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Discuss the various aspects of the Mayan and Aztec Civilization as shown in the movie “Apocalypto” with examples?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain the Economic, Religious, and Social Effect the Jesuit missionaries had on Guarani, and why the colonists do not like the Jesuit missions?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": "(Marks: 10x3=30)",
+      "questions": [
+        {
+          "num": "3",
+          "text": "What was the reason that Spain funded Columbus voyages? Discuss the voyages of Christopher Columbus?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What are the various themes discussed in the movie “The Missions?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Describe the given image as seen in the movie “Conquest of Paradise” ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [],
+          "figures": [
+            {
+              "path": "data/ocr_data/figures/5b0dd50f1ff8_p1_f1.jpg",
+              "caption": "Image from the movie Conquest of Paradise showing a person standing on a beach looking at a ship"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": true,
+  "diagram_notes": [
+    "Image in Question 5 showing a silhouette of a person standing on a shore looking at a ship, with another figure kneeling nearby."
+  ],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "23-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "5b0dd50f1ff8",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 01/Hispanic World [lel-440].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-17T02:20:58",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Term Exam, 2015\nDepartment of Spanish, School of Languages\nM.A. Integrated Spanish Semester I\nLEL-440\nHispanic World\n2 hours\n50\nNote: Attempt All Questions from Sections A and B\nSECTION A\n(Marks: 10x2=20)\n1 Discuss the various aspects of the Mayan and Aztec Civilization as shown in the movie “Apocalypto” with examples?\n2 Explain the Economic, Religious, and Social Effect the Jesuit missionaries had on Guarani, and why the colonists do not like the Jesuit missions?\nSECTION B\n(Marks: 10x3=30)\n3 What was the reason that Spain funded Columbus voyages? Discuss the voyages of Christopher Columbus?\n4 What are the various themes discussed in the movie “The Missions?\n5 Describe the given image as seen in the movie “Conquest of Paradise” ?"
+}

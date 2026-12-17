@@ -1,0 +1,232 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, First Semester, 2014",
+  "academic_year": null,
+  "school_department": "School of Technology",
+  "program": "Integrated MCA",
+  "course_code": "STM-506",
+  "course_title": "Digital Circuits and Systems",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Short Answer Type Questions/ to be answered in about 50 words. Attempt All Questions.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "(A6BF5)16 = ( )2",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "(A6F.CD)16 = ( )8",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "(1011101.1011)2 = ( )16",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Y=? If Y=A'B'C' +AB, under following conditions:\nA=1, B=0, C=1",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What is even parity bit for the message 1011011011?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Parity bit check method can check only single bit error. Is this statement is true, explain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Explain BCD addition.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Explain logical AND and OR operation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "Under what conditions will the output of an AND operation is 0.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "State and prove distributive property of Boolean algebra.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B (Short Answer Type Questions)",
+      "subheading": null,
+      "instructions": "Attempt All Questions.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is a gray code? Why it is important? Write grade codes of numbers from 1 to 10.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Simplify following:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "AB'C+A'B'C+A'BC'+A'B'C",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "ABC+A'BC+A.B'C+ABC'+AB'C'+A'BC'+A'B'C'",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3",
+          "text": "What is a truth table?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Explain don't care condition.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Differentiate between reflexive and sequential codes with appropriate example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C (Long Answer Type Questions)",
+      "subheading": null,
+      "instructions": "Attempt all Questions (Marks: 5X3=15)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is a hamming code? A 7-bit hamming code is received as 0101101. What is its correct code?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "State and prove DeMorgan’s theorem for 4-variable function.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Using K-map method, simplify the following function, obtain their F(w,x,y,z) = (1,3,4,5,6,7,9,12,13)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "Minimum Sum of products, and",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "Minimum product of sums form.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "4",
+          "text": "Using Boolean algebra, verify:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "(A+B)(B+C)(C+A)=AB+BC+CA",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "AB+(AC)’+AB’C(AB+C)=1",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "5",
+          "text": "Explain rules of binary substation using 2’s complement with suitable examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 65,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "aca5f1978371",
+  "source_path": "01_Question_Papers (PYQs)/School of Technology/MCA/Semester 01/Digital Circuits and Systems [stm-506(2014)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-17T02:00:01",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, First Semester, 2014\nSchool of Technology\nIntegrated MCA\nSTM-506\nDigital Circuits and Systems\n2 Hours\n30\nNote: Attempt All Sections A,B,C.\nSECTION: A\nShort Answer Type Questions/ to be answered in about 50 words. Attempt All Questions.\n1 (A6BF5)16 = ( )2\n2 (A6F.CD)16 = ( )8\n3 (1011101.1011)2 = ( )16\n4 Y=? If Y=A'B'C' +AB, under following conditions:\nA=1, B=0, C=1\n5 What is even parity bit for the message 1011011011?\n6 Parity bit check method can check only single bit error. Is this statement is true, explain.\n7 Explain BCD addition.\n8 Explain logical AND and OR operation.\n9 Under what conditions will the output of an AND operation is 0.\n10 State and prove distributive property of Boolean algebra.\nSECTION: B (Short Answer Type Questions)\nAttempt All Questions.\n1 What is a gray code? Why it is important? Write grade codes of numbers from 1 to 10.\n2 Simplify following:\na. AB'C+A'B'C+A'BC'+A'B'C\nb. ABC+A'BC+A.B'C+ABC'+AB'C'+A'BC'+A'B'C'\n3 What is a truth table?\n4 Explain don't care condition.\n5 Differentiate between reflexive and sequential codes with appropriate example.\nSECTION: C (Long Answer Type Questions)\nAttempt all Questions (Marks: 5X3=15)\n1 What is a hamming code? A 7-bit hamming code is received as 0101101. What is its correct code?\n2 State and prove DeMorgan’s theorem for 4-variable function.\n3 Using K-map method, simplify the following function, obtain their F(w,x,y,z) = (1,3,4,5,6,7,9,12,13)\n(i) Minimum Sum of products, and\n(ii) Minimum product of sums form.\n4 Using Boolean algebra, verify:\na. (A+B)(B+C)(C+A)=AB+BC+CA\nb. AB+(AC)’+AB’C(AB+C)=1\n5 Explain rules of binary substation using 2’s complement with suitable examples."
+}

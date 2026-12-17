@@ -1,0 +1,56 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Fourth Semester-2013",
+  "academic_year": "2013",
+  "school_department": "School of Languages",
+  "program": "M.A. (German)",
+  "course_code": "SLG-206",
+  "course_title": "German to English Translation",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Übersetzen Sie den Text ins Englische."
+  ],
+  "sections": [
+    {
+      "heading": "Rekordwinter in Deutschland und Russland",
+      "subheading": "Frühlingshaftes Wetter in Deutschland",
+      "instructions": null,
+      "questions": []
+    }
+  ],
+  "corrections": [
+    {
+      "location": "margin",
+      "printed_text": "4-6-013",
+      "corrected_text": null,
+      "kind": "handwritten_override",
+      "likely_intent": "possible_tampering"
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "4-6-013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "suspicious_tampering",
+    "score": 45,
+    "accounted_marks": 0,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Possible tampering or obscured margin: '4-6-013' (handwritten_override)."
+    ]
+  },
+  "id": "13bd716d1574",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 04/German to English Translation [slg-206(2013)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-17T02:27:35",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Fourth Semester-2013\n2013\nSchool of Languages\nM.A. (German)\nSLG-206\nGerman to English Translation\n3 Hours\n50\nÜbersetzen Sie den Text ins Englische.\nRekordwinter in Deutschland und Russland\nFrühlingshaftes Wetter in Deutschland"
+}

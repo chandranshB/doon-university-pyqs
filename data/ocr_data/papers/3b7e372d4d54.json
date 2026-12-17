@@ -1,0 +1,206 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Second Semester, 2013",
+  "academic_year": null,
+  "school_department": "School of Social Sciences",
+  "program": "MA (Economics)",
+  "course_code": "SSE 531",
+  "course_title": "MACROECONOMICS-I",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt all sections."
+  ],
+  "sections": [
+    {
+      "heading": "Section: A",
+      "subheading": "(Short Answer Type Questions to be answered in about 50-75 words).",
+      "instructions": "Write short notes on any FIVE Questions. (Marks : 2X5=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Autonomous Investment",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Optimal Control",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Stochastic Dynamic Model",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Economic Growth",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Warranted rate of Growth",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Business Cycle",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Monetary Policy",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Fiscal Policy",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "Components of Hicks’ theory of Business Cycle",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "Economic Interpretation of Unemployment",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "11",
+          "text": "",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": "(Short Answer Type Questions to be answered in about 250 words each)",
+      "instructions": "Attempt any FOUR Questions. (Marks : 5X4=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Discuss relative role of Monetary Policy and Fiscal Policy in the ISLM Model.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Evaluate Samuelson's Model for a Business Cycle.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Discuss path of Disequilibrium in Domar's Model.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Discuss instability of Growth and interactions of G,Gw and Gn",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Derive the growth rate form of Okun's Law.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "Long Answer Type Questions to be answered in about 750 words. Attempt any ONE Question. (Marks : 20X1=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Discuss the relationship between interest rates, MEC and investment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Discuss an economic interpretation of optimal control theory.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Discuss the algebra of the ISLM Model in closed and open economy.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Discuss Solow's model of steady growth rate and how it differs from H-D model.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Discuss Kaldor Model of a Business Cycle along with its illustration for contraction and expansion within an economy.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "3b7e372d4d54",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/M.A. Economics/Semester 02/MACROECONOMIC-I [sse-531(2013)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-17T02:02:06",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Second Semester, 2013\nSchool of Social Sciences\nMA (Economics)\nSSE 531\nMACROECONOMICS-I\n3 Hours\n50\nNote: Attempt all sections.\nSection: A\n(Short Answer Type Questions to be answered in about 50-75 words).\nWrite short notes on any FIVE Questions. (Marks : 2X5=10)\n1 Autonomous Investment\n2 Optimal Control\n3 Stochastic Dynamic Model\n4 Economic Growth\n5 Warranted rate of Growth\n6 Business Cycle\n7 Monetary Policy\n8 Fiscal Policy\n9 Components of Hicks’ theory of Business Cycle\n10 Economic Interpretation of Unemployment\n11\nSECTION : B\n(Short Answer Type Questions to be answered in about 250 words each)\nAttempt any FOUR Questions. (Marks : 5X4=20)\n1 Discuss relative role of Monetary Policy and Fiscal Policy in the ISLM Model.\n2 Evaluate Samuelson's Model for a Business Cycle.\n3 Discuss path of Disequilibrium in Domar's Model.\n4 Discuss instability of Growth and interactions of G,Gw and Gn\n5 Derive the growth rate form of Okun's Law.\nSECTION: C\nLong Answer Type Questions to be answered in about 750 words. Attempt any ONE Question. (Marks : 20X1=20)\n1 Discuss the relationship between interest rates, MEC and investment.\n2 Discuss an economic interpretation of optimal control theory.\n3 Discuss the algebra of the ISLM Model in closed and open economy.\n4 Discuss Solow's model of steady growth rate and how it differs from H-D model.\n5 Discuss Kaldor Model of a Business Cycle along with its illustration for contraction and expansion within an economy."
+}

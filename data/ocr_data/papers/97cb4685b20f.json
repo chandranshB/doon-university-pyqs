@@ -1,0 +1,202 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, 2015",
+  "academic_year": null,
+  "school_department": "School of Environment & Natural Resources",
+  "program": "M.Sc. (Environmental Studies), 1st Semester",
+  "course_code": "EES – 517",
+  "course_title": "Environmental Chemistry",
+  "time_allowed": "3 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt All Questions from Sections A,B,C.",
+    "Note: WRITE CLEARLY YOUR QUESTION NUMBER WHILE ANSWERING TO IT."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A (Short Answer Type Questions/ to be answered in about max 50 words).",
+      "subheading": null,
+      "instructions": "Attempt any TEN questions. (Marks: 1 x 10=10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "How would you prepare 80 mL of an aqueous solution containing 0.030 g AgNO3 per ml?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Write Integrated Rate expression for a second order reaction.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What is Bronsted and Lowry theory, for acid- base?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Where are the ions dominate in our atmosphere?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "What is the ‘three body reaction’?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Write two major ecological effects of the acid rain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Draw distribution of water on the earth.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "Write a definition of the soil.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9.",
+          "text": "What is the soil profile?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10.",
+          "text": "What are the factors influencing the soil formation?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "11.",
+          "text": "Write the ideal composition of the soil in percentage.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B ( Medium Answer Type Questions to be answered in about 100 words).",
+      "subheading": null,
+      "instructions": "Attempt any FIVE questions. (Marks: 2 x 5=10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Write a detailed note on the buffer solutions, and explain the example of H2PO4-/HPO42- system.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "The solubility product of Mg(OH)2 at 25 °C is 2.8 X 10^-11. Calculate the solubility of magnesium hydroxide in g/L.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Write about Chemical Speciation of Copper, Lead, and Mercury.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Explain the formation of PAN in the atmosphere, by a chemical flow diagram.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Explain unique properties of water in the context of its role in the environmental process.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Compare the solubility of solid, liquid and gases in water.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C (Large Answer Type Questions to be answered in about 150 words).",
+      "subheading": null,
+      "instructions": "Attempt any two questions. (Marks: 5 x 2 =10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "50 ml of 0.1 AgNO3 solution is mixed with 25 ml of 0.0005M aq solution of NaCl solution. Determine if the precipitate of AgCl will be formed. Given Ksp (AgCl) = 1.7 X 10^-10 M^2.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Write a detailed note on the chemistry of particulate matter (PM).",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Explain the physicochemical and ion-exchange properties of soil.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "23-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "97cb4685b20f",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 01/Environmental Chemistry [ees-517]_1205.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-17T02:16:59",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, 2015\nSchool of Environment & Natural Resources\nM.Sc. (Environmental Studies), 1st Semester\nEES – 517\nEnvironmental Chemistry\n3 Hours\n30\nAttempt All Questions from Sections A,B,C.\nNote: WRITE CLEARLY YOUR QUESTION NUMBER WHILE ANSWERING TO IT.\nSECTION: A (Short Answer Type Questions/ to be answered in about max 50 words).\nAttempt any TEN questions. (Marks: 1 x 10=10)\n1. How would you prepare 80 mL of an aqueous solution containing 0.030 g AgNO3 per ml?\n2. Write Integrated Rate expression for a second order reaction.\n3. What is Bronsted and Lowry theory, for acid- base?\n4. Where are the ions dominate in our atmosphere?\n5. What is the ‘three body reaction’?\n6. Write two major ecological effects of the acid rain.\n7. Draw distribution of water on the earth.\n8. Write a definition of the soil.\n9. What is the soil profile?\n10. What are the factors influencing the soil formation?\n11. Write the ideal composition of the soil in percentage.\nSECTION: B ( Medium Answer Type Questions to be answered in about 100 words).\nAttempt any FIVE questions. (Marks: 2 x 5=10)\n1. Write a detailed note on the buffer solutions, and explain the example of H2PO4-/HPO42- system.\n2. The solubility product of Mg(OH)2 at 25 °C is 2.8 X 10^-11. Calculate the solubility of magnesium hydroxide in g/L.\n3. Write about Chemical Speciation of Copper, Lead, and Mercury.\n4. Explain the formation of PAN in the atmosphere, by a chemical flow diagram.\n5. Explain unique properties of water in the context of its role in the environmental process.\n6. Compare the solubility of solid, liquid and gases in water.\nSECTION: C (Large Answer Type Questions to be answered in about 150 words).\nAttempt any two questions. (Marks: 5 x 2 =10)\n1. 50 ml of 0.1 AgNO3 solution is mixed with 25 ml of 0.0005M aq solution of NaCl solution. Determine if the precipitate of AgCl will be formed. Given Ksp (AgCl) = 1.7 X 10^-10 M^2.\n2. Write a detailed note on the chemistry of particulate matter (PM).\n3. Explain the physicochemical and ion-exchange properties of soil."
+}

@@ -1,0 +1,152 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, Ninth Semester, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Languages",
+  "program": "M.A. (5 years integrated) in German",
+  "course_code": "SLG-501",
+  "course_title": "Introduction to Philosophy – I",
+  "time_allowed": "3 hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": "(2X5=10)",
+      "instructions": "Beantworten Sie alle Fragen. Jede Frage trägt jeweils zwei (2) Punkte.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Wessen Werk ist Meditationen über die erste Philosophie?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Die Philosophie von welcher Epoche ist von der Mathematik nicht zu trennen?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Wie heißt der Philosoph, der vorhatte, den Katholizismus und Protestantismus wieder zu vereinigen?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Welcher Philosoph forderte nach Geistes-, das heißt Rede- und Gedankenfreiheit im Staat?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Welche Epoche in der europäischen Geschichte wird als „Aufbruch in die Neuzeit“ gepriesen?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": "(5X4=20)",
+      "instructions": "Beantworten Sie beliebige vier (4) der folgenden Fragen. Jede Frage trägt fünf (5) Punkte.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Stellen Sie die Eigenschaften der Leibnizschen Monade dar!",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Erörtern Sie in Ihren eigenen Worten den Einfluß und die Fortbildung des Cartesianismus!",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Was verstehen Sie unter Humanismus? Wie hat er zur geistigen Wende vom Mittelalter zur Neuzeit beigetragen?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Warum verwendet Spinoza in seiner Philosophie zwei Begriffe der Natur? Wie heißen diese zwei Begriffe und wie unterscheiden sie sich voneinander?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Welche drei großen Erfindungen fanden in der Übergangszeit (vom Mittelalter zur Neuzeit) statt? Gehen Sie kurz auf die Bedeutsamkeit dieser Erfindungen ein!",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": "(10X2=20)",
+      "instructions": "Beantworten Sie beliebige zwei (2) der folgenden Fragen. Jede Frage trägt zehn (10) Punkte.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Was ist die Kritik gegen Descartes? Nehmen Sie Stellung dazu und zeigen Sie, wie und welche zwei philosophischen Systeme im 19. Jahrhundert aus seinen Gedanken entstehen!",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Gehen Sie in etwa 500 Wörtern auf die Nachwirkung Spinozas ein! Warum wurde er anfangs nicht sehr positiv wahrgenommen? Wie hat sich das verändert?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Schreiben Sie in Ihren eigene Wörtern (nicht mehr als 500), wie Spinoza die Ethik nach geometrischer Methode darstellt!",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "9-12-16"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 8,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 8 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "3993a0cad311",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 09/Introduction to Philosophy-I [slg 501].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-17T02:05:30",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, Ninth Semester, 2016\n2016\nSchool of Languages\nM.A. (5 years integrated) in German\nSLG-501\nIntroduction to Philosophy – I\n3 hours\n50\nSection A\n(2X5=10)\nBeantworten Sie alle Fragen. Jede Frage trägt jeweils zwei (2) Punkte.\n1 Wessen Werk ist Meditationen über die erste Philosophie?\n2 Die Philosophie von welcher Epoche ist von der Mathematik nicht zu trennen?\n3 Wie heißt der Philosoph, der vorhatte, den Katholizismus und Protestantismus wieder zu vereinigen?\n4 Welcher Philosoph forderte nach Geistes-, das heißt Rede- und Gedankenfreiheit im Staat?\n5 Welche Epoche in der europäischen Geschichte wird als „Aufbruch in die Neuzeit“ gepriesen?\nSection B\n(5X4=20)\nBeantworten Sie beliebige vier (4) der folgenden Fragen. Jede Frage trägt fünf (5) Punkte.\n1 Stellen Sie die Eigenschaften der Leibnizschen Monade dar!\n2 Erörtern Sie in Ihren eigenen Worten den Einfluß und die Fortbildung des Cartesianismus!\n3 Was verstehen Sie unter Humanismus? Wie hat er zur geistigen Wende vom Mittelalter zur Neuzeit beigetragen?\n4 Warum verwendet Spinoza in seiner Philosophie zwei Begriffe der Natur? Wie heißen diese zwei Begriffe und wie unterscheiden sie sich voneinander?\n5 Welche drei großen Erfindungen fanden in der Übergangszeit (vom Mittelalter zur Neuzeit) statt? Gehen Sie kurz auf die Bedeutsamkeit dieser Erfindungen ein!\nSection C\n(10X2=20)\nBeantworten Sie beliebige zwei (2) der folgenden Fragen. Jede Frage trägt zehn (10) Punkte.\n1 Was ist die Kritik gegen Descartes? Nehmen Sie Stellung dazu und zeigen Sie, wie und welche zwei philosophischen Systeme im 19. Jahrhundert aus seinen Gedanken entstehen!\n2 Gehen Sie in etwa 500 Wörtern auf die Nachwirkung Spinozas ein! Warum wurde er anfangs nicht sehr positiv wahrgenommen? Wie hat sich das verändert?\n3 Schreiben Sie in Ihren eigene Wörtern (nicht mehr als 500), wie Spinoza die Ethik nach geometrischer Methode darstellt!"
+}
