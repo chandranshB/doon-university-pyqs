@@ -1,0 +1,131 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "Mid Semester Examination, 2017",
+  "academic_year": "2017",
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated Spanish Semester VI",
+  "course_code": "SLS-308",
+  "course_title": "Contemporary Latin America",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt All Questions from Sections A, B and C"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "(Marks: 6x1=6)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Une el siguiente:\nSimon Bolivar - Mexico\nEmiliano Zapata – Bolivia\nSubcomandante Marcos- Cuba\nRaul Castro - Mexico\nHugo Chavez-Cuba\nJose Marti-Venezuela",
+          "marks": "6x1=6",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Attempt any four Questions. (Marks: 3x4=12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Cual es la diferencia entre modernización y modernismo en el contexto de América Latina?",
+          "marks": "3",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Que entienden del caudillismo? Que papel se han jugado en la historia de los países de américa latina?",
+          "marks": "3",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "En el contexto de Facundo: Civilización y Barbarie, que opinion tuvo Domingo Sarmiento?",
+          "marks": "3",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Que es la división de clases en la sociedad América Latina? Qué tipo de problemas surgieron a causa de la misma división?",
+          "marks": "3",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Que saben del corriente modernismo? Quien fueron los proponentes mas destacados del este corriente?",
+          "marks": "3",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "(Marks:6x2=12) Attempt any two Questions.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explora revolución de un o dos países de América Latina en detalle.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Si tuvo éxito en Domingo Sarmiento en modernizar su país? Están de acuerdo con el actitud de Sarmiento hacia los Indios? Piensan que era necesario este actitud?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explora el fenómeno de Inmigración hacia la Europa y desde la Europa a América Latina en el fin del siglo diecinueve?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Que tipo de problemas tuvieron los países nuevo nacidos de América Latina después de su independencia?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "22-3-17"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "ed22ee69f0cc",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 06/Contemporary Latin America [SLS 308].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-17T09:00:48",
+  "plain_text": "DOON UNIVERSITY\nMid Semester Examination, 2017\n2017\nSchool of Languages\nM.A. Integrated Spanish Semester VI\nSLS-308\nContemporary Latin America\n2 hours\n30\nAttempt All Questions from Sections A, B and C\nSECTION: A\n(Marks: 6x1=6)\n1 Une el siguiente:\nSimon Bolivar - Mexico\nEmiliano Zapata – Bolivia\nSubcomandante Marcos- Cuba\nRaul Castro - Mexico\nHugo Chavez-Cuba\nJose Marti-Venezuela\nSECTION: B\nAttempt any four Questions. (Marks: 3x4=12)\n1 Cual es la diferencia entre modernización y modernismo en el contexto de América Latina?\n2 Que entienden del caudillismo? Que papel se han jugado en la historia de los países de américa latina?\n3 En el contexto de Facundo: Civilización y Barbarie, que opinion tuvo Domingo Sarmiento?\n4 Que es la división de clases en la sociedad América Latina? Qué tipo de problemas surgieron a causa de la misma división?\n5 Que saben del corriente modernismo? Quien fueron los proponentes mas destacados del este corriente?\nSECTION: C\n(Marks:6x2=12) Attempt any two Questions.\n1 Explora revolución de un o dos países de América Latina en detalle.\n2 Si tuvo éxito en Domingo Sarmiento en modernizar su país? Están de acuerdo con el actitud de Sarmiento hacia los Indios? Piensan que era necesario este actitud?\n3 Explora el fenómeno de Inmigración hacia la Europa y desde la Europa a América Latina en el fin del siglo diecinueve?\n4 Que tipo de problemas tuvieron los países nuevo nacidos de América Latina después de su independencia?"
+}

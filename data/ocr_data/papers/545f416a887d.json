@@ -1,0 +1,175 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, second Semester, 2017",
+  "academic_year": null,
+  "school_department": "School of Physical Sciences",
+  "program": "M.Sc.(Mathematics)",
+  "course_code": "MAC-454",
+  "course_title": "Measure & Integration",
+  "time_allowed": "2 Hours",
+  "max_marks": "60",
+  "general_instructions": [
+    "1. Attempt all Questions from Sections A.",
+    "2. Attempt any five Questions from Sections B.",
+    "3. Attempt any three Questions from Sections C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "(6 × 1 = 6 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "If A is a countable, then outer measure of A i.e. m*(A) = .....",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "If C denote the Cantor set, then the exterior measure of C is ....",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "If α₀ being finite cardinal number, then α₀ + 1 =....",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "A set E is measurable iff for any set A....",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "If Aᵢ is countable infinite set, then ∪ᵢ∈N Aᵢ is .... and n α₀=....",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "A property is said to hold almost everywhere (abbreviated a.e.) if the set of points where it fails-to-hold-is-a-set-of.....",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(5 × 6 = 30 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Define interior and exterior measure of a set and prove that mₑ(A) ≥ mᵢ(A).",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Show that a continuous function defined over a measurable set is measurable.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "If f and g are measurable functions defined on a measurable set E,then show that |f| and f/g (g vanish nowhere on E) are measurable over E.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Prove that a.a = a, where a being cardinal number of N",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "A function f is measurable iff the set {x : f(x) < r} is measurable for every rational number r.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Show that the set of all rational numbers is countable.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "(3 × 8 = 24 Marks)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "If $E_1$ and $E_2$ are measurable subsets of $[a,b]$, then prove that $m(E_1) + m(E_2) = m(E_1 \\cup E_2) + m(E_1 \\cap E_2)$.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Suppose that $\\langle E_n \\rangle$ is a monotonic increasing sequence and $E$ is their limiting sum then show that $m(E) = \\lim_{n \\to m} m(E)$.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "If $E_1, E_2, ....$ are disjoint measurable sets and $E = E_1 + E_2 + ....$ Show that $E$ is measurable and $m(E) = \\sum_{k=1}^{\\infty} m(E_k)$.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Construct Cantor set and prove that it is measurable and find its measure.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "23/3/17"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 60,
+    "declared_max_marks": 60,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "545f416a887d",
+  "source_path": "01_Question_Papers (PYQs)/Department of Mathematics/M.Sc- Integrated Mathematics/Semester 02/Measure and Integration [MAC 454].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-17T09:06:28",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, second Semester, 2017\nSchool of Physical Sciences\nM.Sc.(Mathematics)\nMAC-454\nMeasure & Integration\n2 Hours\n60\n1. Attempt all Questions from Sections A.\n2. Attempt any five Questions from Sections B.\n3. Attempt any three Questions from Sections C.\nSECTION: A\n(6 × 1 = 6 Marks)\n1 If A is a countable, then outer measure of A i.e. m*(A) = .....\n2 If C denote the Cantor set, then the exterior measure of C is ....\n3 If α₀ being finite cardinal number, then α₀ + 1 =....\n4 A set E is measurable iff for any set A....\n5 If Aᵢ is countable infinite set, then ∪ᵢ∈N Aᵢ is .... and n α₀=....\n6 A property is said to hold almost everywhere (abbreviated a.e.) if the set of points where it fails-to-hold-is-a-set-of.....\nSECTION: B\n(5 × 6 = 30 Marks)\n1 Define interior and exterior measure of a set and prove that mₑ(A) ≥ mᵢ(A).\n2 Show that a continuous function defined over a measurable set is measurable.\n3 If f and g are measurable functions defined on a measurable set E,then show that |f| and f/g (g vanish nowhere on E) are measurable over E.\n4 Prove that a.a = a, where a being cardinal number of N\n5 A function f is measurable iff the set {x : f(x) < r} is measurable for every rational number r.\n6 Show that the set of all rational numbers is countable.\nSECTION: C\n(3 × 8 = 24 Marks)\n1. If $E_1$ and $E_2$ are measurable subsets of $[a,b]$, then prove that $m(E_1) + m(E_2) = m(E_1 \\cup E_2) + m(E_1 \\cap E_2)$.\n2. Suppose that $\\langle E_n \\rangle$ is a monotonic increasing sequence and $E$ is their limiting sum then show that $m(E) = \\lim_{n \\to m} m(E)$.\n3. If $E_1, E_2, ....$ are disjoint measurable sets and $E = E_1 + E_2 + ....$ Show that $E$ is measurable and $m(E) = \\sum_{k=1}^{\\infty} m(E_k)$.\n4. Construct Cantor set and prove that it is measurable and find its measure."
+}

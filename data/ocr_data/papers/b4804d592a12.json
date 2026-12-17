@@ -1,0 +1,143 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-term Examination, First Semester, 2014",
+  "academic_year": "2014",
+  "school_department": "School of Social Sciences",
+  "program": "MSc Economics",
+  "course_code": "SSEI 211",
+  "course_title": "ECONOMETRICS I",
+  "time_allowed": "2 hrs.",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A, B, C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": null,
+      "instructions": "All questions are compulsory and carry equal marks.\nAnswer TRUE or FALSE (Marks : 1 x 6 = 6)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Sample space is a collection of outcomes or simple events.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        },
+        {
+          "num": "2",
+          "text": "A random variable is a numerical description of the outcome of an experiment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        },
+        {
+          "num": "3",
+          "text": "Covariance remains unchanged if constants are added to the variables or if the variables are multiplied by constants having the same sign.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        },
+        {
+          "num": "4",
+          "text": "Normal distribution is a discrete probability distribution.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        },
+        {
+          "num": "5",
+          "text": "The total area under the probability density curve is more than 1.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        },
+        {
+          "num": "6",
+          "text": "The particular normal distribution that has a mean 1 and a standard deviation of 0 is called the standard normal distribution.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": null,
+      "instructions": "Answer any THREE.\nIdentify which probability distribution is applicable in the following cases and why? (Marks: 3 x 4 = 12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "A police patrolling van receives an average of 1 call per hour. Find the probability of receiving 1 call in a randomly selected hour.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        },
+        {
+          "num": "2",
+          "text": "The probability of a boy hitting the target is 0.20. If he fires 9 times, what is the probability of his hitting the target at least thrice.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        },
+        {
+          "num": "3",
+          "text": "A man is playing a video game. It costs Rs. 20 to play once. Probability of losing is 0.5. The man decides to stop playing after losing third time. Find the probability that the man plays exactly 17 times.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        },
+        {
+          "num": "4",
+          "text": "In a research project we conduct a series of experiments in a defined sequence. The next experiment in series can be performed only if the previous one is a success. The experiments are independent. The probability of success is 77% or 0.77. Find the probability that the project is abandoned after fourth experiment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C",
+      "subheading": null,
+      "instructions": "Answer any ONE. (Marks: 1x12 = 12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "The lifetime of light bulbs is known to be normally distributed with μ = 100 hours and σ = 8 hours. What is the probability that a bulb picked at random will have a lifetime between 110 and 120 burning hours? Area between (.00 ≤ z ≤ 1.25) = .3944 Area between (.00 ≤ z ≤ 2.50) = .4938",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        },
+        {
+          "num": "2",
+          "text": "What are the stages in an econometric research? Elaborate with the example of consumption function.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": null
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "b4804d592a12",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 01/Econometrics [ssei-211].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-17T09:05:01",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-term Examination, First Semester, 2014\n2014\nSchool of Social Sciences\nMSc Economics\nSSEI 211\nECONOMETRICS I\n2 hrs.\n30\nNote: Attempt All Questions from Sections A, B, C.\nSECTION : A\nAll questions are compulsory and carry equal marks.\nAnswer TRUE or FALSE (Marks : 1 x 6 = 6)\n1 Sample space is a collection of outcomes or simple events.\n2 A random variable is a numerical description of the outcome of an experiment.\n3 Covariance remains unchanged if constants are added to the variables or if the variables are multiplied by constants having the same sign.\n4 Normal distribution is a discrete probability distribution.\n5 The total area under the probability density curve is more than 1.\n6 The particular normal distribution that has a mean 1 and a standard deviation of 0 is called the standard normal distribution.\nSECTION : B\nAnswer any THREE.\nIdentify which probability distribution is applicable in the following cases and why? (Marks: 3 x 4 = 12)\n1 A police patrolling van receives an average of 1 call per hour. Find the probability of receiving 1 call in a randomly selected hour.\n2 The probability of a boy hitting the target is 0.20. If he fires 9 times, what is the probability of his hitting the target at least thrice.\n3 A man is playing a video game. It costs Rs. 20 to play once. Probability of losing is 0.5. The man decides to stop playing after losing third time. Find the probability that the man plays exactly 17 times.\n4 In a research project we conduct a series of experiments in a defined sequence. The next experiment in series can be performed only if the previous one is a success. The experiments are independent. The probability of success is 77% or 0.77. Find the probability that the project is abandoned after fourth experiment.\nSECTION : C\nAnswer any ONE. (Marks: 1x12 = 12)\n1 The lifetime of light bulbs is known to be normally distributed with μ = 100 hours and σ = 8 hours. What is the probability that a bulb picked at random will have a lifetime between 110 and 120 burning hours? Area between (.00 ≤ z ≤ 1.25) = .3944 Area between (.00 ≤ z ≤ 2.50) = .4938\n2 What are the stages in an econometric research? Elaborate with the example of consumption function."
+}

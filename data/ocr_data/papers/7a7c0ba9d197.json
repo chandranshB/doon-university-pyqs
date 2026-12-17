@@ -1,0 +1,381 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY,DEHRADUN",
+  "exam_title": "FINAL EXAMINATION 2015-16 Second Semester",
+  "academic_year": "2015-16",
+  "school_department": null,
+  "program": "M.A. Integrated Language(Chienese/Spanish/German/Japanese/French)",
+  "course_code": "EES-110",
+  "course_title": "Environmental Studies",
+  "time_allowed": "2:00 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt Questions from all sections :A,B,C"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": "(Objective Type Questions )",
+      "instructions": "Attempt all (Marks : 20x0.5=10)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Thining of ozone layer is maximum in-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Antarctica",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Europe",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Arctic",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Africa",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q2.",
+          "text": "Which of the following is not a green house gas?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Phosphorus",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "CFCs",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Methane",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Nitrous oxide",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q3.",
+          "text": "Biomass energy can be obtained from –",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Energy plantation",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "petro crop",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "agricultural waste",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "all of these",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q4",
+          "text": "Coal is mainly present in –",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Bihar & west Bengal",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Rajasthan &M.P.",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "goa & M.P.",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "bihar & rajasthan",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q5.",
+          "text": "Conventional sources of energy includes-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Hydroelectricity",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "wind energy",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "solar energy",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "geothermal energy",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q6",
+          "text": "Bulk of energy that Indians consume comes from-",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Nuclear sources",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "wind",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "hydroelectric projects",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "coal",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q7",
+          "text": "Which of the following is a disadvantage of most of the renewable energy sources ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Highly polluting",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "high waste disposal cost",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "unreliable supply",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "high running cost",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q8.",
+          "text": "Wind mills are mainly present in –",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Japan",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Denmark",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Norway",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Germany",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q9.",
+          "text": "Which of the following is not influenced by human activities ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Depletion of ground water",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "destruction of mangroves and wetlands",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "increased extinction rates of species",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "none",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Short answer type questions. (Attempt all) (Marks :3x4=12)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Differentiate between the following :",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Primary and secondary pollutant",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Smoke and fumes",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q2.",
+          "text": "Explain in detail any two non-conventional sources of energy.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Write note on :",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Acid rain",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Types of natural resources",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C",
+      "subheading": null,
+      "instructions": "(Long Answer Type Questions ) Attempt any one(Marks : 1x8=8)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "What is water pollution ? Differentiate between the point and diffused sources of water pollution .What are the major effects of water pollution and what control measures can be taken for controlling water pollution ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Explain them :",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Global Warming",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Benefits of Forest resource",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "11572016"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "7a7c0ba9d197",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 02/Environmental Studies [ees-110]_675.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-17T09:13:16",
+  "plain_text": "DOON UNIVERSITY,DEHRADUN\nFINAL EXAMINATION 2015-16 Second Semester\n2015-16\nM.A. Integrated Language(Chienese/Spanish/German/Japanese/French)\nEES-110\nEnvironmental Studies\n2:00 hours\n30\nAttempt Questions from all sections :A,B,C\nSECTION : A\n(Objective Type Questions )\nAttempt all (Marks : 20x0.5=10)\nQ1. Thining of ozone layer is maximum in-\na) Antarctica\nb) Europe\nc) Arctic\nd) Africa\nQ2. Which of the following is not a green house gas?\na) Phosphorus\nb) CFCs\nc) Methane\nd) Nitrous oxide\nQ3. Biomass energy can be obtained from –\na) Energy plantation\nb) petro crop\nc) agricultural waste\nd) all of these\nQ4 Coal is mainly present in –\na) Bihar & west Bengal\nb) Rajasthan &M.P.\nc) goa & M.P.\nd) bihar & rajasthan\nQ5. Conventional sources of energy includes-\na) Hydroelectricity\nb) wind energy\nc) solar energy\nd) geothermal energy\nQ6 Bulk of energy that Indians consume comes from-\na) Nuclear sources\nb) wind\nc) hydroelectric projects\nd) coal\nQ7 Which of the following is a disadvantage of most of the renewable energy sources ?\na) Highly polluting\nb) high waste disposal cost\nc) unreliable supply\nd) high running cost\nQ8. Wind mills are mainly present in –\na) Japan\nb) Denmark\nc) Norway\nd) Germany\nQ9. Which of the following is not influenced by human activities ?\na) Depletion of ground water\nb) destruction of mangroves and wetlands\nc) increased extinction rates of species\nd) none\nSection B\nShort answer type questions. (Attempt all) (Marks :3x4=12)\nQ1. Differentiate between the following :\na) Primary and secondary pollutant\nb) Smoke and fumes\nQ2. Explain in detail any two non-conventional sources of energy.\nQ3. Write note on :\na) Acid rain\nb) Types of natural resources\nSECTION : C\n(Long Answer Type Questions ) Attempt any one(Marks : 1x8=8)\nQ1. What is water pollution ? Differentiate between the point and diffused sources of water pollution .What are the major effects of water pollution and what control measures can be taken for controlling water pollution ?\nQ2. Explain them :\na) Global Warming\nb) Benefits of Forest resource"
+}

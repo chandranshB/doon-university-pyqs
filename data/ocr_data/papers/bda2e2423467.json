@@ -1,0 +1,138 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, 2013, Vth Semester Special Exam (For Vth Semester)",
+  "academic_year": "2013",
+  "school_department": "School of Languages",
+  "program": "M.A Integrated (Chinese)",
+  "course_code": "SLC- 304",
+  "course_title": "Composition-III",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt all the questions"
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Attempt any three questions. (Marks: 3X4=12)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "今年寒假，你去看一个老朋友，可是他没在家。你想给他留下个条子，约定过几天再去看 他；你也想邀请他一起吃一顿饭。请你写一个留言性便条。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "你刚从中国回来，给你老师买了一些中国瓷器，你去老师办公室看他，他不在，你把这些礼物留给了他的秘书。请你给他写一个馈赠性的便条。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "你校举行庆祝中国新年活动，需要借一些中国电影录像带。请你写个借条，向中国大使 馆借一些电影录像带。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "你的一个学生昭雪今年夏天要去北京留学，她从来没去过中国，心里有些紧张，汉语 说得也不太好。你的朋友在北京工作。你帮你的学生写个便条，把昭雪介绍给你的朋友，请她 在北京帮助昭雪。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt any three questions. (50 字左右) (Marks: 3X6=18)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "你得知你的好朋友的家乡发生了水灾，请你给他写一封慰问信。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "你是服装公司的经理。你们公司最近需要招聘一名秘书。要求有服装专业的学历，有 管理工作的经验。你公司提供医疗保险，提供住房，年终有奖金。你公司要求受聘人 员会亚语言，能够长途旅行。请写一份招聘启示。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "你是中-印友谊协会的秘书。这个协会将在下个月召开一个讨论会。为了使更多的人对 这个会议感兴趣，协会的会长让你写一个通告刊登在报纸上，以增大它的影响力。请 你先起草一下。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "你是一所新开的暑期外语学校的校长。你们暑期外语学校主要招收中学生。你们学校 聘请了一些老师，他们水平都很好。你们学校学费也不高，除了学习以外，还进行一 些活动，比如，给学生们看中国电影，做中国菜等等。请你为你的艺术学校写一份招 生广告。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Attempt any two questions. (500 字左右) (Marks: 2X10=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "介绍一下一个名胜古迹或你喜爱的动物。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "写一篇《捡麦穗》的读后感。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "写一篇你在课堂上看过中国电影《手机》的观后感。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "8.6.2013"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "bda2e2423467",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 05/Composition- III [slc-304(2013)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-17T08:52:04",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, 2013, Vth Semester Special Exam (For Vth Semester)\n2013\nSchool of Languages\nM.A Integrated (Chinese)\nSLC- 304\nComposition-III\n3 Hours\n50\nNote: Attempt all the questions\nSection A\nAttempt any three questions. (Marks: 3X4=12)\n1 今年寒假，你去看一个老朋友，可是他没在家。你想给他留下个条子，约定过几天再去看 他；你也想邀请他一起吃一顿饭。请你写一个留言性便条。\n2 你刚从中国回来，给你老师买了一些中国瓷器，你去老师办公室看他，他不在，你把这些礼物留给了他的秘书。请你给他写一个馈赠性的便条。\n3 你校举行庆祝中国新年活动，需要借一些中国电影录像带。请你写个借条，向中国大使 馆借一些电影录像带。\n4 你的一个学生昭雪今年夏天要去北京留学，她从来没去过中国，心里有些紧张，汉语 说得也不太好。你的朋友在北京工作。你帮你的学生写个便条，把昭雪介绍给你的朋友，请她 在北京帮助昭雪。\nSection B\nAttempt any three questions. (50 字左右) (Marks: 3X6=18)\n1 你得知你的好朋友的家乡发生了水灾，请你给他写一封慰问信。\n2 你是服装公司的经理。你们公司最近需要招聘一名秘书。要求有服装专业的学历，有 管理工作的经验。你公司提供医疗保险，提供住房，年终有奖金。你公司要求受聘人 员会亚语言，能够长途旅行。请写一份招聘启示。\n3 你是中-印友谊协会的秘书。这个协会将在下个月召开一个讨论会。为了使更多的人对 这个会议感兴趣，协会的会长让你写一个通告刊登在报纸上，以增大它的影响力。请 你先起草一下。\n4 你是一所新开的暑期外语学校的校长。你们暑期外语学校主要招收中学生。你们学校 聘请了一些老师，他们水平都很好。你们学校学费也不高，除了学习以外，还进行一 些活动，比如，给学生们看中国电影，做中国菜等等。请你为你的艺术学校写一份招 生广告。\nSection C\nAttempt any two questions. (500 字左右) (Marks: 2X10=20)\n1 介绍一下一个名胜古迹或你喜爱的动物。\n2 写一篇《捡麦穗》的读后感。\n3 写一篇你在课堂上看过中国电影《手机》的观后感。"
+}

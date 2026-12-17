@@ -1,0 +1,163 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Examination, 2015",
+  "academic_year": null,
+  "school_department": "Department of Economics, School of Social Sciences",
+  "program": "M.A IIIrd Semester",
+  "course_code": "SSE-533",
+  "course_title": "Environmental Economics",
+  "time_allowed": "3 hrs.",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": null,
+      "instructions": "Answer the following. (Marks: 5x2=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Environmental problems can be solved even without government intervention. Explain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "If environment is linked to economic activity, how would the basic economic model look like? Trace the model.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Briefly explain any two worldwide environmental objectives.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Differentiate between a public good and a common property resource.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Which method for measuring environmental benefits is based on the theory that a good or service is valued for the attributes or characteristics it possesses? Give an application of that method.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": null,
+      "instructions": "Answer any FOUR. (Word Limit: 250 words) (Marks: 4x5=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "When was the National Environmental Policy Act passed? Discuss the basic objectives of NEPA.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Define consumer surplus. Given the following demand function for a private good: Q= -100P+1150, where Q is quantity demanded and P is price. Derive the demand function if the good were a public good and find the net benefit from consuming the first unit. The equilibrium price is given as 2.50.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is a Pigouvian tax? Using a hypothetical example show how a Pigouvian tax helps to solve environmental problems.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Define sustainable development. Discuss the relationship among population growth;income growth and the environment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Differentiate between competitive equilibrium and efficient equilibrium.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C",
+      "subheading": null,
+      "instructions": "Answer any TWO. (Word Limit: 700 words) (Marks: 2x10=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Many environmental projects involve costs at the beginning of the projects and return revenues from the project only after a certain time. If you were an environmental economist, how would you decide the following?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Whether to undertake the project or not.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Given a number of projects that are worth undertaking, how would you rank the projects?",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "text": "Use any hypothetical model to explain the procedure to measure the incremental benefits and incremental costs for environmental decision making. (Use suitable diagrams to support your answer.)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is market failure? Discuss any two forms of market failure with suitable examples to support your answer.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "16/12/2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "09fcebf0872e",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/M.A. Economics/Semester 03/Environmental Economics [sse-533].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-17T09:07:27",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Examination, 2015\nDepartment of Economics, School of Social Sciences\nM.A IIIrd Semester\nSSE-533\nEnvironmental Economics\n3 hrs.\n50\nNote: Attempt All Questions from Sections A,B,C.\nSECTION : A\nAnswer the following. (Marks: 5x2=10)\n1 Environmental problems can be solved even without government intervention. Explain.\n2 If environment is linked to economic activity, how would the basic economic model look like? Trace the model.\n3 Briefly explain any two worldwide environmental objectives.\n4 Differentiate between a public good and a common property resource.\n5 Which method for measuring environmental benefits is based on the theory that a good or service is valued for the attributes or characteristics it possesses? Give an application of that method.\nSECTION : B\nAnswer any FOUR. (Word Limit: 250 words) (Marks: 4x5=20)\n1 When was the National Environmental Policy Act passed? Discuss the basic objectives of NEPA.\n2 Define consumer surplus. Given the following demand function for a private good: Q= -100P+1150, where Q is quantity demanded and P is price. Derive the demand function if the good were a public good and find the net benefit from consuming the first unit. The equilibrium price is given as 2.50.\n3 What is a Pigouvian tax? Using a hypothetical example show how a Pigouvian tax helps to solve environmental problems.\n4 Define sustainable development. Discuss the relationship among population growth;income growth and the environment.\n5 Differentiate between competitive equilibrium and efficient equilibrium.\nSECTION : C\nAnswer any TWO. (Word Limit: 700 words) (Marks: 2x10=20)\n1 Many environmental projects involve costs at the beginning of the projects and return revenues from the project only after a certain time. If you were an environmental economist, how would you decide the following?\na) Whether to undertake the project or not.\nb) Given a number of projects that are worth undertaking, how would you rank the projects?\n2 Use any hypothetical model to explain the procedure to measure the incremental benefits and incremental costs for environmental decision making. (Use suitable diagrams to support your answer.)\n3 What is market failure? Discuss any two forms of market failure with suitable examples to support your answer."
+}

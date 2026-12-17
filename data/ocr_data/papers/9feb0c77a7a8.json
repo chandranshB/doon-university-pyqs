@@ -1,0 +1,205 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, First Semester, 2012",
+  "academic_year": null,
+  "school_department": "School of Environment & Natural Resources",
+  "program": "M.Sc. (Environmental Studies)",
+  "course_code": "EES – 551",
+  "course_title": "Environmental Waste Management",
+  "time_allowed": "Three Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt Questions from All Sections: A, B, C"
+  ],
+  "sections": [
+    {
+      "heading": "Section: A (Answer limit – 25 words). Attempt ALL Questions.",
+      "subheading": null,
+      "instructions": "(Marks: 10 x 1 = 10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What are the major collection systems for municipal solid waste in India at urban centres?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is P2 and R3 waste management strategy?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Enlists major stockholders in waste management system in any urban centre",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Define vermicomposting and also write major advantage of this technology over conventional thermal composting mechanism",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What is the major composition of landfill gas?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "What are the advantages and disadvantages of waste combustion technology?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "What are the products of aerobic and anaerobic digestion?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Define RDF (Refuse derived fuels)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "Advantage and disadvantage of sanitary landfilling technology",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "What is the preferable waste management hierarchy in modern waste management system?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section: B (Answer limit – 250 words). Attempt ALL Questions.",
+      "subheading": null,
+      "instructions": "(Marks: 5 x 6 = 30)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Describe principle sources, characteristics and composition of WEEE or e-waste. Also discuss the input, unit operation and output of first and second level WEEE/E-waste treatment processes.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Describe the aerated static pile and windrow composting methodology in detail with system diagram.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Describe the different operation units of a typical incinerator with suitable diagram. Also write about major gases products derived from combustion of municipal solid waste.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Describe wet processing and wet processing for RDF generation system. Also discuss major benefits of this technology.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Write comments on following:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "ISWM (Integrated Solid Waste Management) system",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "Flaring system.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section: C (Answer limit – 750 words). Attempt ALL Questions.",
+      "subheading": null,
+      "instructions": "(Marks: 10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Describe the sanitary landfilling technology in detail with following points:",
+          "marks": "(Marks = 2+2+2+4)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "What is a sanitary landfill and how it can be a safe mode of waste disposal?",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Criterion for site selection and methods of sanitary landfills",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Liners and landfill covering system",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "Generalized phases in generation of landfill gases elaborating chemical kinetics during different phases",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "17/12/2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "9feb0c77a7a8",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 01/Environmental Waste Management [ees-551].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-17T09:02:37",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, First Semester, 2012\nSchool of Environment & Natural Resources\nM.Sc. (Environmental Studies)\nEES – 551\nEnvironmental Waste Management\nThree Hours\n50\nNote: Attempt Questions from All Sections: A, B, C\nSection: A (Answer limit – 25 words). Attempt ALL Questions.\n(Marks: 10 x 1 = 10)\n1 What are the major collection systems for municipal solid waste in India at urban centres?\n2 What is P2 and R3 waste management strategy?\n3 Enlists major stockholders in waste management system in any urban centre\n4 Define vermicomposting and also write major advantage of this technology over conventional thermal composting mechanism\n5 What is the major composition of landfill gas?\n6 What are the advantages and disadvantages of waste combustion technology?\n7 What are the products of aerobic and anaerobic digestion?\n8 Define RDF (Refuse derived fuels)\n9 Advantage and disadvantage of sanitary landfilling technology\n10 What is the preferable waste management hierarchy in modern waste management system?\nSection: B (Answer limit – 250 words). Attempt ALL Questions.\n(Marks: 5 x 6 = 30)\n1 Describe principle sources, characteristics and composition of WEEE or e-waste. Also discuss the input, unit operation and output of first and second level WEEE/E-waste treatment processes.\n2 Describe the aerated static pile and windrow composting methodology in detail with system diagram.\n3 Describe the different operation units of a typical incinerator with suitable diagram. Also write about major gases products derived from combustion of municipal solid waste.\n4 Describe wet processing and wet processing for RDF generation system. Also discuss major benefits of this technology.\n5 Write comments on following:\na. ISWM (Integrated Solid Waste Management) system\nb. Flaring system.\nSection: C (Answer limit – 750 words). Attempt ALL Questions.\n(Marks: 10)\n1 Describe the sanitary landfilling technology in detail with following points:\n(a) What is a sanitary landfill and how it can be a safe mode of waste disposal?\n(b) Criterion for site selection and methods of sanitary landfills\n(c) Liners and landfill covering system\n(d) Generalized phases in generation of landfill gases elaborating chemical kinetics during different phases"
+}

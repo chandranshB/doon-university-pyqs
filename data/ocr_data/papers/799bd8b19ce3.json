@@ -1,0 +1,152 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Semester Final Examination, 2013",
+  "academic_year": null,
+  "school_department": "School of Social Science",
+  "program": "M.A. Semester-II (Economics)",
+  "course_code": "SSE-530/SSE-505",
+  "course_title": "Microeconomics-II",
+  "time_allowed": "3 hrs",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section - A",
+      "subheading": null,
+      "instructions": "Attempt all questions Marks: 2x5=10",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Write a short note on the following:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Second Best Solution",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "Asymmetric Information",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "Surplus Value",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "Free Rider Problem",
+              "marks": null
+            },
+            {
+              "label": "e.",
+              "text": "Bliss Point",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section - B",
+      "subheading": null,
+      "instructions": "Attempt all questions. Marks:5x4=20",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "What is meant by exploitation of labour? Show how labour is exploited under monopsony in a labour market.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2",
+          "text": "Evaluate Kaldor's Model of Distribution.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "Explain briefly Wicksteed's Solution of Product Exhaustion Problem with Euler's Theorem.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.4",
+          "text": "What is meant by optimum allocation of resources? Show that monopoly leads to misallocation of resources.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - C",
+      "subheading": null,
+      "instructions": "Attempt any two questions Marks:10x2=20",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Assuming that there are two firms producing homogenous products, explain how price and output are determined where there is price leadership by",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "the lower cost firm, and",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "the dominant firm",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.2",
+          "text": "Pareto Optimality is necessary but not a sufficient condition for Social Welfare maximization. Discuss.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "What is Compensation Principle of judging change in social welfare brought about by the adoption of an economic policy?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "27-5-013"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "799bd8b19ce3",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/M.A. Economics/Semester 02/Microeconomics-II [sse-530(2013)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-17T08:33:24",
+  "plain_text": "Doon University, Dehradun\nSemester Final Examination, 2013\nSchool of Social Science\nM.A. Semester-II (Economics)\nSSE-530/SSE-505\nMicroeconomics-II\n3 hrs\n50\nSection - A\nAttempt all questions Marks: 2x5=10\nQ.1 Write a short note on the following:\na. Second Best Solution\nb. Asymmetric Information\nc. Surplus Value\nd. Free Rider Problem\ne. Bliss Point\nSection - B\nAttempt all questions. Marks:5x4=20\nQ.1 What is meant by exploitation of labour? Show how labour is exploited under monopsony in a labour market.\nQ.2 Evaluate Kaldor's Model of Distribution.\nQ.3 Explain briefly Wicksteed's Solution of Product Exhaustion Problem with Euler's Theorem.\nQ.4 What is meant by optimum allocation of resources? Show that monopoly leads to misallocation of resources.\nSection - C\nAttempt any two questions Marks:10x2=20\nQ.1 Assuming that there are two firms producing homogenous products, explain how price and output are determined where there is price leadership by\na. the lower cost firm, and\nb. the dominant firm\nQ.2 Pareto Optimality is necessary but not a sufficient condition for Social Welfare maximization. Discuss.\nQ.3 What is Compensation Principle of judging change in social welfare brought about by the adoption of an economic policy?"
+}

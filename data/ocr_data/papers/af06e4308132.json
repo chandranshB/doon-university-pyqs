@@ -1,0 +1,80 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Mid Term Examination, even Semester, 2017",
+  "academic_year": null,
+  "school_department": "School of social science",
+  "program": "M.Sc. (Economics) 8th Sem",
+  "course_code": "SSEI-523",
+  "course_title": "Operation Reseach",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q -1",
+          "text": "write the concept of linear programming and describe it with advantage and limitation.",
+          "marks": "(6 marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q -2",
+          "text": "a manufacturing company is engaged in producing three types of product A ,B and C .the production department produces each day component sufficient to make 50 unit of A,25 unit of B and 30 unit of C. the management is confronted with the problem of optimizing the daily production of product in assembly department where only 100 manhour areavailable daily to assemble the product the following additionalinformation is available The company has a daily order commitment for 20 units of product a and a total of 15 units of products B and C. formulate this problem as an LP model so as to maximize the total-profit.",
+          "marks": "(4-marks)",
+          "table_markdown": "| Type of product | Profit contribution per unit of product(Rs) | Assembly time per product(hrs) |\n|---|---|---|\n| A | 12 | .80 |\n| B | 20 | 1.7 |\n| C | 45 | 2.5 |",
+          "subquestions": []
+        },
+        {
+          "num": "Q -3",
+          "text": "solve by using simplex method\nMaximum z= 3x1+5x2+4x3\nSubject to constraints\n2x1+3x2<=8\n2x2+5x3<=10\n3x1+2x2+4x3<=15\nX1,x2,x3>=0",
+          "marks": "(10 marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q-4",
+          "text": "Discuss the role of sensitive analysis in linear programming under what circumstances is it needed, under what circumstances is it needed?",
+          "marks": "(5 marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q-5.",
+          "text": "Solve the following with VAM method and test for optimality.",
+          "marks": "(5 marks)",
+          "table_markdown": "| | W1 | W2 | W3 | W4 | Supply |\n|---|---|---|---|---|---|\n| F1 | 10 | 0 | 20 | 11 | 20 |\n| F2 | 12 | 7 | 9 | 20 | 25 |\n| F3 | 0 | 14 | 16 | 18 | 15 |\n| Demand | 10 | 15 | 15 | 20 | |",
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "18/3/17"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "af06e4308132",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 08/Operation Research [SSEI 523].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-17T09:15:32",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Mid Term Examination, even Semester, 2017\nSchool of social science\nM.Sc. (Economics) 8th Sem\nSSEI-523\nOperation Reseach\n2 hours\n30\nQ -1 write the concept of linear programming and describe it with advantage and limitation.\nQ -2 a manufacturing company is engaged in producing three types of product A ,B and C .the production department produces each day component sufficient to make 50 unit of A,25 unit of B and 30 unit of C. the management is confronted with the problem of optimizing the daily production of product in assembly department where only 100 manhour areavailable daily to assemble the product the following additionalinformation is available The company has a daily order commitment for 20 units of product a and a total of 15 units of products B and C. formulate this problem as an LP model so as to maximize the total-profit.\n| Type of product | Profit contribution per unit of product(Rs) | Assembly time per product(hrs) |\n|---|---|---|\n| A | 12 | .80 |\n| B | 20 | 1.7 |\n| C | 45 | 2.5 |\nQ -3 solve by using simplex method\nMaximum z= 3x1+5x2+4x3\nSubject to constraints\n2x1+3x2<=8\n2x2+5x3<=10\n3x1+2x2+4x3<=15\nX1,x2,x3>=0\nQ-4 Discuss the role of sensitive analysis in linear programming under what circumstances is it needed, under what circumstances is it needed?\nQ-5. Solve the following with VAM method and test for optimality.\n| | W1 | W2 | W3 | W4 | Supply |\n|---|---|---|---|---|---|\n| F1 | 10 | 0 | 20 | 11 | 20 |\n| F2 | 12 | 7 | 9 | 20 | 25 |\n| F3 | 0 | 14 | 16 | 18 | 15 |\n| Demand | 10 | 15 | 15 | 20 | |"
+}

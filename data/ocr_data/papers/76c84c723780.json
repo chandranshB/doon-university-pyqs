@@ -1,0 +1,144 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "End Semester 2015 (Monsoon Semester)",
+  "academic_year": null,
+  "school_department": "School of Environment & Natural Resources (SENR)",
+  "program": "M.Sc. (EVS) – IIIrd Semester",
+  "course_code": "EES-570",
+  "course_title": "Science of Climate Change",
+  "time_allowed": "3 hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section B : Solve the following",
+      "subheading": null,
+      "instructions": "(5 Marks each)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Use Wien’s displacement law to compute the “color temperature” of the sun, for which wavelength of maximum solar emission is observed ~0.475 μm. (Wien’s constant = 2897 μm/K)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Suppose glacial melting causes the earth’s albedo to change from 0.31 to 0.30. Estimate the resulting radiative forcing. If the climate sensitivity factor is somewhere between 0.34 and 1.03°CW⁻¹m², estimate the change in surface temperature. (Solar constant, S = 1370 W/m²)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Calculate the temperature of the Earth in the absence of green-house effect. (Stefan Boltzman Constant, σ = 5.67 × 10⁻⁸W/m²-K⁴)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Which are the major GHG drivers of climate change? Which has the maximum contribution to radiative forcing? Which GHG contribution to positive radiative forcing is balanced by negative radiative forcing due to its activity in stratosphere and how?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C : Answer the following",
+      "subheading": null,
+      "instructions": "(10 Marks each)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What is Optical depth? How does it differ for optically thin and optically thick layer? Derive the optical depth relation in both cases. What is the relation between optical depth and partial pressure for a gas? What is the relation between emissivity and optical depth? Discuss the relation between surface temperature of the earth, effective temperature and optical depth.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What is climate model? What are the components of a climate model? What are the seven basic equations of atmosphere? Describe each term and its significance.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Answer any one of the following ;",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "Is the ocean Warming?",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "How does Anthropogenic Ocean Acidification relate to Climate Change?",
+              "marks": null
+            },
+            {
+              "label": "(iii)",
+              "text": "Are glaciers in Mountain regions disappearing?",
+              "marks": null
+            },
+            {
+              "label": "(iv)",
+              "text": "How do clouds affect climate and climate change?",
+              "marks": null
+            },
+            {
+              "label": "(v)",
+              "text": "Are climate models getting better, and how would we know?",
+              "marks": null
+            },
+            {
+              "label": "(vi)",
+              "text": "How will the earth’s water cycle change?",
+              "marks": null
+            },
+            {
+              "label": "(vii)",
+              "text": "How is Climate Change Affecting Monsoons?",
+              "marks": null
+            },
+            {
+              "label": "(viii)",
+              "text": "Could Rapid Release of Methane and Carbon Dioxide from Thawing Permafrost or Ocean Warming Substantially Increase Warming?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "18-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 15,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 15 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "76c84c723780",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 03/Science of Climate Change [ees-570].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-17T09:03:43",
+  "plain_text": "Doon University\nEnd Semester 2015 (Monsoon Semester)\nSchool of Environment & Natural Resources (SENR)\nM.Sc. (EVS) – IIIrd Semester\nEES-570\nScience of Climate Change\n3 hours\n50\nSection B : Solve the following\n(5 Marks each)\n1. Use Wien’s displacement law to compute the “color temperature” of the sun, for which wavelength of maximum solar emission is observed ~0.475 μm. (Wien’s constant = 2897 μm/K)\n2. Suppose glacial melting causes the earth’s albedo to change from 0.31 to 0.30. Estimate the resulting radiative forcing. If the climate sensitivity factor is somewhere between 0.34 and 1.03°CW⁻¹m², estimate the change in surface temperature. (Solar constant, S = 1370 W/m²)\n3. Calculate the temperature of the Earth in the absence of green-house effect. (Stefan Boltzman Constant, σ = 5.67 × 10⁻⁸W/m²-K⁴)\n4. Which are the major GHG drivers of climate change? Which has the maximum contribution to radiative forcing? Which GHG contribution to positive radiative forcing is balanced by negative radiative forcing due to its activity in stratosphere and how?\nSection C : Answer the following\n(10 Marks each)\n1. What is Optical depth? How does it differ for optically thin and optically thick layer? Derive the optical depth relation in both cases. What is the relation between optical depth and partial pressure for a gas? What is the relation between emissivity and optical depth? Discuss the relation between surface temperature of the earth, effective temperature and optical depth.\n2. What is climate model? What are the components of a climate model? What are the seven basic equations of atmosphere? Describe each term and its significance.\n3. Answer any one of the following ;\n(i) Is the ocean Warming?\n(ii) How does Anthropogenic Ocean Acidification relate to Climate Change?\n(iii) Are glaciers in Mountain regions disappearing?\n(iv) How do clouds affect climate and climate change?\n(v) Are climate models getting better, and how would we know?\n(vi) How will the earth’s water cycle change?\n(vii) How is Climate Change Affecting Monsoons?\n(viii) Could Rapid Release of Methane and Carbon Dioxide from Thawing Permafrost or Ocean Warming Substantially Increase Warming?"
+}

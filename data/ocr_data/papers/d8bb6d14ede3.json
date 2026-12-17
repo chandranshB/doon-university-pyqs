@@ -1,0 +1,159 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "Third Semester Examination, 2014",
+  "academic_year": "2014",
+  "school_department": "School of Social Sciences",
+  "program": "Msc.Economics Integrated",
+  "course_code": "SSEI-650",
+  "course_title": "Money & Banking",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt All Questions from Sections A & any 4 questions from Section B & any two questions from Section C"
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Do not write more than 20-25 words",
+      "questions": [
+        {
+          "num": "1",
+          "text": "The highest rate of interest is obtained in ______ deposits while lowest in ______ .",
+          "marks": "1",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Traditional money lacked ______, ______ & ______",
+          "marks": "1",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Circular flow of money ______ when there is high level of employment which generates ______ & leads to ______ .",
+          "marks": "1",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Keynes theory of demand is contained in the book namely, ______",
+          "marks": "1",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "If a person has surplus of money & he wants to keep in the banks for high yields & he does not prefer liquidity, what type of deposit would you recommend?",
+          "marks": "1",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Do any 4 questions & do not write more than 100 words",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is money multiplier? How do we derive it?",
+          "marks": "2.5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain with the help of diagram, the total demand for money.",
+          "marks": "2.5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain in brief any 5 factors that influence velocity of circulation of money.",
+          "marks": "2.5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What are the conditions that need to be fulfilled to be called as a scheduled bank?",
+          "marks": "2.5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Briefly explain the different views of Baumol & Tobin on demand for money.",
+          "marks": "2.5",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Long answer type questions. Use diagram, equation, examples wherever necessary",
+      "questions": [
+        {
+          "num": "1",
+          "text": "If a deposit of Rs 8,000 is kept by Mr.Ahuja in State Bank of India & the CRR declared by RBI is 4%, calculate the total amount of credit State bank is able to create. Also, explain if –",
+          "marks": "7.5",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a",
+              "text": "CRR given in the question increases to 8% what will be the changes?",
+              "marks": null
+            },
+            {
+              "label": "b",
+              "text": "If the banking habits of the people are conservative what will be the consequences?",
+              "marks": null
+            },
+            {
+              "label": "c",
+              "text": "If the people lack valuable securities, how would it effect? With this respect, explain why would you consider a commercial bank as most important component in the banking structure?",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "text": "Any economy is unable to succeed if its monetary control lies in poor hands. With this reference, throw some importance of the backbone institutions which controls the financial flow in an economy. Also, explain how it uses its expansionary monetary policy?",
+          "marks": "7.5",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 39,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "d8bb6d14ede3",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 03/Money and Banking [ssei-650].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-17T08:32:36",
+  "plain_text": "DOON UNIVERSITY\nThird Semester Examination, 2014\n2014\nSchool of Social Sciences\nMsc.Economics Integrated\nSSEI-650\nMoney & Banking\n2 Hours\n30\nAttempt All Questions from Sections A & any 4 questions from Section B & any two questions from Section C\nSection A\nDo not write more than 20-25 words\n1 The highest rate of interest is obtained in ______ deposits while lowest in ______ .\n2 Traditional money lacked ______, ______ & ______\n3 Circular flow of money ______ when there is high level of employment which generates ______ & leads to ______ .\n4 Keynes theory of demand is contained in the book namely, ______\n5 If a person has surplus of money & he wants to keep in the banks for high yields & he does not prefer liquidity, what type of deposit would you recommend?\nSection B\nDo any 4 questions & do not write more than 100 words\n1 What is money multiplier? How do we derive it?\n2 Explain with the help of diagram, the total demand for money.\n3 Explain in brief any 5 factors that influence velocity of circulation of money.\n4 What are the conditions that need to be fulfilled to be called as a scheduled bank?\n5 Briefly explain the different views of Baumol & Tobin on demand for money.\nSection C\nLong answer type questions. Use diagram, equation, examples wherever necessary\n1 If a deposit of Rs 8,000 is kept by Mr.Ahuja in State Bank of India & the CRR declared by RBI is 4%, calculate the total amount of credit State bank is able to create. Also, explain if –\na CRR given in the question increases to 8% what will be the changes?\nb If the banking habits of the people are conservative what will be the consequences?\nc If the people lack valuable securities, how would it effect? With this respect, explain why would you consider a commercial bank as most important component in the banking structure?\n2 Any economy is unable to succeed if its monetary control lies in poor hands. With this reference, throw some importance of the backbone institutions which controls the financial flow in an economy. Also, explain how it uses its expansionary monetary policy?"
+}

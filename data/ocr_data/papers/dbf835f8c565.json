@@ -1,0 +1,175 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Third Semester, 2012",
+  "academic_year": "2012",
+  "school_department": "School of Environment & Natural Resources",
+  "program": "M.Sc. Environmental Science (Natural Resource Management)",
+  "course_code": "EES - 555",
+  "course_title": "Biological Resource Management",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt Questions from All Sections: A, B, C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "Short Answer type questions.",
+      "instructions": "Attempt any SIX Questions. (Marks: 6 x 2.0 = 12)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What is Agroforestry? Why it has gained importance in present scenario?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Why malnutrition and hunger is not always due to food scarcity?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What is the good and bad news associated with food production.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "What are the environmental impacts of food production?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "How sustainable development can be achieved?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Fundamental duties of citizen in the Constitution of India with respect to environment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Value education and Environmental Ethics.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "What are wildlife resources? How wildlife can help in boosting nations economy.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Answer limit - 250-300 words). Attempt any THREE Questions.",
+      "instructions": "(Marks: 3 x 6.0 =18)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Give an account of lack of sustainability of modern society with respect to biological resources",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Give an account of exploitation of biological resources during “The phase of plant and animal domestication, pastoralism and settled agriculture”.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What are steps involved in producing transgenic plants? Discuss how they can be exploited for the benefit of mankind.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "What are marine resources? Discuss how marine resources play their role in food security in our country.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Write short note on forest resources of India and their status as per FSR 2011.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Answer limit - 750 words). Answer any TWO Questions (Marks: 2 x 10=20)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What were the success and failures of first green revolution? Discuss how Second Green revolution can play important role in ensuring the sustainable livelihood security of small and marginal farmers.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What is aquaculture? Discuss different types of aquaculture systems and their integrated management Practices.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What does a genetic resource mean? Why are genetic resources useful? Discuss their use by different sectors in India.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "10/12/2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 30,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 30 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "dbf835f8c565",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 03/Biological Resource Management [ees-555].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-17T08:50:27",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Third Semester, 2012\n2012\nSchool of Environment & Natural Resources\nM.Sc. Environmental Science (Natural Resource Management)\nEES - 555\nBiological Resource Management\n3 Hours\n50\nAttempt Questions from All Sections: A, B, C.\nSECTION: A\nShort Answer type questions.\nAttempt any SIX Questions. (Marks: 6 x 2.0 = 12)\n1. What is Agroforestry? Why it has gained importance in present scenario?\n2. Why malnutrition and hunger is not always due to food scarcity?\n3. What is the good and bad news associated with food production.\n4. What are the environmental impacts of food production?\n5. How sustainable development can be achieved?\n6. Fundamental duties of citizen in the Constitution of India with respect to environment.\n7. Value education and Environmental Ethics.\n8. What are wildlife resources? How wildlife can help in boosting nations economy.\nSECTION: B\n(Answer limit - 250-300 words). Attempt any THREE Questions.\n(Marks: 3 x 6.0 =18)\n1. Give an account of lack of sustainability of modern society with respect to biological resources\n2. Give an account of exploitation of biological resources during “The phase of plant and animal domestication, pastoralism and settled agriculture”.\n3. What are steps involved in producing transgenic plants? Discuss how they can be exploited for the benefit of mankind.\n4. What are marine resources? Discuss how marine resources play their role in food security in our country.\n5. Write short note on forest resources of India and their status as per FSR 2011.\nSECTION: C\n(Answer limit - 750 words). Answer any TWO Questions (Marks: 2 x 10=20)\n1. What were the success and failures of first green revolution? Discuss how Second Green revolution can play important role in ensuring the sustainable livelihood security of small and marginal farmers.\n2. What is aquaculture? Discuss different types of aquaculture systems and their integrated management Practices.\n3. What does a genetic resource mean? Why are genetic resources useful? Discuss their use by different sectors in India."
+}
