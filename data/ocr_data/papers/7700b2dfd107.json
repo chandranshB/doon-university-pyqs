@@ -1,0 +1,52 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Third Semester; 2012",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated (German)",
+  "course_code": "SLG-201",
+  "course_title": "German to English Translation",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": "Übersetzen Sie den Text auf Englisch. (50marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Freundinnen\nUngeduldig wartet Peter Schmidt vor dem Palast-Kino. Es ist schon fünf vor halb neun, und Inge ist noch nicht gekommen. Um halb neun beginnt der Film.\nPeter hat Inge neulich beim Tanzen kennengelernt. Sie hat ihm gut gefallen, und er hat sich mit ihr für heute um acht Uhr verabredet.\nJetzt ist es schon drei Minuten nach halb neun. Hoffentlich kommt sie noch, denkt Peter. Er geht zu der Frau an der Kasse und fragt: „Hat der Hauptfilm schon angefangen?“ Die Frau sagt: „Nein, aber die Wochenschau läuft schon.“\nJetzt kommt Inge endlich. Sie ist aber nicht allein, eine Freundin begleitet sie. „Guten Abend, Herr Schmidt!“ sagt sie und lächelt freundlich. „Sie haben sicher schon gewartet, entschuldigen Sie bitte! Ich habe meine Freundin getroffen, und wir haben uns ein wenig verspätet. Darf ich Sie meiner Freundin Gisela vorstellen? Das ist Herr Schmidt–Frau Bender.“, „Ich freue mich sehr“, antwortet Peter, „Sie gehen doch mit uns ins Kino?“, „Ich möchte nicht stören“, antwortet Gisela.–„Nein, Sie stören nicht“, sagt Peter, denn Gisela gefällt ihm gut. Dann gehen die drei ins Kino.\nNach der Vorstellung fragt Peter die Mädchen: „Darf ich Sie noch zu einer Tasse Kaffee oder einem Glas Wein einladen?“ Sie gehen zusammen ins Café Meran. Nach einer Stunde will Inge heimgehen, denn es ist spät. „Darf ich Sie nach Hause bringen?“ fragt Peter höflich. „Nein danke, wir gehen zusammen heim, Gisela wohnt in meinem Haus.“ „Wann sehen wir uns wieder, Frau Huber?“ „Ich weiss es nicht. Aber rufen Sie doch im Büro an, hier ist die Nummer.“\nDann verabschieden sie sich und gehen nach Haus. Unterwegs unterhalten sich die Mädchen. „Wie gefällt dir Peter?“ fragt Inge. „Nicht schlecht!“ antwortet Gisela. „Aber warum hast du ihm denn deine Telefonnummer gegeben? Du hast doch schon einen Freund?“, „Ich habe ihm gar nicht meine Nummer gegeben, sondern–deine!“",
+          "marks": "50",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "5/12/2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "7700b2dfd107",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 03/German to English Translation [slg-201].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-17T20:07:19",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Third Semester; 2012\nSchool of Languages\nM.A. Integrated (German)\nSLG-201\nGerman to English Translation\n3 Hours\n50\nÜbersetzen Sie den Text auf Englisch. (50marks)\n1 Freundinnen\nUngeduldig wartet Peter Schmidt vor dem Palast-Kino. Es ist schon fünf vor halb neun, und Inge ist noch nicht gekommen. Um halb neun beginnt der Film.\nPeter hat Inge neulich beim Tanzen kennengelernt. Sie hat ihm gut gefallen, und er hat sich mit ihr für heute um acht Uhr verabredet.\nJetzt ist es schon drei Minuten nach halb neun. Hoffentlich kommt sie noch, denkt Peter. Er geht zu der Frau an der Kasse und fragt: „Hat der Hauptfilm schon angefangen?“ Die Frau sagt: „Nein, aber die Wochenschau läuft schon.“\nJetzt kommt Inge endlich. Sie ist aber nicht allein, eine Freundin begleitet sie. „Guten Abend, Herr Schmidt!“ sagt sie und lächelt freundlich. „Sie haben sicher schon gewartet, entschuldigen Sie bitte! Ich habe meine Freundin getroffen, und wir haben uns ein wenig verspätet. Darf ich Sie meiner Freundin Gisela vorstellen? Das ist Herr Schmidt–Frau Bender.“, „Ich freue mich sehr“, antwortet Peter, „Sie gehen doch mit uns ins Kino?“, „Ich möchte nicht stören“, antwortet Gisela.–„Nein, Sie stören nicht“, sagt Peter, denn Gisela gefällt ihm gut. Dann gehen die drei ins Kino.\nNach der Vorstellung fragt Peter die Mädchen: „Darf ich Sie noch zu einer Tasse Kaffee oder einem Glas Wein einladen?“ Sie gehen zusammen ins Café Meran. Nach einer Stunde will Inge heimgehen, denn es ist spät. „Darf ich Sie nach Hause bringen?“ fragt Peter höflich. „Nein danke, wir gehen zusammen heim, Gisela wohnt in meinem Haus.“ „Wann sehen wir uns wieder, Frau Huber?“ „Ich weiss es nicht. Aber rufen Sie doch im Büro an, hier ist die Nummer.“\nDann verabschieden sie sich und gehen nach Haus. Unterwegs unterhalten sich die Mädchen. „Wie gefällt dir Peter?“ fragt Inge. „Nicht schlecht!“ antwortet Gisela. „Aber warum hast du ihm denn deine Telefonnummer gegeben? Du hast doch schon einen Freund?“, „Ich habe ihm gar nicht meine Nummer gegeben, sondern–deine!“"
+}

@@ -1,0 +1,159 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, First Semester, 2014",
+  "academic_year": "2014",
+  "school_department": "School of Management",
+  "program": "IMBA (5 yrs. I Sem.)",
+  "course_code": "IMBA 102",
+  "course_title": "BUSINESS ECONOMICS-I",
+  "time_allowed": "1.5 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Sections A, B, C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Attempt any five questions (Marks: 1*5)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "If, by increasing the quantity of labour used by one unit, the firm can give up 2 units of capital and still produce the same output, then the MRTS_LK is............",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "A rightwards shift in supply curve indicates-",
+          "marks": null,
+          "table_markdown": "| a) A decrease in supply | b) An increase in quantity supplied |\n| c) An increase in supply | d) None of the above |",
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "An indifference curve is always-",
+          "marks": null,
+          "table_markdown": "| a) Convex to origin | b) Concave to origin |\n| c) Straight line | d) None of these |",
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Cross elasticity of complementary good is-",
+          "marks": null,
+          "table_markdown": "| a) Negative | b) Zero |\n| c) High | d) Infinity |",
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Differentiate between business economics & industrial economics.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Luxury goods are having ............... elasticity of demand.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "When income elasticity of demand is greater than unity, the commodity is",
+          "marks": null,
+          "table_markdown": "| a) Necessity | b) Luxury |\n| c) Inferior good | d) A non-related good |",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Attempt all questions (Marks: 5*2) Write short notes on the following:",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Cross elasticity of demand.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Exceptions to law of demand.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Isoquant & Isocost curve.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Basis tools for economic analysis.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Cobb- Douglas production function.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "Attempt all questions",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What do you mean by production function? Distinguish between law of return to scale and law of variable proportions.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Differentiate between law of supply and law of demand. Explain the reason behind negative sloping demand curve.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 15,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 15 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "47c777cd2a71",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 01/BUSINESS ECONOMICS-1 [imba-102(2014)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-17T20:19:38",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, First Semester, 2014\n2014\nSchool of Management\nIMBA (5 yrs. I Sem.)\nIMBA 102\nBUSINESS ECONOMICS-I\n1.5 Hours\n30\nNote: Attempt All Sections A, B, C.\nSECTION: A\nAttempt any five questions (Marks: 1*5)\n1 If, by increasing the quantity of labour used by one unit, the firm can give up 2 units of capital and still produce the same output, then the MRTS_LK is............\n2 A rightwards shift in supply curve indicates-\n| a) A decrease in supply | b) An increase in quantity supplied |\n| c) An increase in supply | d) None of the above |\n3 An indifference curve is always-\n| a) Convex to origin | b) Concave to origin |\n| c) Straight line | d) None of these |\n4 Cross elasticity of complementary good is-\n| a) Negative | b) Zero |\n| c) High | d) Infinity |\n5 Differentiate between business economics & industrial economics.\n6 Luxury goods are having ............... elasticity of demand.\n7 When income elasticity of demand is greater than unity, the commodity is\n| a) Necessity | b) Luxury |\n| c) Inferior good | d) A non-related good |\nSECTION: B\nAttempt all questions (Marks: 5*2) Write short notes on the following:\n1 Cross elasticity of demand.\n2 Exceptions to law of demand.\n3 Isoquant & Isocost curve.\n4 Basis tools for economic analysis.\n5 Cobb- Douglas production function.\nSECTION: C\nAttempt all questions\n1 What do you mean by production function? Distinguish between law of return to scale and law of variable proportions.\n2 Differentiate between law of supply and law of demand. Explain the reason behind negative sloping demand curve."
+}

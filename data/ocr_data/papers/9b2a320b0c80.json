@@ -1,0 +1,183 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Fifth Semester; 2012",
+  "academic_year": "2012",
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated (SPANISH)",
+  "course_code": "SLS - 304",
+  "course_title": "Contemporary Spain",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C.",
+    "Answers are to be written in Spanish."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A ( Short Answer Type Question)",
+      "subheading": null,
+      "instructions": "Answer the following as briefly as possible. (1 X 6=6 Marks)",
+      "questions": [
+        {
+          "num": "I.",
+          "text": "Menciona dos películas o novelas españolas basadas sobre la Guerra Civil Española",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "¿En qué año España ingresó a la ONU?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "¿Quién fue el primer presidente de España democrática y de qué partido era?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Menciona tres directores importantes del cine español.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "¿Cómo se llamaba la persona que iba a ser el sucesor de Franco pero fue asesinado por ETA? ¿En qué año fue asesinado?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "¿Quién es el presidente que ha gobernado España durante el periodo más largo y de qué partido es?",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "II.",
+      "subheading": null,
+      "instructions": "Answer ANY FOUR (4) of the following as briefly as possible. (Max. 100 words) (2 x 4=8 Marks)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "¿Qué es el Plan Ibarretxe?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "¿Qué son las Conversaciones de Salamanca?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "¿Qué es el ETA?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "¿Qué suceso importante sucedió en España el 11 de Marzo de 2004?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "¿Qué es la Ley de Memoria Histórica?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "¿Qué es la Autarquía?",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B ( Short Answer Type Questions to be answered in not more than 200 words.)",
+      "subheading": null,
+      "instructions": "Answer ANY FOUR (4) of the following questions. (Marks: 5 x 4=20)",
+      "questions": [
+        {
+          "num": "I.",
+          "text": "Identifica las diferentes etapas de la dictadura de Francisco Franco y menciona las diferencias más importantes entre ella.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "¿Cuándo y por qué tuvieron lugar la emigración desde y la inmigración hacia España?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "¿Cuál es la importancia del año -1992 en la historia contemporánea de España?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "¿Cuáles eran las causas de la Guerra Civil?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "¿Cuáles son los nacionalismos de España? ¿Desde cuándo y por qué han surgido los sentimientos separatistas en algunas regiones de España?",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C ( Long Answer Type Questions to be answered in not more than 500 words.)",
+      "subheading": null,
+      "instructions": "Answer the following questions (Marks: 8 x2= 16)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "¿Cuándo llegó al poder por primera vez PSOE en España? ¿Cuáles son sus logros más importantes? ¿Cuándo y por qué terminó la época socialista de PSOE en España?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "La Transición a la democracia se considera hoy como el éxito más grande de la historia contemporánea de España. ¿Por qué? ¿Quiénes fueron los protagonistas más importantes de la misma y por qué?",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "11/12/2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "9b2a320b0c80",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 05/Contemporary Spain [sls-304].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-17T20:56:31",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Fifth Semester; 2012\n2012\nSchool of Languages\nM.A. Integrated (SPANISH)\nSLS - 304\nContemporary Spain\n3Hours\n50\nNote: Attempt All Questions from Sections A,B,C.\nAnswers are to be written in Spanish.\nSECTION : A ( Short Answer Type Question)\nAnswer the following as briefly as possible. (1 X 6=6 Marks)\nI. Menciona dos películas o novelas españolas basadas sobre la Guerra Civil Española\n2. ¿En qué año España ingresó a la ONU?\n3. ¿Quién fue el primer presidente de España democrática y de qué partido era?\n4. Menciona tres directores importantes del cine español.\n5. ¿Cómo se llamaba la persona que iba a ser el sucesor de Franco pero fue asesinado por ETA? ¿En qué año fue asesinado?\n6. ¿Quién es el presidente que ha gobernado España durante el periodo más largo y de qué partido es?\nII.\nAnswer ANY FOUR (4) of the following as briefly as possible. (Max. 100 words) (2 x 4=8 Marks)\n1. ¿Qué es el Plan Ibarretxe?\n2. ¿Qué son las Conversaciones de Salamanca?\n3. ¿Qué es el ETA?\n4. ¿Qué suceso importante sucedió en España el 11 de Marzo de 2004?\n5. ¿Qué es la Ley de Memoria Histórica?\n6. ¿Qué es la Autarquía?\nSECTION : B ( Short Answer Type Questions to be answered in not more than 200 words.)\nAnswer ANY FOUR (4) of the following questions. (Marks: 5 x 4=20)\nI. Identifica las diferentes etapas de la dictadura de Francisco Franco y menciona las diferencias más importantes entre ella.\n2. ¿Cuándo y por qué tuvieron lugar la emigración desde y la inmigración hacia España?\n3. ¿Cuál es la importancia del año -1992 en la historia contemporánea de España?\n4. ¿Cuáles eran las causas de la Guerra Civil?\n5. ¿Cuáles son los nacionalismos de España? ¿Desde cuándo y por qué han surgido los sentimientos separatistas en algunas regiones de España?\nSECTION : C ( Long Answer Type Questions to be answered in not more than 500 words.)\nAnswer the following questions (Marks: 8 x2= 16)\n1. ¿Cuándo llegó al poder por primera vez PSOE en España? ¿Cuáles son sus logros más importantes? ¿Cuándo y por qué terminó la época socialista de PSOE en España?\n2. La Transición a la democracia se considera hoy como el éxito más grande de la historia contemporánea de España. ¿Por qué? ¿Quiénes fueron los protagonistas más importantes de la misma y por qué?"
+}

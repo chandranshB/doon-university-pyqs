@@ -1,0 +1,189 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2016 (Xth Semester)",
+  "academic_year": "2016",
+  "school_department": "School of Languages",
+  "program": "M.A Integrated (Chinese)",
+  "course_code": "SLC-513",
+  "course_title": "History of Ancient Chinese Literature-II",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": "Answer any eight of the following questions.",
+      "instructions": "(Marks: 8X1=8)",
+      "questions": [
+        {
+          "num": "Q 1",
+          "text": "请把下列句子译成现代汉语：",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "一)",
+              "text": "“海内存知己，天涯若比邻。”",
+              "marks": null
+            },
+            {
+              "label": "二)",
+              "text": "“前不见古人，后不见来者。”",
+              "marks": null
+            },
+            {
+              "label": "三)",
+              "text": "“空山新雨后，天气晚来秋。”",
+              "marks": null
+            },
+            {
+              "label": "四)",
+              "text": "“明月松间照，清泉石上流。”",
+              "marks": null
+            },
+            {
+              "label": "五)",
+              "text": "“秦时明月汉时关，万里长征人未还。”",
+              "marks": null
+            },
+            {
+              "label": "六)",
+              "text": "“君不见黄河之水天上来，奔流到海不复回。”",
+              "marks": null
+            },
+            {
+              "label": "七)",
+              "text": "“飞流直下三千尺，疑是银河落九天。”",
+              "marks": null
+            },
+            {
+              "label": "八)",
+              "text": "“烽火连三月，家书抵万金。”",
+              "marks": null
+            },
+            {
+              "label": "九)",
+              "text": "“生女得得嫁比邻，生男埋没没百草。”",
+              "marks": null
+            },
+            {
+              "label": "十)",
+              "text": "“野火烧不尽，春风吹又生。”",
+              "marks": null
+            },
+            {
+              "label": "十一)",
+              "text": "“沉舟侧畔千帆过，病树前头万木春。”",
+              "marks": null
+            },
+            {
+              "label": "十二)",
+              "text": "“春蚕到死丝方尽，蜡炬成灰泪始干。”",
+              "marks": null
+            },
+            {
+              "label": "十三)",
+              "text": "“人非生而知之者，熟能无惑？惑而不从师，其为惑也终不解矣。”",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": "Answer any one of the following questions.",
+      "instructions": "(Marks: 1X7=7)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "简谈唐诗的繁荣与兴盛。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "1.",
+          "text": "简谈唐代传奇的出现与唐代散文的革新",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": "Answer any three of the following questions. (Marks: 3X5=15)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "请简析下列诗歌的内涵，表现手法与意义。（请选三首）",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1",
+              "text": "高适《燕歌行》",
+              "marks": null
+            },
+            {
+              "label": "2",
+              "text": "李白《丁都护歌》",
+              "marks": null
+            },
+            {
+              "label": "3",
+              "text": "白居易《轻肥》",
+              "marks": null
+            },
+            {
+              "label": "4",
+              "text": "李白《将进酒》",
+              "marks": null
+            },
+            {
+              "label": "5",
+              "text": "杜甫《春望》",
+              "marks": null
+            },
+            {
+              "label": "6",
+              "text": "李商隐《无题》",
+              "marks": null
+            },
+            {
+              "label": "7",
+              "text": "杜甫《兵车行》",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "4-4-2016"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "92218e9bdda1",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 10/History of Ancient Chinese Literature-II [slc-513(4.4.2016)]_382.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-17T20:09:43",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2016 (Xth Semester)\n2016\nSchool of Languages\nM.A Integrated (Chinese)\nSLC-513\nHistory of Ancient Chinese Literature-II\n2 Hours\n30\nSECTION A\nAnswer any eight of the following questions.\n(Marks: 8X1=8)\nQ 1 请把下列句子译成现代汉语：\n一) “海内存知己，天涯若比邻。”\n二) “前不见古人，后不见来者。”\n三) “空山新雨后，天气晚来秋。”\n四) “明月松间照，清泉石上流。”\n五) “秦时明月汉时关，万里长征人未还。”\n六) “君不见黄河之水天上来，奔流到海不复回。”\n七) “飞流直下三千尺，疑是银河落九天。”\n八) “烽火连三月，家书抵万金。”\n九) “生女得得嫁比邻，生男埋没没百草。”\n十) “野火烧不尽，春风吹又生。”\n十一) “沉舟侧畔千帆过，病树前头万木春。”\n十二) “春蚕到死丝方尽，蜡炬成灰泪始干。”\n十三) “人非生而知之者，熟能无惑？惑而不从师，其为惑也终不解矣。”\nSECTION B\nAnswer any one of the following questions.\n(Marks: 1X7=7)\n1. 简谈唐诗的繁荣与兴盛。\n1. 简谈唐代传奇的出现与唐代散文的革新\nSECTION C\nAnswer any three of the following questions. (Marks: 3X5=15)\n1 请简析下列诗歌的内涵，表现手法与意义。（请选三首）\n1 高适《燕歌行》\n2 李白《丁都护歌》\n3 白居易《轻肥》\n4 李白《将进酒》\n5 杜甫《春望》\n6 李商隐《无题》\n7 杜甫《兵车行》"
+}

@@ -1,0 +1,131 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "END SEMESTER EXAMINATION",
+  "academic_year": "DECEMBER - 2016",
+  "school_department": "SCHOOL OF TECHNOLOGY",
+  "program": "5YEAR INTEGRATED MCA, 1ST SEMESTER",
+  "course_code": "105",
+  "course_title": "Business Communication and Soft Skills",
+  "time_allowed": "3hrs",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section-A",
+      "subheading": null,
+      "instructions": "Explain the following terms with suitable examples which you may be aware of from the Newspapers / News Bulletin.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Demonetisation",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Cashless Transactions",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Make in India",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Smart City",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Swach Bharat Abhyan",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section-B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "6",
+          "text": "Write a slogan for the citizens of India to support DEMONETISATION to end the dowry system and black money.",
+          "marks": "2m",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Write a paragraph of approximately 75 to 100 words; using the given outline.\n\nService with a smile - better when our interest is involved – service or education – is torture – when imposed – forced – only for monetary profits – self-satisfaction – happiness – heal us – forceful submission – leads to – despair/depression – deep emotional wounds = clear communication – understanding – lead to – deeper family bonds – support – mental and emotional – important for success – satisfaction – self-respect – holistic well-being.",
+          "marks": "6m",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Write a short dialogue on the given situation between parent/guardian and child.\n\nChild proudly shows his accomplishment to the parent who says that he is wasting his time in response the child makes up his mind to dis respect every request made by the parent/guardian.",
+          "marks": "7m",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "9",
+          "text": "What are the points you need or do not need to keep in mind while making a wish list?",
+          "marks": "5m",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "Which smart goals do you need to attain and which of the following qualities should you improve upon to reach your long term goal? Explain with examples from your life.\n\n(350 to 500 words)",
+          "marks": "20m",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "19/12/16"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 40,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 40 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "fff71912e152",
+  "source_path": "01_Question_Papers (PYQs)/School of Technology/MCA/Semester 01/Business Communication and Soft Skills [mca 105].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-17T20:03:11",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEND SEMESTER EXAMINATION\nDECEMBER - 2016\nSCHOOL OF TECHNOLOGY\n5YEAR INTEGRATED MCA, 1ST SEMESTER\n105\nBusiness Communication and Soft Skills\n3hrs\n50\nSection-A\nExplain the following terms with suitable examples which you may be aware of from the Newspapers / News Bulletin.\n1 Demonetisation\n2 Cashless Transactions\n3 Make in India\n4 Smart City\n5 Swach Bharat Abhyan\nSection-B\n6 Write a slogan for the citizens of India to support DEMONETISATION to end the dowry system and black money.\n7 Write a paragraph of approximately 75 to 100 words; using the given outline.\n\nService with a smile - better when our interest is involved – service or education – is torture – when imposed – forced – only for monetary profits – self-satisfaction – happiness – heal us – forceful submission – leads to – despair/depression – deep emotional wounds = clear communication – understanding – lead to – deeper family bonds – support – mental and emotional – important for success – satisfaction – self-respect – holistic well-being.\n8 Write a short dialogue on the given situation between parent/guardian and child.\n\nChild proudly shows his accomplishment to the parent who says that he is wasting his time in response the child makes up his mind to dis respect every request made by the parent/guardian.\nSection – C\n9 What are the points you need or do not need to keep in mind while making a wish list?\n10 Which smart goals do you need to attain and which of the following qualities should you improve upon to reach your long term goal? Explain with examples from your life.\n\n(350 to 500 words)"
+}

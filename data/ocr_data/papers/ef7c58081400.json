@@ -1,0 +1,155 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2014, Third Semester M.Sc (Environmental Science)",
+  "academic_year": null,
+  "school_department": null,
+  "program": "M.Sc (Environmental Science)",
+  "course_code": "ETE- 515",
+  "course_title": "Industrial Wastewater Treatment",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": "( Short Answer Type Questions/ to be answered in about max 250-300 words).",
+      "instructions": "Attempt any EIGHT questions",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Define pollutants, contaminants, sewage and phase transfer",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain why the value of COD is higher than BOD",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Define onsite and offsite/centralized treatment system",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Explain why recycled sludge is said activated in activated sludge production",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What is the difference between unit operation and unit processes",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Explain why DDT was banned in USA",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Write various objectives of wastewater treatment",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Define Sewage Treatment Plant (STP), Effluent Treatment Plant (ETP) and Common Effluent Treatment Plant (CETP)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "Explain why secondary settling tank is essentially provided in biological treatment",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "Explain why coagulants are added in wastewater",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "( Medium Answer Type Questions to be answered in about 500 words).",
+      "instructions": "Attempt any Four questions",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Explain different types of solids present in a wastewater sample? How settable solids are measured in a given sample of wastewater?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is tertiary treatment? Also, explain eutrophication process in detail",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain attached growth and suspended growth processes. Also, explain self cleansing mechanism of water bodies",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Explain the role of aerobic and anaerobic microorganism in wastewater treatment. Also, explain conventional type of activated sludge process with the help of suitable diagrams",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What is the difference between Biochemical Oxygen Demand (BOD) and Chemical Oxygen Demand (COD)? Explain the methods to calculate BOD and COD of a given sample of water? 50 mL of the waste sample was added directly into a 300 mL BOD bottle. The initial DO of the wastewater sample was 8.8 mg/L and the final DO after 5 day was 3.9 mg/L. What is the 5.day BOD (BOD5) of the sample?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "ef7c58081400",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 03/Intustrial Wastewater Treatment [ete-515].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-17T20:32:22",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2014, Third Semester M.Sc (Environmental Science)\nM.Sc (Environmental Science)\nETE- 515\nIndustrial Wastewater Treatment\n2 Hours\n30\nSECTION : A\n( Short Answer Type Questions/ to be answered in about max 250-300 words).\nAttempt any EIGHT questions\n1 Define pollutants, contaminants, sewage and phase transfer\n2 Explain why the value of COD is higher than BOD\n3 Define onsite and offsite/centralized treatment system\n4 Explain why recycled sludge is said activated in activated sludge production\n5 What is the difference between unit operation and unit processes\n6 Explain why DDT was banned in USA\n7 Write various objectives of wastewater treatment\n8 Define Sewage Treatment Plant (STP), Effluent Treatment Plant (ETP) and Common Effluent Treatment Plant (CETP)\n9 Explain why secondary settling tank is essentially provided in biological treatment\n10 Explain why coagulants are added in wastewater\nSECTION: B\n( Medium Answer Type Questions to be answered in about 500 words).\nAttempt any Four questions\n1 Explain different types of solids present in a wastewater sample? How settable solids are measured in a given sample of wastewater?\n2 What is tertiary treatment? Also, explain eutrophication process in detail\n3 Explain attached growth and suspended growth processes. Also, explain self cleansing mechanism of water bodies\n4 Explain the role of aerobic and anaerobic microorganism in wastewater treatment. Also, explain conventional type of activated sludge process with the help of suitable diagrams\n5 What is the difference between Biochemical Oxygen Demand (BOD) and Chemical Oxygen Demand (COD)? Explain the methods to calculate BOD and COD of a given sample of water? 50 mL of the waste sample was added directly into a 300 mL BOD bottle. The initial DO of the wastewater sample was 8.8 mg/L and the final DO after 5 day was 3.9 mg/L. What is the 5.day BOD (BOD5) of the sample?"
+}

@@ -1,0 +1,126 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, Fourth Semester, 2016",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated Japanese Language",
+  "course_code": "SLJ 210",
+  "course_title": "Contemporary Japan and Japanese society",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A, B, C."
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Answer the following questions within word limit of 300- 400.",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Write a short note on the following given topics.",
+          "marks": "3*5=15",
+          "subquestions": [
+            {
+              "label": null,
+              "text": "Japan as a Vertical society",
+              "marks": null
+            },
+            {
+              "label": null,
+              "text": "Cases of Suicides in Japan",
+              "marks": null
+            },
+            {
+              "label": null,
+              "text": "Japanese ranking system",
+              "marks": null
+            },
+            {
+              "label": null,
+              "text": "Concept of Giri and Ninjou",
+              "marks": null
+            },
+            {
+              "label": null,
+              "text": "Group consciousness",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Answer the following questions within word limit of 700- 800.",
+      "questions": [
+        {
+          "num": "Q.2",
+          "text": "Discuss about the social problems occurring in the contemporary Japanese society. What are the possible steps and measures that Japanese government should take to solve these social problems?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "Explain in detail about the conditions of peasants, Textile workers and labourers during the Meiji period. Do you think that Meiji society was better than Tokugawa society? If yes, explain giving reasons in your support.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "Give a detailed introduction of your topic presented during the classroom presentations. Also explain why did you choose this topic? Do you find any such cases of similarities in Indian society?",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C:",
+      "subheading": null,
+      "instructions": "Translate the following passage in English.",
+      "questions": [
+        {
+          "num": "①",
+          "text": "Write about the five main characteristics features of contemporary Japanese society. Give examples.",
+          "marks": "6",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "②",
+          "text": "総人口のうち６５歳以上の高齢者が占める割合は西ヨーロッパ１０か国の平均で１９６０年の１１．４％から１９９５年には１４．９％に上昇した。アメリカでは同じ期間に９．２％から１２．３％への上昇が見られた。日本では６０年に５．７％で、西ヨーロッパのちょうど半分の水準にあったが、９５年には１４．５％となり追いついた。日本の高齢化はＥＵの２倍のスピード、アメリカに比べると３倍のスピードで進行した。２０００年には１７．２％にいたった。",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24/5/2016",
+    "23/5/2016"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 1011,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "2d392713e638",
+  "source_path": "01_Question_Papers (PYQs)/Department of Japanese Studies/Semester 04/Contemporary Japan and Japanese Society [slj-210]_639.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-17T20:26:40",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, Fourth Semester, 2016\nSchool of Languages\nM.A. Integrated Japanese Language\nSLJ 210\nContemporary Japan and Japanese society\n3 Hours\n50\nNote: Attempt All Questions from Sections A, B, C.\nSection A\nAnswer the following questions within word limit of 300- 400.\nQ.1 Write a short note on the following given topics.\nNone Japan as a Vertical society\nNone Cases of Suicides in Japan\nNone Japanese ranking system\nNone Concept of Giri and Ninjou\nNone Group consciousness\nSection B\nAnswer the following questions within word limit of 700- 800.\nQ.2 Discuss about the social problems occurring in the contemporary Japanese society. What are the possible steps and measures that Japanese government should take to solve these social problems?\nQ.3 Explain in detail about the conditions of peasants, Textile workers and labourers during the Meiji period. Do you think that Meiji society was better than Tokugawa society? If yes, explain giving reasons in your support.\nQ.3 Give a detailed introduction of your topic presented during the classroom presentations. Also explain why did you choose this topic? Do you find any such cases of similarities in Indian society?\nSection C:\nTranslate the following passage in English.\n① Write about the five main characteristics features of contemporary Japanese society. Give examples.\n② 総人口のうち６５歳以上の高齢者が占める割合は西ヨーロッパ１０か国の平均で１９６０年の１１．４％から１９９５年には１４．９％に上昇した。アメリカでは同じ期間に９．２％から１２．３％への上昇が見られた。日本では６０年に５．７％で、西ヨーロッパのちょうど半分の水準にあったが、９５年には１４．５％となり追いついた。日本の高齢化はＥＵの２倍のスピード、アメリカに比べると３倍のスピードで進行した。２０００年には１７．２％にいたった。"
+}

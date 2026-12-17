@@ -1,0 +1,159 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, Ninth Semester, 2015",
+  "academic_year": "2015",
+  "school_department": "School of Languages",
+  "program": "M.A. (5 years integrated) in German",
+  "course_code": "SLG-501",
+  "course_title": "Introduction to Philosophy – I",
+  "time_allowed": "3 hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": "(2X5=10)",
+      "instructions": "Beantworten Sie alle Fragen. Jede Frage trägt jeweils zwei (2) Punkte.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Von welchen zwei Kategorien ist bei der transzendentalen Ästhetik die Rede?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Welche der drei Kritiken Kants sind jeweils mit der Ethik und Ästhetik verbunden?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Wie wird Substanz in der Philosophie Spinozas definiert?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Worin besteht der Gegensatz zwischen Idealismus und Materialismus?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Wie wird Ästhetik bei Kant anders wahrgenommen?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": "(5X4=20)",
+      "instructions": "Beantworten Sie beliebige vier (4) der folgenden Fragen. Jede Frage trägt fünf (5) Punkte.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Wie hat sich Schiller zu Kants Methode geäußert?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Warum musste Kant die dritte Kritik schreiben?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Warum synthetisiert Kant den Rationalismus und Empirismus?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Auf welche Art und Weise beantwortet Kant die Frage, wie Metaphysik möglich ist?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Wie wendet sich die Kritik gegen Descartes am stärksten? Nehmen Sie Stellung dazu.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Welchen Rang hat die Reformation in der europäischen philosophischen Tradition?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": "(10X2=20)",
+      "instructions": "Beantworten Sie beliebige zwei (2) der folgenden Fragen. Jede Frage trägt zehn (10) Punkte.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Warum besteht heute die Auffassung, dass man zunächst mit Kritik der Urteilskraft anfangen und erst nachher sich mit den ersten zwei Kritiken beschäftigen sollte? Wie würden Sie als Student/in der Philosophie mit den drei Kritiken Kants umgehen?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Stellen Sie in Ihren eigenen Worten die drei großen philosophischen Systeme im Zeitalter des Barock kurz dar. Wie reagiert man darauf im 18. Jahrhundert?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Was für eine Wirkung hat Ihrer Meinung nach Renaissance auf die Philosophie der folgenden Jahrhunderte gehabt? Führen Sie einige ganz konkrete Beispiele vor.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "18-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 8,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 8 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "bcc205437dee",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 09/Introduction to Philosophy-I [slg-501].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-17T20:12:05",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, Ninth Semester, 2015\n2015\nSchool of Languages\nM.A. (5 years integrated) in German\nSLG-501\nIntroduction to Philosophy – I\n3 hours\n50\nSection A\n(2X5=10)\nBeantworten Sie alle Fragen. Jede Frage trägt jeweils zwei (2) Punkte.\n1 Von welchen zwei Kategorien ist bei der transzendentalen Ästhetik die Rede?\n2 Welche der drei Kritiken Kants sind jeweils mit der Ethik und Ästhetik verbunden?\n3 Wie wird Substanz in der Philosophie Spinozas definiert?\n4 Worin besteht der Gegensatz zwischen Idealismus und Materialismus?\n5 Wie wird Ästhetik bei Kant anders wahrgenommen?\nSection B\n(5X4=20)\nBeantworten Sie beliebige vier (4) der folgenden Fragen. Jede Frage trägt fünf (5) Punkte.\n1 Wie hat sich Schiller zu Kants Methode geäußert?\n2 Warum musste Kant die dritte Kritik schreiben?\n3 Warum synthetisiert Kant den Rationalismus und Empirismus?\n4 Auf welche Art und Weise beantwortet Kant die Frage, wie Metaphysik möglich ist?\n5 Wie wendet sich die Kritik gegen Descartes am stärksten? Nehmen Sie Stellung dazu.\n6 Welchen Rang hat die Reformation in der europäischen philosophischen Tradition?\nSection C\n(10X2=20)\nBeantworten Sie beliebige zwei (2) der folgenden Fragen. Jede Frage trägt zehn (10) Punkte.\n1 Warum besteht heute die Auffassung, dass man zunächst mit Kritik der Urteilskraft anfangen und erst nachher sich mit den ersten zwei Kritiken beschäftigen sollte? Wie würden Sie als Student/in der Philosophie mit den drei Kritiken Kants umgehen?\n2 Stellen Sie in Ihren eigenen Worten die drei großen philosophischen Systeme im Zeitalter des Barock kurz dar. Wie reagiert man darauf im 18. Jahrhundert?\n3 Was für eine Wirkung hat Ihrer Meinung nach Renaissance auf die Philosophie der folgenden Jahrhunderte gehabt? Führen Sie einige ganz konkrete Beispiele vor."
+}

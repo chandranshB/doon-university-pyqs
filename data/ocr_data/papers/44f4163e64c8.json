@@ -1,0 +1,166 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2016-17",
+  "academic_year": null,
+  "school_department": "School of Technology",
+  "program": "Integrated M.C.A. (Semester II)",
+  "course_code": "STM – 511",
+  "course_title": "Mathematics II",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "Attempt any 6 of the following (6×1=6 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Define the term Poset.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is a distributive lattice?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is the cardinality of any set?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Define the term GLB with an example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Find A×B if A={a, 1} and B={1, a}.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "What is a one to one function?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Define the power set of any set.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": "Attempt any 4 questions (4×3=12 Marks)",
+      "questions": [
+        {
+          "num": "8",
+          "text": "Prove that (A ∩ B)×(C ∩ D) = (A×C) ∩ (B×D).",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "Draw the Hasse diagram of the divisors of 18 ordered by divides.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "What is antisymmetry? Explain with an example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "11",
+          "text": "Represent the relation R={(1,1), (1,2), (1,4), (2,3), (2,4), (3,2), (3,4), (4,4)} defined on A={1,2,3,4} by relation matrix and relation graph. Is R reflexive?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "12",
+          "text": "What properties are possessed by the function f : R→R, f(x)=x³+x. Draw the function appropriately.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": "Attempt any 2 questions (2×6=12 Marks)",
+      "questions": [
+        {
+          "num": "13",
+          "text": "In a software company 71% programmers know Java, 64% programmers know C++ and 59% programmers kfnow C language. 30% programmers know both Java and C, 33% programmers know both C and C++ and 36% programmers know both C++ and Java. How many programmers know all the three languages?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "14",
+          "text": "Let A={a, φ } and B={φ ,{ φ }}. Find A ∪ B, A ∩ B and A × B . Write down all the subsets of A×B. How many binary relations can be defined from A to B?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "15",
+          "text": "Verify that (P(A), R) is a lattice if A={p, q}, P(A) is the power set of A and R={(a, b) | a ⊆ b}. Draw the lattice appropriately.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "OP for Back Exam",
+    "04 Students",
+    "21/3/17"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "44f4163e64c8",
+  "source_path": "01_Question_Papers (PYQs)/School of Technology/MCA/Semester 02/Mathematics-II [STM 511].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-17T20:10:31",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2016-17\nSchool of Technology\nIntegrated M.C.A. (Semester II)\nSTM – 511\nMathematics II\n2 Hours\n30\nSECTION A\nAttempt any 6 of the following (6×1=6 Marks)\n1 Define the term Poset.\n2 What is a distributive lattice?\n3 What is the cardinality of any set?\n4 Define the term GLB with an example.\n5 Find A×B if A={a, 1} and B={1, a}.\n6 What is a one to one function?\n7 Define the power set of any set.\nSECTION B\nAttempt any 4 questions (4×3=12 Marks)\n8 Prove that (A ∩ B)×(C ∩ D) = (A×C) ∩ (B×D).\n9 Draw the Hasse diagram of the divisors of 18 ordered by divides.\n10 What is antisymmetry? Explain with an example.\n11 Represent the relation R={(1,1), (1,2), (1,4), (2,3), (2,4), (3,2), (3,4), (4,4)} defined on A={1,2,3,4} by relation matrix and relation graph. Is R reflexive?\n12 What properties are possessed by the function f : R→R, f(x)=x³+x. Draw the function appropriately.\nSECTION C\nAttempt any 2 questions (2×6=12 Marks)\n13 In a software company 71% programmers know Java, 64% programmers know C++ and 59% programmers kfnow C language. 30% programmers know both Java and C, 33% programmers know both C and C++ and 36% programmers know both C++ and Java. How many programmers know all the three languages?\n14 Let A={a, φ } and B={φ ,{ φ }}. Find A ∪ B, A ∩ B and A × B . Write down all the subsets of A×B. How many binary relations can be defined from A to B?\n15 Verify that (P(A), R) is a lattice if A={p, q}, P(A) is the power set of A and R={(a, b) | a ⊆ b}. Draw the lattice appropriately."
+}

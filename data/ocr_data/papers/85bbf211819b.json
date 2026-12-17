@@ -1,0 +1,191 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "Semester Final Examination, odd Semester, 2016",
+  "academic_year": "2016",
+  "school_department": "School of social science",
+  "program": "M.Sc. (Economics) 5th Sem",
+  "course_code": "SSEI (312)",
+  "course_title": "Econometric",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Interpret the following estimated model: $\\bar{y1} = -19194 + .1984 X2 + .16 X3$, R^2=0.95 , S.E. Of X2 coefficient= .19 and X3 Coefficient= .03",
+          "marks": "5 marks",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "interpret",
+              "text": "Interpret the following estimated model: $\\bar{y1} = -19194 + .1984 X2 + .16 X3$, R^2=0.95 , S.E. Of X2 coefficient= .19 and X3 Coefficient= .03",
+              "marks": "5 marks"
+            },
+            {
+              "label": "differentiate",
+              "text": "Differentiate between the standard error and standard deviation",
+              "marks": "5 marks"
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "text": "test the significance of $\\hat{b1}$ & \\(\\hat{b2}\\) for the model",
+          "marks": "10 marks",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "adjusted R2",
+              "text": "Calculate adjusted R^2 using the following intermediate results: Σ Yi^2 = 1000 Σ x2^2 = 200 Σ x3^2 = 1000 Σ x3 i yi = -100 Σ x2 x3 = 400 avg (X2) = 15 avg(Y) = 10 n=28",
+              "marks": "10 marks"
+            },
+            {
+              "label": "derive formula",
+              "text": "Derive the formula of R^2 for multivariate regression.",
+              "marks": "5 marks"
+            },
+            {
+              "label": "difference",
+              "text": "What is the difference between R^2 and adjusted R^2.",
+              "marks": "5 marks"
+            }
+          ]
+        },
+        {
+          "num": "3",
+          "text": "What is general linear regression model. Explain.",
+          "marks": "5 Marks",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "glm",
+              "text": "What is general linear regression model. Explain.",
+              "marks": "5 Marks"
+            },
+            {
+              "label": "variance",
+              "text": "Generalize the variance of \\(\\hat{bn}\\) with Matrix approach.",
+              "marks": "5 Marks"
+            }
+          ]
+        },
+        {
+          "num": "4",
+          "text": "How to formulate (t test) for testing of estimators of sampling distribution .",
+          "marks": "5 marks",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "t test",
+              "text": "How to formulate (t test) for testing of estimators of sampling distribution .",
+              "marks": "5 marks"
+            }
+          ]
+        },
+        {
+          "num": "",
+          "text": "Discuss the confidence interval of estimators (b̂0 & b̂1 ) for any sampling distribution.",
+          "marks": "5 marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Generalize the estimators of multiple regression model (with two variable Example) and discuss the characteristics of estimators.",
+          "marks": "10 marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "With the following table",
+          "marks": "10 marks",
+          "table_markdown": "| Quantity | 8 | 3 | 4 | 7 | 8 | 0 |\n| Demand | 2 | 4 | 3 | 1 | 3 | 5 |",
+          "subquestions": [
+            {
+              "label": "1-",
+              "text": "Estimate the demand function of the product Y= b0 + b1X + U.",
+              "marks": null
+            },
+            {
+              "label": "2-",
+              "text": "Estimate the average price elasticity of demand.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "6",
+          "text": "Comment on the probability distribution of Ui.",
+          "marks": "5 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Discuss on the techniques of qualitative analysis.",
+          "marks": "5 marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Differentiate between ANOVA and ANCOVA with suitable example.",
+          "marks": "5 marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Discuss about interaction effect using dummy variables.",
+          "marks": "5 marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "What is chow test. How we can us dummies for the alternative of Chow test.",
+          "marks": "5 marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Explain and interpret the piece wise linear regression.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "16/12/16"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 75,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "85bbf211819b",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 05/Econometric [SSEI 312].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-17T20:31:53",
+  "plain_text": "DOON UNIVERSITY\nSemester Final Examination, odd Semester, 2016\n2016\nSchool of social science\nM.Sc. (Economics) 5th Sem\nSSEI (312)\nEconometric\n3Hours\n50\n1 Interpret the following estimated model: $\\bar{y1} = -19194 + .1984 X2 + .16 X3$, R^2=0.95 , S.E. Of X2 coefficient= .19 and X3 Coefficient= .03\ninterpret Interpret the following estimated model: $\\bar{y1} = -19194 + .1984 X2 + .16 X3$, R^2=0.95 , S.E. Of X2 coefficient= .19 and X3 Coefficient= .03\ndifferentiate Differentiate between the standard error and standard deviation\n2 test the significance of $\\hat{b1}$ & \\(\\hat{b2}\\) for the model\nadjusted R2 Calculate adjusted R^2 using the following intermediate results: Σ Yi^2 = 1000 Σ x2^2 = 200 Σ x3^2 = 1000 Σ x3 i yi = -100 Σ x2 x3 = 400 avg (X2) = 15 avg(Y) = 10 n=28\nderive formula Derive the formula of R^2 for multivariate regression.\ndifference What is the difference between R^2 and adjusted R^2.\n3 What is general linear regression model. Explain.\nglm What is general linear regression model. Explain.\nvariance Generalize the variance of \\(\\hat{bn}\\) with Matrix approach.\n4 How to formulate (t test) for testing of estimators of sampling distribution .\nt test How to formulate (t test) for testing of estimators of sampling distribution .\nDiscuss the confidence interval of estimators (b̂0 & b̂1 ) for any sampling distribution.\n5 Generalize the estimators of multiple regression model (with two variable Example) and discuss the characteristics of estimators.\n5 With the following table\n| Quantity | 8 | 3 | 4 | 7 | 8 | 0 |\n| Demand | 2 | 4 | 3 | 1 | 3 | 5 |\n1- Estimate the demand function of the product Y= b0 + b1X + U.\n2- Estimate the average price elasticity of demand.\n6 Comment on the probability distribution of Ui.\n6 Discuss on the techniques of qualitative analysis.\n7 Differentiate between ANOVA and ANCOVA with suitable example.\n7 Discuss about interaction effect using dummy variables.\n8 What is chow test. How we can us dummies for the alternative of Chow test.\n8 Explain and interpret the piece wise linear regression."
+}

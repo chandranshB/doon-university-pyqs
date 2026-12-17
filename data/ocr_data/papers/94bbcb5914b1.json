@@ -1,0 +1,124 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, Fourth semester",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated Japanese",
+  "course_code": "SLJ 207",
+  "course_title": "Intermediate Japanese II",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt All Questions from Section A, B and C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": "(Total Marks 12)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "次の訓読みと音読みと例を一つ書きなさい。",
+          "marks": "(Marks 12*0.75=9)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "次の言葉の漢字を書きなさい。",
+          "marks": "(Marks 6*0.5=3)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": "(Total Marks 15)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "文を作りなさい。",
+          "marks": "(Marks 1*15=15)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": "(Total Marks 23)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "次の質問に答えなさい。(2～3行で)",
+          "marks": "(Marks 16)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q7.",
+          "text": "不可能だと思われることでも、練習や訓練によって可能にすることができると思いますか。例をあげなさい。人間は、練習によってどんな能力を発達させることができますか。",
+          "marks": "(2)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q8.",
+          "text": "あなたの街では、駅でどんな放送がありますか。その放送は必要ですか、どう思いますか。",
+          "marks": "(2)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q9.",
+          "text": "日本の、いわゆる、「三大成人病」とは何ですか。一位から順に書きなさい",
+          "marks": "(2)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q10.",
+          "text": "テレビが普及し、より早くニュースを知ることができるようになったのに、新聞が今でも多くの人に読まれているのは、なぜですか。書き言葉がテレビより優れている点を二つですか。",
+          "marks": "(3)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "簡単な日本語で説明してください。\n透明、消防車、多忙、退屈、思想、撮影、不満、勇者、分別、触覚、拡声器、罰則、過密人口、患者",
+          "marks": "(Marks 14*0.5= 7)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "30/5/2016"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 59,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "94bbcb5914b1",
+  "source_path": "01_Question_Papers (PYQs)/Department of Japanese Studies/Semester 04/Intermediate Japanese II [slj-207].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-17T20:44:15",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, Fourth semester\nSchool of Languages\nM.A. Integrated Japanese\nSLJ 207\nIntermediate Japanese II\n3 Hours\n50\nAttempt All Questions from Section A, B and C.\nSECTION A\n(Total Marks 12)\nQ1. 次の訓読みと音読みと例を一つ書きなさい。\nQ2. 次の言葉の漢字を書きなさい。\nSECTION B\n(Total Marks 15)\nQ1. 文を作りなさい。\nSECTION C\n(Total Marks 23)\nQ1. 次の質問に答えなさい。(2～3行で)\nQ7. 不可能だと思われることでも、練習や訓練によって可能にすることができると思いますか。例をあげなさい。人間は、練習によってどんな能力を発達させることができますか。\nQ8. あなたの街では、駅でどんな放送がありますか。その放送は必要ですか、どう思いますか。\nQ9. 日本の、いわゆる、「三大成人病」とは何ですか。一位から順に書きなさい\nQ10. テレビが普及し、より早くニュースを知ることができるようになったのに、新聞が今でも多くの人に読まれているのは、なぜですか。書き言葉がテレビより優れている点を二つですか。\nQ2. 簡単な日本語で説明してください。\n透明、消防車、多忙、退屈、思想、撮影、不満、勇者、分別、触覚、拡声器、罰則、過密人口、患者"
+}

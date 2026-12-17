@@ -1,0 +1,208 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, 2015",
+  "academic_year": null,
+  "school_department": "School of Environment & Natural Resources",
+  "program": "M.Sc. (Environmental Studies)",
+  "course_code": "EES – 515",
+  "course_title": "Environmental Pollution",
+  "time_allowed": "3 Hours",
+  "max_marks": "30+20",
+  "general_instructions": [
+    "Note: Attempt Questions from All Sections: A, B, C"
+  ],
+  "sections": [
+    {
+      "heading": "Section : A",
+      "subheading": null,
+      "instructions": "(Questions to be answered in about 50 words (Marks:2x 10=20) Attempt any TEN Questions",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Write 5 organic and inorganic pollutants each of air, and water environment.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What are modified criteria pollutants for air quality monitoring?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Differentiate the thermal NOx and fuel NOx emissions form vehicles.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Define RSPM? What is annual ambient air quality standard for it?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Calculate 50 ppb Ozone in to microgram/ m³ at the 25° C & 1 Atm.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Exemplify some pollutants accident in India and abroad.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "What do you understand by the term “effective height of stakes”?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "Which environmental act/ regulation control the plastic pollution in India?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9.",
+          "text": "Define BOD, COD, Flocculation, Grab sampling & composite sampling?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10.",
+          "text": "Describe the chemical composition of sewage water for treatment process?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "11.",
+          "text": "What are unusual properties of water which makes it suitable for human life?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "12.",
+          "text": "Discuss plastic pollution and their effects on environment in brief.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section : B",
+      "subheading": null,
+      "instructions": "(Questions to be answered in about 250_-words (Marks:4x 5=20)Attempt any 5 Questions.",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Give brief notes on physico-chemical & biological characteristics of Water pollution?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Define sound pressure level? What L10, Leq and L90 stand for?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Discuss Gaussian plume model with Equation for concentration at ground level?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Discuss various methods of sampling air pollutants (gaseous, inorganic and organic) in air.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Discuss sources and impacts of Noise pollution? What are various control measures for noise pollution?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Define tricking filters, UASB, water stabilisation pond and Facultative aerated lagoons",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section : C",
+      "subheading": null,
+      "instructions": "(Questions to be answered in about 750 words (Marks:5x 2=10)Attempt any 2 Question.",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What are the sources of soil pollution? Give detailed account on Remediation of polluted soil.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Draw the labelled waste water treatment plant? Give detail account (including benefits and drawback) on 5 technologies for waste water treatment plant.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What is the role of meteorology in pollutants dispersion? Discuss the role of stable, unstable & neutral atmospheric conditions on different plume form.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "16/12/2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "ef8fddbc7bda",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 01/Environmental Pollution [ees-515]_1204.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-17T20:23:33",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, 2015\nSchool of Environment & Natural Resources\nM.Sc. (Environmental Studies)\nEES – 515\nEnvironmental Pollution\n3 Hours\n30+20\nNote: Attempt Questions from All Sections: A, B, C\nSection : A\n(Questions to be answered in about 50 words (Marks:2x 10=20) Attempt any TEN Questions\n1. Write 5 organic and inorganic pollutants each of air, and water environment.\n2. What are modified criteria pollutants for air quality monitoring?\n3. Differentiate the thermal NOx and fuel NOx emissions form vehicles.\n4. Define RSPM? What is annual ambient air quality standard for it?\n5. Calculate 50 ppb Ozone in to microgram/ m³ at the 25° C & 1 Atm.\n6. Exemplify some pollutants accident in India and abroad.\n7. What do you understand by the term “effective height of stakes”?\n8. Which environmental act/ regulation control the plastic pollution in India?\n9. Define BOD, COD, Flocculation, Grab sampling & composite sampling?\n10. Describe the chemical composition of sewage water for treatment process?\n11. What are unusual properties of water which makes it suitable for human life?\n12. Discuss plastic pollution and their effects on environment in brief.\nSection : B\n(Questions to be answered in about 250_-words (Marks:4x 5=20)Attempt any 5 Questions.\n1. Give brief notes on physico-chemical & biological characteristics of Water pollution?\n2. Define sound pressure level? What L10, Leq and L90 stand for?\n3. Discuss Gaussian plume model with Equation for concentration at ground level?\n4. Discuss various methods of sampling air pollutants (gaseous, inorganic and organic) in air.\n5. Discuss sources and impacts of Noise pollution? What are various control measures for noise pollution?\n6. Define tricking filters, UASB, water stabilisation pond and Facultative aerated lagoons\nSection : C\n(Questions to be answered in about 750 words (Marks:5x 2=10)Attempt any 2 Question.\n1. What are the sources of soil pollution? Give detailed account on Remediation of polluted soil.\n2. Draw the labelled waste water treatment plant? Give detail account (including benefits and drawback) on 5 technologies for waste water treatment plant.\n3. What is the role of meteorology in pollutants dispersion? Discuss the role of stable, unstable & neutral atmospheric conditions on different plume form."
+}

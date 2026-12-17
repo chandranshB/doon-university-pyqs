@@ -1,0 +1,192 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, December-2016",
+  "academic_year": null,
+  "school_department": null,
+  "program": null,
+  "course_code": "STM-521",
+  "course_title": "Information Security and Cyber Laws",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Question paper is divided into three sections A, B & C. Marks distribution is given alongside. Follow the instruction as given in each section."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Que-1",
+          "text": "Attempt all of the following.",
+          "marks": "[Marks: 6*1=06]",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Find GCD(21,300) using Euclid's Algorithms.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Find 3²¹ mod 11 using Fermat's theorem.",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Differentiate between Spyware and Virus.",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "What are the two approaches of digital signatures?",
+              "marks": null
+            },
+            {
+              "label": "e)",
+              "text": "What protocols comprise SSL?",
+              "marks": null
+            },
+            {
+              "label": "f)",
+              "text": "India's Cyber Law is covered under IT Act ________ and its amendment ________.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Que-2",
+          "text": "Write short notes on .",
+          "marks": "[Marks: 2*2=4]",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Firewalls",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Viruses",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Attempt all of the following. [Marks: 4*5=20]",
+      "questions": [
+        {
+          "num": "Que-3",
+          "text": "What do you understand by Intruders. Discuss about various Intrusion Detection Techniques.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Que-4",
+          "text": "Explain about PKI.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "OR",
+          "text": "Discuss about Diffie-Hellman Key exchange algorithm with one suitable example. .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Que-5",
+          "text": "What do you mean by PGP. Explain in detail.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "OR",
+              "text": "Describe about IPSec.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Que-6",
+          "text": "Discuss about SSL/TLS.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "Attempt all of the following. [Marks :4*5=20]",
+      "questions": [
+        {
+          "num": "Que-7",
+          "text": "Explain about RSA with one suitable example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Que-8",
+          "text": "Explain about Secure Hash Algorithm (SHA) or MD5 in detail.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Que-9",
+          "text": "Explain about X.509 authentication service in detail.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "OR",
+              "text": "Explain about S/MIME in detail.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Que-10",
+          "text": "Explain DSS (Digital Signature Standard)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "16-12-16"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "69a5012e9706",
+  "source_path": "01_Question_Papers (PYQs)/School of Technology/MCA/Semester 03/Information Security and Cyber Laws [stm521].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-17T20:17:38",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, December-2016\nSTM-521\nInformation Security and Cyber Laws\n3Hours\n50\nNote: Question paper is divided into three sections A, B & C. Marks distribution is given alongside. Follow the instruction as given in each section.\nSECTION: A\nQue-1 Attempt all of the following.\na) Find GCD(21,300) using Euclid's Algorithms.\nb) Find 3²¹ mod 11 using Fermat's theorem.\nc) Differentiate between Spyware and Virus.\nd) What are the two approaches of digital signatures?\ne) What protocols comprise SSL?\nf) India's Cyber Law is covered under IT Act ________ and its amendment ________.\nQue-2 Write short notes on .\na) Firewalls\nb) Viruses\nSECTION: B\nAttempt all of the following. [Marks: 4*5=20]\nQue-3 What do you understand by Intruders. Discuss about various Intrusion Detection Techniques.\nQue-4 Explain about PKI.\nOR Discuss about Diffie-Hellman Key exchange algorithm with one suitable example. .\nQue-5 What do you mean by PGP. Explain in detail.\nOR Describe about IPSec.\nQue-6 Discuss about SSL/TLS.\nSECTION: C\nAttempt all of the following. [Marks :4*5=20]\nQue-7 Explain about RSA with one suitable example.\nQue-8 Explain about Secure Hash Algorithm (SHA) or MD5 in detail.\nQue-9 Explain about X.509 authentication service in detail.\nOR Explain about S/MIME in detail.\nQue-10 Explain DSS (Digital Signature Standard)"
+}

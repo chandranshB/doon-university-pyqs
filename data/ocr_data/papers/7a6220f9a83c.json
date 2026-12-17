@@ -1,0 +1,231 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, 2013, IIIrd Semester Special Exam (For VIth Semester)",
+  "academic_year": "2013",
+  "school_department": "School of Languages",
+  "program": "M.A Integrated (Chinese)",
+  "course_code": "SLC- 204",
+  "course_title": "Introduction to Chinese Culture-I",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt all the questions"
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Attempt all questions. (Marks: 10X1=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "回答下列问题:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "一)",
+              "text": "中外游人登长城时喜欢说一句豪言壮语是------------------。",
+              "marks": null
+            },
+            {
+              "label": "二)",
+              "text": "酒的别名是------------------。",
+              "marks": null
+            },
+            {
+              "label": "三)",
+              "text": "---------------是在广东省说的方言。",
+              "marks": null
+            },
+            {
+              "label": "四)",
+              "text": "中国著名的现代文学作家老舍是--------------人。",
+              "marks": null
+            },
+            {
+              "label": "五)",
+              "text": "春节前一天的晚上叫------------------。",
+              "marks": null
+            },
+            {
+              "label": "六)",
+              "text": "端午节是在农历的------------------，俗称------------------。",
+              "marks": null
+            },
+            {
+              "label": "七)",
+              "text": "中国最长的河------------------。",
+              "marks": null
+            },
+            {
+              "label": "八)",
+              "text": "世界上第一部茶树是------------------，是------------------写的。",
+              "marks": null
+            },
+            {
+              "label": "九)",
+              "text": "中国龙是一种------------------动物。",
+              "marks": null
+            },
+            {
+              "label": "十)",
+              "text": "中国共有------------------个民族，人口最多的民族是------------------。",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt any five questions. (50 字左右) (Marks: 5X3=15)",
+      "questions": [
+        {
+          "num": "一)",
+          "text": "中国人喝茶用什么样的茶具？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "二)",
+          "text": "龙和凤凰是什么样的动物？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "三)",
+          "text": "“满汉全席”是什么？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "四)",
+          "text": "“调味品”用来做什么？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "五)",
+          "text": "中国菜的烹调方法有哪些？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "六)",
+          "text": "介绍一下中国著名的酒类。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "七)",
+          "text": "喝茶有什么用处？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "八)",
+          "text": "中国神话反映什么？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Attempt any five questions. (150 字左右) (Marks: 5X5=25)",
+      "questions": [
+        {
+          "num": "一",
+          "text": "你学过很多神话，请介绍其中一个。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "二",
+          "text": "中国饮茶是一门艺术。请解释。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "三",
+          "text": "中国茶叶分几大类？请解释。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "四",
+          "text": "请介绍一下中国菜系。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "五",
+          "text": "长城由几个部分组成的。请解释。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "六",
+          "text": "中国龙和西方龙有什么相似的地方？有什么不同的地方？凤凰和龙有什么关系？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "七",
+          "text": "请介绍一下中国的一个传统节日。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "八",
+          "text": "介绍一下汉语。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "6.6.2013"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "7a6220f9a83c",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 03/Introduction to Chinese Culture-I [slc-204(2013)]_214.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-17T20:05:34",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, 2013, IIIrd Semester Special Exam (For VIth Semester)\n2013\nSchool of Languages\nM.A Integrated (Chinese)\nSLC- 204\nIntroduction to Chinese Culture-I\n3 Hours\n50\nNote: Attempt all the questions\nSection A\nAttempt all questions. (Marks: 10X1=10)\n1 回答下列问题:\n一) 中外游人登长城时喜欢说一句豪言壮语是------------------。\n二) 酒的别名是------------------。\n三) ---------------是在广东省说的方言。\n四) 中国著名的现代文学作家老舍是--------------人。\n五) 春节前一天的晚上叫------------------。\n六) 端午节是在农历的------------------，俗称------------------。\n七) 中国最长的河------------------。\n八) 世界上第一部茶树是------------------，是------------------写的。\n九) 中国龙是一种------------------动物。\n十) 中国共有------------------个民族，人口最多的民族是------------------。\nSection B\nAttempt any five questions. (50 字左右) (Marks: 5X3=15)\n一) 中国人喝茶用什么样的茶具？\n二) 龙和凤凰是什么样的动物？\n三) “满汉全席”是什么？\n四) “调味品”用来做什么？\n五) 中国菜的烹调方法有哪些？\n六) 介绍一下中国著名的酒类。\n七) 喝茶有什么用处？\n八) 中国神话反映什么？\nSection C\nAttempt any five questions. (150 字左右) (Marks: 5X5=25)\n一 你学过很多神话，请介绍其中一个。\n二 中国饮茶是一门艺术。请解释。\n三 中国茶叶分几大类？请解释。\n四 请介绍一下中国菜系。\n五 长城由几个部分组成的。请解释。\n六 中国龙和西方龙有什么相似的地方？有什么不同的地方？凤凰和龙有什么关系？\n七 请介绍一下中国的一个传统节日。\n八 介绍一下汉语。"
+}

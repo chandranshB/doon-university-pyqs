@@ -1,0 +1,170 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Sixth Semester- 2013",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. (German), Semester VI",
+  "course_code": "SLG-306",
+  "course_title": "German Linguistics",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION-A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Ergänzen Sie die Lücken aus:",
+          "marks": "(1 x 10 = 10)",
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "__________ eines Wortes ist die Gesamtheit der Kombinationsmöglichkeit des betreffenden Wortes.",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "__________ ist Art der Verknüpfung zweier oder mehrerer Ausdrücke, die in einem gegebenen Kontext die gleiche syntaktische Rolle spielen.",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "__________ ist Art der Verknüpfung zweier Sätze, wobei der eine syntaktisch in den anderen integriert ist.",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "__________ ist ein Spezialfall der Referenz. Mit Referenz meint man die sprachliche Bezugnahme auf __________, __________ und __________.",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "__________ bedeutet logische Grundlage des Satzes.",
+              "marks": null
+            },
+            {
+              "label": "6.",
+              "text": "__________ besteht zwischen Sätzen, wenn sie Bezug auf den gleichen Kontext oder gleiche Kontexte wahr sind.",
+              "marks": null
+            },
+            {
+              "label": "7.",
+              "text": "Aussagesatz, Fragesatz, Aufforderungssatz, Wunschsatz sind die __________.",
+              "marks": null
+            },
+            {
+              "label": "8.",
+              "text": "__________ sind wie das andere Wort ausgesprochen, unterscheidet sich aber in der Bedeutung.",
+              "marks": null
+            },
+            {
+              "label": "9.",
+              "text": "Gleiche Schreibweise und gleiche Aussprache aber unterschiedliche Bedeutung - __________.",
+              "marks": null
+            },
+            {
+              "label": "10.",
+              "text": "__________ als eine minimale kommunikative und kognitive Einheit der Mitteilung.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION-B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.2",
+          "text": "Was verstehen Sie unter dem Begriff Pragmatik? Wer und wann war die Pragmatik definiert? Was ist die Unterschied zwischen Pragmatik und Semantik?",
+          "marks": "(6)",
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "Erläutern Sie irgendwelche zwei Begriffe vom folgenden mit hilfe des Beispiel:",
+          "marks": "(6x2=12)",
+          "subquestions": []
+        },
+        {
+          "num": "1",
+          "text": "Valenz",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Dependenz Grammatik",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Generativ Notation",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.4",
+          "text": "Erläutern Sie den Begriff Semantik. Was sind die verschiedenen Formen der Semantik?",
+          "marks": "(6)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.5",
+          "text": "Was ist Sprache? Wie kann man dieser Begriff besser erklären? Was sind die Funktionen der Sprache?",
+          "marks": "(6)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION-C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.6",
+          "text": "Wie unterscheidet man im linguistischen Semantik die Semantische Relationen. Wie ist sie im Sinne von einer Sprache wichtig. Erläutern Sie?",
+          "marks": "(10)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "27-5-013"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "af54a5729e45",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 06/German Linguistics [slg-306(2013)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-17T20:24:55",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Sixth Semester- 2013\nSchool of Languages\nM.A. (German), Semester VI\nSLG-306\nGerman Linguistics\n3 Hours\n50\nSECTION-A\nQ.1 Ergänzen Sie die Lücken aus:\n1. __________ eines Wortes ist die Gesamtheit der Kombinationsmöglichkeit des betreffenden Wortes.\n2. __________ ist Art der Verknüpfung zweier oder mehrerer Ausdrücke, die in einem gegebenen Kontext die gleiche syntaktische Rolle spielen.\n3. __________ ist Art der Verknüpfung zweier Sätze, wobei der eine syntaktisch in den anderen integriert ist.\n4. __________ ist ein Spezialfall der Referenz. Mit Referenz meint man die sprachliche Bezugnahme auf __________, __________ und __________.\n5. __________ bedeutet logische Grundlage des Satzes.\n6. __________ besteht zwischen Sätzen, wenn sie Bezug auf den gleichen Kontext oder gleiche Kontexte wahr sind.\n7. Aussagesatz, Fragesatz, Aufforderungssatz, Wunschsatz sind die __________.\n8. __________ sind wie das andere Wort ausgesprochen, unterscheidet sich aber in der Bedeutung.\n9. Gleiche Schreibweise und gleiche Aussprache aber unterschiedliche Bedeutung - __________.\n10. __________ als eine minimale kommunikative und kognitive Einheit der Mitteilung.\nSECTION-B\nQ.2 Was verstehen Sie unter dem Begriff Pragmatik? Wer und wann war die Pragmatik definiert? Was ist die Unterschied zwischen Pragmatik und Semantik?\nQ.3 Erläutern Sie irgendwelche zwei Begriffe vom folgenden mit hilfe des Beispiel:\n1 Valenz\n2 Dependenz Grammatik\n3 Generativ Notation\nQ.4 Erläutern Sie den Begriff Semantik. Was sind die verschiedenen Formen der Semantik?\nQ.5 Was ist Sprache? Wie kann man dieser Begriff besser erklären? Was sind die Funktionen der Sprache?\nSECTION-C\nQ.6 Wie unterscheidet man im linguistischen Semantik die Semantische Relationen. Wie ist sie im Sinne von einer Sprache wichtig. Erläutern Sie?"
+}
