@@ -1,0 +1,158 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Second Semester, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Languages",
+  "program": "M.A Integrated Japanese",
+  "course_code": "SLJ-307",
+  "course_title": "Essay and Letter Writing",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1)",
+          "text": "正しい構造の文を作るにはどちらがいいですか。",
+          "marks": "(1点 × 3 = 3点)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1",
+              "text": "携帯電話の良い点は、 (A どこへでも持っていける / B どこへでも持っていけることだ)。",
+              "marks": null
+            },
+            {
+              "label": "2",
+              "text": "わたしの目標は、 (A. 期末試験で 100 点をとる / B. 期末試験で 100 点をとることだ)。",
+              "marks": null
+            },
+            {
+              "label": "3",
+              "text": "(A. 学内に犬が増えている / B. 学内に犬が増えているの) は問題である。",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2)",
+          "text": "次の文を完成させなさい。",
+          "marks": "(1点 × 4 = 4点)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1",
+              "text": "このプロジェクトを成功させるには、________________。",
+              "marks": null
+            },
+            {
+              "label": "2",
+              "text": "いつ________________わからない。",
+              "marks": null
+            },
+            {
+              "label": "3",
+              "text": "インドの食べ物が全て辛いかというと、________________。",
+              "marks": null
+            },
+            {
+              "label": "4",
+              "text": "日本人が必ずしも________________。まじめでない人もいる。",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2)",
+          "text": "下線の部分を書き換えて、正しい構造の文にしなさい。",
+          "marks": "(2点 × 4 = 8点)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "例",
+              "text": "わたしが今心配していることは、子供の犯罪が心配である。 → わたしが今心配していることは、子供の犯罪である。",
+              "marks": null
+            },
+            {
+              "label": "1",
+              "text": "わたしの予定は来月アメリカに行く。",
+              "marks": null
+            },
+            {
+              "label": "2",
+              "text": "地球上には今も大勢の子どもたちが教育を受けられない。",
+              "marks": null
+            },
+            {
+              "label": "3",
+              "text": "彼女のストレスの原因は会社の人間関係がよくないらしい。",
+              "marks": null
+            },
+            {
+              "label": "4",
+              "text": "わたしが本を読むのが好きなのは、子どものころ母がよく本を読んでくれたのだ。",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": null,
+      "questions": []
+    },
+    {
+      "heading": "SECTION: C – Composition",
+      "subheading": null,
+      "instructions": "次の A と B から、1 つ選び、350 字以上で意見を述べなさい。\n原稿用紙の右上に受験番号と選んだアルファベットを書くこと。\n(15 点)",
+      "questions": [
+        {
+          "num": "A",
+          "text": "あなたは、旅行するとき、誰かと一緒に旅をするのを好みますか。それとも、一人旅の方を好みますか。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "B",
+          "text": "もしあなたがしんで、もう一度生まれ変われるとしたら、男性を選びますか、女性を選びますか。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "31/03/2016"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 5,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 5 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "c5a04c078a92",
+  "source_path": "01_Question_Papers (PYQs)/Department of Japanese Studies/Semester 02/Essay and Letter writing [slj-307].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-18T00:09:23",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Second Semester, 2016\n2016\nSchool of Languages\nM.A Integrated Japanese\nSLJ-307\nEssay and Letter Writing\n2 Hours\n30\nSECTION: A\n1) 正しい構造の文を作るにはどちらがいいですか。\n1 携帯電話の良い点は、 (A どこへでも持っていける / B どこへでも持っていけることだ)。\n2 わたしの目標は、 (A. 期末試験で 100 点をとる / B. 期末試験で 100 点をとることだ)。\n3 (A. 学内に犬が増えている / B. 学内に犬が増えているの) は問題である。\n2) 次の文を完成させなさい。\n1 このプロジェクトを成功させるには、________________。\n2 いつ________________わからない。\n3 インドの食べ物が全て辛いかというと、________________。\n4 日本人が必ずしも________________。まじめでない人もいる。\n2) 下線の部分を書き換えて、正しい構造の文にしなさい。\n例 わたしが今心配していることは、子供の犯罪が心配である。 → わたしが今心配していることは、子供の犯罪である。\n1 わたしの予定は来月アメリカに行く。\n2 地球上には今も大勢の子どもたちが教育を受けられない。\n3 彼女のストレスの原因は会社の人間関係がよくないらしい。\n4 わたしが本を読むのが好きなのは、子どものころ母がよく本を読んでくれたのだ。\nSECTION: B\nSECTION: C – Composition\n次の A と B から、1 つ選び、350 字以上で意見を述べなさい。\n原稿用紙の右上に受験番号と選んだアルファベットを書くこと。\n(15 点)\nA あなたは、旅行するとき、誰かと一緒に旅をするのを好みますか。それとも、一人旅の方を好みますか。\nB もしあなたがしんで、もう一度生まれ変われるとしたら、男性を選びますか、女性を選びますか。"
+}

@@ -1,0 +1,180 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, First Semester, 2012",
+  "academic_year": null,
+  "school_department": "School of Environment & Natural Resources",
+  "program": "M.Sc. (Environmental Studies, Natural Resource Management)",
+  "course_code": "EGC – 572",
+  "course_title": "Global Environmental Issues",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt Questions from All Sections: A, B,C"
+  ],
+  "sections": [
+    {
+      "heading": "Section : A",
+      "subheading": "( Short Answer Type Questions to be answered in about 100 words Attempt any FIVE Questions.",
+      "instructions": "(Marks:2x 5=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Define the term global warming potential for various GHGs?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Kyoto protocol has provided different mechanism for achieving GHGs reduction to developed countries, how they are important for developed & developing countries?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What are the per capita GHGs contributions by various developed and developing countries?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Discuss the role of acid rain on Nutrient cycling and Environment?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Discuss in brief about Agenda 21.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Discuss in details about the effect of global warming on Earth.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Write about on Brundtland Commission for Sustainable development.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section : B",
+      "subheading": "( Long Answer Type Questions to be answered in about 400 words Attempt any FOUR Questions.",
+      "instructions": "(Marks:5x 4=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Give detail list of various vulnerable sectors directly affected by the climate change.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Discuss the effects on Carbon Cycle due to human interventions.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "How Biodiversity loss is linked with climate change phenomenon?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Give brief notes on Stockholm Convention on Persistent Organic Pollutants (POPs), Basel convention, and Rotterdam convention.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Write short account on Silent spring, An Inconvenient Truth, The Montreal Protocol, The Vienna Convention?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Give brief notes on Convention on biological diversity, Nagoya protocol, and Cartagena protocol?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section : C",
+      "subheading": "( Long Answer Type Questions to be answered in about 750 words Attempt any TWO Questions.",
+      "instructions": "(Marks: 10x 2=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What are the various drivers for climate change, Biodiversity loss and Ozone depletion? How they are interlinked?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Discuss the role of green house effect on Earth for life. What are the various GHGs, their emission sources and role in climate change?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Describe the role and mechanism of paddy field, forest fire, refrigerating industries, deforestation, and refuge combustion in climate change phenomenon?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Discuss in details about UNFCCC, Kyoto protocol to the UNFCCC with specific views on Doha conference?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "61/R/2012"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "96015acc34ff",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 01/Global Environmental Issues [egc-572].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-18T00:07:41",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, First Semester, 2012\nSchool of Environment & Natural Resources\nM.Sc. (Environmental Studies, Natural Resource Management)\nEGC – 572\nGlobal Environmental Issues\n3Hours\n50\nNote: Attempt Questions from All Sections: A, B,C\nSection : A\n( Short Answer Type Questions to be answered in about 100 words Attempt any FIVE Questions.\n(Marks:2x 5=10)\n1 Define the term global warming potential for various GHGs?\n2 Kyoto protocol has provided different mechanism for achieving GHGs reduction to developed countries, how they are important for developed & developing countries?\n3 What are the per capita GHGs contributions by various developed and developing countries?\n4 Discuss the role of acid rain on Nutrient cycling and Environment?\n5 Discuss in brief about Agenda 21.\n6 Discuss in details about the effect of global warming on Earth.\n7 Write about on Brundtland Commission for Sustainable development.\nSection : B\n( Long Answer Type Questions to be answered in about 400 words Attempt any FOUR Questions.\n(Marks:5x 4=20)\n1 Give detail list of various vulnerable sectors directly affected by the climate change.\n2 Discuss the effects on Carbon Cycle due to human interventions.\n3 How Biodiversity loss is linked with climate change phenomenon?\n4 Give brief notes on Stockholm Convention on Persistent Organic Pollutants (POPs), Basel convention, and Rotterdam convention.\n5 Write short account on Silent spring, An Inconvenient Truth, The Montreal Protocol, The Vienna Convention?\n6 Give brief notes on Convention on biological diversity, Nagoya protocol, and Cartagena protocol?\nSection : C\n( Long Answer Type Questions to be answered in about 750 words Attempt any TWO Questions.\n(Marks: 10x 2=20)\n1 What are the various drivers for climate change, Biodiversity loss and Ozone depletion? How they are interlinked?\n2 Discuss the role of green house effect on Earth for life. What are the various GHGs, their emission sources and role in climate change?\n3 Describe the role and mechanism of paddy field, forest fire, refrigerating industries, deforestation, and refuge combustion in climate change phenomenon?\n4 Discuss in details about UNFCCC, Kyoto protocol to the UNFCCC with specific views on Doha conference?"
+}

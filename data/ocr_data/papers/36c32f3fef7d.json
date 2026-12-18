@@ -1,0 +1,256 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Fourth Semester-2013",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A Integrated (Chinese)",
+  "course_code": "SLC- 209",
+  "course_title": "Introduction to Chinese Culture-II",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt all the questions"
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Attempt all questions. (Marks: 20X0.5=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "填空:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "一",
+              "text": "武术又称“功夫”，是__________和__________的技术。",
+              "marks": null
+            },
+            {
+              "label": "二",
+              "text": "京剧的表现手段是__________，__________，__________四个方面。",
+              "marks": null
+            },
+            {
+              "label": "三",
+              "text": "__________是中国最早的长篇历史小说。",
+              "marks": null
+            },
+            {
+              "label": "四",
+              "text": "唐代最著名的三大诗人是__________，__________，__________。",
+              "marks": null
+            },
+            {
+              "label": "五",
+              "text": "中国瓷器的主要品种是__________，__________，__________。",
+              "marks": null
+            },
+            {
+              "label": "六",
+              "text": "汉字的造字方法有__________，__________，和__________。",
+              "marks": null
+            },
+            {
+              "label": "七",
+              "text": "__________是孙武写的一部军事名著。",
+              "marks": null
+            },
+            {
+              "label": "八",
+              "text": "__________是战国后期的一位思想家，法家学派的集大成者。——__________一书是他总结法家思想的成果。",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt all questions. (Marks: 10X2=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "回答下列问题：（请选十个）（100 字左右）",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "一",
+              "text": "什么是“文房四宝”？",
+              "marks": null
+            },
+            {
+              "label": "二",
+              "text": "诗经是什么？",
+              "marks": null
+            },
+            {
+              "label": "三",
+              "text": "中国四大发明是什么？",
+              "marks": null
+            },
+            {
+              "label": "四",
+              "text": "张骞是谁？",
+              "marks": null
+            },
+            {
+              "label": "五",
+              "text": "乐府民歌的双壁是什么？",
+              "marks": null
+            },
+            {
+              "label": "六",
+              "text": "田园诗和边塞诗？",
+              "marks": null
+            },
+            {
+              "label": "七",
+              "text": "墨子的主要思想包括什么内容/?",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "八",
+          "text": "中国四大石窟是哪些？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "九",
+          "text": "白居易的诗歌有什么艺术特点？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "十",
+          "text": "“唐僧取经”指的是什么？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "十一",
+          "text": "中国古代哲学有“天人合一”的学说，有什么意思/？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "十二",
+          "text": "清代最优秀的短篇小说是什么？是谁写的？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "十三",
+          "text": "武术十分讲究“形神兼备”，请说明它的含义。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "十四",
+          "text": "楚辞的艺术特点有哪些？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "十五",
+          "text": "什么是兵马俑？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C: Attempt all questions.",
+      "subheading": null,
+      "instructions": "(Marks: 5X4=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "回答下列问题：（请选五个）（500 字左右）",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "一",
+              "text": "介绍一下武术的种类。",
+              "marks": null
+            },
+            {
+              "label": "二",
+              "text": "道家的主要思想家有谁？他们的主要思想是什么？",
+              "marks": null
+            },
+            {
+              "label": "三",
+              "text": "简单谈谈李白诗与杜甫诗的不同艺术风格。",
+              "marks": null
+            },
+            {
+              "label": "四",
+              "text": "介绍一下丝绸之路。",
+              "marks": null
+            },
+            {
+              "label": "五",
+              "text": "孔子是谁？他的的政治和教育思想是什么？",
+              "marks": null
+            },
+            {
+              "label": "六",
+              "text": "京剧各种角色的化装是不一样的。请解释。",
+              "marks": null
+            },
+            {
+              "label": "七",
+              "text": "明清两代出现的四大文学名著是什么？请介绍其中一个。",
+              "marks": null
+            },
+            {
+              "label": "八",
+              "text": "请介绍一下宋词",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "29-5-2013"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "36c32f3fef7d",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 04/Introduction to Chinese Culture-II [slc-209(2013)]_217.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-17T23:48:10",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Fourth Semester-2013\nSchool of Languages\nM.A Integrated (Chinese)\nSLC- 209\nIntroduction to Chinese Culture-II\n3 Hours\n50\nNote: Attempt all the questions\nSection A\nAttempt all questions. (Marks: 20X0.5=10)\n1 填空:\n一 武术又称“功夫”，是__________和__________的技术。\n二 京剧的表现手段是__________，__________，__________四个方面。\n三 __________是中国最早的长篇历史小说。\n四 唐代最著名的三大诗人是__________，__________，__________。\n五 中国瓷器的主要品种是__________，__________，__________。\n六 汉字的造字方法有__________，__________，和__________。\n七 __________是孙武写的一部军事名著。\n八 __________是战国后期的一位思想家，法家学派的集大成者。——__________一书是他总结法家思想的成果。\nSection B\nAttempt all questions. (Marks: 10X2=20)\n1 回答下列问题：（请选十个）（100 字左右）\n一 什么是“文房四宝”？\n二 诗经是什么？\n三 中国四大发明是什么？\n四 张骞是谁？\n五 乐府民歌的双壁是什么？\n六 田园诗和边塞诗？\n七 墨子的主要思想包括什么内容/?\n八 中国四大石窟是哪些？\n九 白居易的诗歌有什么艺术特点？\n十 “唐僧取经”指的是什么？\n十一 中国古代哲学有“天人合一”的学说，有什么意思/？\n十二 清代最优秀的短篇小说是什么？是谁写的？\n十三 武术十分讲究“形神兼备”，请说明它的含义。\n十四 楚辞的艺术特点有哪些？\n十五 什么是兵马俑？\nSection C: Attempt all questions.\n(Marks: 5X4=20)\n1 回答下列问题：（请选五个）（500 字左右）\n一 介绍一下武术的种类。\n二 道家的主要思想家有谁？他们的主要思想是什么？\n三 简单谈谈李白诗与杜甫诗的不同艺术风格。\n四 介绍一下丝绸之路。\n五 孔子是谁？他的的政治和教育思想是什么？\n六 京剧各种角色的化装是不一样的。请解释。\n七 明清两代出现的四大文学名著是什么？请介绍其中一个。\n八 请介绍一下宋词"
+}

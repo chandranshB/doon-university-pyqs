@@ -1,0 +1,202 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2017 (Xth Semester)",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A Integrated (Chinese)",
+  "course_code": "SLC-511",
+  "course_title": "Selected Readings in Modern and Contemporary Chinese Literature-IV",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "Answer all the questions.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "用汉语解释下列词语 （选五个）。",
+          "marks": "5X1=5",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "一)",
+              "text": "说长道短",
+              "marks": null
+            },
+            {
+              "label": "二)",
+              "text": "恍然大悟",
+              "marks": null
+            },
+            {
+              "label": "三)",
+              "text": "接二连三",
+              "marks": null
+            },
+            {
+              "label": "四)",
+              "text": "自言自语",
+              "marks": null
+            },
+            {
+              "label": "五)",
+              "text": "无精打采",
+              "marks": null
+            },
+            {
+              "label": "六)",
+              "text": "习以为常",
+              "marks": null
+            },
+            {
+              "label": "七)",
+              "text": "远走高飞",
+              "marks": null
+            },
+            {
+              "label": "八)",
+              "text": "兴高采烈",
+              "marks": null
+            },
+            {
+              "label": "九)",
+              "text": "谈情说爱",
+              "marks": null
+            },
+            {
+              "label": "十)",
+              "text": "手忙脚乱",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "text": "谁对谁说？ 为什么？",
+          "marks": "7X1=7",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "一)",
+              "text": "“我的民办教师被下了！”",
+              "marks": null
+            },
+            {
+              "label": "二)",
+              "text": "“你打扮得象新女婿一样，干啥去了？”",
+              "marks": null
+            },
+            {
+              "label": "三)",
+              "text": "“加林，你进步真大呀！”",
+              "marks": null
+            },
+            {
+              "label": "四)",
+              "text": "“我早骂过了！我在他本人面前也敢骂！”",
+              "marks": null
+            },
+            {
+              "label": "五)",
+              "text": "“牙好牙坏是天生的，和刷不刷有屁相干！”",
+              "marks": null
+            },
+            {
+              "label": "六)",
+              "text": "“我早看出来了！谁说他们鬼混呢？年轻人相好，这有什么？”",
+              "marks": null
+            },
+            {
+              "label": "七)",
+              "text": "“巧珍给我做下丢脸事了！”",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "Answer any three of the following questions. (Marks: 3X6=18)",
+      "questions": [
+        {
+          "num": "一",
+          "text": "“这个打击对这个家庭来说显然是严重的”，这里指什么打击？这打击怎么影响这个家庭？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "二",
+          "text": "随着经济改革农村政策的变化对这个高家村有什么影响？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "三",
+          "text": "高加林到集市去卖蒸馍时，他碰到了谁，发生了什么？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "四",
+          "text": "高家村的农村人不讲卫生，很愚昧。请举例说明。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "五",
+          "text": "请简谈《人生》这部小说里你最喜欢的人物。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "六",
+          "text": "高加林和巧珍的爱情观有什么不同？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "七",
+          "text": "高加林出于一个农民家但不想当个农民，最后不得不去地里劳动，他心理状态如何？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "23/3/17"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "d364554cfc76",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 10/Selected Readings in Modern and Contemporary Chinese Literature-IV [SLC 511]_1384.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-17T23:41:25",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2017 (Xth Semester)\nSchool of Languages\nM.A Integrated (Chinese)\nSLC-511\nSelected Readings in Modern and Contemporary Chinese Literature-IV\n2 Hours\n30\nSECTION A\nAnswer all the questions.\n1 用汉语解释下列词语 （选五个）。\n一) 说长道短\n二) 恍然大悟\n三) 接二连三\n四) 自言自语\n五) 无精打采\n六) 习以为常\n七) 远走高飞\n八) 兴高采烈\n九) 谈情说爱\n十) 手忙脚乱\n2 谁对谁说？ 为什么？\n一) “我的民办教师被下了！”\n二) “你打扮得象新女婿一样，干啥去了？”\n三) “加林，你进步真大呀！”\n四) “我早骂过了！我在他本人面前也敢骂！”\n五) “牙好牙坏是天生的，和刷不刷有屁相干！”\n六) “我早看出来了！谁说他们鬼混呢？年轻人相好，这有什么？”\n七) “巧珍给我做下丢脸事了！”\nSECTION A\nAnswer any three of the following questions. (Marks: 3X6=18)\n一 “这个打击对这个家庭来说显然是严重的”，这里指什么打击？这打击怎么影响这个家庭？\n二 随着经济改革农村政策的变化对这个高家村有什么影响？\n三 高加林到集市去卖蒸馍时，他碰到了谁，发生了什么？\n四 高家村的农村人不讲卫生，很愚昧。请举例说明。\n五 请简谈《人生》这部小说里你最喜欢的人物。\n六 高加林和巧珍的爱情观有什么不同？\n七 高加林出于一个农民家但不想当个农民，最后不得不去地里劳动，他心理状态如何？"
+}

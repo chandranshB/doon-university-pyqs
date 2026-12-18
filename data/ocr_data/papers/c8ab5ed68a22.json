@@ -1,0 +1,76 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, 2017",
+  "academic_year": null,
+  "school_department": "Department of Spanish Studies, School of Languages",
+  "program": "M.A. Integrated Spanish Semester Vth",
+  "course_code": "SLS-303",
+  "course_title": "Spanish for Specific Means I",
+  "time_allowed": null,
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": "CONVERSACION En PPT MARKS 50",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Música I y II",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Comercio III",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Turismo II.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "location": "header",
+      "printed_text": "Semester [struck through text]",
+      "corrected_text": "Semester Vth",
+      "kind": "handwritten_override",
+      "likely_intent": "genuine_correction"
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "14-12-2017"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "minor_errata",
+    "score": 94,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [
+      "'Semester [struck through text]' corrected to 'Semester Vth' in scan (header)"
+    ],
+    "warnings": []
+  },
+  "id": "c8ab5ed68a22",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 05/Spanish for Specific Means I [SLS-303].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-18T00:06:08",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, 2017\nDepartment of Spanish Studies, School of Languages\nM.A. Integrated Spanish Semester Vth\nSLS-303\nSpanish for Specific Means I\n50\nCONVERSACION En PPT MARKS 50\n1. Música I y II\n2. Comercio III\n3. Turismo II."
+}

@@ -1,0 +1,166 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Third Semester Examination, 2014",
+  "academic_year": "2014",
+  "school_department": "School of Social Sciences",
+  "program": "Msc.Economics Integrated",
+  "course_code": "SSEI-221",
+  "course_title": "Public Economics",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt All Questions from Sections A & Section B & any two questions from Section C"
+  ],
+  "sections": [
+    {
+      "heading": "Section A (Do not write more than 20-25 words)",
+      "subheading": null,
+      "instructions": "(1*5=5)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Who are free riders?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Under specific case, if nobody holds the property rights of the property, what is it called? Give an example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Why Coordination failure does occur?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "In an exchange economy, the economy is explained with the help of ____________.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Does a multilateral trade beneficial than a bilateral trade? How?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B (Do not write more than than 100 words)",
+      "subheading": null,
+      "instructions": "(4*2.5=10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "A market system is assumed to bring up efficient outcomes. Is there a possibility where the condition does not hold? Explain in detail",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "How do the two theorems used in welfare economics differ to each other?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Giving examples explain the types of goods with respect to their characteristics present.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Information & knowledge plays an important role in any era, how can you relate its importance to the market? Lacking such information would lead to what consequences? Giving example explain such a condition. Also tell what kind of information is required?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C Long answer type questions",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What do you understand by the term 'Pareto optimality'? In the given example below, how will we find whether an allocation between three friends is Pareto optimal or not? Steve, John & Mac are three friends who have different preferences, Steve prefers W allocation the most, allocation Y & X at the second preference and Z the least preferred choice of allocation. John's preference list was different to that of Steve, in the way that he was indifferent to choose X, W & Z in his first preference & Y as the next best allocation. Mac's preference list had equivalent preference for X & Z at first place, W as the second preferred choice& Y as the least preferred allocation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Given a budget constraint, explain diagrammatically how will be determining a condition of competitive equilibrium in which the price is a market clearing one. (Assume a two commodity & two people in an exchange economy). Also explain the properties of the market that prevails.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Using redistribution policy, government assumes to create social welfare & decrease economic efficiency loss. How far do you agree with the statement?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "location": "header",
+      "printed_text": "SSEI-221",
+      "corrected_text": "SSEI-221",
+      "kind": "handwritten_override",
+      "likely_intent": "genuine_correction"
+    },
+    {
+      "location": "header",
+      "printed_text": "2014",
+      "corrected_text": "2014",
+      "kind": "handwritten_override",
+      "likely_intent": "genuine_correction"
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "29/9/2014",
+    "2-10"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 15,
+    "declared_max_marks": 30,
+    "header_errata": [
+      "'SSEI-221' corrected to 'SSEI-221' in scan (header)",
+      "'2014' corrected to '2014' in scan (header)"
+    ],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 15 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "7b30c21a4314",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 03/Public Economics [ssei-210].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-18T00:05:31",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nThird Semester Examination, 2014\n2014\nSchool of Social Sciences\nMsc.Economics Integrated\nSSEI-221\nPublic Economics\n2 Hours\n30\nAttempt All Questions from Sections A & Section B & any two questions from Section C\nSection A (Do not write more than 20-25 words)\n(1*5=5)\n1. Who are free riders?\n2. Under specific case, if nobody holds the property rights of the property, what is it called? Give an example.\n3. Why Coordination failure does occur?\n4. In an exchange economy, the economy is explained with the help of ____________.\n5. Does a multilateral trade beneficial than a bilateral trade? How?\nSection B (Do not write more than than 100 words)\n(4*2.5=10)\n1. A market system is assumed to bring up efficient outcomes. Is there a possibility where the condition does not hold? Explain in detail\n2. How do the two theorems used in welfare economics differ to each other?\n3. Giving examples explain the types of goods with respect to their characteristics present.\n4. Information & knowledge plays an important role in any era, how can you relate its importance to the market? Lacking such information would lead to what consequences? Giving example explain such a condition. Also tell what kind of information is required?\nSection C Long answer type questions\n1. What do you understand by the term 'Pareto optimality'? In the given example below, how will we find whether an allocation between three friends is Pareto optimal or not? Steve, John & Mac are three friends who have different preferences, Steve prefers W allocation the most, allocation Y & X at the second preference and Z the least preferred choice of allocation. John's preference list was different to that of Steve, in the way that he was indifferent to choose X, W & Z in his first preference & Y as the next best allocation. Mac's preference list had equivalent preference for X & Z at first place, W as the second preferred choice& Y as the least preferred allocation.\n2. Given a budget constraint, explain diagrammatically how will be determining a condition of competitive equilibrium in which the price is a market clearing one. (Assume a two commodity & two people in an exchange economy). Also explain the properties of the market that prevails.\n3. Using redistribution policy, government assumes to create social welfare & decrease economic efficiency loss. How far do you agree with the statement?"
+}

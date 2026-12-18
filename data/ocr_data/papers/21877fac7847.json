@@ -1,0 +1,197 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination, 2016",
+  "academic_year": null,
+  "school_department": "School of Management",
+  "program": "IMBA-5 yrs 2nd Sem",
+  "course_code": "IMBA 202",
+  "course_title": "Management Accounting",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION- A",
+      "subheading": null,
+      "instructions": "(10*1=10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Estimate the cash requirement of a Fruit Co. for June 2012 on the basis of data given below:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "Sales February - Rs. 25,000 March - Rs. 20,000 April to June - Rs. 30,000 per month",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "Fruits are always bought for cash to avail of the cash discount of 5%. The purchase budget for the second quarter (April-June) was Rs. 15,000 per month @ Re. 1 per basket.",
+              "marks": null
+            },
+            {
+              "label": "(iii)",
+              "text": "Wages and salaries for second quarter were budgeted at Rs. 5, 000 per month.",
+              "marks": null
+            },
+            {
+              "label": "(iv)",
+              "text": "Manufacturing & other expenses for the quarter: Cash expenses - Rs. 4500 Depreciation - Rs. 7500 Selling expenses - Rs. 3000 Administrative Expenses- Rs. 2000 (in April & May only)",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION- B",
+      "subheading": null,
+      "instructions": "(2.5*4=10)",
+      "questions": [
+        {
+          "num": "2.",
+          "text": "Write short notes on any 4:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Marginal costing Vs Absorption Costing",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Master budget",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Sales budget",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "Types of cost",
+              "marks": null
+            },
+            {
+              "label": "(e)",
+              "text": "Break Even point",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION- C",
+      "subheading": null,
+      "instructions": "(5*2=10) Attempt any two:",
+      "questions": [
+        {
+          "num": "3.",
+          "text": "From the following find out:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "Profit-Volume ratio",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "Break-even point",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "(iii)",
+          "text": "Sales for 40% P/V ratio",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(iv)",
+          "text": "Margin of safety from the sales of Rs. 3,00,000",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(v)",
+          "text": "Net profit From the sales of Rs. 3,00,000 Position of a company for the year 2014 is as under:",
+          "marks": null,
+          "table_markdown": "| | (Rs.) |\n|---|---|\n| Sales | 2, 00,000 |\n| Variable overheads | 1, 50,000 |\n| Gross profit | 50,000 |\n| Fixed Overheads | 15,000 |\n| Net profit | 35,000 |",
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "What do you understand by management accounting? How does it differ from financial accounting?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Define ‘Budget’, ‘Budgeting’ and ‘Budgeting Control’. Mention the salient features of an effective budgeting system?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "A factory is currently working to 50% capacity and produces 10,000 units. Estimate the profits of the company when it works at 60% & 80% capacity.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "At 60% working, raw material cost increases by 2% and selling price falls by 2%.",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "At 80% working, raw material cost increases by 5% and selling price falls by 5%.",
+              "marks": null
+            },
+            {
+              "label": "(iii)",
+              "text": "At 50% capacity working, the product costs Rs. 180 per unit and is sold at Rs. 200 per unit. The unit cost of Rs. 180 is made up as follows:",
+              "marks": null,
+              "table_markdown": "| | Rs. |\n|---|---|\n| Raw Material | 100 |\n| Labor | 30 |\n| Factory Overhead | 30 (40% Fixed) |\n| Administrative Overhead | 20 (50% Fixed) |"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "1/04/2016"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "21877fac7847",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 02/Management Accounting [imba-202]_299.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-18T00:11:39",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination, 2016\nSchool of Management\nIMBA-5 yrs 2nd Sem\nIMBA 202\nManagement Accounting\n2 Hours\n30\nSECTION- A\n(10*1=10)\n1. Estimate the cash requirement of a Fruit Co. for June 2012 on the basis of data given below:\n(i) Sales February - Rs. 25,000 March - Rs. 20,000 April to June - Rs. 30,000 per month\n(ii) Fruits are always bought for cash to avail of the cash discount of 5%. The purchase budget for the second quarter (April-June) was Rs. 15,000 per month @ Re. 1 per basket.\n(iii) Wages and salaries for second quarter were budgeted at Rs. 5, 000 per month.\n(iv) Manufacturing & other expenses for the quarter: Cash expenses - Rs. 4500 Depreciation - Rs. 7500 Selling expenses - Rs. 3000 Administrative Expenses- Rs. 2000 (in April & May only)\nSECTION- B\n(2.5*4=10)\n2. Write short notes on any 4:\n(a) Marginal costing Vs Absorption Costing\n(b) Master budget\n(c) Sales budget\n(d) Types of cost\n(e) Break Even point\nSECTION- C\n(5*2=10) Attempt any two:\n3. From the following find out:\n(i) Profit-Volume ratio\n(ii) Break-even point\n(iii) Sales for 40% P/V ratio\n(iv) Margin of safety from the sales of Rs. 3,00,000\n(v) Net profit From the sales of Rs. 3,00,000 Position of a company for the year 2014 is as under:\n| | (Rs.) |\n|---|---|\n| Sales | 2, 00,000 |\n| Variable overheads | 1, 50,000 |\n| Gross profit | 50,000 |\n| Fixed Overheads | 15,000 |\n| Net profit | 35,000 |\n4. What do you understand by management accounting? How does it differ from financial accounting?\n5. Define ‘Budget’, ‘Budgeting’ and ‘Budgeting Control’. Mention the salient features of an effective budgeting system?\n6. A factory is currently working to 50% capacity and produces 10,000 units. Estimate the profits of the company when it works at 60% & 80% capacity.\n(i) At 60% working, raw material cost increases by 2% and selling price falls by 2%.\n(ii) At 80% working, raw material cost increases by 5% and selling price falls by 5%.\n(iii) At 50% capacity working, the product costs Rs. 180 per unit and is sold at Rs. 200 per unit. The unit cost of Rs. 180 is made up as follows:"
+}

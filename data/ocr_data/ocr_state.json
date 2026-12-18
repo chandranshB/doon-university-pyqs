@@ -10800,6 +10800,138 @@
       "questions": 19,
       "duration_sec": 735.5,
       "updated_at": "2026-12-17T20:56:31"
+    },
+    "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 10/Selected Readings in Modern and Contemporary Chinese Literature-IV [SLC 511]_1384.pdf": {
+      "id": "d364554cfc76",
+      "sha256": "e9bfdc5661b4e8b6",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 9,
+      "duration_sec": 45.8,
+      "updated_at": "2026-12-17T23:41:25"
+    },
+    "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 09/Introduction to Interpretation [SLS-503].pdf": {
+      "id": "5ab94ad8ddc4",
+      "sha256": "fa8ad942c665eeda",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 1,
+      "questions": 1,
+      "duration_sec": 155.6,
+      "updated_at": "2026-12-17T23:44:00"
+    },
+    "01_Question_Papers (PYQs)/Department of German Studies/Semester 04/Cultural History of Europe [slg-210(2013)].pdf": {
+      "id": "6d1dcec431a3",
+      "sha256": "0df61d544f3a809e",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 10,
+      "duration_sec": 66.9,
+      "updated_at": "2026-12-17T23:45:07"
+    },
+    "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 04/Introduction to Chinese Culture-II [slc-209(2013)]_217.pdf": {
+      "id": "36c32f3fef7d",
+      "sha256": "cfcb7fe53eabefa9",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 11,
+      "duration_sec": 183.3,
+      "updated_at": "2026-12-17T23:48:10"
+    },
+    "01_Question_Papers (PYQs)/Department of Economics/Semester 03/Public Economics [ssei-210].pdf": {
+      "id": "7b30c21a4314",
+      "sha256": "44cac2cc61e23838",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 1,
+      "questions": 12,
+      "duration_sec": 1040.8,
+      "updated_at": "2026-12-18T00:05:31"
+    },
+    "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 05/Spanish for Specific Means I [SLS-303].pdf": {
+      "id": "c8ab5ed68a22",
+      "sha256": "ab0fb9537209aa44",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 1,
+      "questions": 3,
+      "duration_sec": 36.8,
+      "updated_at": "2026-12-18T00:06:08"
+    },
+    "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 04/Hispanic World_Culture and Civilization-II [lel-441]_679.pdf": {
+      "id": "144f077b94c7",
+      "sha256": "ac60d08f6673fceb",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 23,
+      "duration_sec": 67.9,
+      "updated_at": "2026-12-18T00:07:16"
+    },
+    "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 01/Global Environmental Issues [egc-572].pdf": {
+      "id": "96015acc34ff",
+      "sha256": "ff64a1d990124ae5",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 1,
+      "questions": 17,
+      "duration_sec": 24.6,
+      "updated_at": "2026-12-18T00:07:41"
+    },
+    "01_Question_Papers (PYQs)/Department of Japanese Studies/Semester 02/Essay and Letter writing [slj-307].pdf": {
+      "id": "c5a04c078a92",
+      "sha256": "8e3f9657f81e37c0",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 5,
+      "duration_sec": 102.3,
+      "updated_at": "2026-12-18T00:09:23"
+    },
+    "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 02/Management Accounting [imba-202]_299.pdf": {
+      "id": "21877fac7847",
+      "sha256": "ae89846af6c83577",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 9,
+      "duration_sec": 135.6,
+      "updated_at": "2026-12-18T00:11:39"
+    },
+    "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 02/Management Accounting [imba-202]_647.pdf": {
+      "id": "2b3bb598d77c",
+      "sha256": "ae89846af6c83577",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 9,
+      "duration_sec": 1078.3,
+      "updated_at": "2026-12-18T00:29:37"
     }
   }
 }
