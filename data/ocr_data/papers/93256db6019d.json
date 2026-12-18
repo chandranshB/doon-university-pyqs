@@ -1,0 +1,171 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Term Examination, Fifth Semester, 2014",
+  "academic_year": null,
+  "school_department": "School of Communication",
+  "program": "M.A. (5 Years Integrated) Communication",
+  "course_code": "COMM – 304",
+  "course_title": "Print Design & Production",
+  "time_allowed": "2 Hours",
+  "max_marks": "30 + Activity (20)",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A, B, C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "(Marks: 3x3=9)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "You are printing a 24 page folder with a separate cover. How many pages are you printing?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "16",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "20",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "24",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "12",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2.",
+          "text": "How would you explain pink color to a blind person.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Johann Guttenberg:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "invented the printing press",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "created the first cast metal type",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "published a two-volume Bible using the new technology",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "none of the above",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(Short Answer Type Questions to be answered in about 150 words) (Marks: 3x7=21)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "'Sometimes 'You Win' Sometimes-You Learn', What Type face/Fonts would you use for expressing the above quote(s), attempt any one.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Give a brief account of the font(s) you prefer most of the times while writing your name online and offline.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "How 'Eye Movement Theory' does plays an important role in planning an interesting page.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "1",
+          "text": "Explain with the help of sketching the newspaper's front page lay-out with the following: (Attached is the blank A-4 sheet)",
+          "marks": "(20)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "•",
+              "text": "Six news stories (reports, article, feature),",
+              "marks": null
+            },
+            {
+              "label": "•",
+              "text": "Two pictures (Stand Alone pix and News Picture),",
+              "marks": null
+            },
+            {
+              "label": "•",
+              "text": "Two mug shots,",
+              "marks": null
+            },
+            {
+              "label": "•",
+              "text": "Blurbs (as per the requirements)",
+              "marks": null
+            },
+            {
+              "label": "•",
+              "text": "Any other addition that may enhance balancing and look of the layout",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "21-12-2015"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "93256db6019d",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 05/Print Design and Production [comm-304].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-18T03:04:42",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Term Examination, Fifth Semester, 2014\nSchool of Communication\nM.A. (5 Years Integrated) Communication\nCOMM – 304\nPrint Design & Production\n2 Hours\n30 + Activity (20)\nNote: Attempt All Questions from Sections A, B, C.\nSECTION: A\n(Marks: 3x3=9)\n1. You are printing a 24 page folder with a separate cover. How many pages are you printing?\n1. 16\n2. 20\n3. 24\n4. 12\n2. How would you explain pink color to a blind person.\n3. Johann Guttenberg:\na. invented the printing press\nb. created the first cast metal type\nc. published a two-volume Bible using the new technology\nd. none of the above\nSECTION: B\n(Short Answer Type Questions to be answered in about 150 words) (Marks: 3x7=21)\n1. 'Sometimes 'You Win' Sometimes-You Learn', What Type face/Fonts would you use for expressing the above quote(s), attempt any one.\n2. Give a brief account of the font(s) you prefer most of the times while writing your name online and offline.\n3. How 'Eye Movement Theory' does plays an important role in planning an interesting page.\n1 Explain with the help of sketching the newspaper's front page lay-out with the following: (Attached is the blank A-4 sheet)\n• Six news stories (reports, article, feature),\n• Two pictures (Stand Alone pix and News Picture),\n• Two mug shots,\n• Blurbs (as per the requirements)\n• Any other addition that may enhance balancing and look of the layout"
+}

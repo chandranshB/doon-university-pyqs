@@ -1,0 +1,151 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Mid Term Examination March, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Languages",
+  "program": "MA Integrated (Chinese)",
+  "course_code": "SLC-10β",
+  "course_title": "Comprehension-II",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt all questions section from A,B and C"
+  ],
+  "sections": [
+    {
+      "heading": "Section –A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Make sentences using the expressions given below:",
+          "marks": "1x6=6",
+          "subquestions": [
+            {
+              "label": "a",
+              "text": "心里很着急",
+              "marks": null
+            },
+            {
+              "label": "b",
+              "text": "又高又大",
+              "marks": null
+            },
+            {
+              "label": "c",
+              "text": "一点儿累",
+              "marks": null
+            },
+            {
+              "label": "d",
+              "text": "吃晚饭",
+              "marks": null
+            },
+            {
+              "label": "e",
+              "text": "不怕辛苦不怕困难",
+              "marks": null
+            },
+            {
+              "label": "f",
+              "text": "身体不太好",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section-B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Write a good paragraph in Chinese using certain vocabularies such as 起床, 洗澡, 早饭, 午饭, 晚饭, 作业, 看电影, 看电视, 看报纸, 玩儿玩儿儿和谈谈:",
+          "marks": "1x7=7",
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Translate the following sentences in English:",
+          "marks": "1x7=7",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section- C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Translate the following paragraph in to Chinese:\n\nChina is a socialist country. The capital of China is Beijing. China became a socialist country on 1st October 1949. Mao and Deng are the most popular leader of modern China. Culturally, India and China are almost same. China and Pakistan's relationship is good. In 2015 Chinese leader Xi Jinping visited India and Indian Prime Minister Mr. Modi also visited China. I have a plan to visit China after two-three years.",
+          "marks": "1x5=5",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Answer the following questions in Chinese:",
+          "marks": "1x5=5",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1",
+              "text": "中国是什么样的国家？",
+              "marks": null
+            },
+            {
+              "label": "2",
+              "text": "现在谁是中国的领导？",
+              "marks": null
+            },
+            {
+              "label": "3",
+              "text": "现在都安大学的校长是谁？",
+              "marks": null
+            },
+            {
+              "label": "4",
+              "text": "现在中印关系怎么样？",
+              "marks": null
+            },
+            {
+              "label": "5",
+              "text": "你喜欢都安大学还是尼赫鲁大学为什么？",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "4 -4 -2016",
+    "12. T.0"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "5f13147612ac",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 02/Comprehension-II [slc-108(4.4.2016)]_369.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-18T03:25:03",
+  "plain_text": "Doon University\nMid Term Examination March, 2016\n2016\nSchool of Languages\nMA Integrated (Chinese)\nSLC-10β\nComprehension-II\n2 hours\n30\nAttempt all questions section from A,B and C\nSection –A\n1 Make sentences using the expressions given below:\na 心里很着急\nb 又高又大\nc 一点儿累\nd 吃晚饭\ne 不怕辛苦不怕困难\nf 身体不太好\nSection-B\n1 Write a good paragraph in Chinese using certain vocabularies such as 起床, 洗澡, 早饭, 午饭, 晚饭, 作业, 看电影, 看电视, 看报纸, 玩儿玩儿儿和谈谈:\n2 Translate the following sentences in English:\nSection- C\n1 Translate the following paragraph in to Chinese:\n\nChina is a socialist country. The capital of China is Beijing. China became a socialist country on 1st October 1949. Mao and Deng are the most popular leader of modern China. Culturally, India and China are almost same. China and Pakistan's relationship is good. In 2015 Chinese leader Xi Jinping visited India and Indian Prime Minister Mr. Modi also visited China. I have a plan to visit China after two-three years.\n2 Answer the following questions in Chinese:\n1 中国是什么样的国家？\n2 现在谁是中国的领导？\n3 现在都安大学的校长是谁？\n4 现在中印关系怎么样？\n5 你喜欢都安大学还是尼赫鲁大学为什么？"
+}

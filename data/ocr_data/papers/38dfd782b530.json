@@ -1,0 +1,250 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Integrated MCA-I (Second Semester) End Semester Examination 2015-16",
+  "academic_year": "2015-16",
+  "school_department": "School of Technology, Doon University Dehradun",
+  "program": "Integrated MCA-I (Second Semester)",
+  "course_code": "STM-511",
+  "course_title": "Mathematics-II",
+  "time_allowed": "03Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: (i) Attempt ALL the questions. (ii) Do neat and clean work."
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Attempt ALL: (1x10=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "If u = y^2 then \\frac{\\partial u}{\\partial x} is: (i)xy^{x-1}, (ii)0, (iii)y^x log x, (iv)none of these",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "If u = tan^{-1}(x + y) then (u_x - u_y) equals : (i)0, (ii)1 (iii) - 1, (iv)sinx cosy.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "The conditions for f to be maximum is r < 0 and rt - s^2 > 0 (True/False).",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "The area bounded by the circle r = 4 is: (i)16\\pi, (ii)6\\pi (iii) 5\\pi, (iv)\\pi.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "The minimum value of \\sqrt{(x^2 + y^2)} is: (i)0, (ii) 1/2 (iii) - 1/2, (iv)1.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "If a set A has n elements, how many relations are there from A to A?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "The relation {(3,1), (2,2), (3,0), (1,1), (1,3)} is a function (True/False).",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "The functions f(x) = x^2, where 0 \\le x \\le 2, g(y) = y^2 where 3 \\le y \\le 10 and h(z) = z^2 where z \\in R, which of these functions are equal?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "Describe the oneto one function by an example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "Which of the followings are posets?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "(Z, =)",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "(Z, \\neq)",
+              "marks": null
+            },
+            {
+              "label": "(iii)",
+              "text": "(Z, >)",
+              "marks": null
+            },
+            {
+              "label": "(iv)",
+              "text": "(Z, \\ge)",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt any FIVE: (5x5=25)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Consider the divide relation on each of the following sets. Draw the Hasse diagram for each relation. Find,",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "All minimal and maximal element.",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Greatest and least element.",
+              "marks": null
+            },
+            {
+              "label": "(i)",
+              "text": "S={2,3,5,30,60,120,180,360}",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "S={1,2,3,4,6,9}.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "text": "Let R be a relation from the set A={1, 3, 4} on itself and defined by R = {(1,1), (1,3), (3,3), (4,4)}then write a matrix for R and also draw the diagram of R.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Describe POSET and hence show that the relation ≥is a partial ordering set of integers, Z.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "If a mapping f:A → B is one to one and onto, then prove that inverse mapping f⁻¹:B → A is also one to one and onto.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Find the shortest distance between the lines (x-3)/1 = (y-5)/-2 = (z-7)/1 and (x+1)/7 = (y+1)/-6 = (z+1)/1.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "if u = f(y - z, z - x, x - y), prove that ux + uy + uz = 0.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Attempt ALL: (5x5=25)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "State Euler's theorem of homogeneous function and if u be homogeneous function than prove that x²uxx + 2xyuxy + y²uyy = n(n - 1)u.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Show that the mapping f:R → R be defined by f(x) = ax + b, where a, b, x ∈ R, a ≠ 0 is invertible. Define its inverse.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "If R be a relation in the set of integers Z defined by R = {(x,y): x ∈ Z, y ∈ Z, (x - y)is multiple of 3. Show that it is an equivalence relation. What is the equivalence class of 0. How many equivalence class are there?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Let A={2,3,4,5}. The relation R and S on A defined by,",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "R={(2,2), (2,3),(2,40, (2,5)(3,4),(3,5),(4,5), (5,3)} and S={(2,3), (2,5),(3, $),(3,5),(4,2)(4,3)(4,5)(5,2), (5,5)}. Find the matrices of the above relations. Use the matrices to find the following composition of the relations R and S, (i) RoS, (ii) RoR, (iii)SoR.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "30/5/2016"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 60,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "38dfd782b530",
+  "source_path": "01_Question_Papers (PYQs)/School of Technology/MCA/Semester 02/Mathematics-II [stm-511]_790.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-18T03:21:07",
+  "plain_text": "Doon University\nIntegrated MCA-I (Second Semester) End Semester Examination 2015-16\n2015-16\nSchool of Technology, Doon University Dehradun\nIntegrated MCA-I (Second Semester)\nSTM-511\nMathematics-II\n03Hours\n50\nNote: (i) Attempt ALL the questions. (ii) Do neat and clean work.\nSection A\nAttempt ALL: (1x10=10)\n1 If u = y^2 then \\frac{\\partial u}{\\partial x} is: (i)xy^{x-1}, (ii)0, (iii)y^x log x, (iv)none of these\n2 If u = tan^{-1}(x + y) then (u_x - u_y) equals : (i)0, (ii)1 (iii) - 1, (iv)sinx cosy.\n3 The conditions for f to be maximum is r < 0 and rt - s^2 > 0 (True/False).\n4 The area bounded by the circle r = 4 is: (i)16\\pi, (ii)6\\pi (iii) 5\\pi, (iv)\\pi.\n5 The minimum value of \\sqrt{(x^2 + y^2)} is: (i)0, (ii) 1/2 (iii) - 1/2, (iv)1.\n6 If a set A has n elements, how many relations are there from A to A?\n7 The relation {(3,1), (2,2), (3,0), (1,1), (1,3)} is a function (True/False).\n8 The functions f(x) = x^2, where 0 \\le x \\le 2, g(y) = y^2 where 3 \\le y \\le 10 and h(z) = z^2 where z \\in R, which of these functions are equal?\n9 Describe the oneto one function by an example.\n10 Which of the followings are posets?\n(i) (Z, =)\n(ii) (Z, \\neq)\n(iii) (Z, >)\n(iv) (Z, \\ge)\nSection B\nAttempt any FIVE: (5x5=25)\n1 Consider the divide relation on each of the following sets. Draw the Hasse diagram for each relation. Find,\n(a) All minimal and maximal element.\n(b) Greatest and least element.\n(i) S={2,3,5,30,60,120,180,360}\n(ii) S={1,2,3,4,6,9}.\n2 Let R be a relation from the set A={1, 3, 4} on itself and defined by R = {(1,1), (1,3), (3,3), (4,4)}then write a matrix for R and also draw the diagram of R.\n3 Describe POSET and hence show that the relation ≥is a partial ordering set of integers, Z.\n4 If a mapping f:A → B is one to one and onto, then prove that inverse mapping f⁻¹:B → A is also one to one and onto.\n5 Find the shortest distance between the lines (x-3)/1 = (y-5)/-2 = (z-7)/1 and (x+1)/7 = (y+1)/-6 = (z+1)/1.\n6 if u = f(y - z, z - x, x - y), prove that ux + uy + uz = 0.\nSection C\nAttempt ALL: (5x5=25)\n1 State Euler's theorem of homogeneous function and if u be homogeneous function than prove that x²uxx + 2xyuxy + y²uyy = n(n - 1)u.\n2 Show that the mapping f:R → R be defined by f(x) = ax + b, where a, b, x ∈ R, a ≠ 0 is invertible. Define its inverse.\n3 If R be a relation in the set of integers Z defined by R = {(x,y): x ∈ Z, y ∈ Z, (x - y)is multiple of 3. Show that it is an equivalence relation. What is the equivalence class of 0. How many equivalence class are there?\n4 Let A={2,3,4,5}. The relation R and S on A defined by,\n5 R={(2,2), (2,3),(2,40, (2,5)(3,4),(3,5),(4,5), (5,3)} and S={(2,3), (2,5),(3, $),(3,5),(4,2)(4,3)(4,5)(5,2), (5,5)}. Find the matrices of the above relations. Use the matrices to find the following composition of the relations R and S, (i) RoS, (ii) RoR, (iii)SoR."
+}

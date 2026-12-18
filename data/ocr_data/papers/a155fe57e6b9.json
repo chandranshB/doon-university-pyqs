@@ -1,0 +1,144 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination, 2014",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated Spanish Semester V",
+  "course_code": "SLS-301",
+  "course_title": "Reading and Analysis of Spanish Texts",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Answer all questions. (Marks: 5+3+1+1=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Usa las siguientes palabras en frases para clarificar su significado",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "colgar el sambenito (not to live)",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "toyaco",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "por un lado... por otro",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "quedar la espinita",
+              "marks": null
+            },
+            {
+              "label": "e.",
+              "text": "llevar todos los palos",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "text": "Rellena los tres espacios en blanco con verbos adecuados. “Johnson & Johnson Gel Champú Corporal: __________, __________ y __________ la piel de bebé.”",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "‘PIEL INTOLERANTE’. Sustituye el adjetivo ‘intolerante’ por otro.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "¿Qué significa ‘reducir plantilla’? (Explicalo en español. No se necesita la traducción.)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Answer all questions. (Marks: 5x2=10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "¿De qué se trata esta tira? Formula un título para la tira. ¿Cuáles son las técnicas utilizadas en esta tira para dar al texto un carácter satírico o humorístico?",
+          "marks": "(5)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Escoge un carácter maleducado y un culto del entremés de “El Retablo de las Maravillas” y compara los dos. Compara sus nombres, su lenguaje y como reflejan su carácter y su posición social.",
+          "marks": "(5)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Answer all questions. (Marks: 10)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Señala, detalladamente, los defectos sociales criticados en “El retablo de las Maravillas” por Miguel Cervantes. También habla brevemente del argumento de este entremés.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [],
+          "figures": [
+            {
+              "path": "data/ocr_data/figures/a155fe57e6b9_p1_f1.jpg",
+              "caption": "Cartoon strip with Spanish text about park rules and behavior"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": true,
+  "diagram_notes": [
+    "Cartoon strip printed in Section B, Question 1 area."
+  ],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24/9/2014"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 25,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 25 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "a155fe57e6b9",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 05/Reading and Analysis of Spanish Texts [sls-301(2014)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-18T03:17:21",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination, 2014\nSchool of Languages\nM.A. Integrated Spanish Semester V\nSLS-301\nReading and Analysis of Spanish Texts\n2 hours\n30\nSection A\nAnswer all questions. (Marks: 5+3+1+1=10)\n1 Usa las siguientes palabras en frases para clarificar su significado\na. colgar el sambenito (not to live)\nb. toyaco\nc. por un lado... por otro\nd. quedar la espinita\ne. llevar todos los palos\n2 Rellena los tres espacios en blanco con verbos adecuados. “Johnson & Johnson Gel Champú Corporal: __________, __________ y __________ la piel de bebé.”\n3 ‘PIEL INTOLERANTE’. Sustituye el adjetivo ‘intolerante’ por otro.\n4 ¿Qué significa ‘reducir plantilla’? (Explicalo en español. No se necesita la traducción.)\nSection B\nAnswer all questions. (Marks: 5x2=10)\n1 ¿De qué se trata esta tira? Formula un título para la tira. ¿Cuáles son las técnicas utilizadas en esta tira para dar al texto un carácter satírico o humorístico?\n2 Escoge un carácter maleducado y un culto del entremés de “El Retablo de las Maravillas” y compara los dos. Compara sus nombres, su lenguaje y como reflejan su carácter y su posición social.\nSection C\nAnswer all questions. (Marks: 10)\n1 Señala, detalladamente, los defectos sociales criticados en “El retablo de las Maravillas” por Miguel Cervantes. También habla brevemente del argumento de este entremés."
+}

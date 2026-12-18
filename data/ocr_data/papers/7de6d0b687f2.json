@@ -1,0 +1,178 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Make up Exam, October 2014",
+  "academic_year": "2014",
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated Languages Semester IX",
+  "course_code": "SLS-501",
+  "course_title": "Introduction to Interpretation",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt All Questions from Sections A and B"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "Attempt all Questions.",
+      "instructions": "Attempt all Questions.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Defina los siguientes conceptos:",
+          "marks": "12 points",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Lenguaje.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Lengua.",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Habla.",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Dialecto.",
+              "marks": null
+            },
+            {
+              "label": "e)",
+              "text": "Lingüística según André Martinet.",
+              "marks": null
+            },
+            {
+              "label": "f)",
+              "text": "Fonética.",
+              "marks": null
+            },
+            {
+              "label": "g)",
+              "text": "Idiolecto",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "text": "Defina y explique los siguientes conceptos",
+          "marks": "2 points",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Tipos de Lenguaje.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Partes y Aspectos de la Lingüística.",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Funciones del Lenguaje.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3",
+          "text": "Conteste a las siguientes preguntas:",
+          "marks": "2 points",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "¿Es correcto utilizar la siguiente expresión “lenguaje español”??. Argumente su respuesta.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Attempt all Questions.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Transcriba fonéticamente las siguientes palabras:",
+          "marks": "6 points",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Cama",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Gusano",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Muchacho (pronunciado por un andaluz)",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Llover",
+              "marks": null
+            },
+            {
+              "label": "e)",
+              "text": "Zorro (pronunciado por un latinoamericano)",
+              "marks": null
+            },
+            {
+              "label": "f)",
+              "text": "Botella",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2",
+          "text": "Transcribe fonéticamente las seis palabras que dictará el Course in Charge.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 22,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 22 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "7de6d0b687f2",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 09/Introduction to Interpretation [sls-501].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-18T03:09:13",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMake up Exam, October 2014\n2014\nSchool of Languages\nM.A. Integrated Languages Semester IX\nSLS-501\nIntroduction to Interpretation\n2 hours\n30\nAttempt All Questions from Sections A and B\nSECTION: A\nAttempt all Questions.\nAttempt all Questions.\n1 Defina los siguientes conceptos:\na) Lenguaje.\nb) Lengua.\nc) Habla.\nd) Dialecto.\ne) Lingüística según André Martinet.\nf) Fonética.\ng) Idiolecto\n2 Defina y explique los siguientes conceptos\na) Tipos de Lenguaje.\nb) Partes y Aspectos de la Lingüística.\nc) Funciones del Lenguaje.\n3 Conteste a las siguientes preguntas:\na) ¿Es correcto utilizar la siguiente expresión “lenguaje español”??. Argumente su respuesta.\nSECTION: B\nAttempt all Questions.\n1 Transcriba fonéticamente las siguientes palabras:\na) Cama\nb) Gusano\nc) Muchacho (pronunciado por un andaluz)\nd) Llover\ne) Zorro (pronunciado por un latinoamericano)\nf) Botella\n2 Transcribe fonéticamente las seis palabras que dictará el Course in Charge."
+}

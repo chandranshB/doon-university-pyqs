@@ -1,0 +1,114 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Mid Term Examination, even Semester, 2016",
+  "academic_year": "2016",
+  "school_department": "School of social science",
+  "program": "M.Sc. (Economics) 8th Sem",
+  "course_code": "SSEI-523",
+  "course_title": "Operation Resaerch",
+  "time_allowed": "2Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "For the following linear programming problem, determine the optimal solution",
+          "marks": "(10 marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Or",
+          "text": "For the transportation problem given by the following tableau, find an initial basic feasible solution by the North-West corner method and then find an optimal solution.",
+          "marks": "(10 marks)",
+          "table_markdown": "| 10 | 15 | 10 | 12 | 20 |\n|---|---|---|---|---|\n| 5 | 10 | 8 | 15 | 10 |\n| 15 | 10 | 12 | 12 | 10 |\n| **Demand** | **5** | **9** | **2** | **4** | **5** |\n| **Supply** | | | | |",
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Objective type questions.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "The maximization or minimization of a quantity is the",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Decision variables",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "",
+          "text": "Find out the optimum minimum to reach from four origin to six destination of products.",
+          "marks": "(5 marks)",
+          "table_markdown": "| | W1 | W2 | W3 | W4 | Supply |\n|---|---|---|---|---|---|\n| F1 | 10 | 0 | 20 | 11 | 20 |\n| F2 | 12 | 7 | 9 | 20 | 25 |\n| F3 | 0 | 14 | 16 | 18 | 15 |\n| Demand | 10 | 15 | 15 | 20 | |",
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Explain the symbolic and physical model of the operation research.",
+          "marks": "(5 marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "",
+          "text": "Write down the managerial significance of duality.",
+          "marks": "(5 marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Discuss the role of sensitive analysis in linear programming under what circumstances is it needed, under what circumstances is it needed?",
+          "marks": "(5 marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "",
+          "text": "Write down the limitation of LPP.",
+          "marks": "(5 marks)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "30-3-2016"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 45,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Non-contiguous question sequence: skipped Q3."
+    ]
+  },
+  "id": "45476ef2cafa",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 08/Operation Research [ssei-523].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-18T03:02:24",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Mid Term Examination, even Semester, 2016\n2016\nSchool of social science\nM.Sc. (Economics) 8th Sem\nSSEI-523\nOperation Resaerch\n2Hours\n30\n1. For the following linear programming problem, determine the optimal solution\nOr For the transportation problem given by the following tableau, find an initial basic feasible solution by the North-West corner method and then find an optimal solution.\n| 10 | 15 | 10 | 12 | 20 |\n|---|---|---|---|---|\n| 5 | 10 | 8 | 15 | 10 |\n| 15 | 10 | 12 | 12 | 10 |\n| **Demand** | **5** | **9** | **2** | **4** | **5** |\n| **Supply** | | | | |\n2. Objective type questions.\n1. The maximization or minimization of a quantity is the\n2. Decision variables\nFind out the optimum minimum to reach from four origin to six destination of products.\n| | W1 | W2 | W3 | W4 | Supply |\n|---|---|---|---|---|---|\n| F1 | 10 | 0 | 20 | 11 | 20 |\n| F2 | 12 | 7 | 9 | 20 | 25 |\n| F3 | 0 | 14 | 16 | 18 | 15 |\n| Demand | 10 | 15 | 15 | 20 | |\n4. Explain the symbolic and physical model of the operation research.\nWrite down the managerial significance of duality.\n5. Discuss the role of sensitive analysis in linear programming under what circumstances is it needed, under what circumstances is it needed?\nWrite down the limitation of LPP."
+}

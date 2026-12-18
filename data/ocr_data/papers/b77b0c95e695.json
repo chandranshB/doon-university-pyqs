@@ -1,0 +1,138 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "End Semester Examination, December 2016",
+  "academic_year": null,
+  "school_department": "Department of French and Francophone Studies",
+  "program": "B.A. (hons.) Semester I",
+  "course_code": "SLF – 103",
+  "course_title": "Corrective Phonetics – I",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A, B and C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A (Compréhension des sons)",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "Qu'est-ce que vous entendez ? Ecoutez et cochez le mot que vous entendez.",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "chère / char/ chéri",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "si / sous / su",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "pin / pan / pont",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "bas / boit / bout",
+              "marks": null
+            },
+            {
+              "label": "e)",
+              "text": "sa / soi / se",
+              "marks": null
+            },
+            {
+              "label": "f)",
+              "text": "nomme / non / mon",
+              "marks": null
+            },
+            {
+              "label": "g)",
+              "text": "pure / pire / pour",
+              "marks": null
+            },
+            {
+              "label": "h)",
+              "text": "roi / roux / rue",
+              "marks": null
+            },
+            {
+              "label": "i)",
+              "text": "mai / mes / moi",
+              "marks": null
+            },
+            {
+              "label": "j)",
+              "text": "bu - beau / bon",
+              "marks": null
+            },
+            {
+              "label": "k)",
+              "text": "brun / brin / bren",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B (Compréhension orale)",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Ecoutez les informations et remplissez la fiche d’identité ci-dessous.",
+          "marks": "10 x 1 = 10",
+          "table_markdown": "| Field | Details |\n|---|---|\n| Nom | GANDIBLEUX |\n| Prénom | .................. |\n| Né le | 23/03/.......... à .................. |\n| Nationalité | .................. |\n| Profession | .................. |\n| Adresse | ............, rue du Pommier, Neuchâtel, .................. |\n| | .................. |\n| N° de portable | .................. |\n| Adresse e-mail | .................. |",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C (Lecture)",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1",
+          "text": "Lisez 2 textes ci-joints.",
+          "marks": "30",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "6/12/16"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "b77b0c95e695",
+  "source_path": "01_Question_Papers (PYQs)/Department of French and Francophone Studies/Semester 01/Corrective Phonetics-I [SLF 103].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-18T03:11:36",
+  "plain_text": "Doon University\nEnd Semester Examination, December 2016\nDepartment of French and Francophone Studies\nB.A. (hons.) Semester I\nSLF – 103\nCorrective Phonetics – I\n3 Hours\n50\nNote: Attempt All Questions from Sections A, B and C.\nSECTION A (Compréhension des sons)\nQ.1 Qu'est-ce que vous entendez ? Ecoutez et cochez le mot que vous entendez.\na) chère / char/ chéri\nb) si / sous / su\nc) pin / pan / pont\nd) bas / boit / bout\ne) sa / soi / se\nf) nomme / non / mon\ng) pure / pire / pour\nh) roi / roux / rue\ni) mai / mes / moi\nj) bu - beau / bon\nk) brun / brin / bren\nSECTION B (Compréhension orale)\n1 Ecoutez les informations et remplissez la fiche d’identité ci-dessous.\n| Field | Details |\n|---|---|\n| Nom | GANDIBLEUX |\n| Prénom | .................. |\n| Né le | 23/03/.......... à .................. |\n| Nationalité | .................. |\n| Profession | .................. |\n| Adresse | ............, rue du Pommier, Neuchâtel, .................. |\n| | .................. |\n| N° de portable | .................. |\n| Adresse e-mail | .................. |\nSECTION C (Lecture)\n1 Lisez 2 textes ci-joints."
+}

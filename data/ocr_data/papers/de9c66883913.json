@@ -1,0 +1,117 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Mid Semester, 2016",
+  "academic_year": null,
+  "school_department": "School of Social Sciences",
+  "program": "MSc Semester – II (Economics)",
+  "course_code": "SSE - 152",
+  "course_title": "Mathematical Methods in Economics",
+  "time_allowed": "2hrs",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section - A",
+      "subheading": null,
+      "instructions": "Attempt all questions Marks: 2x3 = 6",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Evaluate",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Find X and Y if",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Find the rank of the matrix",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – B",
+      "subheading": null,
+      "instructions": "Attempt all questions Marks: 4x3 = 12",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Prove that",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Consider the following national Income model:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – C",
+      "subheading": null,
+      "instructions": "Attempt any two questions",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Find the solutions of the following equations by means of an inverse matrix\nX - 2Y + 3Z = 4\n2X + Y - 3Z = 5\n-X + Y + 2Z = 3",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "A truck company owns three types of trucks X, Y and Z which are equipped to carry three different types of machines per load as shown below\nHow many trucks of each type should be used to carry exactly 29 of Type I machines, 13 of Type II machines, and 16 of type III machines? (Assume that each truck is fully loaded Solve the linear equations using Crammer's Rule)",
+          "marks": null,
+          "table_markdown": "| | Type X | Type Y | Type Z |\n|---|---|---|---|\n| Machine I | 2 | 3 | 4 |\n| Machine II | 1 | 1 | 2 |\n| Machine III | 3 | 2 | 1 |",
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Show that the matrix\nX = \\begin{bmatrix} 1 & 2 & 2 \\\\ 2 & 1 & 2 \\\\ 2 & 2 & 1 \\end{bmatrix}\nSatisfies the equation X^2 - 5X - 5I = 0\nWhere I is the unit matrix of order 3 and hence find X^{-1}",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "21/4/2016"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 18,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 18 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "de9c66883913",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 02/Mathematical Methods in Economics [sse-152].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-18T03:31:35",
+  "plain_text": "Doon University, Dehradun\nMid Semester, 2016\nSchool of Social Sciences\nMSc Semester – II (Economics)\nSSE - 152\nMathematical Methods in Economics\n2hrs\n30\nSection - A\nAttempt all questions Marks: 2x3 = 6\n1 Evaluate\n2 Find X and Y if\n3 Find the rank of the matrix\nSection – B\nAttempt all questions Marks: 4x3 = 12\n1 Prove that\n2 Consider the following national Income model:\nSection – C\nAttempt any two questions\n1 Find the solutions of the following equations by means of an inverse matrix\nX - 2Y + 3Z = 4\n2X + Y - 3Z = 5\n-X + Y + 2Z = 3\n2 A truck company owns three types of trucks X, Y and Z which are equipped to carry three different types of machines per load as shown below\nHow many trucks of each type should be used to carry exactly 29 of Type I machines, 13 of Type II machines, and 16 of type III machines? (Assume that each truck is fully loaded Solve the linear equations using Crammer's Rule)\n| | Type X | Type Y | Type Z |\n|---|---|---|---|\n| Machine I | 2 | 3 | 4 |\n| Machine II | 1 | 1 | 2 |\n| Machine III | 3 | 2 | 1 |\n3 Show that the matrix\nX = \\begin{bmatrix} 1 & 2 & 2 \\\\ 2 & 1 & 2 \\\\ 2 & 2 & 1 \\end{bmatrix}\nSatisfies the equation X^2 - 5X - 5I = 0\nWhere I is the unit matrix of order 3 and hence find X^{-1}"
+}

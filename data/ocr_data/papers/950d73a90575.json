@@ -1,0 +1,173 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2016-17",
+  "academic_year": null,
+  "school_department": "School of Technology",
+  "program": "Integrated M.C.A. (Semester VI)",
+  "course_code": "STM – 539",
+  "course_title": "Artificial Intelligence",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "Attempt all of the following (6x1=6 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is the structure of an agent?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is the rule base?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Define the term expert system.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "How is a predicate different from a proposition?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "What is the fitness function?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "What is Modus ponens?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": "Attempt any 4 questions (4x3=12 Marks)",
+      "questions": [
+        {
+          "num": "7",
+          "text": "Write down the steps of any supervised learning method. How is it different from unsupervised method?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Explain the term intelligent agent. How does an agent interact with its environment?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "Find whether argument (c) is valid or not on the basis of given information (a) and (b). Justify your answer.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "If it is raining, Hari is not going for a walk.",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Hari is not going for a walk.",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Since Hari is not going for a walk, it must be raining.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "10",
+          "text": "What are the limitations of DFS? How can these be overcome?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "11",
+          "text": "Explain how recursive solution works on n-queens problem. Can it be generalized for any value of n?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": "Attempt any 2 questions (2×6=12 Marks)",
+      "questions": [
+        {
+          "num": "12.",
+          "text": "Find the state space for given intermediate stage with goal as the last cell at rightmost column to be empty.",
+          "marks": null,
+          "table_markdown": "| 1 | 2 | 3 |\n| 4 | 5 | 6 |\n|   | 7 | 8 |",
+          "subquestions": []
+        },
+        {
+          "num": "13.",
+          "text": "Explain KNN or K-Means algorithm. Write down the proper steps.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "14.",
+          "text": "In order to write a program in C language to calculate the factorial of any number, the programmer chooses to write a function factorial() and this function is called in main() function. The function main() will comprise variables and other declarative statements and a function call whereas the function factorial() may be written in two ways- recursive or loop based. The recursive function has variables and other declarative statements (if any) and a recursive function call. The loop based function has variables and other declarative statements and any of the available loops. Design appropriate AND-OR tree for the program on the basis of given information.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "21-3-17"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "950d73a90575",
+  "source_path": "01_Question_Papers (PYQs)/School of Technology/MCA/Semester 06/Artificial Intelligence [STM 539].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-18T03:36:08",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2016-17\nSchool of Technology\nIntegrated M.C.A. (Semester VI)\nSTM – 539\nArtificial Intelligence\n2 Hours\n30\nSECTION A\nAttempt all of the following (6x1=6 Marks)\n1 What is the structure of an agent?\n2 What is the rule base?\n3 Define the term expert system.\n4 How is a predicate different from a proposition?\n5 What is the fitness function?\n6 What is Modus ponens?\nSECTION B\nAttempt any 4 questions (4x3=12 Marks)\n7 Write down the steps of any supervised learning method. How is it different from unsupervised method?\n8 Explain the term intelligent agent. How does an agent interact with its environment?\n9 Find whether argument (c) is valid or not on the basis of given information (a) and (b). Justify your answer.\n(a) If it is raining, Hari is not going for a walk.\n(b) Hari is not going for a walk.\n(c) Since Hari is not going for a walk, it must be raining.\n10 What are the limitations of DFS? How can these be overcome?\n11 Explain how recursive solution works on n-queens problem. Can it be generalized for any value of n?\nSECTION C\nAttempt any 2 questions (2×6=12 Marks)\n12. Find the state space for given intermediate stage with goal as the last cell at rightmost column to be empty.\n| 1 | 2 | 3 |\n| 4 | 5 | 6 |\n|   | 7 | 8 |\n13. Explain KNN or K-Means algorithm. Write down the proper steps.\n14. In order to write a program in C language to calculate the factorial of any number, the programmer chooses to write a function factorial() and this function is called in main() function. The function main() will comprise variables and other declarative statements and a function call whereas the function factorial() may be written in two ways- recursive or loop based. The recursive function has variables and other declarative statements (if any) and a recursive function call. The loop based function has variables and other declarative statements and any of the available loops. Design appropriate AND-OR tree for the program on the basis of given information."
+}

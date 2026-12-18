@@ -1,0 +1,138 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examinations, Third Semester -2015",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A Integrated German",
+  "course_code": "SLG- 202",
+  "course_title": "Aufsatzkurs ( Written and oral expression)",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Beschreiben Sie die folgenden Begriffe",
+          "marks": "16 marks ( 60 Wörter)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Soziales Netzwerken",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "Kultur",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "Fasten",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "Sprache",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "24 marks ( 120 Wörter)",
+      "questions": [
+        {
+          "num": "Q2.",
+          "text": "Heute ist Internet sehr wichtig für die Menschen. Es hat nicht nur Vorteile , sondern auch Nachteile. Reagieren Sie darauf.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Die Geschichte Der Großvater und der Enkel stellt das eigenartige Verhalten der Menschen dar. Schildern Sie ihre eigene Meinungen darüber.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Fassen Sie die Geschichte Siebzig Jahre zusammen.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "Die Kleidung entscheidet, ob wir bei der Arbeit ernst genommen werden.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "10 marks ( 250 W)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Schreiben Sie einen Aufsatz zum Thema",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": null,
+              "text": "Identitätskrise",
+              "marks": null
+            },
+            {
+              "label": null,
+              "text": "Oder",
+              "marks": null
+            },
+            {
+              "label": null,
+              "text": "Ziel meines Lebens",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "17-12-2015"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "9f1cb2403e73",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 03/Aufsatzkurs(Written and Oral Expression) [slg-202].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-18T03:10:24",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examinations, Third Semester -2015\nSchool of Languages\nM.A Integrated German\nSLG- 202\nAufsatzkurs ( Written and oral expression)\n3 Hours\n50\nSection A\nQ1. Beschreiben Sie die folgenden Begriffe\na. Soziales Netzwerken\nb. Kultur\nc. Fasten\nd. Sprache\nSection B\n24 marks ( 120 Wörter)\nQ2. Heute ist Internet sehr wichtig für die Menschen. Es hat nicht nur Vorteile , sondern auch Nachteile. Reagieren Sie darauf.\nQ2. Die Geschichte Der Großvater und der Enkel stellt das eigenartige Verhalten der Menschen dar. Schildern Sie ihre eigene Meinungen darüber.\nQ3. Fassen Sie die Geschichte Siebzig Jahre zusammen.\nQ4. Die Kleidung entscheidet, ob wir bei der Arbeit ernst genommen werden.\nSection C\n10 marks ( 250 W)\nQ1. Schreiben Sie einen Aufsatz zum Thema\nNone Identitätskrise\nNone Oder\nNone Ziel meines Lebens"
+}
