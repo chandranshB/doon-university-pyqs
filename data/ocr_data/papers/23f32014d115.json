@@ -1,0 +1,159 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, Ninth Semester, 2015",
+  "academic_year": "2015",
+  "school_department": "School of Languages",
+  "program": "M.A. (5 years integrated) in German",
+  "course_code": "SLG-503",
+  "course_title": "Texts of German Literature – I",
+  "time_allowed": "3 hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A (2X5=10)",
+      "subheading": null,
+      "instructions": "Beantworten Sie alle Fragen. Jede Frage trägt jeweils zwei (2) Punkte.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Was für ein Gedicht ist die Elegie? Geben Sie ein treffendes Beispiel.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Welche lyrische Gattung vertritt das Gedicht Die Tränen Vaterlandes von Andreas Gryphius? Was ist das Hauptkennzeichen dieser lyrischen Gattung?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Wer hat das Gedicht John Maynard geschrieben? Welcher lyrischen Gattung gehört dieses Gedicht zu?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Wer hat Hymnen an die Nacht geschrieben? Was geschieht normalerweise in einer Hymne?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Wer hat das Gedicht Der römische Brunnen geschrieben? Welcher literarischen Epoche kann man dieses Gedicht zuordnen?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B (5X4=20)",
+      "subheading": null,
+      "instructions": "Beantworten Sie beliebige vier (4) der folgenden Fragen. Jede Frage trägt fünf (5) Punkte.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Worum geht es im Gedicht Die schlesischen Weber von Heinrich Heine?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Was gefällt Ihnen am meisten, wenn Sie Deutschland. Ein Wintermärchen lesen?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Was ist eine Ballade? Was für Untergruppen der Ballade gibt es? Geben Sie jeweils ein Beispiel und zeigen Sie, wie Ihr Beispiel der gegebenen Untergruppe entspricht.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Wie stellt das lyrische Ich das Tier im Gedicht Der Panther von Rainer Maria Rilke dar? Welche Emotionen ruft dieses Gedicht in Ihnen hervor?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Wie lesen und verstehen Sie das Gedicht Abendlied von Matthias Claudius? Gehen Sie kurz auf den Reim und das Versmaß dieses Gedichts ein.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Beschreiben Sie kurz am Beispiel diese Reimbesonderheiten: Assonanz, Alliteration, Schüttelreim und Enjambement.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C (10X2=20)",
+      "subheading": null,
+      "instructions": "Beantworten Sie beliebige zwei (2) der folgenden Fragen. Jede Frage trägt zehn (10) Punkte.",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Setzen Sie sich mit dem Drama Iphigenie auf Tauris von J.W.v. Goethe auseinander. Gehen Sie kurz auch auf den mythologischen Charakter dieses Dramas ein.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Was für eine Figur ist für Sie der Protagonist im Faust: Eine Tragödie von Goethe? Diskutieren Sie sein Schicksal am Beispiel von seiner Darstellung im Prolog im Himmel der Faustdichtung.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Welches literarische Werk, das Sie im Laufe des ausgehenden Semesters gelesen haben, hat Ihnen am meisten gefallen? Beschreiben Sie, was Ihnen daran so sehr gefällt?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "15/12/2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 8,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 8 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "23f32014d115",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 09/Texts of German Literature-I [slg-503]_1151.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-18T08:59:33",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, Ninth Semester, 2015\n2015\nSchool of Languages\nM.A. (5 years integrated) in German\nSLG-503\nTexts of German Literature – I\n3 hours\n50\nSection A (2X5=10)\nBeantworten Sie alle Fragen. Jede Frage trägt jeweils zwei (2) Punkte.\n1 Was für ein Gedicht ist die Elegie? Geben Sie ein treffendes Beispiel.\n2 Welche lyrische Gattung vertritt das Gedicht Die Tränen Vaterlandes von Andreas Gryphius? Was ist das Hauptkennzeichen dieser lyrischen Gattung?\n3 Wer hat das Gedicht John Maynard geschrieben? Welcher lyrischen Gattung gehört dieses Gedicht zu?\n4 Wer hat Hymnen an die Nacht geschrieben? Was geschieht normalerweise in einer Hymne?\n5 Wer hat das Gedicht Der römische Brunnen geschrieben? Welcher literarischen Epoche kann man dieses Gedicht zuordnen?\nSection B (5X4=20)\nBeantworten Sie beliebige vier (4) der folgenden Fragen. Jede Frage trägt fünf (5) Punkte.\n1 Worum geht es im Gedicht Die schlesischen Weber von Heinrich Heine?\n2 Was gefällt Ihnen am meisten, wenn Sie Deutschland. Ein Wintermärchen lesen?\n3 Was ist eine Ballade? Was für Untergruppen der Ballade gibt es? Geben Sie jeweils ein Beispiel und zeigen Sie, wie Ihr Beispiel der gegebenen Untergruppe entspricht.\n4 Wie stellt das lyrische Ich das Tier im Gedicht Der Panther von Rainer Maria Rilke dar? Welche Emotionen ruft dieses Gedicht in Ihnen hervor?\n5 Wie lesen und verstehen Sie das Gedicht Abendlied von Matthias Claudius? Gehen Sie kurz auf den Reim und das Versmaß dieses Gedichts ein.\n6 Beschreiben Sie kurz am Beispiel diese Reimbesonderheiten: Assonanz, Alliteration, Schüttelreim und Enjambement.\nSection C (10X2=20)\nBeantworten Sie beliebige zwei (2) der folgenden Fragen. Jede Frage trägt zehn (10) Punkte.\n1 Setzen Sie sich mit dem Drama Iphigenie auf Tauris von J.W.v. Goethe auseinander. Gehen Sie kurz auch auf den mythologischen Charakter dieses Dramas ein.\n2 Was für eine Figur ist für Sie der Protagonist im Faust: Eine Tragödie von Goethe? Diskutieren Sie sein Schicksal am Beispiel von seiner Darstellung im Prolog im Himmel der Faustdichtung.\n3 Welches literarische Werk, das Sie im Laufe des ausgehenden Semesters gelesen haben, hat Ihnen am meisten gefallen? Beschreiben Sie, was Ihnen daran so sehr gefällt?"
+}

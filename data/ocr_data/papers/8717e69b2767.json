@@ -1,0 +1,259 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "Doon University Dehradun",
+  "exam_title": "Integ. MCA.-I SEMESTER EXAMINATION 2015-16",
+  "academic_year": "2015-16",
+  "school_department": "Department of Mathematics, SOPS",
+  "program": "Integ. MCA.-I",
+  "course_code": "STM-502",
+  "course_title": "Mathematics-I",
+  "time_allowed": "03 Hour",
+  "max_marks": "100",
+  "general_instructions": [
+    "Note: (i) Attempt ALL the questions. (ii) Do neat and clean work."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "Attempt any FOUR: (5x4=20)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Find the nth derivative of \\(tan^{-1}\\left(\\frac{2x}{1-x^2}\\right)\\).",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "If \\(y = sin(msin^{-1}x)\\) then, prove that \\((1-x^2)y_{n+2} - (2n+1)xy_{n+1} - (n^2 - m^2)y_n = 0\\).",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Find the asymptotes of the curve \\(x^3 + 2x^2y - xy^2 - 2y^3 + 4y^2 + 2xy + y - 1 = 0\\).",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Prove that \\(A - A'\\) is skew-symmetric, if A is a square matrix.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "By the elementary transformations , find the inverse of the matrix \\(A = \\begin{bmatrix} 0 & 1 & 2 \\\\ 1 & 2 & 3 \\\\ 3 & 1 & 1 \\end{bmatrix}\\).",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": "Attempt any FOUR: (5x4=20)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Find the rank of the matrix \\(A = \\begin{bmatrix} 1^2 & 2^2 & 3^2 \\\\ 2^2 & 3^2 & 4^2 \\\\ 3^2 & 4^2 & 5^2 \\end{bmatrix}\\).",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Show that \\(\\int_0^1 dx \\int_0^1 \\frac{x-y}{(x+y)^3} dy \\neq \\int_0^1 dy \\int_0^1 \\frac{x-y}{(x+y)^3} dx\\).",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Prove that \\(\\beta(m, n) = \\int_0^\\infty \\frac{x^{m-1}}{(1+x)^{m+n}} dx\\)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Prove that \\(\\int_0^{\\frac{\\pi}{2}} \\sqrt{tan\\theta} d\\theta = \\int_0^{\\frac{\\pi}{2}} \\sqrt{cot\\theta} d\\theta = \\frac{\\pi}{\\sqrt{2}}\\)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Prove that \\(\\frac{x}{1+x tan x}\\) is a maximum when \\(x = cos x\\)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": "Attempt any FOUR: (5x4=20)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Find the eigenvalue and eigenvector of the matrix: \\(\\begin{bmatrix} 7 & 2 & -2 \\\\ -6 & -1 & 2 \\\\ 6 & 2 & -1 \\end{bmatrix}\\)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Find the nth derivative of the function \\(y = \\frac{x}{x^2+a^2}\\)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Prove that \\(\\beta(m, n) = \\frac{\\Gamma m \\Gamma n}{\\Gamma(m+n)}\\)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "If \\(u = x+y+z, v = x^2+y^2+z^2, w = xy+yz+zx\\), prove that \\(gard u, gradv, gradw\\) are coplanar vectors.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Find values of \\(\\lambda\\) for which the following system of equations has a non-trivial solution \\(3x + y - \\lambda z = 0,\\ 2x + 4y + \\lambda z = 0,\\ 8x - 4y - 6z = 0\\)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "(True or False) Define the condition for the consistency of the linear homogeneous simultaneous equation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Expand \\(e^x \\cos x\\) in powers of x and y as far as the terms of third degree.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8",
+          "text": "Expand \\(\\sin xy\\) in powers of \\((x - 1)\\) and \\((y - \\frac{\\pi}{2})\\) upto second degree terms.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION D",
+      "subheading": null,
+      "instructions": "Attempt any TWO: (10x2=20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "State and prove Leibnitz theorem.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Evaluate \\(\\iint (x + y)^2 dx dy\\) over the area bounded by the ellipse \\(\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1\\)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Prove that \\(\\Gamma(m)\\Gamma(m + 1) = \\frac{\\sqrt{\\pi}}{2^{2m-1}} \\Gamma(2m) where m is positive.\\)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION E",
+      "subheading": null,
+      "instructions": "Attempt ALL [from 1-6:1mark & 7-8:2mark]",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What do you understand by irrotational motion?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Define the divergence of a vector point function.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "The gradient of \\(2x^2 z i - x y^2 z j + 3 y z^2 \\hat{k}\\) at the point (1, 1, 1) is ______",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "The value of \\(\\Gamma_{\\frac{1}{3}}^1 . \\Gamma_{\\frac{2}{3}}^2 =\\) ______",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "If \\(|A| = 0\\), then at least one eigen value is zero.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "18-12-2015"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 81,
+    "declared_max_marks": 100,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 81 of 100 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "8717e69b2767",
+  "source_path": "01_Question_Papers (PYQs)/Department of Mathematics/M.Sc- Integrated Mathematics/Semester 01/Mathematics-I [stm-502].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-18T08:58:40",
+  "plain_text": "Doon University Dehradun\nInteg. MCA.-I SEMESTER EXAMINATION 2015-16\n2015-16\nDepartment of Mathematics, SOPS\nInteg. MCA.-I\nSTM-502\nMathematics-I\n03 Hour\n100\nNote: (i) Attempt ALL the questions. (ii) Do neat and clean work.\nSECTION A\nAttempt any FOUR: (5x4=20)\n1. Find the nth derivative of \\(tan^{-1}\\left(\\frac{2x}{1-x^2}\\right)\\).\n2. If \\(y = sin(msin^{-1}x)\\) then, prove that \\((1-x^2)y_{n+2} - (2n+1)xy_{n+1} - (n^2 - m^2)y_n = 0\\).\n3. Find the asymptotes of the curve \\(x^3 + 2x^2y - xy^2 - 2y^3 + 4y^2 + 2xy + y - 1 = 0\\).\n4. Prove that \\(A - A'\\) is skew-symmetric, if A is a square matrix.\n5. By the elementary transformations , find the inverse of the matrix \\(A = \\begin{bmatrix} 0 & 1 & 2 \\\\ 1 & 2 & 3 \\\\ 3 & 1 & 1 \\end{bmatrix}\\).\nSECTION B\nAttempt any FOUR: (5x4=20)\n1. Find the rank of the matrix \\(A = \\begin{bmatrix} 1^2 & 2^2 & 3^2 \\\\ 2^2 & 3^2 & 4^2 \\\\ 3^2 & 4^2 & 5^2 \\end{bmatrix}\\).\n2. Show that \\(\\int_0^1 dx \\int_0^1 \\frac{x-y}{(x+y)^3} dy \\neq \\int_0^1 dy \\int_0^1 \\frac{x-y}{(x+y)^3} dx\\).\n3. Prove that \\(\\beta(m, n) = \\int_0^\\infty \\frac{x^{m-1}}{(1+x)^{m+n}} dx\\)\n4. Prove that \\(\\int_0^{\\frac{\\pi}{2}} \\sqrt{tan\\theta} d\\theta = \\int_0^{\\frac{\\pi}{2}} \\sqrt{cot\\theta} d\\theta = \\frac{\\pi}{\\sqrt{2}}\\)\n5. Prove that \\(\\frac{x}{1+x tan x}\\) is a maximum when \\(x = cos x\\)\nSECTION C\nAttempt any FOUR: (5x4=20)\n1. Find the eigenvalue and eigenvector of the matrix: \\(\\begin{bmatrix} 7 & 2 & -2 \\\\ -6 & -1 & 2 \\\\ 6 & 2 & -1 \\end{bmatrix}\\)\n2. Find the nth derivative of the function \\(y = \\frac{x}{x^2+a^2}\\)\n3. Prove that \\(\\beta(m, n) = \\frac{\\Gamma m \\Gamma n}{\\Gamma(m+n)}\\)\n4. If \\(u = x+y+z, v = x^2+y^2+z^2, w = xy+yz+zx\\), prove that \\(gard u, gradv, gradw\\) are coplanar vectors.\n5 Find values of \\(\\lambda\\) for which the following system of equations has a non-trivial solution \\(3x + y - \\lambda z = 0,\\ 2x + 4y + \\lambda z = 0,\\ 8x - 4y - 6z = 0\\)\n6 (True or False) Define the condition for the consistency of the linear homogeneous simultaneous equation.\n7 Expand \\(e^x \\cos x\\) in powers of x and y as far as the terms of third degree.\n8 Expand \\(\\sin xy\\) in powers of \\((x - 1)\\) and \\((y - \\frac{\\pi}{2})\\) upto second degree terms.\nSECTION D\nAttempt any TWO: (10x2=20)\n1 State and prove Leibnitz theorem.\n2 Evaluate \\(\\iint (x + y)^2 dx dy\\) over the area bounded by the ellipse \\(\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1\\)\n3 Prove that \\(\\Gamma(m)\\Gamma(m + 1) = \\frac{\\sqrt{\\pi}}{2^{2m-1}} \\Gamma(2m) where m is positive.\\)\nSECTION E\nAttempt ALL [from 1-6:1mark & 7-8:2mark]\n1 What do you understand by irrotational motion?\n2 Define the divergence of a vector point function.\n3 The gradient of \\(2x^2 z i - x y^2 z j + 3 y z^2 \\hat{k}\\) at the point (1, 1, 1) is ______\n4 The value of \\(\\Gamma_{\\frac{1}{3}}^1 . \\Gamma_{\\frac{2}{3}}^2 =\\) ______\n5 If \\(|A| = 0\\), then at least one eigen value is zero."
+}

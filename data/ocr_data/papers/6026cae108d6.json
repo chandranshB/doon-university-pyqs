@@ -1,0 +1,216 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Mid Semester Examination, March, 2017",
+  "academic_year": null,
+  "school_department": "DEPARTMENT OF FRENCH AND FRANCOPHONE STUDIES School of Languages",
+  "program": "B.A. (hons.) 2nd year, III Semester",
+  "course_code": "SLF – 207",
+  "course_title": "French through Texts – II",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section – A (Compétence grammaticale)",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1)",
+          "text": "Transformez les verbes entre parenthèses au subjonctif présent.",
+          "marks": "(10 points)",
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Nous sommes déçus qu'elle (partir) si tôt.",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Je veux que tu (réussir) et que tu (travailler) dans une grande entreprise.",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Elle souhaite que nous (apporter) un gâteau pour son fils.",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Il faudrait que vous (essayer) le pantalon.",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "Je crois qu'il (pleuvoir) dehors.",
+              "marks": null
+            },
+            {
+              "label": "6.",
+              "text": "Il est obligatoire que tu (être) raisonnable !",
+              "marks": null
+            },
+            {
+              "label": "7.",
+              "text": "Je regrette qu'ils ne (pouvoir) pas sortir ce soir.",
+              "marks": null
+            },
+            {
+              "label": "8.",
+              "text": "Je suis sûre que vous (avoir) raison mais je ne pense pas que ce (être) faisable.",
+              "marks": null
+            },
+            {
+              "label": "9.",
+              "text": "Cela m'étonnerait que tu (vouloir) y aller !",
+              "marks": null
+            },
+            {
+              "label": "10.",
+              "text": "L'essentiel c'est qu'elles ne (faire) pas de bêtises.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section B (Compétence de lecture active et analytique)",
+      "subheading": null,
+      "instructions": "Lisez et comprenez bien le texte ci-joint et répondez aux questions qui suivent.",
+      "questions": [
+        {
+          "num": "Q.1)",
+          "text": "Quel est le genre de ce texte : (a) texte littéraire ou (b) texte pragmatique ? Justifiez votre choix.",
+          "marks": "(2 points)",
+          "subquestions": null
+        },
+        {
+          "num": "Q.2",
+          "text": "D’après le texte, que se passe-t-il dans la plupart des films d’amour de Bollywood ? Pensez-vous que ce soit la réalité ?",
+          "marks": "2 points",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3",
+          "text": "Quelle est la différence entre un mariage arrangé et un mariage forcé ?",
+          "marks": "2 points",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.4",
+          "text": "Comment les Occidentaux perçoivent-ils le concept du mariage arrangé ?",
+          "marks": "2 points",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.5",
+          "text": "Quelle image de la belle-mère indienne est-elle dépeinte dans le texte ?",
+          "marks": "2 points",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.6",
+          "text": "Trouvez les équivalents des mots suivants :",
+          "marks": "2,5 points",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "conjoint",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "proposition",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "exaspérer",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "sadique",
+              "marks": null
+            },
+            {
+              "label": "(e)",
+              "text": "épineuse",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.7",
+          "text": "Donnez les mots opposés pour :",
+          "marks": "2,5 points",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "amour",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "mariage",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "impitoyable",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "cher",
+              "marks": null
+            },
+            {
+              "label": "(e)",
+              "text": "forcé",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.8",
+          "text": "Que préférez-vous ? Un mariage d’amour ou un mariage arrangé ? Soutenez vos arguments avec des exemples concrets. - Essayez de rédiger un plan bien structuré (introduction [idée centrale / hypothèse], 3 parties et conclusion).",
+          "marks": "5 points",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "23/3/17"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 29,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "6026cae108d6",
+  "source_path": "01_Question_Papers (PYQs)/Department of French and Francophone Studies/Semester 03/French through Texts-II [SLF 207].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-18T09:06:17",
+  "plain_text": "Doon University\nMid Semester Examination, March, 2017\nDEPARTMENT OF FRENCH AND FRANCOPHONE STUDIES School of Languages\nB.A. (hons.) 2nd year, III Semester\nSLF – 207\nFrench through Texts – II\n2 Hours\n30\nSection – A (Compétence grammaticale)\nQ.1) Transformez les verbes entre parenthèses au subjonctif présent.\n1. Nous sommes déçus qu'elle (partir) si tôt.\n2. Je veux que tu (réussir) et que tu (travailler) dans une grande entreprise.\n3. Elle souhaite que nous (apporter) un gâteau pour son fils.\n4. Il faudrait que vous (essayer) le pantalon.\n5. Je crois qu'il (pleuvoir) dehors.\n6. Il est obligatoire que tu (être) raisonnable !\n7. Je regrette qu'ils ne (pouvoir) pas sortir ce soir.\n8. Je suis sûre que vous (avoir) raison mais je ne pense pas que ce (être) faisable.\n9. Cela m'étonnerait que tu (vouloir) y aller !\n10. L'essentiel c'est qu'elles ne (faire) pas de bêtises.\nSection B (Compétence de lecture active et analytique)\nLisez et comprenez bien le texte ci-joint et répondez aux questions qui suivent.\nQ.1) Quel est le genre de ce texte : (a) texte littéraire ou (b) texte pragmatique ? Justifiez votre choix.\nQ.2 D’après le texte, que se passe-t-il dans la plupart des films d’amour de Bollywood ? Pensez-vous que ce soit la réalité ?\nQ.3 Quelle est la différence entre un mariage arrangé et un mariage forcé ?\nQ.4 Comment les Occidentaux perçoivent-ils le concept du mariage arrangé ?\nQ.5 Quelle image de la belle-mère indienne est-elle dépeinte dans le texte ?\nQ.6 Trouvez les équivalents des mots suivants :\n(a) conjoint\n(b) proposition\n(c) exaspérer\n(d) sadique\n(e) épineuse\nQ.7 Donnez les mots opposés pour :\n(a) amour\n(b) mariage\n(c) impitoyable\n(d) cher\n(e) forcé\nQ.8 Que préférez-vous ? Un mariage d’amour ou un mariage arrangé ? Soutenez vos arguments avec des exemples concrets. - Essayez de rédiger un plan bien structuré (introduction [idée centrale / hypothèse], 3 parties et conclusion)."
+}

@@ -1,0 +1,224 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, I Semester, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Environment & Natural Resources",
+  "program": "M.Sc. (Environmental Studies)",
+  "course_code": "EES – 511",
+  "course_title": "Ecology & Environment",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A,B,C"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A Short Answer Type Questions. Attempt all questions.",
+      "subheading": null,
+      "instructions": "(Marks 10 x 1= 10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Define term biodiversity.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What is an Ecad ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Will you consider space as an ecosystem.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Name the Biosphere Reserve in Uttarakhand.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "What is Sere.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "What are hotspots of biodiversity.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Flow of energy in the ecosystem is----------.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "What are the primary producers in the freshwater ecosystem.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9.",
+          "text": "What is Biosphere 2?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10.",
+          "text": "What is passamosere.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B Attempt any FIVE questions.",
+      "subheading": null,
+      "instructions": "(Marks: 5 x 4=20)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Explain thermal stratification in lakes.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Discuss the factors affecting dispersal of organism.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Write short notes on the following :",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Nudation",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Commensalism",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "4.",
+          "text": "Differentiate between K- selected species and r-selected species.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Explain flow of energy in an ecosystem.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "Discuss the IUCN categories of threat.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Explain the following",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Species diversity",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Age pyramids",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C Attempt any TWO Questions.",
+      "subheading": null,
+      "instructions": "(Marks: 10 x 2= 20)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "What is an Ecological Succession? Describe the causes, trends and basic types of succession.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Discuss the Gaseous cycles in an Ecosystem ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What do you mean by Population Growth. Discuss in detail the theories of population growth.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "17-12-16",
+    "M-31-71"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "14a631c035b3",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 01/Ecology and Environment [EES 511].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-18T09:04:18",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, I Semester, 2016\n2016\nSchool of Environment & Natural Resources\nM.Sc. (Environmental Studies)\nEES – 511\nEcology & Environment\n3 Hours\n50\nNote: Attempt All Questions from Sections A,B,C\nSECTION: A Short Answer Type Questions. Attempt all questions.\n(Marks 10 x 1= 10)\n1. Define term biodiversity.\n2. What is an Ecad ?\n3. Will you consider space as an ecosystem.\n4. Name the Biosphere Reserve in Uttarakhand.\n5. What is Sere.\n6. What are hotspots of biodiversity.\n7. Flow of energy in the ecosystem is----------.\n8. What are the primary producers in the freshwater ecosystem.\n9. What is Biosphere 2?\n10. What is passamosere.\nSECTION: B Attempt any FIVE questions.\n(Marks: 5 x 4=20)\n1. Explain thermal stratification in lakes.\n2. Discuss the factors affecting dispersal of organism.\n3. Write short notes on the following :\n(a) Nudation\n(b) Commensalism\n4. Differentiate between K- selected species and r-selected species.\n5 Explain flow of energy in an ecosystem.\n6 Discuss the IUCN categories of threat.\n7 Explain the following\n(a) Species diversity\n(b) Age pyramids\nSECTION: C Attempt any TWO Questions.\n(Marks: 10 x 2= 20)\n1 What is an Ecological Succession? Describe the causes, trends and basic types of succession.\n2 Discuss the Gaseous cycles in an Ecosystem ?\n3 What do you mean by Population Growth. Discuss in detail the theories of population growth."
+}

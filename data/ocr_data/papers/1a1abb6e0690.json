@@ -1,0 +1,170 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University, Dehradun",
+  "exam_title": "Mid Semester Examination, 2016",
+  "academic_year": null,
+  "school_department": "School of Social Science",
+  "program": "MSc Semester – II (Economics)",
+  "course_code": "SSEI -150",
+  "course_title": "Microeconomics",
+  "time_allowed": "2hrs",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section - A",
+      "subheading": null,
+      "instructions": "Attempt all questions (5x1 = 5 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Define production function.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain the homogeneity of the production function.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "Explain the supply curve of the firm in perfect competition.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Write the generalised form of CES production function.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Assume that the market wages are increased. What will happen to the equilibrium price and quantity in the short-run?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - B",
+      "subheading": null,
+      "instructions": "Attempt all questions",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Derive the supply curve of the increasing cost industry.",
+          "marks": "(2 Marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "Explain the effects of imposition of a specific sales tax on the price when",
+          "marks": "(2 Marks)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Supply is more elastic",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Supply is less elastic",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3",
+          "text": "Show the optimal expansion path with all the factors variable (long-run) and expansion of output with some factors constant (short-run).",
+          "marks": "(3 Marks)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "Suppose the rents of the buildings occupied by a firm are raised.",
+          "marks": "(3 Marks)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "What will happen to the cost curves of the firm?",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "How will it affect the equilibrium position in the short-run?",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "What will happen to the firm if before the change in costs it was in its long-run equilibrium?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section - C",
+      "subheading": null,
+      "instructions": "Attempt all questions. (3x5=15 Marks)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What is Cobb-Douglas production function? Explain the concept of marginal product, marginal rate of substitution and elasticity of substitution with the help of Cobb-Douglas production function. OR Examine α+β=1 case, to verify three properties of linear homogeneity. (Use Cobb-Douglas production function)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Explain any four assumptions of perfect competition and also explain the short-run equilibrium of the industry in case of perfect competition.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Show the use of production function in the choice of optimal combination of factors by the firm. Discuss the case of output maximisation for a given cost constraint. OR Derive graphically the cost curves from the production function.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "30-3-2016"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "1a1abb6e0690",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 02/Microeconomics [ssei-150].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-18T09:42:18",
+  "plain_text": "Doon University, Dehradun\nMid Semester Examination, 2016\nSchool of Social Science\nMSc Semester – II (Economics)\nSSEI -150\nMicroeconomics\n2hrs\n30\nSection - A\nAttempt all questions (5x1 = 5 Marks)\n1 Define production function.\n2 Explain the homogeneity of the production function.\n3 Explain the supply curve of the firm in perfect competition.\n4 Write the generalised form of CES production function.\n5 Assume that the market wages are increased. What will happen to the equilibrium price and quantity in the short-run?\nSection - B\nAttempt all questions\n1 Derive the supply curve of the increasing cost industry.\n2 Explain the effects of imposition of a specific sales tax on the price when\n(a) Supply is more elastic\n(b) Supply is less elastic\n3 Show the optimal expansion path with all the factors variable (long-run) and expansion of output with some factors constant (short-run).\n4 Suppose the rents of the buildings occupied by a firm are raised.\n(a) What will happen to the cost curves of the firm?\n(b) How will it affect the equilibrium position in the short-run?\n(c) What will happen to the firm if before the change in costs it was in its long-run equilibrium?\nSection - C\nAttempt all questions. (3x5=15 Marks)\n1. What is Cobb-Douglas production function? Explain the concept of marginal product, marginal rate of substitution and elasticity of substitution with the help of Cobb-Douglas production function. OR Examine α+β=1 case, to verify three properties of linear homogeneity. (Use Cobb-Douglas production function)\n2. Explain any four assumptions of perfect competition and also explain the short-run equilibrium of the industry in case of perfect competition.\n3. Show the use of production function in the choice of optimal combination of factors by the firm. Discuss the case of output maximisation for a given cost constraint. OR Derive graphically the cost curves from the production function."
+}

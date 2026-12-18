@@ -11112,6 +11112,138 @@
       "questions": 14,
       "duration_sec": 57.9,
       "updated_at": "2026-12-18T03:36:08"
+    },
+    "01_Question_Papers (PYQs)/Department of Mathematics/M.Sc- Integrated Mathematics/Semester 01/Mathematics-I [stm-502].pdf": {
+      "id": "8717e69b2767",
+      "sha256": "1e9de99dc4787ba2",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 26,
+      "duration_sec": 231.6,
+      "updated_at": "2026-12-18T08:58:40"
+    },
+    "01_Question_Papers (PYQs)/Department of German Studies/Semester 09/Texts of German Literature-I [slg-503]_1151.pdf": {
+      "id": "23f32014d115",
+      "sha256": "e11680add62d154a",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 1,
+      "questions": 14,
+      "duration_sec": 53.0,
+      "updated_at": "2026-12-18T08:59:33"
+    },
+    "01_Question_Papers (PYQs)/Department of Japanese Studies/Semester 04/Translation-II [slj-209].pdf": {
+      "id": "27e0b1d730d2",
+      "sha256": "75519d6dd592f601",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 1,
+      "questions": 4,
+      "duration_sec": 230.1,
+      "updated_at": "2026-12-18T09:03:23"
+    },
+    "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 01/Ecology and Environment [EES 511].pdf": {
+      "id": "14a631c035b3",
+      "sha256": "3aa632b6b7773e5e",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 20,
+      "duration_sec": 54.3,
+      "updated_at": "2026-12-18T09:04:18"
+    },
+    "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 01/Himalayan Ecosystem and People [enr-557].pdf": {
+      "id": "851a9f383b96",
+      "sha256": "0ab52d73d10240f1",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 1,
+      "questions": 23,
+      "duration_sec": 39.8,
+      "updated_at": "2026-12-18T09:04:58"
+    },
+    "01_Question_Papers (PYQs)/Department of French and Francophone Studies/Semester 03/French through Texts-II [SLF 207].pdf": {
+      "id": "6026cae108d6",
+      "sha256": "5bdfc9ee1ee795f0",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 9,
+      "duration_sec": 79.3,
+      "updated_at": "2026-12-18T09:06:17"
+    },
+    "01_Question_Papers (PYQs)/School of Technology/MCA/Semester 02/Discrete Mathematics [TMC 151].pdf": {
+      "id": "014c34144295",
+      "sha256": "79b0f2e5af5a8f2a",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 15,
+      "duration_sec": 54.6,
+      "updated_at": "2026-12-18T09:07:12"
+    },
+    "01_Question_Papers (PYQs)/School of Management/MBA/Semester 01/Research Methodology and Business Statistics [mms 504].pdf": {
+      "id": "7ce952235d6d",
+      "sha256": "a0282621a36bb218",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 5,
+      "duration_sec": 975.9,
+      "updated_at": "2026-12-18T09:23:27"
+    },
+    "01_Question_Papers (PYQs)/School of Management/MBA/Semester 03/Working Capital Management [mms-522].pdf": {
+      "id": "214f1b1410ab",
+      "sha256": "4d25b43d0e2a510f",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 5,
+      "duration_sec": 962.4,
+      "updated_at": "2026-12-18T09:39:30"
+    },
+    "01_Question_Papers (PYQs)/Department of Economics/Semester 02/Microeconomics [ssei-150].pdf": {
+      "id": "1a1abb6e0690",
+      "sha256": "f003abb33ef2d914",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 12,
+      "duration_sec": 167.9,
+      "updated_at": "2026-12-18T09:42:18"
+    },
+    "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 01/Business Environment [imba-106].pdf": {
+      "id": "f30ff81392a4",
+      "sha256": "47a2034b9c71c58f",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 5,
+      "duration_sec": 159.2,
+      "updated_at": "2026-12-18T09:44:57"
     }
   }
 }

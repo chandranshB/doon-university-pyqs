@@ -1,0 +1,164 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2016-17",
+  "academic_year": null,
+  "school_department": "School of Technology",
+  "program": "Integrated M.C.A. (Semester II)",
+  "course_code": "TMC-151",
+  "course_title": "Discrete Mathematics",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "Attempt any 6 of the following (6x1=6 Marks)",
+      "questions": [
+        {
+          "num": "1",
+          "text": "Draw the truth table of p → q.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "What is a well formed formula?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3",
+          "text": "What is vacuous proof?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "What is the problem with set-builder notation?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5",
+          "text": "Find A×B if A={a, 1} and B={1, a}.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6",
+          "text": "What is an existential quantifier?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7",
+          "text": "Define the power set of any set.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": "Attempt any 4 questions (4x3=12 Marks)",
+      "questions": [
+        {
+          "num": "8",
+          "text": "Verify that p → q ≡ ¬ q → ¬ p.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9",
+          "text": "Prove that if n is an integer then n is even iff 7n+4 is even.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "Represent the statement by appropriate proposition: “Each student opts an elective course and each elective course is opted by a student”.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "11",
+          "text": "Check the validity of given argument using proper notations and inference rules: If it rains, you run fast. You don’t run fast if you are tired. It doesn’t rain. So you don’t run fast.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "12",
+          "text": "What is duality principle? How is the dual useful? Answer with reference to predicate calculus.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": "Attempt any 2 questions (2×6=12 Marks)",
+      "questions": [
+        {
+          "num": "13",
+          "text": "In a software company 65% programmers know Java, 68% programmers know C++ and 74% programmers know C language. 34% programmers know both Java and C, 37% programmers know both C and C++ and 41% programmers know both C++ and Java. How many programmers know all the three languages? Also find if there are any programmers who don’t know any of these three languages.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "14",
+          "text": "Let A={a, φ} and B={{ φ }}. Find A ∪ B, A ∩ B and A × B. Write down all the subsets of A × B. Using appropriate proof method, prove that φ is the subset of any set and verify this statement for A × B by using proper notations.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "15",
+          "text": "Let p represent the statement “The subject is easy”, q represent the statement “It is a scoring subject” and r represent the expression ((p → q) → p) → q. Translate the given expression r in simple language. Simplify the logical expression r and after simplification retranslate the expression. Justify both the translated statements.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "20-3-17"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "014c34144295",
+  "source_path": "01_Question_Papers (PYQs)/School of Technology/MCA/Semester 02/Discrete Mathematics [TMC 151].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-18T09:07:12",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2016-17\nSchool of Technology\nIntegrated M.C.A. (Semester II)\nTMC-151\nDiscrete Mathematics\n2 Hours\n30\nSECTION A\nAttempt any 6 of the following (6x1=6 Marks)\n1 Draw the truth table of p → q.\n2 What is a well formed formula?\n3 What is vacuous proof?\n4 What is the problem with set-builder notation?\n5 Find A×B if A={a, 1} and B={1, a}.\n6 What is an existential quantifier?\n7 Define the power set of any set.\nSECTION B\nAttempt any 4 questions (4x3=12 Marks)\n8 Verify that p → q ≡ ¬ q → ¬ p.\n9 Prove that if n is an integer then n is even iff 7n+4 is even.\n10 Represent the statement by appropriate proposition: “Each student opts an elective course and each elective course is opted by a student”.\n11 Check the validity of given argument using proper notations and inference rules: If it rains, you run fast. You don’t run fast if you are tired. It doesn’t rain. So you don’t run fast.\n12 What is duality principle? How is the dual useful? Answer with reference to predicate calculus.\nSECTION C\nAttempt any 2 questions (2×6=12 Marks)\n13 In a software company 65% programmers know Java, 68% programmers know C++ and 74% programmers know C language. 34% programmers know both Java and C, 37% programmers know both C and C++ and 41% programmers know both C++ and Java. How many programmers know all the three languages? Also find if there are any programmers who don’t know any of these three languages.\n14 Let A={a, φ} and B={{ φ }}. Find A ∪ B, A ∩ B and A × B. Write down all the subsets of A × B. Using appropriate proof method, prove that φ is the subset of any set and verify this statement for A × B by using proper notations.\n15 Let p represent the statement “The subject is easy”, q represent the statement “It is a scoring subject” and r represent the expression ((p → q) → p) → q. Translate the given expression r in simple language. Simplify the logical expression r and after simplification retranslate the expression. Justify both the translated statements."
+}

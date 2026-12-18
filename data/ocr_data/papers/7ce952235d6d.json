@@ -1,0 +1,134 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "School of Management Final-Term Examination, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Management",
+  "program": "MBA-1st Semester",
+  "course_code": "MMS-504",
+  "course_title": "Research Methodology & Business Statistics",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section-A",
+      "subheading": null,
+      "instructions": "Q.1 Compulsory question:",
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "The following table gives the number of good and bad parts produced by each of 3 shifts in a factory\n\n| Shift | Quality of parts produced | | Total |\n|---|---|---|---|\n| | Good | Bad | |\n| Day | 900 | 130 | 1030 |\n| Evening | 700 | 170 | 870 |\n| Night | 400 | 200 | 600 |\n| Total | 2000 | 500 | 2500 |\n\nIs there any association between the shift and quality of parts produced? (Given- Chi-square @ 5% significance level = 5.99)",
+          "marks": "(16)",
+          "table_markdown": "| Shift | Quality of parts produced | | Total |\n|---|---|---|---|\n| | Good | Bad | |\n| Day | 900 | 130 | 1030 |\n| Evening | 700 | 170 | 870 |\n| Night | 400 | 200 | 600 |\n| Total | 2000 | 500 | 2500 |",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section-B",
+      "subheading": null,
+      "instructions": "Write short notes on any 4 (four):-",
+      "questions": [
+        {
+          "num": "Q.2",
+          "text": "",
+          "marks": "(2.5*4=10)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Time series",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Types of hypothesis",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Sampling error",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "Types of scales",
+              "marks": null
+            },
+            {
+              "label": "(e)",
+              "text": "Bivariate data analysis",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section- C",
+      "subheading": null,
+      "instructions": "Attempt all from the following",
+      "questions": [
+        {
+          "num": "Q.3",
+          "text": "Calculate Pearson's coefficient of correlation from the following data using 44 and 26 as the origin of X and Y respectively:",
+          "marks": "(8*3=24)",
+          "table_markdown": "| X | 43 | 44 | 46 | 40 | 44 | 42 | 45 | 42 | 38 | 40 | 42 | 57 |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Y | 29 | 31 | 19 | 18 | 19 | 27 | 27 | 29 | 41 | 30 | 26 | 10 |",
+          "subquestions": []
+        },
+        {
+          "num": "4",
+          "text": "From the following data Calculate - Arithmetic mean, median and standard deviation:",
+          "marks": null,
+          "table_markdown": "| Profits (Rs.) | 0-10 | 10-20 | 20-30 | 30-40 | 40-50 | 50-60 |\n|---|---|---|---|---|---|---|\n| No. of Shops | 12 | 18 | 27 | 20 | 17 | 6 |",
+          "subquestions": [
+            {
+              "label": "Or",
+              "text": "What do you mean by measures of central tendency? Briefly explain the properties of mean, median and mode?",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "5",
+          "text": "Obtain the lines of regression lines X on Y and Y on X from the following data:",
+          "marks": null,
+          "table_markdown": "| X | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |\n|---|---|---|---|---|---|---|---|---|---|\n| Y | 9 | 8 | 10 | 12 | 11 | 13 | 14 | 16 | 15 |",
+          "subquestions": [
+            {
+              "label": "Or",
+              "text": "What do you mean by research process? Explain the objectives and plan of research process.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "9-12-16"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 29,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 29 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "7ce952235d6d",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 01/Research Methodology and Business Statistics [mms 504].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-18T09:23:27",
+  "plain_text": "Doon University\nSchool of Management Final-Term Examination, 2016\n2016\nSchool of Management\nMBA-1st Semester\nMMS-504\nResearch Methodology & Business Statistics\n3 Hours\n50\nSection-A\nQ.1 Compulsory question:\nQ.1 The following table gives the number of good and bad parts produced by each of 3 shifts in a factory\n\n| Shift | Quality of parts produced | | Total |\n|---|---|---|---|\n| | Good | Bad | |\n| Day | 900 | 130 | 1030 |\n| Evening | 700 | 170 | 870 |\n| Night | 400 | 200 | 600 |\n| Total | 2000 | 500 | 2500 |\n\nIs there any association between the shift and quality of parts produced? (Given- Chi-square @ 5% significance level = 5.99)\n| Shift | Quality of parts produced | | Total |\n|---|---|---|---|\n| | Good | Bad | |\n| Day | 900 | 130 | 1030 |\n| Evening | 700 | 170 | 870 |\n| Night | 400 | 200 | 600 |\n| Total | 2000 | 500 | 2500 |\nSection-B\nWrite short notes on any 4 (four):-\nQ.2\n(a) Time series\n(b) Types of hypothesis\n(c) Sampling error\n(d) Types of scales\n(e) Bivariate data analysis\nSection- C\nAttempt all from the following\nQ.3 Calculate Pearson's coefficient of correlation from the following data using 44 and 26 as the origin of X and Y respectively:\n| X | 43 | 44 | 46 | 40 | 44 | 42 | 45 | 42 | 38 | 40 | 42 | 57 |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Y | 29 | 31 | 19 | 18 | 19 | 27 | 27 | 29 | 41 | 30 | 26 | 10 |\n4 From the following data Calculate - Arithmetic mean, median and standard deviation:\n| Profits (Rs.) | 0-10 | 10-20 | 20-30 | 30-40 | 40-50 | 50-60 |\n|---|---|---|---|---|---|---|\n| No. of Shops | 12 | 18 | 27 | 20 | 17 | 6 |\nOr What do you mean by measures of central tendency? Briefly explain the properties of mean, median and mode?\n5 Obtain the lines of regression lines X on Y and Y on X from the following data:\n| X | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |\n|---|---|---|---|---|---|---|---|---|---|\n| Y | 9 | 8 | 10 | 12 | 11 | 13 | 14 | 16 | 15 |\nOr What do you mean by research process? Explain the objectives and plan of research process."
+}

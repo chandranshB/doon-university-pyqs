@@ -1,0 +1,89 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "Mid Semester Examination, Fourth semester",
+  "academic_year": null,
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated Japanese",
+  "course_code": "SLJ 209",
+  "course_title": "Translation II",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Translate the following passages."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "The New Year begins on January 1st in most countries including Japan. January 1st is called shōgatsu in Japan, where family and relatives gather in celebration. The entire nation celebrates shōgatsu, so it’s not surprising to find most stores and shops closed on this day. Not just limited to January 1st, in Japan almost anything done the first time in the year will have the word “hatsu” attached to it. For example, the first laugh in the New Year is termed hatsuwarai and the first visit to the shrine is known as hatsumōde.",
+          "marks": "6",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "Valentine’s Day, celebrated on February 14th, is a worldwide event. However, the way it is celebrated differs from country to country. The common understanding regarding Valentine’s Day everywhere in the world is that it is a day when people express their love for each other. Lovers and married couples may send flowers or cards to each other or go out and have dinner at a restaurant. In some countries lovers send presents to each other, while in other countries men send flowers to their ladies. In Japan, however, the situation is a little different. Japanese Valentine’s Day used to be a day when people would confess their love for each other. Further, single women give chocolate as present to the men they love, and show their feelings towards them. This custom of sending chocolates was created by a confectionery company in the 1930’s, when they started selling Valentine’s Day chocolates.",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "The first thing any foreigner will often see on coming to Japan is bicycle. It is an important vehicle in the lives of Japanese people. The bicycle “Mamachari” which constitutes from ‘mama’ which means mother and ‘charinko’, commonly known as bicycle, is a general bicycle that is used by anyone from child to adult. Particularly, it is useful in daily life of the housewives and mothers in the middle of raising children. These Mamachari are famous in other countries also. In London, there is a Mamachari special shop where Japanese Mamachari are sold.",
+          "marks": "6",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2",
+          "text": "結婚には「見合い結婚」というとと「恋愛結婚」というのがあります。「恋愛結婚」というのは男性と女性がお互いに好きになって一緒になる結婚です。一方、「見合い結婚」というのは昔の結婚の方法で、男性と女性の家のことをよく知っている人が二人を会わせて、二人がお互いに好きになり、家族も結婚してもいいと考えたらする結婚です。昔は結婚する男性と女性の気持ちより男性の家と女性の家の関係のほうが大事だったし、結婚前の男性と女性は人前で付き合うことがあまりよくないと考えられていました。見合い結婚では全然知らない人とつきあうことがありました。昔は親やしんせきが決めた好きではない相手と結婚させられたり、会ったこともない人と結婚しなくてはいけないこともありました。",
+          "marks": "8",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "31/03/2016"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "27e0b1d730d2",
+  "source_path": "01_Question_Papers (PYQs)/Department of Japanese Studies/Semester 04/Translation-II [slj-209].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-18T09:03:23",
+  "plain_text": "DOON UNIVERSITY\nMid Semester Examination, Fourth semester\nSchool of Languages\nM.A. Integrated Japanese\nSLJ 209\nTranslation II\n2 Hours\n30\nTranslate the following passages.\nSECTION A\nQ1 The New Year begins on January 1st in most countries including Japan. January 1st is called shōgatsu in Japan, where family and relatives gather in celebration. The entire nation celebrates shōgatsu, so it’s not surprising to find most stores and shops closed on this day. Not just limited to January 1st, in Japan almost anything done the first time in the year will have the word “hatsu” attached to it. For example, the first laugh in the New Year is termed hatsuwarai and the first visit to the shrine is known as hatsumōde.\nSECTION B\nQ1 Valentine’s Day, celebrated on February 14th, is a worldwide event. However, the way it is celebrated differs from country to country. The common understanding regarding Valentine’s Day everywhere in the world is that it is a day when people express their love for each other. Lovers and married couples may send flowers or cards to each other or go out and have dinner at a restaurant. In some countries lovers send presents to each other, while in other countries men send flowers to their ladies. In Japan, however, the situation is a little different. Japanese Valentine’s Day used to be a day when people would confess their love for each other. Further, single women give chocolate as present to the men they love, and show their feelings towards them. This custom of sending chocolates was created by a confectionery company in the 1930’s, when they started selling Valentine’s Day chocolates.\nSECTION C\nQ1 The first thing any foreigner will often see on coming to Japan is bicycle. It is an important vehicle in the lives of Japanese people. The bicycle “Mamachari” which constitutes from ‘mama’ which means mother and ‘charinko’, commonly known as bicycle, is a general bicycle that is used by anyone from child to adult. Particularly, it is useful in daily life of the housewives and mothers in the middle of raising children. These Mamachari are famous in other countries also. In London, there is a Mamachari special shop where Japanese Mamachari are sold.\nQ2 結婚には「見合い結婚」というとと「恋愛結婚」というのがあります。「恋愛結婚」というのは男性と女性がお互いに好きになって一緒になる結婚です。一方、「見合い結婚」というのは昔の結婚の方法で、男性と女性の家のことをよく知っている人が二人を会わせて、二人がお互いに好きになり、家族も結婚してもいいと考えたらする結婚です。昔は結婚する男性と女性の気持ちより男性の家と女性の家の関係のほうが大事だったし、結婚前の男性と女性は人前で付き合うことがあまりよくないと考えられていました。見合い結婚では全然知らない人とつきあうことがありました。昔は親やしんせきが決めた好きではない相手と結婚させられたり、会ったこともない人と結婚しなくてはいけないこともありました。"
+}
