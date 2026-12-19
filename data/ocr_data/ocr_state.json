@@ -11400,6 +11400,54 @@
       "questions": 11,
       "duration_sec": 724.1,
       "updated_at": "2026-12-19T19:45:53"
+    },
+    "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 01/Financial Accounting [imba-103(2014)].pdf": {
+      "id": "6c873ad28d95",
+      "sha256": "3fe0942dda4fe3c1",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 6,
+      "duration_sec": 790.7,
+      "updated_at": "2026-12-19T22:21:39"
+    },
+    "01_Question_Papers (PYQs)/Department of Mathematics/M.Sc- Integrated Mathematics/Semester 01/Finite Field [mac-401].pdf": {
+      "id": "5da798b14686",
+      "sha256": "0738d5ed54ab09b7",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 15,
+      "duration_sec": 782.7,
+      "updated_at": "2026-12-19T22:34:42"
+    },
+    "01_Question_Papers (PYQs)/Department of Economics/Semester 02/English Language,Literature and Applications [ssg-571(2013)].pdf": {
+      "id": "61d0d2527c4d",
+      "sha256": "bc8ed824ec8044b8",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 17,
+      "duration_sec": 771.8,
+      "updated_at": "2026-12-19T22:47:34"
+    },
+    "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 03/Selected Reading- I [slc-201]_1120.pdf": {
+      "id": "16adc6c9667e",
+      "sha256": "cc601d1d0c851992",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 9,
+      "duration_sec": 808.8,
+      "updated_at": "2026-12-19T23:01:02"
     }
   }
 }

@@ -1,0 +1,178 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, First Semester, 2015",
+  "academic_year": "2015",
+  "school_department": "School of Physical Sciences",
+  "program": "M.Sc. Mathematics",
+  "course_code": "MAC-401",
+  "course_title": "Finite Fields",
+  "time_allowed": "3Hours",
+  "max_marks": "100",
+  "general_instructions": [
+    "Attempt all six questions in Section A. Each question carries 3 marks."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Very Short Answer Type Questions)",
+      "instructions": "(Marks: 6X3=18)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "If H and K are two subgroups of a group G, then H U K is a subgroup of G if and only if either H \\subset K or K \\subset H.",
+          "marks": null
+        },
+        {
+          "num": "2.",
+          "text": "Prove that every field is an integral domain.",
+          "marks": null
+        },
+        {
+          "num": "3.",
+          "text": "Find all maximal ideals of Z_12.",
+          "marks": null
+        },
+        {
+          "num": "4.",
+          "text": "Prove that every field is a P.I.D. Is the converse true?",
+          "marks": null
+        },
+        {
+          "num": "5.",
+          "text": "Show that if R is an integral domain then R[x] is an integral domain.",
+          "marks": null
+        },
+        {
+          "num": "6.",
+          "text": "Define the followings:",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Primitive polynomial",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "Reducible and Irreducible polynomials",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "Characteristic of an integral domain",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "Conjugate element in a group",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Short Answer Type Questions)",
+      "instructions": "(Marks: 4X10=40)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "If G is a finite group, then o[c(a)] = \\frac{o(G)}{o(N(a))}.",
+          "marks": null
+        },
+        {
+          "num": "2.",
+          "text": "Prove that H is a normal subgroup of a group G iff the product of any two right cosets of H in G is a right coset of H in G.",
+          "marks": null
+        },
+        {
+          "num": "3.",
+          "text": "Find all abelian groups, up to isomorphism, of order 720.",
+          "marks": null
+        },
+        {
+          "num": "4.",
+          "text": "The necessary and sufficient conditions for a non-empty subset S of a ring R to be a subring of R are",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "i.",
+              "text": "a \\in S, b \\in S \\Rightarrow a - b \\in S",
+              "marks": null
+            },
+            {
+              "label": "ii.",
+              "text": "a \\in S, b \\in S \\Rightarrow ab \\in S",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "5.",
+          "text": "If f(x) = x^5 + 2x^3 + x^2 + 2x + 3 and g(x) = x^4 + x^3 + 4x^2 + 3x + 3, then find the g.c.d. of f(x) and g(x) over Z_5[x] and express it in the form of m(x).f(x) + n(x).g(x).",
+          "marks": null
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Long Answer Type Questions)",
+      "instructions": "Marks: 3X14=42",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "If H and K are two subgroups of a group G, then O(HK) = (O(H)O(K))/(O(HnK)).",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "If R is a commutative ring with unity, then prove that an ideal M of R is maximal ideal iff R/M is a field.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "If f is a homomorphism of G onto G' with kernel K, then prove that G/K ≈ G'.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Prove that every Euclidean domain is a Principal ideal domain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "15-12-2015"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 100,
+    "declared_max_marks": 100,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "5da798b14686",
+  "source_path": "01_Question_Papers (PYQs)/Department of Mathematics/M.Sc- Integrated Mathematics/Semester 01/Finite Field [mac-401].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-19T22:34:42",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, First Semester, 2015\n2015\nSchool of Physical Sciences\nM.Sc. Mathematics\nMAC-401\nFinite Fields\n3Hours\n100\nAttempt all six questions in Section A. Each question carries 3 marks.\nSECTION: A\n(Very Short Answer Type Questions)\n(Marks: 6X3=18)\n1. If H and K are two subgroups of a group G, then H U K is a subgroup of G if and only if either H \\subset K or K \\subset H.\n2. Prove that every field is an integral domain.\n3. Find all maximal ideals of Z_12.\n4. Prove that every field is a P.I.D. Is the converse true?\n5. Show that if R is an integral domain then R[x] is an integral domain.\n6. Define the followings:\na. Primitive polynomial\nb. Reducible and Irreducible polynomials\nc. Characteristic of an integral domain\nd. Conjugate element in a group\nSECTION: B\n(Short Answer Type Questions)\n(Marks: 4X10=40)\n1. If G is a finite group, then o[c(a)] = \\frac{o(G)}{o(N(a))}.\n2. Prove that H is a normal subgroup of a group G iff the product of any two right cosets of H in G is a right coset of H in G.\n3. Find all abelian groups, up to isomorphism, of order 720.\n4. The necessary and sufficient conditions for a non-empty subset S of a ring R to be a subring of R are\ni. a \\in S, b \\in S \\Rightarrow a - b \\in S\nii. a \\in S, b \\in S \\Rightarrow ab \\in S\n5. If f(x) = x^5 + 2x^3 + x^2 + 2x + 3 and g(x) = x^4 + x^3 + 4x^2 + 3x + 3, then find the g.c.d. of f(x) and g(x) over Z_5[x] and express it in the form of m(x).f(x) + n(x).g(x).\nSECTION: C\n(Long Answer Type Questions)\nMarks: 3X14=42\n1. If H and K are two subgroups of a group G, then O(HK) = (O(H)O(K))/(O(HnK)).\n2. If R is a commutative ring with unity, then prove that an ideal M of R is maximal ideal iff R/M is a field.\n3. If f is a homomorphism of G onto G' with kernel K, then prove that G/K ≈ G'.\n4. Prove that every Euclidean domain is a Principal ideal domain."
+}

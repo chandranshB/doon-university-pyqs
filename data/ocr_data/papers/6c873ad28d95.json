@@ -1,0 +1,143 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Term Examination, 2014",
+  "academic_year": "2014",
+  "school_department": "School of Management (IMBA-5 yrs. I Sem.)",
+  "program": "IMBA-5 yrs. I Sem.",
+  "course_code": "IMBA-103",
+  "course_title": "Financial Accounting",
+  "time_allowed": "1 1/2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Note: Attempt All Questions from Sections A and B and any 2 from SectionC."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": null,
+      "instructions": "(Marks:10)",
+      "questions": [
+        {
+          "num": "Q1)",
+          "text": "Journalise the following transactions, post the Ledger and prepare a Trial Balance.",
+          "marks": null,
+          "table_markdown": "| 2008 | | Rs. |\n|---|---|---|\n| April 1 | Commenced business with cash | 18,000 |\n| April 2 | Deposited into bank | 5,000 |\n| April 3 | Bought goods for cash | 2,500 |\n| April 10 | Sold goods for cash | 1,630 |\n| April 11 | Paid cash into bank | 2,500 |\n| April 13 | Bought furniture for cash | 300 |\n| April 15 | Sold goods to Vinod | 1,280 |\n| April 16 | Received cash from Vinod. | 1,232 |\n| | Allowed him discount | 48 |",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B ( Short Answer Type Questions )",
+      "subheading": null,
+      "instructions": "(Marks: 1x5=5)",
+      "questions": [
+        {
+          "num": "",
+          "text": "Write short notes on:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Book keeping",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Business entity concept.",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Going concern concept",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Matching concept",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "Depreciation.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C ( Long Answer Type Questions. Attempt any TWO Questions).",
+      "subheading": null,
+      "instructions": "(Marks: 7.5 x 2)",
+      "questions": [
+        {
+          "num": "Q1)",
+          "text": "What do you mean by Double Entry System? Explain its advantages.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2)",
+          "text": "What are accounting principles? Describe accounting conventions.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3)",
+          "text": "The following trial balance is prepared on 31st March, 2008 form a trader's books:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "",
+          "text": "Taking into consideration the following adjustments, prepare the Trading and Profit and Loss Accounts for the year ending 31st March, 2008 and a Balance Sheet on that date. Closing stock Rs. 90,000",
+          "marks": null,
+          "table_markdown": "| Particular | Dr. (Rs.) | Cr. (Rs.) |\n|---|---|---|\n| Cash in hand | 8000 | |\n| Cash in Bank | 12,000 | |\n| Wages | 20,000 | |\n| Sales | | 5,00,000 |\n| Machinery | 2,12,000 | |\n| Bills receivable | 40,000 | |\n| Opening stock | 84,000 | |\n| Creditors | | 40,000 |\n| Purchases | 3,30,000 | |\n| Sales return | 6,000 | |\n| Salaries | 32,000 | |\n| Debtors | 86,000 | |\n| Taxes and Insurance | 22,000 | |\n| Bad Debts | 6,000 | |\n| Freights on Purchases | 4,800 | |\n| Capital | | 3,20,000 |\n| Commission | | 2,800 |\n| | **8,62,800** | **8,62,800** |",
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Outstanding salaries Rs. 3,200 and Outstanding Wages Rs. 2,000",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Prepaid Insurance Rs. 900 and Accrued Commission Rs. 1,200",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Charge Depreciation on Machinery 10% p.a.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "6c873ad28d95",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 01/Financial Accounting [imba-103(2014)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-19T22:21:39",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Term Examination, 2014\n2014\nSchool of Management (IMBA-5 yrs. I Sem.)\nIMBA-5 yrs. I Sem.\nIMBA-103\nFinancial Accounting\n1 1/2 Hours\n30\nNote: Attempt All Questions from Sections A and B and any 2 from SectionC.\nSECTION : A\n(Marks:10)\nQ1) Journalise the following transactions, post the Ledger and prepare a Trial Balance.\n| 2008 | | Rs. |\n|---|---|---|\n| April 1 | Commenced business with cash | 18,000 |\n| April 2 | Deposited into bank | 5,000 |\n| April 3 | Bought goods for cash | 2,500 |\n| April 10 | Sold goods for cash | 1,630 |\n| April 11 | Paid cash into bank | 2,500 |\n| April 13 | Bought furniture for cash | 300 |\n| April 15 | Sold goods to Vinod | 1,280 |\n| April 16 | Received cash from Vinod. | 1,232 |\n| | Allowed him discount | 48 |\nSECTION : B ( Short Answer Type Questions )\n(Marks: 1x5=5)\nWrite short notes on:\n1. Book keeping\n2. Business entity concept.\n3. Going concern concept\n4. Matching concept\n5. Depreciation.\nSECTION : C ( Long Answer Type Questions. Attempt any TWO Questions).\n(Marks: 7.5 x 2)\nQ1) What do you mean by Double Entry System? Explain its advantages.\nQ2) What are accounting principles? Describe accounting conventions.\nQ3) The following trial balance is prepared on 31st March, 2008 form a trader's books:\nTaking into consideration the following adjustments, prepare the Trading and Profit and Loss Accounts for the year ending 31st March, 2008 and a Balance Sheet on that date. Closing stock Rs. 90,000\n| Particular | Dr. (Rs.) | Cr. (Rs.) |\n|---|---|---|\n| Cash in hand | 8000 | |\n| Cash in Bank | 12,000 | |\n| Wages | 20,000 | |\n| Sales | | 5,00,000 |\n| Machinery | 2,12,000 | |\n| Bills receivable | 40,000 | |\n| Opening stock | 84,000 | |\n| Creditors | | 40,000 |\n| Purchases | 3,30,000 | |\n| Sales return | 6,000 | |\n| Salaries | 32,000 | |\n| Debtors | 86,000 | |\n| Taxes and Insurance | 22,000 | |\n| Bad Debts | 6,000 | |\n| Freights on Purchases | 4,800 | |\n| Capital | | 3,20,000 |\n| Commission | | 2,800 |\n| | **8,62,800** | **8,62,800** |\n1. Outstanding salaries Rs. 3,200 and Outstanding Wages Rs. 2,000\n2. Prepaid Insurance Rs. 900 and Accrued Commission Rs. 1,200\n3. Charge Depreciation on Machinery 10% p.a."
+}

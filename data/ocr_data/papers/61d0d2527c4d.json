@@ -1,0 +1,188 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "SEMESTER FINAL EXAMINATION, SECOND SEMESTER, 2013",
+  "academic_year": "2013",
+  "school_department": "SCHOOL OF SOCIAL SCIENCES",
+  "program": "M.Sc. INTEGRATED ECONOMICS",
+  "course_code": "SSG-571",
+  "course_title": "ENGLISH LANGUAGE, LITERATURE AND APPLICATIONS",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "All questions are compulsory.",
+    "Marks will be given on the basis of originality, good sentence construction, apt vocabulary, correct spellings and correct usage of grammar."
+  ],
+  "sections": [
+    {
+      "heading": "Section A (Grammar)",
+      "subheading": null,
+      "instructions": "(2x10=20)",
+      "questions": [
+        {
+          "num": "1)",
+          "text": "Name and demonstrate the various punctuation marks used in English Language. (Use the punctuation marks in two sentences to show how they are used).",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2)",
+          "text": "Which kind of noun is always denoted by a capital letter? (Make a sentence to illustrate its usage).",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3)",
+          "text": "Name and explain with examples any other two kinds of NOUNS except Proper Nouns.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4)",
+          "text": "Define the two kinds of Verbs giving examples of each kind.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5)",
+          "text": "How do Verbs denote Time? Explain giving examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6)",
+          "text": "What are adjectives and adverbs? What is their function in a sentence?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7)",
+          "text": "Define a Preposition and a Pronoun giving examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8)",
+          "text": "Explain Direct and Indirect speech with a sentence to illustrate each kind.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9)",
+          "text": "What do we mean by Active and Passive Voice? Make a sentence and explain it.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10)",
+          "text": "Name and explain the various kinds of Tenses. (The Four subparts only).",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B (Literature)",
+      "subheading": null,
+      "instructions": "(3x5=15)",
+      "questions": [
+        {
+          "num": "i",
+          "text": "What is the the message in the story, 'The Model Millionaire'?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "ii",
+          "text": "What is the irony in the play, 'A Marriage Proposal'?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "iii",
+          "text": "What kind of freedom does Chandalika seek in the play, 'Chandalika'?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "iv",
+          "text": "What are the requirements for achieving a true sense of freedom in Tagore's 'Land of Freedom'? (mention only in points)",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "v",
+          "text": "What does the twist in the story 'Fur' reveal about friendship?",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C (Applications)",
+      "subheading": null,
+      "instructions": "(5x3=15)",
+      "questions": [
+        {
+          "num": "a",
+          "text": "How does an interview assess the worth of a candidate?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "or",
+          "text": "",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "How does a group discussion bring out the communication skills and interative skills of a candidate?",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "What are the two ways in which you can search a book you need from the library?",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "How can you write a good essay according to AC Benson? (Mention the various points given in the text).",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "61d0d2527c4d",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 02/English Language,Literature and Applications [ssg-571(2013)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-19T22:47:34",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSEMESTER FINAL EXAMINATION, SECOND SEMESTER, 2013\n2013\nSCHOOL OF SOCIAL SCIENCES\nM.Sc. INTEGRATED ECONOMICS\nSSG-571\nENGLISH LANGUAGE, LITERATURE AND APPLICATIONS\n3 Hours\n50\nAll questions are compulsory.\nMarks will be given on the basis of originality, good sentence construction, apt vocabulary, correct spellings and correct usage of grammar.\nSection A (Grammar)\n(2x10=20)\n1) Name and demonstrate the various punctuation marks used in English Language. (Use the punctuation marks in two sentences to show how they are used).\n2) Which kind of noun is always denoted by a capital letter? (Make a sentence to illustrate its usage).\n3) Name and explain with examples any other two kinds of NOUNS except Proper Nouns.\n4) Define the two kinds of Verbs giving examples of each kind.\n5) How do Verbs denote Time? Explain giving examples.\n6) What are adjectives and adverbs? What is their function in a sentence?\n7) Define a Preposition and a Pronoun giving examples.\n8) Explain Direct and Indirect speech with a sentence to illustrate each kind.\n9) What do we mean by Active and Passive Voice? Make a sentence and explain it.\n10) Name and explain the various kinds of Tenses. (The Four subparts only).\nSection B (Literature)\n(3x5=15)\ni What is the the message in the story, 'The Model Millionaire'?\nii What is the irony in the play, 'A Marriage Proposal'?\niii What kind of freedom does Chandalika seek in the play, 'Chandalika'?\niv What are the requirements for achieving a true sense of freedom in Tagore's 'Land of Freedom'? (mention only in points)\nv What does the twist in the story 'Fur' reveal about friendship?\nSection C (Applications)\n(5x3=15)\na How does an interview assess the worth of a candidate?\nor\na) How does a group discussion bring out the communication skills and interative skills of a candidate?\nb) What are the two ways in which you can search a book you need from the library?\nc) How can you write a good essay according to AC Benson? (Mention the various points given in the text)."
+}

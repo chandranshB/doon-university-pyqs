@@ -1,0 +1,237 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADOON",
+  "exam_title": "Semester Examination, Third Semester, 2015",
+  "academic_year": "2015",
+  "school_department": "School of Chinese Language",
+  "program": null,
+  "course_code": "SLC - 201",
+  "course_title": "SELECTED READING-1",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt questions from all 3 sections"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION-A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "完成句子（任选七题）",
+          "marks": "1*7=7",
+          "table_markdown": "| | |",
+          "subquestions": [
+            {
+              "label": "I.",
+              "text": "__________我的钱包找不到了。",
+              "marks": null
+            },
+            {
+              "label": "II.",
+              "text": "__________咱们还是到屋里谈吧。",
+              "marks": null
+            },
+            {
+              "label": "III.",
+              "text": "昨天他骑车进城_____________。",
+              "marks": null
+            },
+            {
+              "label": "IV.",
+              "text": "他很关心自己的职工_____________。",
+              "marks": null
+            },
+            {
+              "label": "V.",
+              "text": "前边的车出事了_____________。",
+              "marks": null
+            },
+            {
+              "label": "VI.",
+              "text": "汉语有四个声调_____________。",
+              "marks": null
+            },
+            {
+              "label": "VII.",
+              "text": "__________，所以普通话说得不太标准。",
+              "marks": null
+            },
+            {
+              "label": "VIII.",
+              "text": "大家都关心她，_____________，这是为什么？",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2.",
+          "text": "整理句子(任选六个)",
+          "marks": "1*6=6",
+          "table_markdown": "| | |",
+          "subquestions": [
+            {
+              "label": "I.",
+              "text": "总 毛病 改 老 掉 也 的 不 他",
+              "marks": null
+            },
+            {
+              "label": "II.",
+              "text": "坐 不见 好半天 来 有人 了 也 他",
+              "marks": null
+            },
+            {
+              "label": "III.",
+              "text": "无数 克服 困难 了 他 才 成功 获得 了",
+              "marks": null
+            },
+            {
+              "label": "IV.",
+              "text": "就 喜欢 你 不要 不 既然 了 学",
+              "marks": null
+            },
+            {
+              "label": "V.",
+              "text": "准备 我 去 北京 火车 搭 明天 的",
+              "marks": null
+            },
+            {
+              "label": "VI.",
+              "text": "既。。也 不上 窗户 关 不开 个 打 这",
+              "marks": null
+            },
+            {
+              "label": "VII.",
+              "text": "这个 数字 不 统计 得 准确",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION-B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "",
+          "text": "写下来下列生词的英文意思还造句子（任选六个）",
+          "marks": "2*6=12",
+          "table_markdown": "| | |",
+          "subquestions": [
+            {
+              "label": "I.",
+              "text": "断断续续",
+              "marks": null
+            },
+            {
+              "label": "II.",
+              "text": "似笑非笑",
+              "marks": null
+            },
+            {
+              "label": "III.",
+              "text": "成千上万",
+              "marks": null
+            },
+            {
+              "label": "IV.",
+              "text": "各行各业",
+              "marks": null
+            },
+            {
+              "label": "V.",
+              "text": "一股脑人",
+              "marks": null
+            },
+            {
+              "label": "VI.",
+              "text": "无价之宝",
+              "marks": null
+            },
+            {
+              "label": "VII.",
+              "text": "无可奈何",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION-C",
+      "subheading": "回答问题 (任选四题)",
+      "instructions": "5*5=25",
+      "questions": [
+        {
+          "num": "I.",
+          "text": "吸烟者为什么觉得越来越不方便？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "II.",
+          "text": "差不多先生有什么特点？请介绍",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "III.",
+          "text": "在<<眼光>>课里 真正有眼光的是画家的前妻子还是那位年轻的妻子？为什么？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "IV.",
+          "text": "“我”为什么没能得到苏州女孩的爱？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "V.",
+          "text": "小伙子帮陈静修好了车要没没钱？为什么？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "VI.",
+          "text": "什么是“希望工程”？在这篇课程里‘我’是谁？他怎么帮助黄志强？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "19-12-2015"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "16adc6c9667e",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 03/Selected Reading- I [slc-201]_1120.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-19T23:01:02",
+  "plain_text": "DOON UNIVERSITY, DEHRADOON\nSemester Examination, Third Semester, 2015\n2015\nSchool of Chinese Language\nSLC - 201\nSELECTED READING-1\n3Hours\n50\nAttempt questions from all 3 sections\nSECTION-A\n1. 完成句子（任选七题）\n| | |\nI. __________我的钱包找不到了。\nII. __________咱们还是到屋里谈吧。\nIII. 昨天他骑车进城_____________。\nIV. 他很关心自己的职工_____________。\nV. 前边的车出事了_____________。\nVI. 汉语有四个声调_____________。\nVII. __________，所以普通话说得不太标准。\nVIII. 大家都关心她，_____________，这是为什么？\n2. 整理句子(任选六个)\n| | |\nI. 总 毛病 改 老 掉 也 的 不 他\nII. 坐 不见 好半天 来 有人 了 也 他\nIII. 无数 克服 困难 了 他 才 成功 获得 了\nIV. 就 喜欢 你 不要 不 既然 了 学\nV. 准备 我 去 北京 火车 搭 明天 的\nVI. 既。。也 不上 窗户 关 不开 个 打 这\nVII. 这个 数字 不 统计 得 准确\nSECTION-B\n写下来下列生词的英文意思还造句子（任选六个）\n| | |\nI. 断断续续\nII. 似笑非笑\nIII. 成千上万\nIV. 各行各业\nV. 一股脑人\nVI. 无价之宝\nVII. 无可奈何\nSECTION-C\n回答问题 (任选四题)\n5*5=25\nI. 吸烟者为什么觉得越来越不方便？\nII. 差不多先生有什么特点？请介绍\nIII. 在<<眼光>>课里 真正有眼光的是画家的前妻子还是那位年轻的妻子？为什么？\nIV. “我”为什么没能得到苏州女孩的爱？\nV. 小伙子帮陈静修好了车要没没钱？为什么？\nVI. 什么是“希望工程”？在这篇课程里‘我’是谁？他怎么帮助黄志强？"
+}
