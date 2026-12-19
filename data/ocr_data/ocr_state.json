@@ -11352,6 +11352,54 @@
       "questions": 9,
       "duration_sec": 525.4,
       "updated_at": "2026-12-19T15:33:05"
+    },
+    "01_Question_Papers (PYQs)/Department of Japanese Studies/Semester 02/Basic Sentence Pattern-II [SLJ 107].pdf": {
+      "id": "28e98ac3d63c",
+      "sha256": "77ee0aea918e112b",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 5,
+      "duration_sec": 877.8,
+      "updated_at": "2026-12-19T19:07:42"
+    },
+    "01_Question_Papers (PYQs)/Department of Physics/M.Sc- Integrated Physics/Semester 02/Electricity and Magnetism (Elective) [phg-151].pdf": {
+      "id": "3e1ad1ae1c69",
+      "sha256": "950d737f214d0443",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 12,
+      "duration_sec": 820.5,
+      "updated_at": "2026-12-19T19:21:22"
+    },
+    "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 03/Foundation of Human Resource Management [imba-302].pdf": {
+      "id": "eec006290129",
+      "sha256": "0d3789917edf8d16",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 9,
+      "duration_sec": 746.9,
+      "updated_at": "2026-12-19T19:33:49"
+    },
+    "01_Question_Papers (PYQs)/Department of Economics/Semester 01/Mathematics-I [ssei-112].pdf": {
+      "id": "92f6cff96b5a",
+      "sha256": "a0cb32434a0f90bf",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 11,
+      "duration_sec": 724.1,
+      "updated_at": "2026-12-19T19:45:53"
     }
   }
 }

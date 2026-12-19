@@ -1,0 +1,162 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Second Semester, 2015-16",
+  "academic_year": "2015-16",
+  "school_department": "School of Physical Sciences",
+  "program": "Generic Elective test paper of 5 Year (Integrated) MSc Program",
+  "course_code": "PHG-151",
+  "course_title": "Electricity and Magnetism (Elective)",
+  "time_allowed": "2Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt All Questions from Sections A, B, C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Marks: 1 X 6 = 6)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Suppose the current density in the wire is proportional to the distance from the axis (J = ks). The total current in the wire",
+          "marks": null,
+          "table_markdown": "| (a) | 2πka³ | (b) | \\frac{2\\pi ka^3}{3} | (c) | \\frac{3\\pi ka^3}{2} | (d) | πka³ |",
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "If two conductors carry steady current in opposite direction these will",
+          "marks": null,
+          "table_markdown": "| (a) | Attract each other | (b) | Repel each other | (c) | There is no force between then | (d) | None of the above |",
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "The ratio of the intensity of the magnetic field at the centre of a very long solenoid to that at the extreme ends is",
+          "marks": null,
+          "table_markdown": "| (a) | 2 | (b) | \\frac{1}{2} | (c) | \\frac{1}{4} | (d) | 4 |",
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "A dipole consists of two charges +q and –q separated by a distance d. Draw the electric lines of force due to dipole.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "The electric field at a point inside a charged hollow spherical conductor is _______.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "An ebonite rod rubbed with fur is brought near a glass rod rubbed with silk, then",
+          "marks": null,
+          "table_markdown": "| (a) | two will attract each other | (b) | repel each other | (c) | none of the above |",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Marks: 3 X 4 =12)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "7.",
+          "text": "Obtain an expression for the magnetic field along the axis at z distance from the centre of circular coil carrying current I.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "State and prove integral and differential form of the Ampere's circutal law i.e.,",
+          "marks": null,
+          "table_markdown": "\\oint B . dl = \\mu_0 I \\ and \\nabla \\times B = \\mu_0 J",
+          "subquestions": []
+        },
+        {
+          "num": "9.",
+          "text": "What do you understand by gradient of a scalar function? Establish the relation E=-∇V.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10.",
+          "text": "Find the potential difference between the centre and the corner B of a square, if on the other three corners A, C, D charges -7, +2, +3 μC, respectively are placed. Given the length of each side of a square is 3m.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Marks: 6 X 2 = 12)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "11.",
+          "text": "State the Biot-Savart law? Apply it to determine the magnetic field (a) due to a wire of finite length carrying current I, (b) due to a long straight wire carrying current I. Find the force on a square loop placed as shown Fig. 1 near an infinite straight wire. Both the loop and the wire carry a steady current I.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [],
+          "figures": [
+            {
+              "path": "data/ocr_data/figures/3e1ad1ae1c69_p2_f1.jpg",
+              "caption": "Figure 1: Rectangular current-carrying loop"
+            }
+          ]
+        },
+        {
+          "num": "12",
+          "text": "(a) What is an electric dipole? Obtain an expression for the potential at any point due to dipole.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(b)",
+              "text": "Calculate the potential due to a dipole moment 4.5x10⁻¹⁰ C/m at a distance 1 meter from it, on its axis.",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "If the electric field is given by E = 10x + 9y + 4z, calculate the electric flux through a surface of area 50 units lying in x-y plane.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": true,
+  "diagram_notes": [
+    "Figure 1 shows a rectangular loop with current I flowing in clockwise direction and side length 'a' marked."
+  ],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "3e1ad1ae1c69",
+  "source_path": "01_Question_Papers (PYQs)/Department of Physics/M.Sc- Integrated Physics/Semester 02/Electricity and Magnetism (Elective) [phg-151].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-19T19:21:22",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Second Semester, 2015-16\n2015-16\nSchool of Physical Sciences\nGeneric Elective test paper of 5 Year (Integrated) MSc Program\nPHG-151\nElectricity and Magnetism (Elective)\n2Hours\n30\nAttempt All Questions from Sections A, B, C.\nSECTION: A\n(Marks: 1 X 6 = 6)\n1. Suppose the current density in the wire is proportional to the distance from the axis (J = ks). The total current in the wire\n| (a) | 2πka³ | (b) | \\frac{2\\pi ka^3}{3} | (c) | \\frac{3\\pi ka^3}{2} | (d) | πka³ |\n2. If two conductors carry steady current in opposite direction these will\n| (a) | Attract each other | (b) | Repel each other | (c) | There is no force between then | (d) | None of the above |\n3. The ratio of the intensity of the magnetic field at the centre of a very long solenoid to that at the extreme ends is\n| (a) | 2 | (b) | \\frac{1}{2} | (c) | \\frac{1}{4} | (d) | 4 |\n4. A dipole consists of two charges +q and –q separated by a distance d. Draw the electric lines of force due to dipole.\n5. The electric field at a point inside a charged hollow spherical conductor is _______.\n6. An ebonite rod rubbed with fur is brought near a glass rod rubbed with silk, then\n| (a) | two will attract each other | (b) | repel each other | (c) | none of the above |\nSECTION: B\n(Marks: 3 X 4 =12)\n7. Obtain an expression for the magnetic field along the axis at z distance from the centre of circular coil carrying current I.\n8. State and prove integral and differential form of the Ampere's circutal law i.e.,\n\\oint B . dl = \\mu_0 I \\ and \\nabla \\times B = \\mu_0 J\n9. What do you understand by gradient of a scalar function? Establish the relation E=-∇V.\n10. Find the potential difference between the centre and the corner B of a square, if on the other three corners A, C, D charges -7, +2, +3 μC, respectively are placed. Given the length of each side of a square is 3m.\nSECTION: C\n(Marks: 6 X 2 = 12)\n11. State the Biot-Savart law? Apply it to determine the magnetic field (a) due to a wire of finite length carrying current I, (b) due to a long straight wire carrying current I. Find the force on a square loop placed as shown Fig. 1 near an infinite straight wire. Both the loop and the wire carry a steady current I.\n12 (a) What is an electric dipole? Obtain an expression for the potential at any point due to dipole.\n(b) Calculate the potential due to a dipole moment 4.5x10⁻¹⁰ C/m at a distance 1 meter from it, on its axis.\n(c) If the electric field is given by E = 10x + 9y + 4z, calculate the electric flux through a surface of area 50 units lying in x-y plane."
+}

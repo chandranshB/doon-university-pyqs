@@ -1,0 +1,259 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2017",
+  "academic_year": "2017",
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated Japanese (Second Semester)",
+  "course_code": "SLJ - 107",
+  "course_title": "Basic sentence Pattern - II",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": "(Total Marks = 6)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "____ にじょしを入れなさい。 (Marks 0.5 *12 = 6)",
+          "marks": "0.5 *12 = 6",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "ともだち____すずきさんのお母さんはぎんこう____つとめています。",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "教室____出る時はでんとう____けしてください。",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "わたしはうんどう____好きです____今はあまりうんどうをしません。",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "こどもは今こうえん____さんぼうしています。",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "かぜ____まど____しまいました。",
+              "marks": null
+            },
+            {
+              "label": "6.",
+              "text": "この本はえいご____何____いいですか。",
+              "marks": null
+            },
+            {
+              "label": "7.",
+              "text": "これはわたし____作ったケーキです。",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": "(Total Marks = 8)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "文をかんせいしなさい (Marks 0.5* 8 = 4)",
+          "marks": "0.5* 8 = 4",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Aさんは子供のとき、かみのけがみじかかったですが、今____________________。",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "わたしはこんばん____________________________________________とおもいます。",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "____________________から、ともだちの家へ行きません。",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "木村さんは____________________________________________といいました。",
+              "marks": null
+            },
+            {
+              "label": "E",
+              "text": "あなたはもう____________________________________________________。",
+              "marks": null
+            },
+            {
+              "label": "f.",
+              "text": "Bさんはニュースを____________________________________________、りょうりをつくっています。",
+              "marks": null
+            },
+            {
+              "label": "g.",
+              "text": "おとい____________________________________________________しまいました。",
+              "marks": null
+            },
+            {
+              "label": "h.",
+              "text": "へやはきたないですから____________________________________________ください。",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q2.",
+          "text": "日本語でこたえてください。 (Marks 0.5* 8 = 4)",
+          "marks": "0.5* 8 = 4",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "あなたは/の:",
+              "text": "",
+              "marks": null
+            },
+            {
+              "label": "a.",
+              "text": "なんさいですか。",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "どうぶつのなかで何がいちばんこわいですか。",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "毎日どのくらいテレビをみますか。",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "たんじょうびはいつですか。",
+              "marks": null
+            },
+            {
+              "label": "e.",
+              "text": "休みの日はいつも何をしていますか。",
+              "marks": null
+            },
+            {
+              "label": "f.",
+              "text": "かばんに何がいっていますか。",
+              "marks": null
+            },
+            {
+              "label": "g.",
+              "text": "お父さんは何をしていますか。",
+              "marks": null
+            },
+            {
+              "label": "h.",
+              "text": "日本ごがじょうずですか。",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": "(Total Marks = 16)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "日本語に訳してください。(Translate in Japanese)",
+          "marks": "1 * 6 = 6",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A.",
+              "text": "I have not yet had my dinner.",
+              "marks": null
+            },
+            {
+              "label": "B.",
+              "text": "Please wear helmet because it is dangerous.",
+              "marks": null
+            },
+            {
+              "label": "C.",
+              "text": "Probably, the supermarket will be closed today.",
+              "marks": null
+            },
+            {
+              "label": "D.",
+              "text": "Yesterday's badminton match was not very interesting.",
+              "marks": null
+            },
+            {
+              "label": "E.",
+              "text": "I forgot my handbag in the office.",
+              "marks": null
+            },
+            {
+              "label": "F.",
+              "text": "That person wearing spectacles is my friend's younger brother.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q2.",
+          "text": "Change the form of the given verbs/adjective",
+          "marks": "0.5 * 20 = 10",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A.",
+              "text": "じどうし・たどうし (Transitive & Intransitive)\nStart, Close, Switch off, Decide",
+              "marks": null
+            },
+            {
+              "label": "B.",
+              "text": "ふつうの形 (Plain Form)\nたちました、のりました、おきます、かえします、えらびません、あびません、\n来ませんでした、およぎませんでした、おいしくないです、やすみです、\nゆうめいではありませんでした、日ようびではありません。",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "21-3-17"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "28e98ac3d63c",
+  "source_path": "01_Question_Papers (PYQs)/Department of Japanese Studies/Semester 02/Basic Sentence Pattern-II [SLJ 107].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-19T19:07:42",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2017\n2017\nSchool of Languages\nM.A. Integrated Japanese (Second Semester)\nSLJ - 107\nBasic sentence Pattern - II\n2 Hours\n30\nSECTION A\n(Total Marks = 6)\nQ1. ____ にじょしを入れなさい。 (Marks 0.5 *12 = 6)\n1. ともだち____すずきさんのお母さんはぎんこう____つとめています。\n2. 教室____出る時はでんとう____けしてください。\n3. わたしはうんどう____好きです____今はあまりうんどうをしません。\n4. こどもは今こうえん____さんぼうしています。\n5. かぜ____まど____しまいました。\n6. この本はえいご____何____いいですか。\n7. これはわたし____作ったケーキです。\nSECTION B\n(Total Marks = 8)\nQ1. 文をかんせいしなさい (Marks 0.5* 8 = 4)\na. Aさんは子供のとき、かみのけがみじかかったですが、今____________________。\nb. わたしはこんばん____________________________________________とおもいます。\nc. ____________________から、ともだちの家へ行きません。\nd. 木村さんは____________________________________________といいました。\nE あなたはもう____________________________________________________。\nf. Bさんはニュースを____________________________________________、りょうりをつくっています。\ng. おとい____________________________________________________しまいました。\nh. へやはきたないですから____________________________________________ください。\nQ2. 日本語でこたえてください。 (Marks 0.5* 8 = 4)\nあなたは/の:\na. なんさいですか。\nb. どうぶつのなかで何がいちばんこわいですか。\nc. 毎日どのくらいテレビをみますか。\nd. たんじょうびはいつですか。\ne. 休みの日はいつも何をしていますか。\nf. かばんに何がいっていますか。\ng. お父さんは何をしていますか。\nh. 日本ごがじょうずですか。\nSECTION C\n(Total Marks = 16)\nQ1. 日本語に訳してください。(Translate in Japanese)\nA. I have not yet had my dinner.\nB. Please wear helmet because it is dangerous.\nC. Probably, the supermarket will be closed today.\nD. Yesterday's badminton match was not very interesting.\nE. I forgot my handbag in the office.\nF. That person wearing spectacles is my friend's younger brother.\nQ2. Change the form of the given verbs/adjective\nA. じどうし・たどうし (Transitive & Intransitive)\nStart, Close, Switch off, Decide\nB. ふつうの形 (Plain Form)\nたちました、のりました、おきます、かえします、えらびません、あびません、\n来ませんでした、およぎませんでした、おいしくないです、やすみです、\nゆうめいではありませんでした、日ようびではありません。"
+}

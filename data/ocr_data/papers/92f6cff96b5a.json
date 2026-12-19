@@ -1,0 +1,144 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Mid-term Examination, First Semester, 2014",
+  "academic_year": "2014",
+  "school_department": "School of social science",
+  "program": "M.Sc. (Economics)",
+  "course_code": "SSEI-112-Mathematics I",
+  "course_title": null,
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt All Questions from Sections A, B, C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": "( Short Answer Type Questions/ to be answered in about 25/75 words.",
+      "instructions": "Attempt any three Questions (3*2=6 marks)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Prove that ~(P→Q) = P^~Q",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What is the straight line? What is the formula for the gradient of the straight line?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What you mean by relation and type of the relation.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Solve :",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "",
+              "text": "(a-x)/a + (2a-x)/2a = (3a-x)/3a",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "attempt any three. (Short Answer Type Questions to be answered in about 100/250 words)",
+      "instructions": "(3*4=12 marks)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "The line passing through the point (3,-2) and inclined at 45 degree to the X-axis, meet the line √2x+2√2y-6=0 in the point p. find the distance between points.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Solve the equations:",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "",
+              "text": "X²+ xy + y² = 19",
+              "marks": null
+            },
+            {
+              "label": "",
+              "text": "X²- xy + y² = 7",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3.",
+          "text": "Construct the table for p→{(qvr)∧^(p<->~r)} .",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "What are the functions or mapping? Discuss the types of mapping.",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C",
+      "subheading": "attempt any two questions. ( Long Answer Type Questions to be answered in about 750 words",
+      "instructions": "(2*6=12 marks)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Solve the equation X⁴+2x³-13x²+2x+1=0",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What you understand by co-ordinate geometry. Explain its development and application areas.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "The sum of two roots of $x^4 - 8x^3 + 9x^2 + 4\\lambda x + 2 = 0$ is equal to the sum of the other two roots find $\\lambda$ and solve the equation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "92f6cff96b5a",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 01/Mathematics-I [ssei-112].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-19T19:45:53",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Mid-term Examination, First Semester, 2014\n2014\nSchool of social science\nM.Sc. (Economics)\nSSEI-112-Mathematics I\n2 Hours\n30\nAttempt All Questions from Sections A, B, C.\nSECTION : A\n( Short Answer Type Questions/ to be answered in about 25/75 words.\nAttempt any three Questions (3*2=6 marks)\n1. Prove that ~(P→Q) = P^~Q\n2. What is the straight line? What is the formula for the gradient of the straight line?\n3. What you mean by relation and type of the relation.\n4. Solve :\n(a-x)/a + (2a-x)/2a = (3a-x)/3a\nSECTION: B\nattempt any three. (Short Answer Type Questions to be answered in about 100/250 words)\n(3*4=12 marks)\n1. The line passing through the point (3,-2) and inclined at 45 degree to the X-axis, meet the line √2x+2√2y-6=0 in the point p. find the distance between points.\n2. Solve the equations:\nX²+ xy + y² = 19\nX²- xy + y² = 7\n3. Construct the table for p→{(qvr)∧^(p<->~r)} .\n4. What are the functions or mapping? Discuss the types of mapping.\nSECTION : C\nattempt any two questions. ( Long Answer Type Questions to be answered in about 750 words\n(2*6=12 marks)\n1. Solve the equation X⁴+2x³-13x²+2x+1=0\n2. What you understand by co-ordinate geometry. Explain its development and application areas.\n3. The sum of two roots of $x^4 - 8x^3 + 9x^2 + 4\\lambda x + 2 = 0$ is equal to the sum of the other two roots find $\\lambda$ and solve the equation."
+}

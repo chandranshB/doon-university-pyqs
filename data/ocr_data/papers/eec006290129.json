@@ -1,0 +1,189 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Examination, 2015",
+  "academic_year": "2015",
+  "school_department": "School of Management",
+  "program": "IMBA III SEMESTER",
+  "course_code": "IMBA 302",
+  "course_title": "FOUNDATION OF HUMAN RESOURCE MANAGEMENT",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt All Questions from Sections A, B, and C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": "(10 marks)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "What are the objectives, importance and scope of Human Resource Management? Explain the functions of HRM in a business organization.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "",
+          "text": "OR",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "",
+              "text": "What is the structure of HRM? Why is HR important for effective business management in India?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": "(2*5= 10marks)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q2.",
+          "text": "Write short notes on any 5",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a-",
+              "text": "HRM philosophy",
+              "marks": null
+            },
+            {
+              "label": "b-",
+              "text": "HR Planning process",
+              "marks": null
+            },
+            {
+              "label": "c-",
+              "text": "Manpower audit",
+              "marks": null
+            },
+            {
+              "label": "d-",
+              "text": "Job-analysis",
+              "marks": null
+            },
+            {
+              "label": "e-",
+              "text": "Job description",
+              "marks": null
+            },
+            {
+              "label": "f-",
+              "text": "Job specification",
+              "marks": null
+            },
+            {
+              "label": "g-",
+              "text": "Job evaluation",
+              "marks": null
+            },
+            {
+              "label": "h-",
+              "text": "Emerging issues in HRM",
+              "marks": null
+            },
+            {
+              "label": "i-",
+              "text": "Pink slip",
+              "marks": null
+            },
+            {
+              "label": "j-",
+              "text": "Factors affecting recruitment",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": "Attempt any 4 questions from this section. (3x10=30 marks)",
+      "questions": [
+        {
+          "num": "Q3.",
+          "text": "Define recruitment. What is the importance of recruitment in an organization? Explain the sources of recruitment. Explain selection process and techniques that can be adopted for recruitment in an organization?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "OR",
+          "text": "What is training and development? Give their objectives. Elaborate the process which can be adopted for identification of training needs.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "Explain the principles of learning. What are the different training and development methods that can be adopted in a business organization? Give details.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "OR",
+          "text": "Performance appraisal is an important component of HRM- Comment. Also explain the different performance appraisal methods which can be adopted.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q5.a-",
+          "text": "What is internal mobility and explain the need &methods of internal mobility.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "b-",
+              "text": "Write a note on wage legislation in India.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "OR",
+          "text": "a-What is employee welfare? Explain the different forms of employee welfare in an organization.\nb-Workers participation in management is an important management tool- Comment",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "17/12/2015"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 30,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 30 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "eec006290129",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 03/Foundation of Human Resource Management [imba-302].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-19T19:33:49",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Examination, 2015\n2015\nSchool of Management\nIMBA III SEMESTER\nIMBA 302\nFOUNDATION OF HUMAN RESOURCE MANAGEMENT\n3 Hours\n50\nAttempt All Questions from Sections A, B, and C.\nSECTION A\n(10 marks)\nQ1. What are the objectives, importance and scope of Human Resource Management? Explain the functions of HRM in a business organization.\nOR\nWhat is the structure of HRM? Why is HR important for effective business management in India?\nSECTION B\n(2*5= 10marks)\nQ2. Write short notes on any 5\na- HRM philosophy\nb- HR Planning process\nc- Manpower audit\nd- Job-analysis\ne- Job description\nf- Job specification\ng- Job evaluation\nh- Emerging issues in HRM\ni- Pink slip\nj- Factors affecting recruitment\nSECTION C\nAttempt any 4 questions from this section. (3x10=30 marks)\nQ3. Define recruitment. What is the importance of recruitment in an organization? Explain the sources of recruitment. Explain selection process and techniques that can be adopted for recruitment in an organization?\nOR What is training and development? Give their objectives. Elaborate the process which can be adopted for identification of training needs.\nQ4. Explain the principles of learning. What are the different training and development methods that can be adopted in a business organization? Give details.\nOR Performance appraisal is an important component of HRM- Comment. Also explain the different performance appraisal methods which can be adopted.\nQ5.a- What is internal mobility and explain the need &methods of internal mobility.\nb- Write a note on wage legislation in India.\nOR a-What is employee welfare? Explain the different forms of employee welfare in an organization.\nb-Workers participation in management is an important management tool- Comment"
+}
