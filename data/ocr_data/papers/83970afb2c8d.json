@@ -1,0 +1,160 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Semester Examination, Fourth Semester, 2017",
+  "academic_year": "2017",
+  "school_department": "School of Foreign Languages",
+  "program": "M.A. English",
+  "course_code": "SLE 515 (A)",
+  "course_title": "British Novel- II",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt all questions from Sections A, B, C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "Answer any five of the following questions in 25-50 words:",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "",
+          "marks": "5",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "How old is Clarissa Dalloway?",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "Interpret Kurtz's dying words \"The horror! The horror!\" What do they mean?",
+              "marks": null
+            },
+            {
+              "label": "(iii)",
+              "text": "What was Joseph Conrad's original name?",
+              "marks": null
+            },
+            {
+              "label": "(iv)",
+              "text": "Why did James Joyce leave Ireland?",
+              "marks": null
+            },
+            {
+              "label": "(v)",
+              "text": "Name two writers who helped James Joyce in his literary career.",
+              "marks": null
+            },
+            {
+              "label": "(vi)",
+              "text": "Name the book that established Virginia Woolf's credentials as a feminist writer.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": "Write short notes in 100-150 words on any five of the following:",
+      "questions": [
+        {
+          "num": "2.",
+          "text": "",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "Explain the Christian and Greek myths related to Stephen Dedalus, the hero in Portrait of the Artist as a Young Man.",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "Comment briefly on the title of Joseph Conrad's novel Heart of Darkness.",
+              "marks": null
+            },
+            {
+              "label": "(iii)",
+              "text": "Septimus has been described as Clarissa's double. Why?",
+              "marks": null
+            },
+            {
+              "label": "(iv)",
+              "text": "What do you mean by imperialism?",
+              "marks": null
+            },
+            {
+              "label": "(v)",
+              "text": "Identify the three major incidents which affect Stephen Dedalus emotionally in Chapter One of Portrait of the Artist as a Young Man.",
+              "marks": null
+            },
+            {
+              "label": "(vi)",
+              "text": "Comment on Virginia Woolf's treatment of time in Mrs Dalloway.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": "Attempt any two of the following questions in about 750 words.",
+      "questions": [
+        {
+          "num": "3",
+          "text": "",
+          "marks": "15",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "The Nigerian writer Chinua Achebe has claimed that Heart of Darkness is an “offensive and deplorable book” that “set[s] Africa up as a foil to Europe, as a place of negations at once remote and vaguely familiar, in comparison with which Europe’s own state of spiritual grace will be manifest.” Based on the evidence in the text, argue for or against Achebe’s assertion.",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "Comment on the stream of consciousness technique. How does Virginia Woolf make use of this technique in Mrs. Dalloway?",
+              "marks": null
+            },
+            {
+              "label": "(iii)",
+              "text": "Discuss Joyce’s use of imagery in Portrait of the Artist as a Young Man.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "23/3/17"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 875,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "83970afb2c8d",
+  "source_path": "01_Question_Papers (PYQs)/Department of English/M.A. English/Semester 04/British Novel-II [SLE 515].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-19T03:16:49",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Semester Examination, Fourth Semester, 2017\n2017\nSchool of Foreign Languages\nM.A. English\nSLE 515 (A)\nBritish Novel- II\n2 hours\n30\nAttempt all questions from Sections A, B, C.\nSECTION A\nAnswer any five of the following questions in 25-50 words:\n1.\n(i) How old is Clarissa Dalloway?\n(ii) Interpret Kurtz's dying words \"The horror! The horror!\" What do they mean?\n(iii) What was Joseph Conrad's original name?\n(iv) Why did James Joyce leave Ireland?\n(v) Name two writers who helped James Joyce in his literary career.\n(vi) Name the book that established Virginia Woolf's credentials as a feminist writer.\nSECTION B\nWrite short notes in 100-150 words on any five of the following:\n2.\n(i) Explain the Christian and Greek myths related to Stephen Dedalus, the hero in Portrait of the Artist as a Young Man.\n(ii) Comment briefly on the title of Joseph Conrad's novel Heart of Darkness.\n(iii) Septimus has been described as Clarissa's double. Why?\n(iv) What do you mean by imperialism?\n(v) Identify the three major incidents which affect Stephen Dedalus emotionally in Chapter One of Portrait of the Artist as a Young Man.\n(vi) Comment on Virginia Woolf's treatment of time in Mrs Dalloway.\nSECTION C\nAttempt any two of the following questions in about 750 words.\n3\n(i) The Nigerian writer Chinua Achebe has claimed that Heart of Darkness is an “offensive and deplorable book” that “set[s] Africa up as a foil to Europe, as a place of negations at once remote and vaguely familiar, in comparison with which Europe’s own state of spiritual grace will be manifest.” Based on the evidence in the text, argue for or against Achebe’s assertion.\n(ii) Comment on the stream of consciousness technique. How does Virginia Woolf make use of this technique in Mrs. Dalloway?\n(iii) Discuss Joyce’s use of imagery in Portrait of the Artist as a Young Man."
+}

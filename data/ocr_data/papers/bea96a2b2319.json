@@ -1,0 +1,289 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "Mid Semester Examination, First Semester 2014",
+  "academic_year": "2014",
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated Japanese",
+  "course_code": "SOL J - 103",
+  "course_title": "Basic sentence Pattern - I",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt All Questions from Sections A, B, C"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Total Marks = 8)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Fill in the blanks with the appropriate particle.",
+          "marks": "(Marks 1/2 × 10 = 5)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "わたしは日本語 ( ) がくせいです。",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "あさって ( ) すいようびです。",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "あなたの名前は何です( )。",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "わたしはまいばん 11 時はん ( ) ねます。",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "あの男 ( ) あなた ( ) ともだちですか。",
+              "marks": null
+            },
+            {
+              "label": "6.",
+              "text": "教室 ( ) 先生 ( ) いません。",
+              "marks": null
+            },
+            {
+              "label": "7.",
+              "text": "にちようびにどこ ( ) いきますか。",
+              "marks": null
+            },
+            {
+              "label": "8.",
+              "text": "わたしは日本人です。あなた( ) 日本人ですか。",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q2.",
+          "text": "Choose the correct answer from the bracket.",
+          "marks": "(Marks 1/2 × 6 = 3)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "それは (だれ・なん) のかばんですか。\nわたしのです。",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "(その・それ) はなんのテープですか。\n日本語のテープです。",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "これはあなたのかぎですか。\nいいえ、(あなた・わたし) のかぎではありません。",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "これは (しんぶん・なん) ですか。\nはい、それはしんぶんです。",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "あのひとは (なん・だれ) ですか。\nさとうさんです。",
+              "marks": null
+            },
+            {
+              "label": "6.",
+              "text": "(あそこ・あの) はびょういんですか。\nはい、びょういんです。",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Total Marks = 10)",
+      "instructions": "Q1. Fill in the blanks using the appropriate form of adjectives given in bracket. (Marks 1 x 5 = 5)\n\n1. あの女は______________________女です。 (Kind)\n2. わたしのともだちは______________________です。 (Young and beautiful)\n3. この店のりょうりは______________________です。 (Not Tasty)\n4. これは______________________カメラです。 (Convenient and New)\n5. このまんがは______________________。 (Not famous)",
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "Fill in the blanks using the appropriate form of adjectives given in bracket.",
+          "marks": "(Marks 1 x 5 = 5)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "あの女は______________________女です。 (Kind)",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "わたしのともだちは______________________です。 (Young and beautiful)",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "この店のりょうりは______________________です。 (Not Tasty)",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "これは______________________カメラです。 (Convenient and New)",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "このまんがは______________________。 (Not famous)",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q2",
+          "text": "Make one sentence each.",
+          "marks": "(Marks 1 x 5 = 5)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "ですか、ですか",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "や など",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "ごろ",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "〜から〜まで",
+              "marks": null
+            },
+            {
+              "label": "e.",
+              "text": "あまり",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Total Marks = 12)",
+      "instructions": "Q1. Translate the following sentence in Japanese (Marks 1 x 6 = 6)\n\na. Is this magazine yours?\nb. These blue shoes are good.\nc. I don't drink black tea.\nd. Please give me water\ne. I will go to bank after lunch.\nf. There is nobody in this room.",
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "Translate the following sentence in Japanese",
+          "marks": "(Marks 1 x 6 = 6)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Is this magazine yours?",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "These blue shoes are good.",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "I don't drink black tea.",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "Please give me water",
+              "marks": null
+            },
+            {
+              "label": "e.",
+              "text": "I will go to bank after lunch.",
+              "marks": null
+            },
+            {
+              "label": "f.",
+              "text": "There is nobody in this room.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q2",
+          "text": "Answer the following questions in Japanese.",
+          "marks": "(Marks 1 x 6 = 6)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "きょうは何がつ何にち何ようびですか。",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "あなたはまいにち何時におきますか。",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "あなたの教室にがくせいは何人いますか。",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "あなたはまいにちどのくらいべんきょうをしますか。",
+              "marks": null
+            },
+            {
+              "label": "e.",
+              "text": "あなたは何が好きですか。",
+              "marks": null
+            },
+            {
+              "label": "f.",
+              "text": "あなたはまいにちしんぶんをよみますか。",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 19,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 19 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "bea96a2b2319",
+  "source_path": "01_Question_Papers (PYQs)/Department of Japanese Studies/Semester 01/Basic Sentence Pattern-I [slj-103(2014)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-19T03:35:37",
+  "plain_text": "DOON UNIVERSITY\nMid Semester Examination, First Semester 2014\n2014\nSchool of Languages\nM.A. Integrated Japanese\nSOL J - 103\nBasic sentence Pattern - I\n2 Hours\n30\nAttempt All Questions from Sections A, B, C\nSECTION: A\n(Total Marks = 8)\nQ1. Fill in the blanks with the appropriate particle.\n1. わたしは日本語 ( ) がくせいです。\n2. あさって ( ) すいようびです。\n3. あなたの名前は何です( )。\n4. わたしはまいばん 11 時はん ( ) ねます。\n5. あの男 ( ) あなた ( ) ともだちですか。\n6. 教室 ( ) 先生 ( ) いません。\n7. にちようびにどこ ( ) いきますか。\n8. わたしは日本人です。あなた( ) 日本人ですか。\nQ2. Choose the correct answer from the bracket.\n1. それは (だれ・なん) のかばんですか。\nわたしのです。\n2. (その・それ) はなんのテープですか。\n日本語のテープです。\n3. これはあなたのかぎですか。\nいいえ、(あなた・わたし) のかぎではありません。\n4. これは (しんぶん・なん) ですか。\nはい、それはしんぶんです。\n5. あのひとは (なん・だれ) ですか。\nさとうさんです。\n6. (あそこ・あの) はびょういんですか。\nはい、びょういんです。\nSECTION: B\n(Total Marks = 10)\nQ1. Fill in the blanks using the appropriate form of adjectives given in bracket. (Marks 1 x 5 = 5)\n\n1. あの女は______________________女です。 (Kind)\n2. わたしのともだちは______________________です。 (Young and beautiful)\n3. この店のりょうりは______________________です。 (Not Tasty)\n4. これは______________________カメラです。 (Convenient and New)\n5. このまんがは______________________。 (Not famous)\nQ1 Fill in the blanks using the appropriate form of adjectives given in bracket.\n1. あの女は______________________女です。 (Kind)\n2. わたしのともだちは______________________です。 (Young and beautiful)\n3. この店のりょうりは______________________です。 (Not Tasty)\n4. これは______________________カメラです。 (Convenient and New)\n5. このまんがは______________________。 (Not famous)\nQ2 Make one sentence each.\na. ですか、ですか\nb. や など\nc. ごろ\nd. 〜から〜まで\ne. あまり\nSECTION: C\n(Total Marks = 12)\nQ1. Translate the following sentence in Japanese (Marks 1 x 6 = 6)\n\na. Is this magazine yours?\nb. These blue shoes are good.\nc. I don't drink black tea.\nd. Please give me water\ne. I will go to bank after lunch.\nf. There is nobody in this room.\nQ1 Translate the following sentence in Japanese\na. Is this magazine yours?\nb. These blue shoes are good.\nc. I don't drink black tea.\nd. Please give me water\ne. I will go to bank after lunch.\nf. There is nobody in this room.\nQ2 Answer the following questions in Japanese.\na. きょうは何がつ何にち何ようびですか。\nb. あなたはまいにち何時におきますか。\nc. あなたの教室にがくせいは何人いますか。\nd. あなたはまいにちどのくらいべんきょうをしますか。\ne. あなたは何が好きですか。\nf. あなたはまいにちしんぶんをよみますか。"
+}

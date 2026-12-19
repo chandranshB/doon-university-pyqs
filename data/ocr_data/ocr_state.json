@@ -11244,6 +11244,42 @@
       "questions": 5,
       "duration_sec": 159.2,
       "updated_at": "2026-12-18T09:44:57"
+    },
+    "01_Question_Papers (PYQs)/Department of Japanese Studies/Semester 02/Introduction to Japan II [slj-110].pdf": {
+      "id": "6620aea2a14a",
+      "sha256": "7643b2cf2b6ee86a",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 37,
+      "duration_sec": 1102.4,
+      "updated_at": "2026-12-19T03:03:22"
+    },
+    "01_Question_Papers (PYQs)/Department of English/M.A. English/Semester 04/British Novel-II [SLE 515].pdf": {
+      "id": "83970afb2c8d",
+      "sha256": "919e09d923ed13b4",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 3,
+      "duration_sec": 806.8,
+      "updated_at": "2026-12-19T03:16:49"
+    },
+    "01_Question_Papers (PYQs)/Department of Japanese Studies/Semester 01/Basic Sentence Pattern-I [slj-103(2014)].pdf": {
+      "id": "bea96a2b2319",
+      "sha256": "68bcf314e717a14c",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 6,
+      "duration_sec": 1128.7,
+      "updated_at": "2026-12-19T03:35:37"
     }
   }
 }

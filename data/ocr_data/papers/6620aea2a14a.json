@@ -1,0 +1,306 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, Second Semester, 2015",
+  "academic_year": "2015",
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated- Japanese",
+  "course_code": "SLJ110",
+  "course_title": "Introduction to Japan II",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt All Questions."
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": "Answer the following questions in brief: (1-3 lines)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Dogu figurines are from which period of Japanese history?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What was Kurodo-dokoro? During whose reign it was started?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What was Joei code? When was it introduced?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "What is Heike Monogatari? When was it written?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Who built Kinkakuji?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "What is Kyogen?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Who wrote the Seventeen Article Constitution?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "Which clan established the military government after winning the war at dan-no-ura? When was this war fought?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "9.",
+          "text": "What was the name of the emperor who moved the capital to Kyoto?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "10.",
+          "text": "What is Setsuwa? Give names of any two Setsuwa.",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": "Match the following:",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Tosa Nikki",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Okagami",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Sarashina Nikki",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Genji Monogatari",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Noh",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Kemmu Restoration",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Jodo Shinshu",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "Tsuzuregusa",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "9.",
+          "text": "KageroNikki",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "10.",
+          "text": "Hojoki",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": "Write short notes on any six of the following: (7-10 lines)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Sugawara no Michizane",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Triumph and fall of Taira clan",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Hojo regents",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Jinshin no ran",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Onin no ran",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Zen Buddhism",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Nambokucho",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "Ritsuryou",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "9.",
+          "text": "Genji Monogatari",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "10.",
+          "text": "Noh drama",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "IV.",
+      "subheading": null,
+      "instructions": "Discuss the following topics: (10-12 lines on any 2)",
+      "questions": [
+        {
+          "num": "",
+          "text": "a) How did Mongol invasion affect the Shogunate?",
+          "marks": "(Marks: 4X2=8)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "",
+          "text": "b) Genpei War and it's outcome in the political landscape",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "",
+          "text": "c) Sengoku Jidai",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "V.",
+      "subheading": null,
+      "instructions": "Answer the following in 15-20 lines:",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Discuss economic and cultural developments in Muromachi period.",
+          "marks": "(Marks:5)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Explain about the Heian period of Japanese history and literature written in that period.",
+          "marks": "(Marks: 5)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "How was Buddhism of Kamakura period different from the Buddhism of Heian and Nara Japan? How did it influence Japanese culture and society?",
+          "marks": "(Marks: 5)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "It is often said that Japan maintained a uniquely individual culture while borrowing much from other cultures. What do you think about it? Discuss with reference to early and medieval history of Japan",
+          "marks": "(Marks: 5)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "31/5/2016"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 33,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 33 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "6620aea2a14a",
+  "source_path": "01_Question_Papers (PYQs)/Department of Japanese Studies/Semester 02/Introduction to Japan II [slj-110].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-19T03:03:22",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, Second Semester, 2015\n2015\nSchool of Languages\nM.A. Integrated- Japanese\nSLJ110\nIntroduction to Japan II\n3Hours\n50\nAttempt All Questions.\nAnswer the following questions in brief: (1-3 lines)\n1. Dogu figurines are from which period of Japanese history?\n2. What was Kurodo-dokoro? During whose reign it was started?\n3. What was Joei code? When was it introduced?\n4. What is Heike Monogatari? When was it written?\n5. Who built Kinkakuji?\n6. What is Kyogen?\n7. Who wrote the Seventeen Article Constitution?\n8. Which clan established the military government after winning the war at dan-no-ura? When was this war fought?\n9. What was the name of the emperor who moved the capital to Kyoto?\n10. What is Setsuwa? Give names of any two Setsuwa.\nMatch the following:\n1. Tosa Nikki\n2. Okagami\n3. Sarashina Nikki\n4. Genji Monogatari\n5. Noh\n6. Kemmu Restoration\n7. Jodo Shinshu\n8. Tsuzuregusa\n9. KageroNikki\n10. Hojoki\nWrite short notes on any six of the following: (7-10 lines)\n1. Sugawara no Michizane\n2. Triumph and fall of Taira clan\n3. Hojo regents\n4. Jinshin no ran\n5. Onin no ran\n6. Zen Buddhism\n7. Nambokucho\n8. Ritsuryou\n9. Genji Monogatari\n10. Noh drama\nIV.\nDiscuss the following topics: (10-12 lines on any 2)\na) How did Mongol invasion affect the Shogunate?\nb) Genpei War and it's outcome in the political landscape\nc) Sengoku Jidai\nV.\nAnswer the following in 15-20 lines:\n1. Discuss economic and cultural developments in Muromachi period.\n2. Explain about the Heian period of Japanese history and literature written in that period.\n3. How was Buddhism of Kamakura period different from the Buddhism of Heian and Nara Japan? How did it influence Japanese culture and society?\n4. It is often said that Japan maintained a uniquely individual culture while borrowing much from other cultures. What do you think about it? Discuss with reference to early and medieval history of Japan"
+}
