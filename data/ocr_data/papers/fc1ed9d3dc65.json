@@ -1,0 +1,106 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Mid Term Examination, even Semester, 2017",
+  "academic_year": "2017",
+  "school_department": "School of social science",
+  "program": "M.Sc. (Economics) 8th Semester",
+  "course_code": "SSEI-522",
+  "course_title": "Advanced Econometrics",
+  "time_allowed": "2Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Section A: attempt any two"
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": "attempt any two",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Define 2 Stages least square and discuss the nature of instrument variables.",
+          "marks": "5 marks"
+        },
+        {
+          "num": "2.",
+          "text": "Explain the consequences of measurement error in existing variables.",
+          "marks": "5 marks"
+        },
+        {
+          "num": "3.",
+          "text": "Model 1: TSLS, using observations 1955-1973 (T = 19)\nDependent variable: y\nInstrumented: x1\nInstruments: const t",
+          "marks": null,
+          "table_markdown": "| | Coefficient | Std. Error | Z | p-value |\n|---|---|---|---|---|\n| Const | -206.983 | 20.516 | -10.0889 | <0.0001 *** |\n| x1 | 3.80706 | 0.184674 | 20.6150 | <0.0001 *** |\n| Mean dependent var | 209.7895 | S.D. dependent var | 76.00846 |\n| Sum squared resid | 3934.173 | S.E. of regression | 15.21256 |\n| R-squared | 0.965309 | Adjusted R-squared | 0.963269 |\n| F(1, 17) | 424.9792 | P-value(F) | 1.82e-13 |\n| Log-likelihood | -150.6091 | Akaike criterion | 305.2182 |\n| Schwarz criterion | 307.1071 | Hannan-Quinn | 305.5379 |\n| Rho | 0.229052 | Durbin-Watson | 1.264757 |\n\nHausman test -\nNull hypothesis: OLS estimates are consistent\nAsymptotic test statistic: Chi-square(1) = 34.4731\nwith p-value = 4.32182e-009\nWeak instrument test -\nFirst-stage F-statistic (1, 17) = 121.039\nCritical values for desired TSLS maximal size, when running",
+          "subquestions": []
+        },
+        {
+          "num": "",
+          "text": "tests at a nominal 5% significance level:\n\nsize\t10%\t15%\t20%\t25%\nvalue\t16.38\t8.96\t6.66\t5.53\n\nMaximal size is probably less than 10%\n\nInterpret the result about instrument variables.",
+          "marks": "5 marks",
+          "table_markdown": "| size | 10% | 15% | 20% | 25% |\n| value | 16.38 | 8.96 | 6.66 | 5.53 |",
+          "subquestions": []
+        },
+        {
+          "num": "",
+          "text": "Section B: Attempt both questions, there is no choice\n\n1. What are simultaneous equations and discuss the consequences of simultaneous equation",
+          "marks": "5 marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "",
+          "text": "2. Discuss about the omitted variable bias and what are the causes of omitted variable biasness?",
+          "marks": "5 marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "",
+          "text": "Section C: Attempt any two\n\n1. What is linearity in regression model why it is assumed? Justify your answer with suitable example.",
+          "marks": "5 marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "",
+          "text": "2. Estimate the instrument estimators.",
+          "marks": "5 marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "",
+          "text": "3. Discuss the methods to overcome the problem of error in variables.",
+          "marks": "5 marks",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "25-3-17"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 40,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "fc1ed9d3dc65",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 08/Advanced Ecnometrics [SSEI 522].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-19T15:33:05",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Mid Term Examination, even Semester, 2017\n2017\nSchool of social science\nM.Sc. (Economics) 8th Semester\nSSEI-522\nAdvanced Econometrics\n2Hours\n30\nSection A: attempt any two\nattempt any two\n1. Define 2 Stages least square and discuss the nature of instrument variables.\n2. Explain the consequences of measurement error in existing variables.\n3. Model 1: TSLS, using observations 1955-1973 (T = 19)\nDependent variable: y\nInstrumented: x1\nInstruments: const t\n| | Coefficient | Std. Error | Z | p-value |\n|---|---|---|---|---|\n| Const | -206.983 | 20.516 | -10.0889 | <0.0001 *** |\n| x1 | 3.80706 | 0.184674 | 20.6150 | <0.0001 *** |\n| Mean dependent var | 209.7895 | S.D. dependent var | 76.00846 |\n| Sum squared resid | 3934.173 | S.E. of regression | 15.21256 |\n| R-squared | 0.965309 | Adjusted R-squared | 0.963269 |\n| F(1, 17) | 424.9792 | P-value(F) | 1.82e-13 |\n| Log-likelihood | -150.6091 | Akaike criterion | 305.2182 |\n| Schwarz criterion | 307.1071 | Hannan-Quinn | 305.5379 |\n| Rho | 0.229052 | Durbin-Watson | 1.264757 |\n\nHausman test -\nNull hypothesis: OLS estimates are consistent\nAsymptotic test statistic: Chi-square(1) = 34.4731\nwith p-value = 4.32182e-009\nWeak instrument test -\nFirst-stage F-statistic (1, 17) = 121.039\nCritical values for desired TSLS maximal size, when running\ntests at a nominal 5% significance level:\n\nsize\t10%\t15%\t20%\t25%\nvalue\t16.38\t8.96\t6.66\t5.53\n\nMaximal size is probably less than 10%\n\nInterpret the result about instrument variables.\n| size | 10% | 15% | 20% | 25% |\n| value | 16.38 | 8.96 | 6.66 | 5.53 |\nSection B: Attempt both questions, there is no choice\n\n1. What are simultaneous equations and discuss the consequences of simultaneous equation\n2. Discuss about the omitted variable bias and what are the causes of omitted variable biasness?\nSection C: Attempt any two\n\n1. What is linearity in regression model why it is assumed? Justify your answer with suitable example.\n2. Estimate the instrument estimators.\n3. Discuss the methods to overcome the problem of error in variables."
+}

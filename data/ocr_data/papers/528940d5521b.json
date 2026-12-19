@@ -1,0 +1,201 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, Third Semester, 2012",
+  "academic_year": "2012",
+  "school_department": "School of Social Science",
+  "program": "MA Integrated Economics",
+  "course_code": "EES-110",
+  "course_title": "Environmental Studies",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "(Marks: 5x2=10)"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A. (Short Answer Type Questions)",
+      "subheading": null,
+      "instructions": "Attempt any FIVE Questions.\n(Marks: 5x2=10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What is Ecology?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Define Food Web.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Enumerate Ecological Succession.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "How can you conserve water?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "What is Earth Summit?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Contour Farming.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Biofuels.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "List the characteristics of an urban polluted area.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9.",
+          "text": "List any two Environmental Acts (Legislations).",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B. (Short Answer Type Questions)",
+      "subheading": null,
+      "instructions": "Attempt any THREE Questions.\n(Marks: 5x3=15)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What is the environmental impact of mineral extraction? Discuss the remedial measures.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Write a note on problems related to modern agriculture.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Comment upon ecological and commercial uses of forests.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Explain ecological pyramids, giving examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Discuss droughts and floods with respect to their occurrence and impact.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "What is the scope of environmental education?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Give an account of the functional attributes of ecosystem.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C (Long-Answer Type Questions). Attempt any TWO Questions.",
+      "subheading": null,
+      "instructions": "(Marks: 12.5 x 2=25)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Discuss Food Resources. What are the World Food Problems?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Describe the energy flow in the ecosystem. Evaluate the characteristics, structure and function of the forest ecosystem.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What are the structural features and characteristics of ecosystem? Give the role of man in the system.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "What is the role of Economics and Information Technology on human population and environment?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "12/12/2012"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "528940d5521b",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/M.A. Economics/Semester 03/Environmental Studies [ees-110].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-19T15:16:19",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, Third Semester, 2012\n2012\nSchool of Social Science\nMA Integrated Economics\nEES-110\nEnvironmental Studies\n3 Hours\n50\n(Marks: 5x2=10)\nSECTION: A. (Short Answer Type Questions)\nAttempt any FIVE Questions.\n(Marks: 5x2=10)\n1. What is Ecology?\n2. Define Food Web.\n3. Enumerate Ecological Succession.\n4. How can you conserve water?\n5. What is Earth Summit?\n6. Contour Farming.\n7. Biofuels.\n8. List the characteristics of an urban polluted area.\n9. List any two Environmental Acts (Legislations).\nSECTION: B. (Short Answer Type Questions)\nAttempt any THREE Questions.\n(Marks: 5x3=15)\n1. What is the environmental impact of mineral extraction? Discuss the remedial measures.\n2. Write a note on problems related to modern agriculture.\n3. Comment upon ecological and commercial uses of forests.\n4. Explain ecological pyramids, giving examples.\n5. Discuss droughts and floods with respect to their occurrence and impact.\n6. What is the scope of environmental education?\n7. Give an account of the functional attributes of ecosystem.\nSECTION: C (Long-Answer Type Questions). Attempt any TWO Questions.\n(Marks: 12.5 x 2=25)\n1. Discuss Food Resources. What are the World Food Problems?\n2. Describe the energy flow in the ecosystem. Evaluate the characteristics, structure and function of the forest ecosystem.\n3. What are the structural features and characteristics of ecosystem? Give the role of man in the system.\n4. What is the role of Economics and Information Technology on human population and environment?"
+}

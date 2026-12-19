@@ -1,0 +1,168 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination, 2014",
+  "academic_year": "2014",
+  "school_department": "Department of Spanish, School of Languages",
+  "program": "M.A. Integrated Spanish Semester I",
+  "course_code": "SLS-102",
+  "course_title": "Spanish Through Audio-Visual-I",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt All Questions from Sections A and B"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Dictation.",
+          "marks": "(Marks: 5x1=5)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Listen to the audio clip carefully and write spelling of the words being read in it.",
+          "marks": "(Marks: 1x5=5)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Write name of the corresponding profession with each picture:",
+          "marks": "(Marks: 1x10=10)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Listen to the audio clip carefully and respond to the questions accordingly:",
+          "marks": "(Marks: 1x10=10)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "¿De qué color es la pizarra? Y las sillas?",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "La puerta y las ventanas son ........",
+              "marks": null
+            },
+            {
+              "label": "(iii)",
+              "text": "Las mesas son .... y la estantería es .........",
+              "marks": null
+            },
+            {
+              "label": "(iv)",
+              "text": "El televisor, el radioCD y el proyector son ...........",
+              "marks": null
+            },
+            {
+              "label": "(v)",
+              "text": "¿De qué color es la pantalla?",
+              "marks": null
+            },
+            {
+              "label": "(vi)",
+              "text": "¿De qué color es el libro? Y la mochila?",
+              "marks": null
+            },
+            {
+              "label": "(vii)",
+              "text": "En la estantería hay libros de ............",
+              "marks": null
+            }
+          ],
+          "figures": [
+            {
+              "path": "data/ocr_data/figures/67459fa5557f_p1_f1.jpg",
+              "caption": "Stick figure of a teacher (a)"
+            },
+            {
+              "path": "data/ocr_data/figures/67459fa5557f_p1_f2.jpg",
+              "caption": "Stick figure of a musician (b)"
+            },
+            {
+              "path": "data/ocr_data/figures/67459fa5557f_p1_f3.jpg",
+              "caption": "Stick figure of a doctor (c)"
+            },
+            {
+              "path": "data/ocr_data/figures/67459fa5557f_p1_f4.jpg",
+              "caption": "Stick figure of a chef (d)"
+            },
+            {
+              "path": "data/ocr_data/figures/67459fa5557f_p1_f5.jpg",
+              "caption": "Stick figure of a waiter (e)"
+            },
+            {
+              "path": "data/ocr_data/figures/67459fa5557f_p1_f6.jpg",
+              "caption": "Cartoon of a football player (f)"
+            },
+            {
+              "path": "data/ocr_data/figures/67459fa5557f_p1_f7.jpg",
+              "caption": "Cartoon of a priest (g)"
+            },
+            {
+              "path": "data/ocr_data/figures/67459fa5557f_p1_f8.jpg",
+              "caption": "Cartoon of a construction worker (h)"
+            },
+            {
+              "path": "data/ocr_data/figures/67459fa5557f_p1_f9.jpg",
+              "caption": "Cartoon of a chef (i)"
+            },
+            {
+              "path": "data/ocr_data/figures/67459fa5557f_p1_f10.jpg",
+              "caption": "Cartoon of a chef (j)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": true,
+  "diagram_notes": [
+    "Five stick-figure illustrations labeled a) through e) depicting various professions.",
+    "Four cartoon-style illustrations labeled f) through j) depicting various professions."
+  ],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "67459fa5557f",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 01/Spanish through Audio Visual-I [sls-102(2014)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-19T14:57:23",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination, 2014\n2014\nDepartment of Spanish, School of Languages\nM.A. Integrated Spanish Semester I\nSLS-102\nSpanish Through Audio-Visual-I\n2 hours\n30\nAttempt All Questions from Sections A and B\nSECTION: A\n1. Dictation.\n2. Listen to the audio clip carefully and write spelling of the words being read in it.\nSECTION: B\n1. Write name of the corresponding profession with each picture:\nSECTION: C\n1. Listen to the audio clip carefully and respond to the questions accordingly:\n(i) ¿De qué color es la pizarra? Y las sillas?\n(ii) La puerta y las ventanas son ........\n(iii) Las mesas son .... y la estantería es .........\n(iv) El televisor, el radioCD y el proyector son ...........\n(v) ¿De qué color es la pantalla?\n(vi) ¿De qué color es el libro? Y la mochila?\n(vii) En la estantería hay libros de ............"
+}

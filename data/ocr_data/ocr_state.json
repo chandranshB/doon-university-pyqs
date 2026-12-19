@@ -11280,6 +11280,78 @@
       "questions": 6,
       "duration_sec": 1128.7,
       "updated_at": "2026-12-19T03:35:37"
+    },
+    "01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 04/Media and Film Appreciation [comm-253(2013)].pdf": {
+      "id": "6e03a7495a09",
+      "sha256": "6f37062910ee25d4",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 15,
+      "duration_sec": 540.5,
+      "updated_at": "2026-12-19T14:51:13"
+    },
+    "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 01/Spanish through Audio Visual-I [sls-102(2014)].pdf": {
+      "id": "67459fa5557f",
+      "sha256": "559d2de9318f24e2",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 1,
+      "questions": 4,
+      "duration_sec": 370.4,
+      "updated_at": "2026-12-19T14:57:23"
+    },
+    "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 08/Readings in Modern and Contemporary Chinese Literature-II [slc-412].pdf": {
+      "id": "642e9c8b2f3c",
+      "sha256": "49e06106e1eaee1a",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 19,
+      "duration_sec": 616.9,
+      "updated_at": "2026-12-19T15:07:40"
+    },
+    "01_Question_Papers (PYQs)/Department of Economics/M.A. Economics/Semester 03/Environmental Studies [ees-110].pdf": {
+      "id": "528940d5521b",
+      "sha256": "4667383b65a1841c",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 20,
+      "duration_sec": 518.6,
+      "updated_at": "2026-12-19T15:16:19"
+    },
+    "01_Question_Papers (PYQs)/Department of Economics/Semester 03/International Trade [sse-243].pdf": {
+      "id": "ff15913ab05d",
+      "sha256": "4755dff6ead20dbe",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 12,
+      "duration_sec": 480.7,
+      "updated_at": "2026-12-19T15:24:19"
+    },
+    "01_Question_Papers (PYQs)/Department of Economics/Semester 08/Advanced Ecnometrics [SSEI 522].pdf": {
+      "id": "fc1ed9d3dc65",
+      "sha256": "9115e2bfbd827610",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 9,
+      "duration_sec": 525.4,
+      "updated_at": "2026-12-19T15:33:05"
     }
   }
 }

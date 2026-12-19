@@ -1,0 +1,202 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Fourth Semester, 2013",
+  "academic_year": "2013",
+  "school_department": "School of Communication",
+  "program": "M.A. Communication (Integrated)",
+  "course_code": "COMM - 253",
+  "course_title": "Media & Film Appreciation",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt All Questions from Sections A, B, C.",
+    "Long Answer Type Questions to be answered in about 350-500 words.",
+    "Attempt all questions. Every question is of 5 marks."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Short Answer Type Questions to be answered in about 25 words).",
+      "instructions": "Attempt all the questions. Every question is of 2 marks.",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What is the significance of films in our life.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Give one line definition of (i) Film and (ii) Narrative",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What are Format and Mood films.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Role of Music in Indian Cinema.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "What is the difference between",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "",
+              "text": "Watching a film and understanding a film",
+              "marks": null
+            },
+            {
+              "label": "",
+              "text": "Close up and medium shot",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Short Answer Type Questions to be answered in about 150 words).",
+      "instructions": "Attempt any FIVE questions. Every question is of 4 marks.",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Emphasizing on the following three elements, analyze the movie 'Wall Street'.",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "Music",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "Acting and",
+              "marks": null
+            },
+            {
+              "label": "(iii)",
+              "text": "Camera Techniques",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2.",
+          "text": "Discuss the technique of 'How to appreciate the films'.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What message does the storyline of V. Shantaram's movie 'Do Aankhen Barah Haath' sends to the audience. Explain it with the help of focusing on the main 'Jailor' character.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Discuss the Silent Era and sound era of Indian cinema.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Discuss all the points for writing a film review and the usual vocabulary of film reviewers.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Write a note on History of Indian Cinema depicting journey of Indian films.",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Long Answer Type Questions to be answered in about 350-500 words.)",
+      "instructions": "Attempt all questions. Every question is of 5 marks. (Marks: 4x5=20)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Movies have captured the attention of the audience since the time they have begun. India is the world's largest producer of the films. From Black & White to 3D our Indian cinema has spread its wings and continues to retain its basic essence. How do you see Indian Cinema at the present time as Indian cinema is celebrating its birth centenary this year completed its 100 years on May 3, 2013. Explain.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "\"Films' has been accepted as a popular medium of mass communication. Does film is a medium of entertainment only or plays a role of an agent of social change too.\" Explain with the help of film examples of either Mona Lisa Smile OR Do Aankhen Barah Haath.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What are the principle concepts of Film genre. Explain with the help of examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Write short notes on the following:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "",
+              "text": "Editing Techniques (discuss at least three cuts)",
+              "marks": null
+            },
+            {
+              "label": "",
+              "text": "Language of Cinema",
+              "marks": null
+            },
+            {
+              "label": "",
+              "text": "Bollywood and Hollywood",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "275-03"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 26,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 26 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "6e03a7495a09",
+  "source_path": "01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 04/Media and Film Appreciation [comm-253(2013)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-19T14:51:13",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Fourth Semester, 2013\n2013\nSchool of Communication\nM.A. Communication (Integrated)\nCOMM - 253\nMedia & Film Appreciation\n3 Hours\n50\nAttempt All Questions from Sections A, B, C.\nLong Answer Type Questions to be answered in about 350-500 words.\nAttempt all questions. Every question is of 5 marks.\nSECTION: A\n(Short Answer Type Questions to be answered in about 25 words).\nAttempt all the questions. Every question is of 2 marks.\n1. What is the significance of films in our life.\n2. Give one line definition of (i) Film and (ii) Narrative\n3. What are Format and Mood films.\n4. Role of Music in Indian Cinema.\n5. What is the difference between\nWatching a film and understanding a film\nClose up and medium shot\nSECTION: B\n(Short Answer Type Questions to be answered in about 150 words).\nAttempt any FIVE questions. Every question is of 4 marks.\n1. Emphasizing on the following three elements, analyze the movie 'Wall Street'.\n(i) Music\n(ii) Acting and\n(iii) Camera Techniques\n2. Discuss the technique of 'How to appreciate the films'.\n3. What message does the storyline of V. Shantaram's movie 'Do Aankhen Barah Haath' sends to the audience. Explain it with the help of focusing on the main 'Jailor' character.\n4. Discuss the Silent Era and sound era of Indian cinema.\n5. Discuss all the points for writing a film review and the usual vocabulary of film reviewers.\n6. Write a note on History of Indian Cinema depicting journey of Indian films.\nSECTION: C\n(Long Answer Type Questions to be answered in about 350-500 words.)\nAttempt all questions. Every question is of 5 marks. (Marks: 4x5=20)\n1. Movies have captured the attention of the audience since the time they have begun. India is the world's largest producer of the films. From Black & White to 3D our Indian cinema has spread its wings and continues to retain its basic essence. How do you see Indian Cinema at the present time as Indian cinema is celebrating its birth centenary this year completed its 100 years on May 3, 2013. Explain.\n2. \"Films' has been accepted as a popular medium of mass communication. Does film is a medium of entertainment only or plays a role of an agent of social change too.\" Explain with the help of film examples of either Mona Lisa Smile OR Do Aankhen Barah Haath.\n3. What are the principle concepts of Film genre. Explain with the help of examples.\n4. Write short notes on the following:\nEditing Techniques (discuss at least three cuts)\nLanguage of Cinema\nBollywood and Hollywood"
+}
