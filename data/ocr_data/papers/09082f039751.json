@@ -1,0 +1,148 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid-Term Examination, 2014",
+  "academic_year": "2014",
+  "school_department": "School of Management (IMBA-5 yrs. I Sem.)",
+  "program": "IMBA-5 yrs. I Sem.",
+  "course_code": "IMBA-306",
+  "course_title": "Cost Accounting",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt All Questions from Sections A and B and any 2 from Section C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": null,
+      "instructions": "(Marks:10)",
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "From the following informations, you are required to ascertain :",
+          "marks": null,
+          "table_markdown": "| Item | Rs. |\n|---|---|\n| Purchase of raw materials | 1,32,000 |\n| Direct wages | 1,10,000 |\n| Carriage Inward | 1,580 |\n| Rent, Rates and Insurance on works | 44,000 |\n| Opening stock of raw materials | 22,000 |\n| Opening stock of finished goods (800 tons) | 17,600 |\n| Closing stock of raw materials | 24,460 |\n| Closing stock of finished goods (1600 tons) | 35,200 |\n| Opening work in progress | 5,280 |\n| Closing work in progress | 17,600 |\n| Sale of finished goods | 3,30,000 |\n| Cost of supervision | 8,800 |\n| Advertising and selling expenses amounted to Rs. 0.75 per ton sold. 12,800 tons were produced during the period. | |",
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Value if raw material consumed.",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Cost of production",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Cost of turnover",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "Net profit profit per ton of manufactured goods sold.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B ( Short Answer Type Questions )",
+      "subheading": null,
+      "instructions": "(Marks: 1x5=5)",
+      "questions": [
+        {
+          "num": "",
+          "text": "Write short notes on:Semi variable expenses",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Any 2 objectives of cost accounting.",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Any 2 disadvantages of cost accounting",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Marginal costing",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Batch costing",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "Semi variable expenses",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C",
+      "subheading": "(Long Answer Type Questions. Attempt any TWO Questions).",
+      "instructions": "Marks: 7.5 x 2",
+      "questions": [
+        {
+          "num": "Q1)",
+          "text": "From the following data, prepare a Cost and Production Statement.",
+          "marks": null,
+          "table_markdown": "| Item | Rs. |\n|---|---|\n| Stock of Materials on 1.1.2009 | 10,000 |\n| Stock of Materials on 31.12.2009 | 5,000 |\n| Purchase of Materials | 15,000 |\n| Factory wages | 30,000 |\n| Factory expenses | 10,000 |\n| Establishment expenses | 10,000 |\n| Completed stock on 1.1. 2009 | 5,000 |\n| Completed stock on 31.12.2009 | 12,000 |\n| Sales | 72,450 |",
+          "subquestions": []
+        },
+        {
+          "num": "",
+          "text": "The number of stove manufactured during the year 2009 was 500. The company wants to quote for a contract for the supply of 2,000 electric stoves during 2010. The stoves to be quoted are of uniform quality and are similar to those manufactured in the previous year, but cost of materials has increased by 15% and cost of factory labour by 10%.\n\nPrepare a Statement showing the price to be quoted to give the same percentage of net profit on turnover as was realized during the year 2009 assuming that the cost per unit of overhead charges will be the same as in the previous year.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2)",
+          "text": "Define cost accounting. Explain its advantages.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q3)",
+          "text": "What are elements of cost. Describe them.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "09082f039751",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 01/Cost Accounting [imba-306(2014)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-20T18:26:15",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Term Examination, 2014\n2014\nSchool of Management (IMBA-5 yrs. I Sem.)\nIMBA-5 yrs. I Sem.\nIMBA-306\nCost Accounting\n2 Hours\n30\nAttempt All Questions from Sections A and B and any 2 from Section C.\nSECTION : A\n(Marks:10)\nQ1 From the following informations, you are required to ascertain :\n| Item | Rs. |\n|---|---|\n| Purchase of raw materials | 1,32,000 |\n| Direct wages | 1,10,000 |\n| Carriage Inward | 1,580 |\n| Rent, Rates and Insurance on works | 44,000 |\n| Opening stock of raw materials | 22,000 |\n| Opening stock of finished goods (800 tons) | 17,600 |\n| Closing stock of raw materials | 24,460 |\n| Closing stock of finished goods (1600 tons) | 35,200 |\n| Opening work in progress | 5,280 |\n| Closing work in progress | 17,600 |\n| Sale of finished goods | 3,30,000 |\n| Cost of supervision | 8,800 |\n| Advertising and selling expenses amounted to Rs. 0.75 per ton sold. 12,800 tons were produced during the period. | |\n(a) Value if raw material consumed.\n(b) Cost of production\n(c) Cost of turnover\n(d) Net profit profit per ton of manufactured goods sold.\nSECTION : B ( Short Answer Type Questions )\n(Marks: 1x5=5)\nWrite short notes on:Semi variable expenses\n1. Any 2 objectives of cost accounting.\n2. Any 2 disadvantages of cost accounting\n3. Marginal costing\n4. Batch costing\n5. Semi variable expenses\nSECTION : C\n(Long Answer Type Questions. Attempt any TWO Questions).\nMarks: 7.5 x 2\nQ1) From the following data, prepare a Cost and Production Statement.\n| Item | Rs. |\n|---|---|\n| Stock of Materials on 1.1.2009 | 10,000 |\n| Stock of Materials on 31.12.2009 | 5,000 |\n| Purchase of Materials | 15,000 |\n| Factory wages | 30,000 |\n| Factory expenses | 10,000 |\n| Establishment expenses | 10,000 |\n| Completed stock on 1.1. 2009 | 5,000 |\n| Completed stock on 31.12.2009 | 12,000 |\n| Sales | 72,450 |\nThe number of stove manufactured during the year 2009 was 500. The company wants to quote for a contract for the supply of 2,000 electric stoves during 2010. The stoves to be quoted are of uniform quality and are similar to those manufactured in the previous year, but cost of materials has increased by 15% and cost of factory labour by 10%.\n\nPrepare a Statement showing the price to be quoted to give the same percentage of net profit on turnover as was realized during the year 2009 assuming that the cost per unit of overhead charges will be the same as in the previous year.\nQ2) Define cost accounting. Explain its advantages.\nQ3) What are elements of cost. Describe them."
+}

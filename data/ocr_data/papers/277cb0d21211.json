@@ -1,0 +1,158 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Sixth Semester-2013",
+  "academic_year": "2013",
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated (SPANISH)",
+  "course_code": "SLS - 308",
+  "course_title": "Contemporary Latin America",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt All Questions from Sections A,B,C.",
+    "Answers are to be written in Spanish."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A ( Short Answer Type Question)",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "I.",
+          "text": "Fill in the blanks",
+          "marks": "(1 X 5=5 Marks)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "El director argentino de la película La hora de los hornos es ________________.",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "El director mexicano de la película Amores Perros es ________________.",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "La considerada mejor película cubana de todos los tiempos es ________________.",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Las dos obras más importantes de Miguel Ángel Asturias son la novela de dictadura ________________ y",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "la novela indigenista ________________.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "II.",
+          "text": "Match the political leaders to their countries.",
+          "marks": "(1 X 5 = 5 Marks)",
+          "table_markdown": "| | |\n|---|---|\n| 1. Ollanta Humala | Argentina |\n| 2. Lázaro Cardenas | Ecuador |\n| 3. José María Velasco Ibarra | México |\n| 4. Carlos Menem | Chile |\n| 5. Salvador Allende | Perú |",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": null,
+      "instructions": "I. Answer ANY FOUR (4) of the following as briefly as possible. (Max. 100 words)\nII. Answer ANY THREE (3) of the following questions.",
+      "questions": [
+        {
+          "num": "I.",
+          "text": "Answer ANY FOUR (4) of the following as briefly as possible. (Max. 100 words)",
+          "marks": "(2 x 4=8 Marks)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "¿Cuáles son las lenguas aborígenes más habladas de América Latina?",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "¿Qué rasgos tienen el nuevo cine latinoamericano (a partir de los años 60)?",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "¿Qué impacto tuvo la inmigración europea sobre la sociedad latinoamericana en los finales de SS. XIX?",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Menciona algunos autores y sus obras más importantes del Boom literario.",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "¿Qué retos enfrentaron los líderes de las nuevas naciones latinoamericanas tras la independencia?",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "II.",
+          "text": "Answer ANY THREE (3) of the following questions.",
+          "marks": "(Max. 200 words)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C",
+      "subheading": "Long Answer Type Questions to be answered in not more than 500 words.",
+      "instructions": "(Marks: 10 x2= 20)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Elabora detalladamente cuáles son los problemas que existen en la sociedad de la América Latina contemporánea.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "¿A qué se refiere cuando uno habla de Latin America's Left Turn? ¿Es un fenómeno homogéneo o hay diferencia dentro de él? ¿Por qué ha surgido esa inclinación hacia la izquierda?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "3-6-013"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 34,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 34 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "277cb0d21211",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 06/Contemporary Latin America [sls-308(2013)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-20T18:06:20",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Sixth Semester-2013\n2013\nSchool of Languages\nM.A. Integrated (SPANISH)\nSLS - 308\nContemporary Latin America\n3Hours\n50\nAttempt All Questions from Sections A,B,C.\nAnswers are to be written in Spanish.\nSECTION : A ( Short Answer Type Question)\nI. Fill in the blanks\n1. El director argentino de la película La hora de los hornos es ________________.\n2. El director mexicano de la película Amores Perros es ________________.\n3. La considerada mejor película cubana de todos los tiempos es ________________.\n4. Las dos obras más importantes de Miguel Ángel Asturias son la novela de dictadura ________________ y\n5. la novela indigenista ________________.\nII. Match the political leaders to their countries.\n| | |\n|---|---|\n| 1. Ollanta Humala | Argentina |\n| 2. Lázaro Cardenas | Ecuador |\n| 3. José María Velasco Ibarra | México |\n| 4. Carlos Menem | Chile |\n| 5. Salvador Allende | Perú |\nSECTION : B\nI. Answer ANY FOUR (4) of the following as briefly as possible. (Max. 100 words)\nII. Answer ANY THREE (3) of the following questions.\nI. Answer ANY FOUR (4) of the following as briefly as possible. (Max. 100 words)\n1. ¿Cuáles son las lenguas aborígenes más habladas de América Latina?\n2. ¿Qué rasgos tienen el nuevo cine latinoamericano (a partir de los años 60)?\n3. ¿Qué impacto tuvo la inmigración europea sobre la sociedad latinoamericana en los finales de SS. XIX?\n4. Menciona algunos autores y sus obras más importantes del Boom literario.\n5. ¿Qué retos enfrentaron los líderes de las nuevas naciones latinoamericanas tras la independencia?\nII. Answer ANY THREE (3) of the following questions.\nSECTION : C\nLong Answer Type Questions to be answered in not more than 500 words.\n(Marks: 10 x2= 20)\n1. Elabora detalladamente cuáles son los problemas que existen en la sociedad de la América Latina contemporánea.\n2. ¿A qué se refiere cuando uno habla de Latin America's Left Turn? ¿Es un fenómeno homogéneo o hay diferencia dentro de él? ¿Por qué ha surgido esa inclinación hacia la izquierda?"
+}

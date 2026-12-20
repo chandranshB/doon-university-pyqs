@@ -1,0 +1,119 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2017, Semester II",
+  "academic_year": "2017",
+  "school_department": "School of Languages",
+  "program": "M.A Integrated (Chinese)",
+  "course_code": "SLC 106",
+  "course_title": "Intonation and Conversation",
+  "time_allowed": "1 Hour",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q 1",
+          "text": "Write the sounds in pinyin and mark the tones:",
+          "marks": "(Marks: 10X1=10)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "Write the phrases in Chinese characters (写汉字)",
+          "marks": "(Marks: 5X1=5)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q",
+          "text": "Write the sentences in Chinese characters (写汉字)",
+          "marks": "(Marks: 5X1=5)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": "Q1. Answer question based on the text:",
+      "instructions": "(Marks: 5X2=10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "丁文的哥哥在北京工作，他父亲、母亲都在上海。上个月他母亲来北京，住在他哥哥家。\n\n丁文请小王去他哥哥家玩儿。星期天，小王骑着自行车去了。看见小王来了，丁文高兴地说：\n“快来屋子里坐。”\n\n这个屋子的门和窗户都开着。屋子里东西太多，但是很干净。一会儿，顶问的妈妈从外边进来。\n丁文对妈妈说“这是我的同学。”丁文的妈妈问小王文“你叫什么名字？”小王听不懂她的话。\n丁文说“我妈妈是上海人，不会说北京话，她问你叫什么名字？”小王笑着说：“我叫王中。”",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "丁文的哥哥在哪儿工作？",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "小王为什么听不懂丁文的妈妈说什么？",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "丁文的屋子怎么样？",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2.",
+          "text": "我去年来中国。来中国以后，认识了一个中国人，他就是我的中国爸爸。他有一个十六岁的女儿，叫小丽，他很喜欢学英语。我想，来北京以后，我还没有中国朋友。小丽的爸爸妈妈就像我的爸爸妈妈一样。我想学习好汉语，但是练习会话的时间很少，住在小丽的家可以叫小丽英语，他们叶可以帮助我学习汉语。",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "4.",
+              "text": "‘我’什么时候来北京？",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "‘我’怎样打算练习汉语？",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "22/3/17"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "a0d0d0b67143",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 02/Intonation and Conversation [SLC 106]_1372.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-20T18:42:37",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2017, Semester II\n2017\nSchool of Languages\nM.A Integrated (Chinese)\nSLC 106\nIntonation and Conversation\n1 Hour\n30\nSECTION A\nQ 1 Write the sounds in pinyin and mark the tones:\nSECTION B\nQ1 Write the phrases in Chinese characters (写汉字)\nQ Write the sentences in Chinese characters (写汉字)\nSection C\nQ1. Answer question based on the text:\n(Marks: 5X2=10)\n1. 丁文的哥哥在北京工作，他父亲、母亲都在上海。上个月他母亲来北京，住在他哥哥家。\n\n丁文请小王去他哥哥家玩儿。星期天，小王骑着自行车去了。看见小王来了，丁文高兴地说：\n“快来屋子里坐。”\n\n这个屋子的门和窗户都开着。屋子里东西太多，但是很干净。一会儿，顶问的妈妈从外边进来。\n丁文对妈妈说“这是我的同学。”丁文的妈妈问小王文“你叫什么名字？”小王听不懂她的话。\n丁文说“我妈妈是上海人，不会说北京话，她问你叫什么名字？”小王笑着说：“我叫王中。”\n1. 丁文的哥哥在哪儿工作？\n2. 小王为什么听不懂丁文的妈妈说什么？\n3. 丁文的屋子怎么样？\n2. 我去年来中国。来中国以后，认识了一个中国人，他就是我的中国爸爸。他有一个十六岁的女儿，叫小丽，他很喜欢学英语。我想，来北京以后，我还没有中国朋友。小丽的爸爸妈妈就像我的爸爸妈妈一样。我想学习好汉语，但是练习会话的时间很少，住在小丽的家可以叫小丽英语，他们叶可以帮助我学习汉语。\n4. ‘我’什么时候来北京？\n5. ‘我’怎样打算练习汉语？"
+}

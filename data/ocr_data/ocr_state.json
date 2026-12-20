@@ -11508,6 +11508,42 @@
       "questions": 16,
       "duration_sec": 1571.0,
       "updated_at": "2026-12-20T13:48:23"
+    },
+    "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 06/Contemporary Latin America [sls-308(2013)].pdf": {
+      "id": "277cb0d21211",
+      "sha256": "8b7392cf5db42186",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 6,
+      "duration_sec": 1131.9,
+      "updated_at": "2026-12-20T18:06:20"
+    },
+    "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 01/Cost Accounting [imba-306(2014)].pdf": {
+      "id": "09082f039751",
+      "sha256": "d4d8b0f98af68a87",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 6,
+      "duration_sec": 1195.2,
+      "updated_at": "2026-12-20T18:26:15"
+    },
+    "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 02/Intonation and Conversation [SLC 106]_1372.pdf": {
+      "id": "a0d0d0b67143",
+      "sha256": "e9b78ff68286a0de",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 5,
+      "duration_sec": 981.9,
+      "updated_at": "2026-12-20T18:42:37"
     }
   }
 }
