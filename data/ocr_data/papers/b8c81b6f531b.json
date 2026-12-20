@@ -1,0 +1,150 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, First Semester, 2014",
+  "academic_year": "2014",
+  "school_department": "School of Management",
+  "program": "MBA (2 yrs. I Sem.)",
+  "course_code": "MMS-504",
+  "course_title": "BUSINESS STATISTICS & RESEARCH METHODOLOGY",
+  "time_allowed": "1.5 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt All Sections A, B, C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "Attempt any five questions",
+      "instructions": "(Marks: 1*5)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Range",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Median",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Standard Deviation",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Central Tendency",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Regression",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Type I and Type II error.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "Attempt all questions",
+      "instructions": "(Marks: 2*5)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Calculate Standard deviation from the following discrete frequency distributions.",
+          "marks": null,
+          "table_markdown": "| Size (X) | 4 | 5 | 6 | 7 | 8 | 9 | 10 |\n| Frequency | 2 | 12 | 15 | 28 | 20 | 14 | 5 |",
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Calculate Median and Mean Deviation from the following data.",
+          "marks": null,
+          "table_markdown": "| Class | 10-20 | 20-30 | 30-40 | 40-50 | 50-60 | 60-70 |\n| Frequency | 8 | 12 | 25 | 45 | 11 | 9 |",
+          "subquestions": []
+        },
+        {
+          "num": "Q3.",
+          "text": "Using the following data obtain two regression equations.",
+          "marks": null,
+          "table_markdown": "| x | 14 | 19 | 24 | 21 | 26 | 22 | 15 | 20 | 19 |\n| y | 31 | 36 | 48 | 37 | 50 | 45 | 33 | 41 | 39 |",
+          "subquestions": []
+        },
+        {
+          "num": "Q4.",
+          "text": "What do you understand by correlation? Discuss various types of correlation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q5.",
+          "text": "Define hypothesis. Discuss various types of hypothesis & steps involved in testing hypothesis.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "Attempt all questions",
+      "instructions": "(Marks: 7.5*2)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Calculate correlation coefficient between age of husband & wives in the following:",
+          "marks": null,
+          "table_markdown": "| Age of Husbands | Age of Wives |\n|---|---|\n| | 10-20 | 20-30 | 30-40 | 40-50 | 50-60 | Total |\n| 15-25 | 6 | 3 | - | - | - | 9 |\n| 25-35 | 3 | 16 | 10 | - | - | 29 |\n| 35-45 | | 10 | 15 | 7 | - | 32 |\n| 45-55 | - | - | 7 | 10 | 4 | 21 |\n| 55-65 | - | - | - | 4 | 5 | 9 |\n| Total | 9 | 29 | 32 | 21 | 9 | 100 |",
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Use chi-square test to find out whether there is any association between economic condition at home and I.Q.",
+          "marks": null,
+          "table_markdown": "| Economic Condition | I.Q. |\n|---|---|\n| | High | Low | Total |\n| Rich | 460 | 140 | 600 |\n| Poor | 240 | 160 | 400 |\n| Total | 700 | 300 | 1000 |",
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "b8c81b6f531b",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 01/Business Statistics and Research Methodology [mms-504(2014)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-20T07:01:47",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, First Semester, 2014\n2014\nSchool of Management\nMBA (2 yrs. I Sem.)\nMMS-504\nBUSINESS STATISTICS & RESEARCH METHODOLOGY\n1.5 Hours\n30\nAttempt All Sections A, B, C.\nSECTION: A\nAttempt any five questions\n(Marks: 1*5)\n1. Range\n2. Median\n3. Standard Deviation\n4. Central Tendency\n5. Regression\n6. Type I and Type II error.\nSECTION: B\nAttempt all questions\n(Marks: 2*5)\nQ1. Calculate Standard deviation from the following discrete frequency distributions.\n| Size (X) | 4 | 5 | 6 | 7 | 8 | 9 | 10 |\n| Frequency | 2 | 12 | 15 | 28 | 20 | 14 | 5 |\nQ2. Calculate Median and Mean Deviation from the following data.\n| Class | 10-20 | 20-30 | 30-40 | 40-50 | 50-60 | 60-70 |\n| Frequency | 8 | 12 | 25 | 45 | 11 | 9 |\nQ3. Using the following data obtain two regression equations.\n| x | 14 | 19 | 24 | 21 | 26 | 22 | 15 | 20 | 19 |\n| y | 31 | 36 | 48 | 37 | 50 | 45 | 33 | 41 | 39 |\nQ4. What do you understand by correlation? Discuss various types of correlation.\nQ5. Define hypothesis. Discuss various types of hypothesis & steps involved in testing hypothesis.\nSECTION: C\nAttempt all questions\n(Marks: 7.5*2)\nQ1. Calculate correlation coefficient between age of husband & wives in the following:\n| Age of Husbands | Age of Wives |\n|---|---|\n| | 10-20 | 20-30 | 30-40 | 40-50 | 50-60 | Total |\n| 15-25 | 6 | 3 | - | - | - | 9 |\n| 25-35 | 3 | 16 | 10 | - | - | 29 |\n| 35-45 | | 10 | 15 | 7 | - | 32 |\n| 45-55 | - | - | 7 | 10 | 4 | 21 |\n| 55-65 | - | - | - | 4 | 5 | 9 |\n| Total | 9 | 29 | 32 | 21 | 9 | 100 |\nQ2. Use chi-square test to find out whether there is any association between economic condition at home and I.Q.\n| Economic Condition | I.Q. |\n|---|---|\n| | High | Low | Total |\n| Rich | 460 | 140 | 600 |\n| Poor | 240 | 160 | 400 |\n| Total | 700 | 300 | 1000 |"
+}

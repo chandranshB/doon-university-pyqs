@@ -11448,6 +11448,42 @@
       "questions": 9,
       "duration_sec": 808.8,
       "updated_at": "2026-12-19T23:01:02"
+    },
+    "01_Question_Papers (PYQs)/Department of German Studies/Semester 06/History of German Literature-2 [slg-305]_615.pdf": {
+      "id": "9069ddb22a64",
+      "sha256": "13a100f9f384cf95",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 13,
+      "duration_sec": 1212.9,
+      "updated_at": "2026-12-20T06:39:58"
+    },
+    "01_Question_Papers (PYQs)/School of Management/MBA/Semester 01/Business Statistics and Research Methodology [mms-504(2014)].pdf": {
+      "id": "b8c81b6f531b",
+      "sha256": "b1f01c2be7f846aa",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 13,
+      "duration_sec": 1308.4,
+      "updated_at": "2026-12-20T07:01:47"
+    },
+    "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 09/Theories and Practice of Translation-III [slc 509].pdf": {
+      "id": "313961f9009e",
+      "sha256": "11efceaf5f22fa78",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 1,
+      "questions": 7,
+      "duration_sec": 702.4,
+      "updated_at": "2026-12-20T07:13:29"
     }
   }
 }
