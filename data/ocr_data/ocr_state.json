@@ -11544,6 +11544,30 @@
       "questions": 5,
       "duration_sec": 981.9,
       "updated_at": "2026-12-20T18:42:37"
+    },
+    "01_Question_Papers (PYQs)/School of Management/IMBA/Semester 02/Business Environment [imba-204].pdf": {
+      "id": "cf17f7c6ec91",
+      "sha256": "e6461153db1eb016",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 9,
+      "duration_sec": 1209.0,
+      "updated_at": "2026-12-20T21:09:50"
+    },
+    "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 02/Introduction to Appreciation of Latin American Literature [sls-109].pdf": {
+      "id": "4a48b9014e4d",
+      "sha256": "3db94a80c5e36970",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 3,
+      "questions": 9,
+      "duration_sec": 1678.0,
+      "updated_at": "2026-12-20T21:37:48"
     }
   }
 }
