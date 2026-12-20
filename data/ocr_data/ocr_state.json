@@ -11484,6 +11484,30 @@
       "questions": 7,
       "duration_sec": 702.4,
       "updated_at": "2026-12-20T07:13:29"
+    },
+    "01_Question_Papers (PYQs)/Department of Economics/Semester 01/Macroeconomics-I [SSEI 111].pdf": {
+      "id": "6bfac792dede",
+      "sha256": "ba6857db6b2ff546",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 18,
+      "duration_sec": 1537.4,
+      "updated_at": "2026-12-20T13:22:12"
+    },
+    "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 03/Selected Readings- I (Chinese) [slc-201(2013)]_213.pdf": {
+      "id": "8767849149dc",
+      "sha256": "5d6462ddcba85918",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 16,
+      "duration_sec": 1571.0,
+      "updated_at": "2026-12-20T13:48:23"
     }
   }
 }

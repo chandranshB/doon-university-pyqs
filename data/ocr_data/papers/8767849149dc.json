@@ -1,0 +1,296 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, 2013, IIIrd Semester Special Exam (for VIth Semester) School of Languages M.A Integrated (Chinese)",
+  "academic_year": "2013",
+  "school_department": "School of Languages",
+  "program": "M.A Integrated (Chinese)",
+  "course_code": "SLC- 201",
+  "course_title": "Selected Readings- I",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt all the questions"
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Attempt all questions.",
+      "questions": [
+        {
+          "num": "Q 1.",
+          "text": "请用汉语解释下列词组:",
+          "marks": "(Marks: 5X2=10)",
+          "subquestions": [
+            {
+              "label": "一）",
+              "text": "奇花异草"
+            },
+            {
+              "label": "二）",
+              "text": "但知其一，不知其二"
+            },
+            {
+              "label": "三）",
+              "text": "闷闷不乐"
+            },
+            {
+              "label": "四）",
+              "text": "坐立不安"
+            },
+            {
+              "label": "五）",
+              "text": "耍小聪明"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Attempt all questions.",
+      "questions": [
+        {
+          "num": "Q 1.",
+          "text": "完成句子（选十五个）:",
+          "marks": "(Marks: 15X1=15)",
+          "subquestions": [
+            {
+              "label": "一）",
+              "text": "今天天气非常冷。"
+            },
+            {
+              "label": "二）",
+              "text": "，这不是我的错误。"
+            },
+            {
+              "label": "三）",
+              "text": "，路上堵车得很厉害。"
+            },
+            {
+              "label": "四）",
+              "text": "最近爸爸每天很晚回家。"
+            },
+            {
+              "label": "五）",
+              "text": "如果你有信心。"
+            },
+            {
+              "label": "六）",
+              "text": "，这本书很好。"
+            },
+            {
+              "label": "七）",
+              "text": "我花了三个小时，。"
+            },
+            {
+              "label": "八）",
+              "text": "，我都看过。"
+            },
+            {
+              "label": "九）",
+              "text": "他是个好人。"
+            },
+            {
+              "label": "十）",
+              "text": "他身体不好，。"
+            },
+            {
+              "label": "十一）",
+              "text": "，他的父母都死了。"
+            },
+            {
+              "label": "十二）",
+              "text": "，但我还是把这篇文章翻译完了。"
+            },
+            {
+              "label": "十三）",
+              "text": "今天回家的路上。"
+            },
+            {
+              "label": "十四）",
+              "text": "，咱们还是到屋里谈吧。"
+            },
+            {
+              "label": "十五）",
+              "text": "时间过得真快，。"
+            }
+          ]
+        },
+        {
+          "num": "十六",
+          "text": "我以为他是中国人。 （其实）",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "十七",
+          "text": "如果我 不努力学习。 （对得起）",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "十八",
+          "text": "阿里写作业时非常认真， 。 （轻易）",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "十九",
+          "text": "这么大的问题， 。 （一时）",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "二十",
+          "text": "听到这个消息。 （忍不住）",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q 2.",
+          "text": "(Marks: 5X1=5)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "一",
+              "text": "人人都说。。。。其实。。。。",
+              "marks": null
+            },
+            {
+              "label": "二",
+              "text": "只要。。。。又有什么关系。。",
+              "marks": null
+            },
+            {
+              "label": "三",
+              "text": "一。。。。就。。。。",
+              "marks": null
+            },
+            {
+              "label": "四",
+              "text": "不是。。就是。。",
+              "marks": null
+            },
+            {
+              "label": "五",
+              "text": "既。。。。又。。。。",
+              "marks": null
+            },
+            {
+              "label": "六",
+              "text": "不是。。。。吗",
+              "marks": null
+            },
+            {
+              "label": "七",
+              "text": "一面。。。。一面。。。。",
+              "marks": null
+            },
+            {
+              "label": "八",
+              "text": "何必。。。。呢",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section C:",
+      "subheading": "Attempt any five questions. (100 字左右)",
+      "instructions": "(Marks: 5X4=20)",
+      "questions": [
+        {
+          "num": "一",
+          "text": "“但知其一，不知其二”，这个故事告诉我们什么道理？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "二",
+          "text": "为什么两个女孩会留在了“我”的记忆之中？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "三",
+          "text": "什么是“希望工程”？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "四",
+          "text": "差不多先生有什么特点？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "五",
+          "text": "失恋以后“我”对爱情有了什么新的认识？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "六",
+          "text": "如果大家都以差不多先生为榜样，会出现什么情况呢？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "七",
+          "text": "小伙子为什么把妹妹叫起来招呼陈静？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "八",
+          "text": "小伙子帮陈静 修好了车要没要钱？为什么？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "7.6.2013"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 45,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 45 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "8767849149dc",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 03/Selected Readings- I (Chinese) [slc-201(2013)]_213.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-20T13:48:23",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, 2013, IIIrd Semester Special Exam (for VIth Semester) School of Languages M.A Integrated (Chinese)\n2013\nSchool of Languages\nM.A Integrated (Chinese)\nSLC- 201\nSelected Readings- I\n3 Hours\n50\nAttempt all the questions\nSection A\nAttempt all questions.\nQ 1. 请用汉语解释下列词组:\n一） 奇花异草\n二） 但知其一，不知其二\n三） 闷闷不乐\n四） 坐立不安\n五） 耍小聪明\nSection B\nAttempt all questions.\nQ 1. 完成句子（选十五个）:\n一） 今天天气非常冷。\n二） ，这不是我的错误。\n三） ，路上堵车得很厉害。\n四） 最近爸爸每天很晚回家。\n五） 如果你有信心。\n六） ，这本书很好。\n七） 我花了三个小时，。\n八） ，我都看过。\n九） 他是个好人。\n十） 他身体不好，。\n十一） ，他的父母都死了。\n十二） ，但我还是把这篇文章翻译完了。\n十三） 今天回家的路上。\n十四） ，咱们还是到屋里谈吧。\n十五） 时间过得真快，。\n十六 我以为他是中国人。 （其实）\n十七 如果我 不努力学习。 （对得起）\n十八 阿里写作业时非常认真， 。 （轻易）\n十九 这么大的问题， 。 （一时）\n二十 听到这个消息。 （忍不住）\nQ 2. (Marks: 5X1=5)\n一 人人都说。。。。其实。。。。\n二 只要。。。。又有什么关系。。\n三 一。。。。就。。。。\n四 不是。。就是。。\n五 既。。。。又。。。。\n六 不是。。。。吗\n七 一面。。。。一面。。。。\n八 何必。。。。呢\nSection C:\nAttempt any five questions. (100 字左右)\n(Marks: 5X4=20)\n一 “但知其一，不知其二”，这个故事告诉我们什么道理？\n二 为什么两个女孩会留在了“我”的记忆之中？\n三 什么是“希望工程”？\n四 差不多先生有什么特点？\n五 失恋以后“我”对爱情有了什么新的认识？\n六 如果大家都以差不多先生为榜样，会出现什么情况呢？\n七 小伙子为什么把妹妹叫起来招呼陈静？\n八 小伙子帮陈静 修好了车要没要钱？为什么？"
+}
