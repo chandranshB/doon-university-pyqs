@@ -11616,6 +11616,66 @@
       "questions": 18,
       "duration_sec": 774.5,
       "updated_at": "2026-12-21T07:16:34"
+    },
+    "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 02/Introduction to Appreciation of Latin Spanish Literature [sls-109].pdf": {
+      "id": "d6d2ce983e0d",
+      "sha256": "c8368d2a6af4dea4",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 8,
+      "duration_sec": 719.4,
+      "updated_at": "2026-12-21T16:31:03"
+    },
+    "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 02/Introduction to appreciation of Spanish Literature [sls-109].pdf": {
+      "id": "d5535ccfd1e6",
+      "sha256": "c8368d2a6af4dea4",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 8,
+      "duration_sec": 218.2,
+      "updated_at": "2026-12-21T16:34:41"
+    },
+    "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 01/Introduction to Appreciation of Spanish Literature [SLS 410].pdf": {
+      "id": "2d4b2c988be7",
+      "sha256": "da0c0ff815f09612",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 11,
+      "duration_sec": 747.6,
+      "updated_at": "2026-12-21T16:47:09"
+    },
+    "01_Question_Papers (PYQs)/Department of Physics/M.Sc- Integrated Physics/Semester 01/Mechanics Elective [phg-101].pdf": {
+      "id": "642df47386e5",
+      "sha256": "2aa0f19fa0716392",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 15,
+      "duration_sec": 808.4,
+      "updated_at": "2026-12-21T17:00:37"
+    },
+    "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 02/An Introduction to Appreciation of Latin American Literature [SLS 109].pdf": {
+      "id": "baf4900e7f7e",
+      "sha256": "25dc1e8b77028673",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 13,
+      "duration_sec": 714.0,
+      "updated_at": "2026-12-21T17:12:31"
     }
   }
 }

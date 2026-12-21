@@ -1,0 +1,172 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, First Semester, 2015",
+  "academic_year": "2015",
+  "school_department": "School of Physical Sciences",
+  "program": "Generic Elective test paper of 5 Years (Integrated) MSc Programmes",
+  "course_code": "PHG-101",
+  "course_title": "Mechanics Elective",
+  "time_allowed": "3 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt All Questions from Sections A, B, C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Marks: 1 X 6=6)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Write the relation between total angular momentum and the moment of inertia.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Define the work energy theorem.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Define modulus of rigidity.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "A particle executed simple harmonic motion of period 10 sec and amplitude 5 cm. Calculate the maximum amplitude of velocity.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "A vector $\\vec{c}$ is given by the following: $\\vec{c}=m*(\\vec{a} \\times \\vec{b})$ (where m is an scalar and $\\vec{a}$ and $\\vec{b}$ are vectors). What will be the projection of $\\vec{c}$ on the vector $\\vec{b}$ ?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Express the vector product of the following: $\\vec{a}=2\\hat{i}+4\\hat{j}+\\hat{k}$ and $\\vec{b}=\\hat{i}+\\hat{j}+3\\hat{k}$",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "Attempt any four questions.",
+      "instructions": "(Marks: 3 X 4=12)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Write down the Kepler's laws. Derive the orbital velocity of a planet.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Show that whereas distance and acceleration are invariant to Galilean transformation, velocity is not invariant.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Define Poisson's ratio. Derive a relationship between Young's Modulus, Bulk Modulus and Poisson's ratio.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "What is simple harmonic motion? Show that a simple pendulum executes simple harmonic motion. Find its period.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Solve the following differential equation: $\\frac{dy}{dx} = \\frac{x^2+y^2}{xy}$",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Solve the following differential equation: $\\frac{dy}{dx} = \\frac{y+x-2}{y+x-4}$",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "(Marks: 4X 3=12)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "(a) Show that the dynamics of two particles of masses m₁ and m₂ can be reduced to a one-particle problem with mass $\\mu = \\frac{m_1 m_2}{m_1 + m_2}$ if only central forces act between the particles.\n\n(b) A circular loop of radius R starts rolling down a smooth inclined plane without slipping. Show that its acceleration down the plane is $\\frac{1}{2}g \\sin \\theta$.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2",
+          "text": "(a) A particle of mass 10 gm lies in a potential field U = 32x² + 200 ergs/gm. Find the frequency.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(b)",
+              "text": "What is Elasticity. Does Hook's law lies in elastic limit or elastic region? Explain.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3",
+          "text": "Solve the following second order differential equations:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "$\\frac{d^2x}{dt^2} = -10t$ with the boundary conditions, velocity = 10 at t = 0 and x = 5 at t = 0.",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "$\\frac{d^2y}{dx^2} = -2 \\sin x$ with boundary conditions, at x = 0, y = 0 and at x = π, y = π.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "16/12/2015"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 24,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 24 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "642df47386e5",
+  "source_path": "01_Question_Papers (PYQs)/Department of Physics/M.Sc- Integrated Physics/Semester 01/Mechanics Elective [phg-101].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-21T17:00:37",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, First Semester, 2015\n2015\nSchool of Physical Sciences\nGeneric Elective test paper of 5 Years (Integrated) MSc Programmes\nPHG-101\nMechanics Elective\n3 Hours\n30\nAttempt All Questions from Sections A, B, C.\nSECTION: A\n(Marks: 1 X 6=6)\n1. Write the relation between total angular momentum and the moment of inertia.\n2. Define the work energy theorem.\n3. Define modulus of rigidity.\n4. A particle executed simple harmonic motion of period 10 sec and amplitude 5 cm. Calculate the maximum amplitude of velocity.\n5. A vector $\\vec{c}$ is given by the following: $\\vec{c}=m*(\\vec{a} \\times \\vec{b})$ (where m is an scalar and $\\vec{a}$ and $\\vec{b}$ are vectors). What will be the projection of $\\vec{c}$ on the vector $\\vec{b}$ ?\n6. Express the vector product of the following: $\\vec{a}=2\\hat{i}+4\\hat{j}+\\hat{k}$ and $\\vec{b}=\\hat{i}+\\hat{j}+3\\hat{k}$\nSECTION: B\nAttempt any four questions.\n(Marks: 3 X 4=12)\n1. Write down the Kepler's laws. Derive the orbital velocity of a planet.\n2. Show that whereas distance and acceleration are invariant to Galilean transformation, velocity is not invariant.\n3. Define Poisson's ratio. Derive a relationship between Young's Modulus, Bulk Modulus and Poisson's ratio.\n4. What is simple harmonic motion? Show that a simple pendulum executes simple harmonic motion. Find its period.\n5. Solve the following differential equation: $\\frac{dy}{dx} = \\frac{x^2+y^2}{xy}$\n6. Solve the following differential equation: $\\frac{dy}{dx} = \\frac{y+x-2}{y+x-4}$\nSECTION: C\n(Marks: 4X 3=12)\n1. (a) Show that the dynamics of two particles of masses m₁ and m₂ can be reduced to a one-particle problem with mass $\\mu = \\frac{m_1 m_2}{m_1 + m_2}$ if only central forces act between the particles.\n\n(b) A circular loop of radius R starts rolling down a smooth inclined plane without slipping. Show that its acceleration down the plane is $\\frac{1}{2}g \\sin \\theta$.\n2 (a) A particle of mass 10 gm lies in a potential field U = 32x² + 200 ergs/gm. Find the frequency.\n(b) What is Elasticity. Does Hook's law lies in elastic limit or elastic region? Explain.\n3 Solve the following second order differential equations:\n(a) $\\frac{d^2x}{dt^2} = -10t$ with the boundary conditions, velocity = 10 at t = 0 and x = 5 at t = 0.\n(b) $\\frac{d^2y}{dx^2} = -2 \\sin x$ with boundary conditions, at x = 0, y = 0 and at x = π, y = π."
+}

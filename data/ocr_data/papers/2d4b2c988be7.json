@@ -1,0 +1,150 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADOON",
+  "exam_title": "Semester Final Examination, First Semester, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Languages",
+  "program": "M.A. (Integrated Spanish)",
+  "course_code": "SLS-104",
+  "course_title": "Introduction to appreciation of Spanish Literature",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt questions from all 3 sections",
+    "Answers are to be written in English"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "Match the following (Any five):",
+      "questions": [
+        {
+          "num": "",
+          "text": "1. Anillito plomado 2. Memoir 3. Pompas de jabón 4. Camilo José Cela 5. iracundia de hiel 6. Poesía desnuda",
+          "marks": "10",
+          "table_markdown": "| | |\n|---|---|\n| A | B |\n| 1. Anillito plomado | a. Don Jesús |\n| 2. Memoir | b. García Lorca |\n| 3. Pompas de jabón | c. Antonio Machado |\n| 4. Camilo José Cela | d. Geetanjali |\n| 5. iracundia de hiel | e. Autobiography |\n| 6. Poesía desnuda | f. Juan Ramón Jiménez |",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": "Write the answer of the following questions in not more than 400 words (Any four): (4 x 5 = 20)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "How was the Devil group in the story “Los chicos” by Ana Maria Matute?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Why did the poet Federico Garcia Lorca choose the lizards as the protagonists of his poem?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Write the names of five principal types of genres in literature and at least one popular/ famous example of each type.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Describe the situation in detail just before Pascual Duarte killed his dog.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Translate the following verses into English:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "",
+              "text": "Vino, primero, pura,\nvestida de inocencia.\n\nY la amé como un niño.",
+              "marks": null
+            },
+            {
+              "label": "",
+              "text": "Luego se fue vistiendo\nde no sé qué ropajes.\n\nY la fui odiando, sin saberlo.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "6.",
+          "text": "Explain the symbols of death in the drama “Blood wedding” written by Federico García Lorca.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": "Write the answer of the following questions in not more than 700 words (Any two): (10 x 2 = 20)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Analyze “Naked poetry” by Juan Ramón Jiménez from more than one perspective.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Why Pascual Duarte could not resist himself from killing his beloved and obedient pet dog?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Do you think that the social discrimination which was described in the story “Los chicos” prevails in our society also? Justify your opinion.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Write the plot summary of “Blood wedding”.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "9/12/16"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "2d4b2c988be7",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 01/Introduction to Appreciation of Spanish Literature [SLS 410].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-21T16:47:09",
+  "plain_text": "DOON UNIVERSITY, DEHRADOON\nSemester Final Examination, First Semester, 2016\n2016\nSchool of Languages\nM.A. (Integrated Spanish)\nSLS-104\nIntroduction to appreciation of Spanish Literature\n3Hours\n50\nAttempt questions from all 3 sections\nAnswers are to be written in English\nSECTION A\nMatch the following (Any five):\n1. Anillito plomado 2. Memoir 3. Pompas de jabón 4. Camilo José Cela 5. iracundia de hiel 6. Poesía desnuda\n| | |\n|---|---|\n| A | B |\n| 1. Anillito plomado | a. Don Jesús |\n| 2. Memoir | b. García Lorca |\n| 3. Pompas de jabón | c. Antonio Machado |\n| 4. Camilo José Cela | d. Geetanjali |\n| 5. iracundia de hiel | e. Autobiography |\n| 6. Poesía desnuda | f. Juan Ramón Jiménez |\nSECTION B\nWrite the answer of the following questions in not more than 400 words (Any four): (4 x 5 = 20)\n1. How was the Devil group in the story “Los chicos” by Ana Maria Matute?\n2. Why did the poet Federico Garcia Lorca choose the lizards as the protagonists of his poem?\n3. Write the names of five principal types of genres in literature and at least one popular/ famous example of each type.\n4. Describe the situation in detail just before Pascual Duarte killed his dog.\n5. Translate the following verses into English:\nVino, primero, pura,\nvestida de inocencia.\n\nY la amé como un niño.\nLuego se fue vistiendo\nde no sé qué ropajes.\n\nY la fui odiando, sin saberlo.\n6. Explain the symbols of death in the drama “Blood wedding” written by Federico García Lorca.\nSECTION C\nWrite the answer of the following questions in not more than 700 words (Any two): (10 x 2 = 20)\n1. Analyze “Naked poetry” by Juan Ramón Jiménez from more than one perspective.\n2. Why Pascual Duarte could not resist himself from killing his beloved and obedient pet dog?\n3. Do you think that the social discrimination which was described in the story “Los chicos” prevails in our society also? Justify your opinion.\n4. Write the plot summary of “Blood wedding”."
+}
