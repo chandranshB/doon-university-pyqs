@@ -11568,6 +11568,54 @@
       "questions": 9,
       "duration_sec": 1678.0,
       "updated_at": "2026-12-20T21:37:48"
+    },
+    "01_Question_Papers (PYQs)/Department of Economics/Semester 06/Ecnometrics-II [SSEI 532].pdf": {
+      "id": "c66d24b24ef0",
+      "sha256": "6d3b67837f8b5f46",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 25,
+      "duration_sec": 929.1,
+      "updated_at": "2026-12-21T06:38:50"
+    },
+    "01_Question_Papers (PYQs)/Department of German Studies/Semester 03/Cultural History of Europe [slg-205]_1142.pdf": {
+      "id": "20f3addacd59",
+      "sha256": "00230e5554398e93",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 8,
+      "duration_sec": 697.9,
+      "updated_at": "2026-12-21T06:50:28"
+    },
+    "01_Question_Papers (PYQs)/Department of Economics/Semester 04/Public Economics II [SSEI 221].pdf": {
+      "id": "8a92d2fb88b9",
+      "sha256": "cfee1b83ed009cf1",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 17,
+      "duration_sec": 791.6,
+      "updated_at": "2026-12-21T07:03:39"
+    },
+    "01_Question_Papers (PYQs)/Department of Physics/M.Sc- Integrated Physics/Semester 01/Electronics [phc-405].pdf": {
+      "id": "681259eec53d",
+      "sha256": "3b04d6812bf06619",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 18,
+      "duration_sec": 774.5,
+      "updated_at": "2026-12-21T07:16:34"
     }
   }
 }

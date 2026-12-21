@@ -1,0 +1,152 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examinations, Third Semester 2015.",
+  "academic_year": "2015",
+  "school_department": null,
+  "program": "M.A Integrated (German)",
+  "course_code": "SLG -205",
+  "course_title": "Cultural History of Europe",
+  "time_allowed": "-3 HOURS",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Maximum Marks : 50",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Answer the following short Questions",
+          "marks": "5 marks",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Who is the Author of the book On the Revoulutions of the Heavenly Bodies?",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Who published the book Starry Messenger in 1610?",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Who is the Author of the book The Courtier?",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Which book was written by Erasmus in 1509?",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "Mention the famous Works by Leonardo da Vinci.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q2.",
+          "text": null,
+          "marks": "5 marks",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Explain the term Scientific Method?",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Who is known as the \"father of Humanism\"? Briefly explain.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "20 marks",
+      "questions": [
+        {
+          "num": "Q3.",
+          "text": "\"The idea of Europe\" by Anthony Pagden illustrates Europe with a different perspective.\n\nBriefly explain what the idea of Europe is all about?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q4",
+          "text": "Briefly explain the scientific developments during Renaissance.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q5",
+          "text": "Explain the situation of Women at that time and their contribution in this movement by giving examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q6",
+          "text": "Briefly illustrate the changes in art and society caused by Renaissance.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "20 marks",
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "\"The Renaissance was not a period of great social or economic change, only of cultural and ideological development\". Explain Renaissance in detail and its major features. Also mention your opinion on the above statement.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2",
+          "text": "What is humanism? How did it come into existence? Mention and explain some names and their contribution in this field.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "19-12-2015"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 90,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "20f3addacd59",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 03/Cultural History of Europe [slg-205]_1142.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-21T06:50:28",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examinations, Third Semester 2015.\n2015\nM.A Integrated (German)\nSLG -205\nCultural History of Europe\n-3 HOURS\n50\nSection A\nMaximum Marks : 50\nQ1. Answer the following short Questions\n1. Who is the Author of the book On the Revoulutions of the Heavenly Bodies?\n2. Who published the book Starry Messenger in 1610?\n3. Who is the Author of the book The Courtier?\n4. Which book was written by Erasmus in 1509?\n5. Mention the famous Works by Leonardo da Vinci.\nQ2. None\n1. Explain the term Scientific Method?\n2. Who is known as the \"father of Humanism\"? Briefly explain.\nSection B\n20 marks\nQ3. \"The idea of Europe\" by Anthony Pagden illustrates Europe with a different perspective.\n\nBriefly explain what the idea of Europe is all about?\nQ4 Briefly explain the scientific developments during Renaissance.\nQ5 Explain the situation of Women at that time and their contribution in this movement by giving examples.\nQ6 Briefly illustrate the changes in art and society caused by Renaissance.\nSection C\n20 marks\nQ1 \"The Renaissance was not a period of great social or economic change, only of cultural and ideological development\". Explain Renaissance in detail and its major features. Also mention your opinion on the above statement.\nQ2 What is humanism? How did it come into existence? Mention and explain some names and their contribution in this field."
+}

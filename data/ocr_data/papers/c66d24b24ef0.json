@@ -1,0 +1,315 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY DEHRADUN",
+  "exam_title": "Midterm Examination: March, 2017",
+  "academic_year": "2017",
+  "school_department": "School of Social Sciences",
+  "program": "M Sc (Economics), Sixth Semester",
+  "course_code": "SSEI-532",
+  "course_title": "ECONOMETRICS",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt all sections.",
+    "Section: A (Short Answer Type Questions to be answered in about 50-75 words).",
+    "Write short notes on any Twelve Questions."
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": "(Marks : .5X12=6)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "The Econometric Society (1930) definition of Econometrics",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Types of Econometrics",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Population",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Gauss-Markov Theorem (only Statement)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Explanatory Variables",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Regression Coefficients",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Regression Parameters",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "Stochastic Variables",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9.",
+          "text": "Inferential Statistics",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10.",
+          "text": "Descriptive Statistics",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "11.",
+          "text": "Ordinal Scale",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "12.",
+          "text": "Nominal Scale",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "13.",
+          "text": "Calmfors- Drifill Hypothesis (in context of Quadratic Functions in Econometrics)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "14.",
+          "text": "Kuznets Curve (in context of Quadratic Functions in Econometrics)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "15.",
+          "text": "Statement of Theory or Hypothesis",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "16.",
+          "text": "The OLS Method (only statement )",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : B",
+      "subheading": "Short Answer Type Questions to be answered in about 250 words each",
+      "instructions": "Attempt any Four Questions.",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What is/are meant by (a) Econometrics? (b) The Functions of Econometrics (c) Aspects of Econometrics make it basically different from most Physical Sciences.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Discuss Regression and its objectives with suitable examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What is meant by (a) Regression Analysis (b) disturbance or error term",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Regression Analysis",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "disturbance or error term",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "4.",
+          "text": "What justifies the inclusion of a disturbance or error term in regression analysis?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Discuss three stages of Econometric Research in context of Methodology of Econometrics.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "In what way and for what purpose are (a) economic theory, (b) mathematics, and (c) Statistical analysis combined to form the field of study of econometrics?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "economic theory",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "mathematics",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Statistical analysis",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "Long Answer Type Questions to be answered in about 750 words",
+      "instructions": "Attempt Question 1 [compulsory] any one from the remaining two Questions.",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Illustrate the steps used to develop the Population Regression Function with data from the following table 1",
+          "marks": null,
+          "table_markdown": "| Table 1 | Study Hours and Individual Exam Scores for Population of Econometrics Students |\n|---|---|\n| Study Hours, H | Grades, G |\n| 1 | 25, 30, 35, 40, 45 |\n| 2 | 35, 40, 44, 50, 55, 58 |\n| 3 | 49, 54, 60, 64, 68 |\n| 4 | 50, 63, 65, 73, 78, 83, 85 |\n| 5 | 72, 77, 80, 86, 88, 95 |",
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Explain Linear Functions with examples (a) Linear Demand Functions ,(b) Linear-Log Functional Form, (c) Cobb-Douglas Production Function",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Linear Demand Functions",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Linear-Log Functional Form",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Cobb-Douglas Production Function",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3.",
+          "text": "Discuss following structure of Data with suitable examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Cross-Sectional Data",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Time Series Data",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Pooled Data/Pooled Cross Sections",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "Panel/Longitudinal Data",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "location": "header",
+      "printed_text": "M Sc (Economics), Sixth Semester",
+      "corrected_text": "M Sc (Economics), Sixth Semester - SSEI-532",
+      "kind": "handwritten_override",
+      "likely_intent": "genuine_correction"
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "20-3-17",
+    "SSEI-532"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 7,
+    "declared_max_marks": 30,
+    "header_errata": [
+      "'M Sc (Economics), Sixth Semester' corrected to 'M Sc (Economics), Sixth Semester - SSEI-532' in scan (header)"
+    ],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 7 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "c66d24b24ef0",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 06/Ecnometrics-II [SSEI 532].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-21T06:38:50",
+  "plain_text": "DOON UNIVERSITY DEHRADUN\nMidterm Examination: March, 2017\n2017\nSchool of Social Sciences\nM Sc (Economics), Sixth Semester\nSSEI-532\nECONOMETRICS\n2 Hours\n30\nAttempt all sections.\nSection: A (Short Answer Type Questions to be answered in about 50-75 words).\nWrite short notes on any Twelve Questions.\n(Marks : .5X12=6)\n1. The Econometric Society (1930) definition of Econometrics\n2. Types of Econometrics\n3. Population\n4. Gauss-Markov Theorem (only Statement)\n5. Explanatory Variables\n6. Regression Coefficients\n7. Regression Parameters\n8. Stochastic Variables\n9. Inferential Statistics\n10. Descriptive Statistics\n11. Ordinal Scale\n12. Nominal Scale\n13. Calmfors- Drifill Hypothesis (in context of Quadratic Functions in Econometrics)\n14. Kuznets Curve (in context of Quadratic Functions in Econometrics)\n15. Statement of Theory or Hypothesis\n16. The OLS Method (only statement )\nSECTION : B\nShort Answer Type Questions to be answered in about 250 words each\nAttempt any Four Questions.\n1. What is/are meant by (a) Econometrics? (b) The Functions of Econometrics (c) Aspects of Econometrics make it basically different from most Physical Sciences.\n2. Discuss Regression and its objectives with suitable examples.\n3. What is meant by (a) Regression Analysis (b) disturbance or error term\n(a) Regression Analysis\n(b) disturbance or error term\n4. What justifies the inclusion of a disturbance or error term in regression analysis?\n5. Discuss three stages of Econometric Research in context of Methodology of Econometrics.\n6. In what way and for what purpose are (a) economic theory, (b) mathematics, and (c) Statistical analysis combined to form the field of study of econometrics?\n(a) economic theory\n(b) mathematics\n(c) Statistical analysis\nSECTION: C\nLong Answer Type Questions to be answered in about 750 words\nAttempt Question 1 [compulsory] any one from the remaining two Questions.\n1. Illustrate the steps used to develop the Population Regression Function with data from the following table 1\n| Table 1 | Study Hours and Individual Exam Scores for Population of Econometrics Students |\n|---|---|\n| Study Hours, H | Grades, G |\n| 1 | 25, 30, 35, 40, 45 |\n| 2 | 35, 40, 44, 50, 55, 58 |\n| 3 | 49, 54, 60, 64, 68 |\n| 4 | 50, 63, 65, 73, 78, 83, 85 |\n| 5 | 72, 77, 80, 86, 88, 95 |\n2. Explain Linear Functions with examples (a) Linear Demand Functions ,(b) Linear-Log Functional Form, (c) Cobb-Douglas Production Function\n(a) Linear Demand Functions\n(b) Linear-Log Functional Form\n(c) Cobb-Douglas Production Function\n3. Discuss following structure of Data with suitable examples.\n(a) Cross-Sectional Data\n(b) Time Series Data\n(c) Pooled Data/Pooled Cross Sections\n(d) Panel/Longitudinal Data"
+}

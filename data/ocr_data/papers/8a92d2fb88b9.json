@@ -1,0 +1,195 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid- Semester Examination, 2017",
+  "academic_year": "2017",
+  "school_department": "School of Social Sciences",
+  "program": "Msc:Economics Integrated (Fourth semester)",
+  "course_code": "SSEI-221 Public Economics II",
+  "course_title": "Public Economics II",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt As per instructions:"
+  ],
+  "sections": [
+    {
+      "heading": "Section A (Attempt all parts of this section)",
+      "subheading": null,
+      "instructions": "(1*6=6 marks)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Marginal cost of a public good is __________. Justify your answer.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "According to laissez faire, the role of State is __________.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "By paying taxes, it leads to an equivalent __________ from welfare of the society and thus is subject to __________ for the society.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Tax is distinguished from special assessment as __________.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Categorize the nature of following receipts:",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Stamp duty paid on purchase of house",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Fines imposed by courts",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "6.",
+          "text": "In case of Equal absolute sacrifice, what happens to the MU between different taxpayers?",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B (Attempt any three questions)",
+      "subheading": null,
+      "instructions": "(3*3=9marks)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Define:",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Optimal taxation (Ideal taxes v/s Optimal taxes)",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Taxable Capacity (Absolute v/s Relative)",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2.",
+          "text": "\"Ability to pay theory\" is a 'theory of taxation' in real sense of the term. Discuss.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "According to Musgrave and Musgrave, what are the responsibilities of the State for which government role is necessary?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Laffer is credited with explaining and elaborating the two- headed effect of ΔCR and corresponding ΔT. Highlight the remarks made by him.(Support your answer with diagram)",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C (Attempt any two questions)",
+      "subheading": null,
+      "instructions": "(2* 7.5=15 marks)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "The second set of theory is based on unrealistic assumptions of quantifying the benefits and developing a semi commercial relationship between State and taxpayers. Describe the Lindahl's solution to the problem.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Is it possible to determine the size of budget? Critically examine to what extent the government should extend its services to maximize the social advantage?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Answer the following:",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "If other things remain equal, if an increase in excise duty on good X from Rs. 15 to Rs. 20 per unit results in an increase in the receipts from Rs. 200 crores to Rs. 250 crores, what would be the elasticity of excise duty on good X?",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "b)",
+          "text": "In the above question, if excise duty remains constant, but there is an increase in the public receipts, what could be the probable reason? Explain with the help of an example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "c)",
+          "text": "Mr. X and Mr. Y are earning Rs. 80,000 and Rs. 18,000 respectively. Both contribute Rs 8,000 and Rs. 1800 as share of taxes to the government. What would be your remarks on their contribution towards welfare? (Explain in the context of Cannon)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "d)",
+          "text": "In the financial year 2015-16, Total revenue generated was Rs. 2.98 Cr. whereas, Public expenditure incurred during the same year was Rs. 3.00 Cr. Is it violating any cannon of taxation?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "e)",
+          "text": "What could be the probable source(s) of expenditure in above part (d) of the question?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "22-3-17"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "8a92d2fb88b9",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 04/Public Economics II [SSEI 221].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-21T07:03:39",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid- Semester Examination, 2017\n2017\nSchool of Social Sciences\nMsc:Economics Integrated (Fourth semester)\nSSEI-221 Public Economics II\nPublic Economics II\n2 Hours\n30\nAttempt As per instructions:\nSection A (Attempt all parts of this section)\n(1*6=6 marks)\n1. Marginal cost of a public good is __________. Justify your answer.\n2. According to laissez faire, the role of State is __________.\n3. By paying taxes, it leads to an equivalent __________ from welfare of the society and thus is subject to __________ for the society.\n4. Tax is distinguished from special assessment as __________.\n5. Categorize the nature of following receipts:\na) Stamp duty paid on purchase of house\nb) Fines imposed by courts\n6. In case of Equal absolute sacrifice, what happens to the MU between different taxpayers?\nSection B (Attempt any three questions)\n(3*3=9marks)\n1. Define:\na) Optimal taxation (Ideal taxes v/s Optimal taxes)\nb) Taxable Capacity (Absolute v/s Relative)\n2. \"Ability to pay theory\" is a 'theory of taxation' in real sense of the term. Discuss.\n3. According to Musgrave and Musgrave, what are the responsibilities of the State for which government role is necessary?\n4. Laffer is credited with explaining and elaborating the two- headed effect of ΔCR and corresponding ΔT. Highlight the remarks made by him.(Support your answer with diagram)\nSection C (Attempt any two questions)\n(2* 7.5=15 marks)\n1. The second set of theory is based on unrealistic assumptions of quantifying the benefits and developing a semi commercial relationship between State and taxpayers. Describe the Lindahl's solution to the problem.\n2. Is it possible to determine the size of budget? Critically examine to what extent the government should extend its services to maximize the social advantage?\n3. Answer the following:\na) If other things remain equal, if an increase in excise duty on good X from Rs. 15 to Rs. 20 per unit results in an increase in the receipts from Rs. 200 crores to Rs. 250 crores, what would be the elasticity of excise duty on good X?\nb) In the above question, if excise duty remains constant, but there is an increase in the public receipts, what could be the probable reason? Explain with the help of an example.\nc) Mr. X and Mr. Y are earning Rs. 80,000 and Rs. 18,000 respectively. Both contribute Rs 8,000 and Rs. 1800 as share of taxes to the government. What would be your remarks on their contribution towards welfare? (Explain in the context of Cannon)\nd) In the financial year 2015-16, Total revenue generated was Rs. 2.98 Cr. whereas, Public expenditure incurred during the same year was Rs. 3.00 Cr. Is it violating any cannon of taxation?\ne) What could be the probable source(s) of expenditure in above part (d) of the question?"
+}
