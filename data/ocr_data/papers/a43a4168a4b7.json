@@ -1,0 +1,102 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "End Semester Examination, 2015",
+  "academic_year": "2015",
+  "school_department": "DEPARTMENT OF FRENCH STUDIES",
+  "program": "B.A. (Hons.) 1st year",
+  "course_code": "SLF - 101",
+  "course_title": "French through Communicative Approach – I",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt All Questions from Sections A, B and C."
+  ],
+  "sections": [
+    {
+      "heading": "Section A (Compréhension orale)",
+      "subheading": null,
+      "instructions": "(10 marks)",
+      "questions": [
+        {
+          "num": "1)",
+          "text": "Ecoutez les dialogues et complétez avec les nombres / mots qui manquent.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "A)",
+              "text": "Le train ................. n° ................. à destination de Montpellier partira avec 4 minutes de retard de la voie .................",
+              "marks": null
+            },
+            {
+              "label": "B)",
+              "text": "Dernier appel pour le vol Air ................. n° 324 à destination de ................., porte-7B, embarquement immédiat !",
+              "marks": null
+            },
+            {
+              "label": "C)",
+              "text": "Le train SNCB n° ................. en provenance de Tournai et à destination de Liège arrive à la voie .................",
+              "marks": null
+            },
+            {
+              "label": "D)",
+              "text": "Pour aller à la gare du Nord, prenez la rue à ................. et puis traversez la place et ................. vous voyez la gare.",
+              "marks": null
+            },
+            {
+              "label": "E)",
+              "text": "Voici votre billet aller-retour pour Lille. Ça fait ................. euros, monsieur !",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section B (Compréhension orale)",
+      "subheading": "(10 marks)",
+      "instructions": "Ecoutez la description de Stéphanie et complétez le passage suivant :",
+      "questions": [
+        {
+          "num": "2)",
+          "text": "Bonjour tout le monde ! Je vous présente Stéphanie ! C'est ma meilleure amie ! Elle a ................................ ans. Elle est ................................ Elle habite à ................................ mais elle est ................................ Elle est ................................ et ................................ et elle a des yeux ................................ et des cheveux................................ Elle aime jouer au ................................ et manger des ................................ Elle adore la ................................ et faire de la ................................ et du ................................ mais elle n'aime pas du tout faire la ................................ et du ................................ Elle souhaite faire un voyage au Maroc avec moi !",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C (Production orale : conversation / viva voce)",
+      "subheading": "(30 marks)",
+      "instructions": null,
+      "questions": []
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "14-12-2015"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 10,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 10 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "a43a4168a4b7",
+  "source_path": "01_Question_Papers (PYQs)/Department of French and Francophone Studies/Semester 01/French Through Communicative Approach-I [slf-101].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-22T12:27:08",
+  "plain_text": "DOON UNIVERSITY\nEnd Semester Examination, 2015\n2015\nDEPARTMENT OF FRENCH STUDIES\nB.A. (Hons.) 1st year\nSLF - 101\nFrench through Communicative Approach – I\n3 Hours\n50\nAttempt All Questions from Sections A, B and C.\nSection A (Compréhension orale)\n(10 marks)\n1) Ecoutez les dialogues et complétez avec les nombres / mots qui manquent.\nA) Le train ................. n° ................. à destination de Montpellier partira avec 4 minutes de retard de la voie .................\nB) Dernier appel pour le vol Air ................. n° 324 à destination de ................., porte-7B, embarquement immédiat !\nC) Le train SNCB n° ................. en provenance de Tournai et à destination de Liège arrive à la voie .................\nD) Pour aller à la gare du Nord, prenez la rue à ................. et puis traversez la place et ................. vous voyez la gare.\nE) Voici votre billet aller-retour pour Lille. Ça fait ................. euros, monsieur !\nSection B (Compréhension orale)\n(10 marks)\nEcoutez la description de Stéphanie et complétez le passage suivant :\n2) Bonjour tout le monde ! Je vous présente Stéphanie ! C'est ma meilleure amie ! Elle a ................................ ans. Elle est ................................ Elle habite à ................................ mais elle est ................................ Elle est ................................ et ................................ et elle a des yeux ................................ et des cheveux................................ Elle aime jouer au ................................ et manger des ................................ Elle adore la ................................ et faire de la ................................ et du ................................ mais elle n'aime pas du tout faire la ................................ et du ................................ Elle souhaite faire un voyage au Maroc avec moi !\nSECTION C (Production orale : conversation / viva voce)\n(30 marks)"
+}

@@ -1,0 +1,145 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, Seventh Semester, 2015",
+  "academic_year": "2015",
+  "school_department": "School of Languages",
+  "program": "M.A. (5 years integrated) in German",
+  "course_code": "SLG-403",
+  "course_title": "Specialized Study of Literature (Critical Study of a Genre) – I",
+  "time_allowed": "3 hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": "(2X5=10)",
+      "instructions": "Beantworten Sie alle Fragen. Jede Frage tragt jeweils zwei (2) Punkte.",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Was fur ein Gedicht ist die Elegie? Geben Sie ein treffendes Beispiel.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Welche lyrische Gattung vertritt das Gedicht Die Tränen Vaterlandes von Andreas Gryphius? Was ist das Hauptkennzeichen dieser lyrischen Gattung?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Wer hat das Gedicht Der Handschuh geschrieben? Welcher lyrischen Gattung gehort dieses Gedicht zu?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Wer hat Hymnen an die Nacht geschrieben? Sind die Verse einer Hymne mit Reim oder reimlos?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Wer hat das Gedicht Der romische Brunnen geschrieben? Welcher literarischen Epoche kann man dieses Gedicht zuordnen?",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": "(5X4=20)",
+      "instructions": "Beantworten Sie beliebige vier (4) der folgenden Fragen. Jede Frage tragt funf (5) Punkte.",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Stellen Sie die folgenden Begriffe der Aristotelischen Poetik in Ihren eigenen Worten dar. (a) Nachahmung/Mimesis, (b) Luterung/Katharsis.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Was versteht man unter Distichon? Geben Sie ein treffendes Beispiel und zeigen Sie, wie die metrische Einheit in den Versen dieses Distichons aufgebaut worden sind.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Was ist eine Ballade? Was fur Untergruppen der Ballade gibt es? Geben Sie jeweils ein Beispiel und zeigen Sie, wie Ihr Beispiel der gegebenen Untergruppe entspricht.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Wie stellt das lyrische Ich das Tier im Gedicht Der Panther von Rainer Maria Rilke dar? Welche Emotionen ruft dieses Gedicht in Ihnen hervor?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Was versteht man unter Reimformen? Welche Reimformen kennen Sie? Zeigen Sie das am Beispiel.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Beschreiben Sie kurz am Beispiel diese Reimbesonderheiten: Assonanz, Alliteration, Schuttelreim und Enjament.",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": "(10X2=20)",
+      "instructions": "Beantworten Sie beliebige zwei (2) der folgenden Fragen. Jede Frage tragt zehn (10) Punkte.",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Stellen Sie kurz den Stellenwert der Gattungstheorie im Rahmen der Literaturwissenschaft dar. Nennen Sie die Hauptvertreter der Gattungstheorie und zeigen Sie, wie sie die verschiedenen Gattungen anders betrachten. Wie werden auf diese Weise die Grenzen jeweiliger Gattungen bestimmt?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Was hat Karl Otto Conrady uber Lyrik und Gedichte im Allgemeinen zu sagen? Fassen Sie die Antwort in Ihren eigenen Worten zusammen.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Wie sieht Wilhelm Voßkamp Gattungen als literarisch-soziale Institutionen?",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "18-12-2015"
+  ],
+  "page_count": 1,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 8,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 8 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "e148fa9d36ac",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 07/Specialized Study of Literature(Critical study of a Genre)-I [slg-403].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-22T12:39:01",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, Seventh Semester, 2015\n2015\nSchool of Languages\nM.A. (5 years integrated) in German\nSLG-403\nSpecialized Study of Literature (Critical Study of a Genre) – I\n3 hours\n50\nSection A\n(2X5=10)\nBeantworten Sie alle Fragen. Jede Frage tragt jeweils zwei (2) Punkte.\n1. Was fur ein Gedicht ist die Elegie? Geben Sie ein treffendes Beispiel.\n2. Welche lyrische Gattung vertritt das Gedicht Die Tränen Vaterlandes von Andreas Gryphius? Was ist das Hauptkennzeichen dieser lyrischen Gattung?\n3. Wer hat das Gedicht Der Handschuh geschrieben? Welcher lyrischen Gattung gehort dieses Gedicht zu?\n4. Wer hat Hymnen an die Nacht geschrieben? Sind die Verse einer Hymne mit Reim oder reimlos?\n5. Wer hat das Gedicht Der romische Brunnen geschrieben? Welcher literarischen Epoche kann man dieses Gedicht zuordnen?\nSection B\n(5X4=20)\nBeantworten Sie beliebige vier (4) der folgenden Fragen. Jede Frage tragt funf (5) Punkte.\n1. Stellen Sie die folgenden Begriffe der Aristotelischen Poetik in Ihren eigenen Worten dar. (a) Nachahmung/Mimesis, (b) Luterung/Katharsis.\n2. Was versteht man unter Distichon? Geben Sie ein treffendes Beispiel und zeigen Sie, wie die metrische Einheit in den Versen dieses Distichons aufgebaut worden sind.\n3. Was ist eine Ballade? Was fur Untergruppen der Ballade gibt es? Geben Sie jeweils ein Beispiel und zeigen Sie, wie Ihr Beispiel der gegebenen Untergruppe entspricht.\n4. Wie stellt das lyrische Ich das Tier im Gedicht Der Panther von Rainer Maria Rilke dar? Welche Emotionen ruft dieses Gedicht in Ihnen hervor?\n5. Was versteht man unter Reimformen? Welche Reimformen kennen Sie? Zeigen Sie das am Beispiel.\n6. Beschreiben Sie kurz am Beispiel diese Reimbesonderheiten: Assonanz, Alliteration, Schuttelreim und Enjament.\nSection C\n(10X2=20)\nBeantworten Sie beliebige zwei (2) der folgenden Fragen. Jede Frage tragt zehn (10) Punkte.\n1. Stellen Sie kurz den Stellenwert der Gattungstheorie im Rahmen der Literaturwissenschaft dar. Nennen Sie die Hauptvertreter der Gattungstheorie und zeigen Sie, wie sie die verschiedenen Gattungen anders betrachten. Wie werden auf diese Weise die Grenzen jeweiliger Gattungen bestimmt?\n2. Was hat Karl Otto Conrady uber Lyrik und Gedichte im Allgemeinen zu sagen? Fassen Sie die Antwort in Ihren eigenen Worten zusammen.\n3. Wie sieht Wilhelm Voßkamp Gattungen als literarisch-soziale Institutionen?"
+}

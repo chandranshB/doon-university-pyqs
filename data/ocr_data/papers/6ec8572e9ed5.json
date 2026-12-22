@@ -1,0 +1,173 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, 2016-17",
+  "academic_year": "2016-17",
+  "school_department": "School of Technology",
+  "program": "Integrated M.C.A. (Semester III)",
+  "course_code": "STM - 518",
+  "course_title": "Computer Based Numerical and Statistical Techniques",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": "(10 Marks)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What is the necessary condition of Simpson's 3/8 rule?",
+          "marks": "[1]",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What is the problem with Lagrange's interpolation?",
+          "marks": "[1]",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "How many roots can be obtained by bisection method in a given interval? Explain why it is so.",
+          "marks": "[1]",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "What is the difference between Gauss's elimination method and Gauss-Jorden's elimination method?",
+          "marks": "[1]",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "What is the role of step-size 'h' in predictor-corrector method?",
+          "marks": "[1]",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "What is the percentage error? What is the requirement to estimate percentage error in any calculation?",
+          "marks": "[1]",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Find the inverse of following matrix using Gauss-Jorden method:",
+          "marks": "[2]",
+          "table_markdown": "| | 5 | 2 |\n|---|---|---|\n| 3 | -1 |",
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "Explain with an example how error gets propagated in successive calculations.\n\nFind Δ⁴y₀ for e^(x-x²) in the interval [0,1] with h=0.2.\n\nOR\n\nFind the root of x³-logx-1.05=0.",
+          "marks": "[2]",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": "(5×4=20 Marks)",
+      "instructions": "Attempt any 4 of the following",
+      "questions": [
+        {
+          "num": "9.",
+          "text": "Find the value of y at x=4.1 from following data:",
+          "marks": null,
+          "table_markdown": "| | 0 | 1 | 2 | 3 | 4 | 5 |\n|---|---|---|---|---|---|---|\n| x | | | | | | |\n| y | 1 | 0.1 | 0.01 | 0.001 | 0.0001 | 0.00001 |",
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "Evaluate $\\int_{1}^{1.5} \\frac{x}{x^2-2} dx$ using some suitable method. Find the result to 5 correct places of decimal.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "11",
+          "text": "Using Runge-Kutta method, solve the differential equation $\\frac{dy}{dx} = x + x^2 - y$ for $x=0.25$ with initial condition $x_0=0$ and $y_0=0$.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "12",
+          "text": "Derive Stirling's interpolation formula. Write down at least 5 terms.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "13",
+          "text": "Find the approximate polynomial corresponding to given data:",
+          "marks": null,
+          "table_markdown": "| x | 1.1 | 1.2 | 1.5 | 1.9 | 2.4 |\n|---|---|---|---|---|---|\n| y | 0.4 | 0.8 | 1.2 | 1.2 | 1.5 |",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": null,
+      "instructions": "Attempt any 2 of the following (10×2=20 Marks)",
+      "questions": [
+        {
+          "num": "14",
+          "text": "Explain Picard's successive approximation method to find the solution of differential equation $\\frac{dy}{dx} = f(x,y)$ with given initial values $x_0$ and $y_0$. Hence solve the equation $\\frac{dy}{dx} - y + x = 2.7$ such that $y(0)=0$.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "15",
+          "text": "Compare the results of the integral $I = \\int_{0.15}^{1.05} \\left(\\frac{x^3-x}{3} + x^2\\right) dx$ by applying Simpson's 1/3 rule and 3/8 rule. Which one is accurate as compared to the actual result?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "16",
+          "text": "Find $dy/dx$ at $x=0.2$ if $y=x \\sin x$. Use Newton's forward formula for the calculation in the interval [0,1] with step size 0.2.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "9-12-16"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 34,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 34 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "6ec8572e9ed5",
+  "source_path": "01_Question_Papers (PYQs)/School of Technology/MCA/Semester 03/Computer Based Numerical and Statistical Techniques [stm518].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-22T12:59:51",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, 2016-17\n2016-17\nSchool of Technology\nIntegrated M.C.A. (Semester III)\nSTM - 518\nComputer Based Numerical and Statistical Techniques\n3Hours\n50\nSECTION A\n(10 Marks)\n1. What is the necessary condition of Simpson's 3/8 rule?\n2. What is the problem with Lagrange's interpolation?\n3. How many roots can be obtained by bisection method in a given interval? Explain why it is so.\n4. What is the difference between Gauss's elimination method and Gauss-Jorden's elimination method?\n5. What is the role of step-size 'h' in predictor-corrector method?\n6. What is the percentage error? What is the requirement to estimate percentage error in any calculation?\n7. Find the inverse of following matrix using Gauss-Jorden method:\n| | 5 | 2 |\n|---|---|---|\n| 3 | -1 |\n8. Explain with an example how error gets propagated in successive calculations.\n\nFind Δ⁴y₀ for e^(x-x²) in the interval [0,1] with h=0.2.\n\nOR\n\nFind the root of x³-logx-1.05=0.\nSECTION B\n(5×4=20 Marks)\nAttempt any 4 of the following\n9. Find the value of y at x=4.1 from following data:\n| | 0 | 1 | 2 | 3 | 4 | 5 |\n|---|---|---|---|---|---|---|\n| x | | | | | | |\n| y | 1 | 0.1 | 0.01 | 0.001 | 0.0001 | 0.00001 |\n10 Evaluate $\\int_{1}^{1.5} \\frac{x}{x^2-2} dx$ using some suitable method. Find the result to 5 correct places of decimal.\n11 Using Runge-Kutta method, solve the differential equation $\\frac{dy}{dx} = x + x^2 - y$ for $x=0.25$ with initial condition $x_0=0$ and $y_0=0$.\n12 Derive Stirling's interpolation formula. Write down at least 5 terms.\n13 Find the approximate polynomial corresponding to given data:\n| x | 1.1 | 1.2 | 1.5 | 1.9 | 2.4 |\n|---|---|---|---|---|---|\n| y | 0.4 | 0.8 | 1.2 | 1.2 | 1.5 |\nSECTION C\nAttempt any 2 of the following (10×2=20 Marks)\n14 Explain Picard's successive approximation method to find the solution of differential equation $\\frac{dy}{dx} = f(x,y)$ with given initial values $x_0$ and $y_0$. Hence solve the equation $\\frac{dy}{dx} - y + x = 2.7$ such that $y(0)=0$.\n15 Compare the results of the integral $I = \\int_{0.15}^{1.05} \\left(\\frac{x^3-x}{3} + x^2\\right) dx$ by applying Simpson's 1/3 rule and 3/8 rule. Which one is accurate as compared to the actual result?\n16 Find $dy/dx$ at $x=0.2$ if $y=x \\sin x$. Use Newton's forward formula for the calculation in the interval [0,1] with step size 0.2."
+}

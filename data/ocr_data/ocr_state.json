@@ -11808,6 +11808,42 @@
       "questions": 3,
       "duration_sec": 687.7,
       "updated_at": "2026-12-22T05:11:48"
+    },
+    "01_Question_Papers (PYQs)/Department of French and Francophone Studies/Semester 01/French Through Communicative Approach-I [slf-101].pdf": {
+      "id": "a43a4168a4b7",
+      "sha256": "7ab03d3c07e1ac64",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 2,
+      "duration_sec": 1072.3,
+      "updated_at": "2026-12-22T12:27:08"
+    },
+    "01_Question_Papers (PYQs)/Department of German Studies/Semester 07/Specialized Study of Literature(Critical study of a Genre)-I [slg-403].pdf": {
+      "id": "e148fa9d36ac",
+      "sha256": "bea365dde58d9f08",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 1,
+      "questions": 14,
+      "duration_sec": 712.5,
+      "updated_at": "2026-12-22T12:39:01"
+    },
+    "01_Question_Papers (PYQs)/School of Technology/MCA/Semester 03/Computer Based Numerical and Statistical Techniques [stm518].pdf": {
+      "id": "6ec8572e9ed5",
+      "sha256": "cd92f5e661df41e8",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 16,
+      "duration_sec": 1250.0,
+      "updated_at": "2026-12-22T12:59:51"
     }
   }
 }
