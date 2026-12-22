@@ -1,0 +1,195 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "End Semester Examination, December 2016",
+  "academic_year": "2016",
+  "school_department": "DEPARTMENT OF FRENCH AND FRANCOPHONE STUDIES",
+  "program": "B.A.(hons.) First Semester",
+  "course_code": "SLF - 106",
+  "course_title": "Life in France and Francophone Countries I",
+  "time_allowed": "3 hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt All the Sections. However, within each section you have choice."
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "Answer all the questions:",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Who designed Little Black Dress (LBD)?",
+          "marks": "(1)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Which French company manufacturing aircraft (to compete with Boeing) is based in Toulouse?",
+          "marks": "(1)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "In which French city is the European Union Parliament situated?",
+          "marks": "(1)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Which annual event takes place in Cannes?",
+          "marks": "(1)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "France recently passed a food law. It was first of its kind. What does it pertain to?",
+          "marks": "(1)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "What is Prix Goncourt? Who won it in 2016?",
+          "marks": "(1)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Who is the current Prime Minister and President of France?",
+          "marks": "(1)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "Name the presidential candidates of French elections 2016.",
+          "marks": "(1)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9.",
+          "text": "France has been discussing vehemently amending the labour law. Discuss.",
+          "marks": "(2)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "Write short notes on any four of the following (125-200 words): (4 x 5 marks = 20 marks)",
+      "questions": [
+        {
+          "num": "B.1",
+          "text": "",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Paris Commune 1871",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "La Réunion",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "La Nouvelle-Calédonie",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "L'Amphithéâtre de Nîmes",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "L'affaire Dreyfus",
+              "marks": null
+            },
+            {
+              "label": "6.",
+              "text": "Renaissance",
+              "marks": null
+            },
+            {
+              "label": "7.",
+              "text": "May 1968",
+              "marks": null
+            },
+            {
+              "label": "8.",
+              "text": "A French musician of your choice.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Respond to any of the following two questions keeping in mind the examples discussed in the class related to the topic: (2 x 10 marks = 20 marks)",
+      "questions": [
+        {
+          "num": "C.1",
+          "text": "",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Personal is political.",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "History is written by winners.",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "One is not born a woman, one becomes.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "5/12/16"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "bd9c70c3c940",
+  "source_path": "01_Question_Papers (PYQs)/Department of French and Francophone Studies/Semester 01/Life in France and Francophone countries I [SLF 106].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-22T19:46:44",
+  "plain_text": "DOON UNIVERSITY\nEnd Semester Examination, December 2016\n2016\nDEPARTMENT OF FRENCH AND FRANCOPHONE STUDIES\nB.A.(hons.) First Semester\nSLF - 106\nLife in France and Francophone Countries I\n3 hours\n50\nAttempt All the Sections. However, within each section you have choice.\nSection A\nAnswer all the questions:\n1. Who designed Little Black Dress (LBD)?\n2. Which French company manufacturing aircraft (to compete with Boeing) is based in Toulouse?\n3. In which French city is the European Union Parliament situated?\n4. Which annual event takes place in Cannes?\n5. France recently passed a food law. It was first of its kind. What does it pertain to?\n6. What is Prix Goncourt? Who won it in 2016?\n7. Who is the current Prime Minister and President of France?\n8. Name the presidential candidates of French elections 2016.\n9. France has been discussing vehemently amending the labour law. Discuss.\nSection B\nWrite short notes on any four of the following (125-200 words): (4 x 5 marks = 20 marks)\nB.1\n1. Paris Commune 1871\n2. La Réunion\n3. La Nouvelle-Calédonie\n4. L'Amphithéâtre de Nîmes\n5. L'affaire Dreyfus\n6. Renaissance\n7. May 1968\n8. A French musician of your choice.\nSection C\nRespond to any of the following two questions keeping in mind the examples discussed in the class related to the topic: (2 x 10 marks = 20 marks)\nC.1\n1. Personal is political.\n2. History is written by winners.\n3. One is not born a woman, one becomes."
+}

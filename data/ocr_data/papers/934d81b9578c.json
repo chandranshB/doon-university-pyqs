@@ -1,0 +1,195 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADOON",
+  "exam_title": "Semester Final Examination, Third Semester, 2015",
+  "academic_year": "2015",
+  "school_department": "School of Languages",
+  "program": "M.A. (Integrated Spanish)",
+  "course_code": "SLS – 201",
+  "course_title": "Introduction to Spanish Literature I",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt questions from all 3 sections",
+    "Answers are to be written in Spanish"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Relaciona la columna A con la columna B:",
+          "marks": "5",
+          "table_markdown": "| Columna A | Columna B |\n|---|---|\n| 1. Reyes Magos | a. El Mio Cid |\n| 2. Cantar de Gesta | b. El Realismo |\n| 3. Rubén Darío | c. El Conde Lucanor |\n| 4. Emilia Pardo Bazán | d. El Modernismo |\n| 5. Patronio | e. Anonimo |",
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Completa las frases con los siguientes términos adecuados: (Generación del 98, la caída de Constantinopla, Jorge Manrique, La Celestina.)",
+          "marks": "4",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Históricamente, el Renacimiento empieza con ____________.",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "El siglo XV se cierra con la aparición de una de las obras cumbre de nuestra literatura: ____________.",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "Las coplas son una elegía escrita por ____________ en la muerte de su padre.",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "Se denomina ____________ a un conjunto de escritores españoles que nacen a la vida literaria en los últimos años del siglo XIX y el despuntar del siglo XX.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": "Escribe sobre Cinco de los siguientes temas (entre 150-200 palabras):",
+      "instructions": "(5 x 5= 25)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Contrarreforma",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Humanismo",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Lazarillo de Tormes",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "La diferencia entre el Renacimiento y el Barroco",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Feijoo/ Unamuno",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "La situación de España durante el Realismo en la segunda mitad del siglo XIX",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "El Simbolismo",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "El grupo de los Tres",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9.",
+          "text": "El tercer centenario de la muerte de Góngora",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION C",
+      "subheading": "Contesta a las Dos preguntas (entre 650-750 palabras):",
+      "instructions": "(2x8= 16)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Escribe las características del Renacimiento o de la Generación de 98.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "¿Qué son el Conceptismo y el culteranismo? ¿Cuáles son las diferencias entre ellos? ¿Cuáles son los poetas representantes de estas dos tendencias?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Escribe en detalle sobre la teoría del Neoclasicismo y la situación socio-política-cultural que facilitó el surgimiento del Neoclasicismo en España.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "¿Qué es el Romanticismo? ¿Cómo revolucionó el Romanticismo en España? Escribe sobre las características y los temas del teatro romántico.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Escribe en detalle sobre la Generación de 27.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "14-12-2015"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "934d81b9578c",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 03/Introduction to Spanish Literature I [sls-201].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-22T19:59:51",
+  "plain_text": "DOON UNIVERSITY, DEHRADOON\nSemester Final Examination, Third Semester, 2015\n2015\nSchool of Languages\nM.A. (Integrated Spanish)\nSLS – 201\nIntroduction to Spanish Literature I\n3Hours\n50\nAttempt questions from all 3 sections\nAnswers are to be written in Spanish\nSECTION A\n1. Relaciona la columna A con la columna B:\n| Columna A | Columna B |\n|---|---|\n| 1. Reyes Magos | a. El Mio Cid |\n| 2. Cantar de Gesta | b. El Realismo |\n| 3. Rubén Darío | c. El Conde Lucanor |\n| 4. Emilia Pardo Bazán | d. El Modernismo |\n| 5. Patronio | e. Anonimo |\n2. Completa las frases con los siguientes términos adecuados: (Generación del 98, la caída de Constantinopla, Jorge Manrique, La Celestina.)\na. Históricamente, el Renacimiento empieza con ____________.\nb. El siglo XV se cierra con la aparición de una de las obras cumbre de nuestra literatura: ____________.\nc. Las coplas son una elegía escrita por ____________ en la muerte de su padre.\nd. Se denomina ____________ a un conjunto de escritores españoles que nacen a la vida literaria en los últimos años del siglo XIX y el despuntar del siglo XX.\nSECTION B\nEscribe sobre Cinco de los siguientes temas (entre 150-200 palabras):\n(5 x 5= 25)\n1. Contrarreforma\n2. Humanismo\n3. Lazarillo de Tormes\n4. La diferencia entre el Renacimiento y el Barroco\n5. Feijoo/ Unamuno\n6. La situación de España durante el Realismo en la segunda mitad del siglo XIX\n7. El Simbolismo\n8. El grupo de los Tres\n9. El tercer centenario de la muerte de Góngora\nSECTION C\nContesta a las Dos preguntas (entre 650-750 palabras):\n(2x8= 16)\n1. Escribe las características del Renacimiento o de la Generación de 98.\n2. ¿Qué son el Conceptismo y el culteranismo? ¿Cuáles son las diferencias entre ellos? ¿Cuáles son los poetas representantes de estas dos tendencias?\n3. Escribe en detalle sobre la teoría del Neoclasicismo y la situación socio-política-cultural que facilitó el surgimiento del Neoclasicismo en España.\n4. ¿Qué es el Romanticismo? ¿Cómo revolucionó el Romanticismo en España? Escribe sobre las características y los temas del teatro romántico.\n5. Escribe en detalle sobre la Generación de 27."
+}

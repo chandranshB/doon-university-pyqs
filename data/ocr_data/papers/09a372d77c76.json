@@ -1,0 +1,287 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Third Semester 2014",
+  "academic_year": "2014",
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated Japanese",
+  "course_code": "SOL J - 202",
+  "course_title": "Intermediate Japanese - I",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt All Questions from Sections A, B, C"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Total Marks = 8)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Fill in the blanks with the appropriate particle.",
+          "marks": "(Marks 1/2 × 4 = 2)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "あなたはアルバイトをしている（　）。",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "わたしは一週間（　）五回英語の授業があります。",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "空港（　）とうちゃくしたら、電話してください。",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "ジョン：いつ日本へ行きますか。\nリサ：来週行く（　）。",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q2.",
+          "text": "Fill in the blanks with honorific/humble form.",
+          "marks": "(Marks 1 × 6 = 6)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "先生：明日、私の研究室まで来てください。\n学生：わかりました。それでは、明日 10 時ごろ（　）。",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "会社員：今日は何時にお帰りですか。\n社長：6 時に（　）。",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "息子：行ってきます。\n母：（　）",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "ウエーター：こちらのメニューも（　）ください。\n客：どれですか。",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "会社員：何か（　）か。\n客：そうだなあ、コーヒーをもらえますか。",
+              "marks": null
+            },
+            {
+              "label": "6.",
+              "text": "学生：先生、荷物を（　）\n先生：ありがとう。それでは、このかばんをお願いします。",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(Total Marks = 8)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Fill in the blanks with suitable patterns.",
+          "marks": "(Marks ½ × 8 = 4)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "ちょうど試験のまえきょうかしょをなくしてしまいました。________先生におねがいして試験を一週間あとにしてもらいました。",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "わたしはピアノ________ひけません。",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "シャツ________かいませんか。",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "試験が心配________昨夜は眠れなかった。",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "家族________はなれていても、いつも一緒なのだと思います。",
+              "marks": null
+            },
+            {
+              "label": "6.",
+              "text": "あんな失礼な人と友達になる________。",
+              "marks": null
+            },
+            {
+              "label": "7.",
+              "text": "いつも________今年もぶんかさいを行うつもりです。",
+              "marks": null
+            },
+            {
+              "label": "8.",
+              "text": "かれ________早く走れる人はいません。",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q2.",
+          "text": "Fill in the blanks by changing the verbs given in bracket in the appropriate form.",
+          "marks": "(Marks ½ × 8 = 4)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "田中さんはどんな________太りません。（食べる）",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "日本語を学ぶ人が________。（増える）",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "かれはベッドに________すぐ寝てしまいました。（入る）",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "駅に________電車はもう出てしまっていた。（着く）",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "わたしは日本に________日本の文化をわかりました。（行く）",
+              "marks": null
+            },
+            {
+              "label": "6.",
+              "text": "私といっしょに________ちょうどい。（帰る）",
+              "marks": null
+            },
+            {
+              "label": "7.",
+              "text": "このコンピューターを________がだめだった。（使う）",
+              "marks": null
+            },
+            {
+              "label": "8.",
+              "text": "明日試験があるから、早く________。（起きる）",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "(Total Marks = 14)",
+      "questions": [
+        {
+          "num": "Q1",
+          "text": "Make one sentence each.",
+          "marks": "(Marks 1 × 8 = 8)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "〜がる",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "〜として",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "〜ばかり",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "〜みたい",
+              "marks": null
+            },
+            {
+              "label": "e.",
+              "text": "〜ずに",
+              "marks": null
+            },
+            {
+              "label": "h.",
+              "text": "〜にくい",
+              "marks": null
+            },
+            {
+              "label": "k.",
+              "text": "〜だらけ",
+              "marks": null
+            },
+            {
+              "label": "l.",
+              "text": "〜まま",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q2.",
+          "text": "Answer the following questions in Japanese. (5-6 lines)",
+          "marks": "(Marks 2 × 3 = 6)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "「大力の僧」という話には僧を手伝ってくれた男は親切でしたか。",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "浦島太郎の話を書きなさい。",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "09a372d77c76",
+  "source_path": "01_Question_Papers (PYQs)/Department of Japanese Studies/Semester 03/Intermediate Japanese-I [slj-202(2014)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-22T19:34:23",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Third Semester 2014\n2014\nSchool of Languages\nM.A. Integrated Japanese\nSOL J - 202\nIntermediate Japanese - I\n2 Hours\n30\nAttempt All Questions from Sections A, B, C\nSECTION: A\n(Total Marks = 8)\nQ1. Fill in the blanks with the appropriate particle.\n1. あなたはアルバイトをしている（　）。\n2. わたしは一週間（　）五回英語の授業があります。\n3. 空港（　）とうちゃくしたら、電話してください。\n4. ジョン：いつ日本へ行きますか。\nリサ：来週行く（　）。\nQ2. Fill in the blanks with honorific/humble form.\n1. 先生：明日、私の研究室まで来てください。\n学生：わかりました。それでは、明日 10 時ごろ（　）。\n2. 会社員：今日は何時にお帰りですか。\n社長：6 時に（　）。\n3. 息子：行ってきます。\n母：（　）\n4. ウエーター：こちらのメニューも（　）ください。\n客：どれですか。\n5. 会社員：何か（　）か。\n客：そうだなあ、コーヒーをもらえますか。\n6. 学生：先生、荷物を（　）\n先生：ありがとう。それでは、このかばんをお願いします。\nSECTION: B\n(Total Marks = 8)\nQ1. Fill in the blanks with suitable patterns.\n1. ちょうど試験のまえきょうかしょをなくしてしまいました。________先生におねがいして試験を一週間あとにしてもらいました。\n2. わたしはピアノ________ひけません。\n3. シャツ________かいませんか。\n4. 試験が心配________昨夜は眠れなかった。\n5. 家族________はなれていても、いつも一緒なのだと思います。\n6. あんな失礼な人と友達になる________。\n7. いつも________今年もぶんかさいを行うつもりです。\n8. かれ________早く走れる人はいません。\nQ2. Fill in the blanks by changing the verbs given in bracket in the appropriate form.\n1. 田中さんはどんな________太りません。（食べる）\n2. 日本語を学ぶ人が________。（増える）\n3. かれはベッドに________すぐ寝てしまいました。（入る）\n4. 駅に________電車はもう出てしまっていた。（着く）\n5. わたしは日本に________日本の文化をわかりました。（行く）\n6. 私といっしょに________ちょうどい。（帰る）\n7. このコンピューターを________がだめだった。（使う）\n8. 明日試験があるから、早く________。（起きる）\nSECTION: C\n(Total Marks = 14)\nQ1 Make one sentence each.\na. 〜がる\nb. 〜として\nc. 〜ばかり\nd. 〜みたい\ne. 〜ずに\nh. 〜にくい\nk. 〜だらけ\nl. 〜まま\nQ2. Answer the following questions in Japanese. (5-6 lines)\na. 「大力の僧」という話には僧を手伝ってくれた男は親切でしたか。\nb. 浦島太郎の話を書きなさい。"
+}
