@@ -1,0 +1,154 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, First Semester, 2014",
+  "academic_year": "2014",
+  "school_department": "School of Management",
+  "program": null,
+  "course_code": "MMS-501",
+  "course_title": "Management Theory & Practice",
+  "time_allowed": "90 Minutes",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt all questions in brief."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "(Marks: 1*10=10)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What are the various functions of management?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What are the three administrative skills used by managers?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What were the experiments conducted in Hawthorne Experiments of Human Relation Theory?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "What are Siamese twins of management?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Who gave the concept of MBO?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Differentiate between leader and manager.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Define hierarchy.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "What is scalar chain?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9.",
+          "text": "What is spirit de corps?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10.",
+          "text": "Define efficiency.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(Marks: 2*5= 10)",
+      "questions": [
+        {
+          "num": "",
+          "text": "James works as a clerk for Avco Environmental Services, a small toxic-waste disposal company\n\nThe company has a contract to dispose of medical waste from a local hospital. During the course of her work, James comes across documents that suggest that Avco has actually been disposing of some of this medical waste in a local municipal landfill. James is shocked. She knows this practice is illegal. And even though only a small portion of the medical waste that Avco handles is being disposed of this way, any amount at all seems a worrisome threat to public health\n\nJames gathers together the appropriate documents and takes them to her immediate superior, Dave Lamb. Dave says, \"Look, I don't think that sort of thing is your concern, or mine. We're in charge of record-keeping not making decisions about where this stuff gets dumped. I suggest you drop it.\"\n\nThe next day, James decides to go one step further, and talk to Angela William, the company's Operations Manager. Angela is clearly irritated. Angela says, \"This isn't your concern. Look, these are the sorts of cost-cutting moves that let a little company like ours compete with our giant competitors. Besides, everyone knows that the regulations in this area are overly cautious. There's no real danger to anyone from the tiny amount of medical waste that 'slips' into the municipal dump. I consider this matter closed.\"\n\nJames considers her situation. The message from her superiors was loud and clear. She strongly suspects that making further noises about this could jeopardise her job. But she was troubled with the disregard for public safety. On the other hand, she asks herself whether maybe Angela was right in",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "Attempt any one question:",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Explain the theory of Scientific Management given by F.W.Taylor. Why was this theory criticised?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Why is planning known as primary function of management? Describe the steps involved in planning process.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "24/9/2014"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 20,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 20 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "dbf4ad7daca5",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 01/Management Theory and Practice [mms-501(2014)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-21T23:26:10",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, First Semester, 2014\n2014\nSchool of Management\nMMS-501\nManagement Theory & Practice\n90 Minutes\n30\nAttempt all questions in brief.\nSECTION: A\n(Marks: 1*10=10)\n1. What are the various functions of management?\n2. What are the three administrative skills used by managers?\n3. What were the experiments conducted in Hawthorne Experiments of Human Relation Theory?\n4. What are Siamese twins of management?\n5. Who gave the concept of MBO?\n6. Differentiate between leader and manager.\n7. Define hierarchy.\n8. What is scalar chain?\n9. What is spirit de corps?\n10. Define efficiency.\nSECTION: B\n(Marks: 2*5= 10)\nJames works as a clerk for Avco Environmental Services, a small toxic-waste disposal company\n\nThe company has a contract to dispose of medical waste from a local hospital. During the course of her work, James comes across documents that suggest that Avco has actually been disposing of some of this medical waste in a local municipal landfill. James is shocked. She knows this practice is illegal. And even though only a small portion of the medical waste that Avco handles is being disposed of this way, any amount at all seems a worrisome threat to public health\n\nJames gathers together the appropriate documents and takes them to her immediate superior, Dave Lamb. Dave says, \"Look, I don't think that sort of thing is your concern, or mine. We're in charge of record-keeping not making decisions about where this stuff gets dumped. I suggest you drop it.\"\n\nThe next day, James decides to go one step further, and talk to Angela William, the company's Operations Manager. Angela is clearly irritated. Angela says, \"This isn't your concern. Look, these are the sorts of cost-cutting moves that let a little company like ours compete with our giant competitors. Besides, everyone knows that the regulations in this area are overly cautious. There's no real danger to anyone from the tiny amount of medical waste that 'slips' into the municipal dump. I consider this matter closed.\"\n\nJames considers her situation. The message from her superiors was loud and clear. She strongly suspects that making further noises about this could jeopardise her job. But she was troubled with the disregard for public safety. On the other hand, she asks herself whether maybe Angela was right in\nSECTION: C\nAttempt any one question:\n1. Explain the theory of Scientific Management given by F.W.Taylor. Why was this theory criticised?\n2. Why is planning known as primary function of management? Describe the steps involved in planning process."
+}

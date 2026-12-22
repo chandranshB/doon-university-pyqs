@@ -11676,6 +11676,78 @@
       "questions": 13,
       "duration_sec": 714.0,
       "updated_at": "2026-12-21T17:12:31"
+    },
+    "01_Question_Papers (PYQs)/School of Management/MBA/Semester 01/Management Theory and Practice [mms-501(2014)].pdf": {
+      "id": "dbf4ad7daca5",
+      "sha256": "0eacb8ab9608bd32",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 13,
+      "duration_sec": 509.1,
+      "updated_at": "2026-12-21T23:26:10"
+    },
+    "01_Question_Papers (PYQs)/Department of Mathematics/M.Sc- Integrated Mathematics/Semester 01/Finite Element Method [mag102].pdf": {
+      "id": "b8633473d888",
+      "sha256": "16e34f1d396f00f9",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 12,
+      "duration_sec": 596.8,
+      "updated_at": "2026-12-21T23:36:06"
+    },
+    "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 06/Literary Translation(Into English) [SLS 306].pdf": {
+      "id": "23821972f801",
+      "sha256": "c6337affe1d9b45e",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 3,
+      "duration_sec": 433.6,
+      "updated_at": "2026-12-21T23:43:20"
+    },
+    "01_Question_Papers (PYQs)/Department of Economics/M.A. Economics/Semester 01/Mathematical Economics [ssei 112].pdf": {
+      "id": "ebfd62fd606c",
+      "sha256": "1190a7ea3b129ccd",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 17,
+      "duration_sec": 580.6,
+      "updated_at": "2026-12-21T23:53:01"
+    },
+    "01_Question_Papers (PYQs)/Department of Japanese Studies/Semester 06/Advanced Text II [slj-306].pdf": {
+      "id": "ff13b9ac3430",
+      "sha256": "dd5d4d9f7710bd5a",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 5,
+      "duration_sec": 478.5,
+      "updated_at": "2026-12-22T00:00:59"
+    },
+    "01_Question_Papers (PYQs)/Department of Mathematics/M.Sc- Integrated Mathematics/Semester 04/Numerical Methods [MAC 251].pdf": {
+      "id": "9980100b117c",
+      "sha256": "2a240cdfeac20a99",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 14,
+      "duration_sec": 529.0,
+      "updated_at": "2026-12-22T00:09:48"
     }
   }
 }

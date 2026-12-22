@@ -1,0 +1,159 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, First Semester, 2015",
+  "academic_year": "2015",
+  "school_department": "School of Physical Sciences",
+  "program": "Int. M.Sc. Mathematics",
+  "course_code": "MAC-251",
+  "course_title": "Numerical Methods",
+  "time_allowed": "2Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt all six questions in Section A. Each question carries one marks."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Very Short Answer Type Questions)",
+      "instructions": "(Marks:6X1=6)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Given x = 1.2, y = 25.6 and z = 4.5 then the relative error in evaluating w = x² + y/z is....",
+          "marks": null
+        },
+        {
+          "num": "2.",
+          "text": "Find the absolute error if the number x = 0.00545828 is truncated to three decimal digits.",
+          "marks": null
+        },
+        {
+          "num": "3.",
+          "text": "Suggest a value of constant k, so that the iteration formula x = x + k(x² - 5) may converge at a good rate, given that x = √5 is a root.",
+          "marks": null
+        },
+        {
+          "num": "4.",
+          "text": "What is the rate of convergence of a method?",
+          "marks": null
+        },
+        {
+          "num": "5.",
+          "text": "What is ill-conditioned system?",
+          "marks": null
+        },
+        {
+          "num": "6.",
+          "text": "What is partial pivoting in the solution of linear simultaneous equations?",
+          "marks": null
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Short Answer Type Questions)",
+      "instructions": "(Marks: 4X3=12)",
+      "questions": [
+        {
+          "num": "7.",
+          "text": "Find the relative error in the function y = ax₁ᵐ¹ x₂ᵐ² ... xₙᵐⁿ .",
+          "marks": null
+        },
+        {
+          "num": "8.",
+          "text": "Using the Bisection method, find the approximate root of the equation sin x = 1/x in the interval (1, 1.5) . Carry out computations upto 5ᵗʰ stage.",
+          "marks": null
+        },
+        {
+          "num": "9.",
+          "text": "Find the cube root of 29 using Newton Raphson's method correct to four decimal places.",
+          "marks": null
+        },
+        {
+          "num": "10.",
+          "text": "If φ(x) is a continuous function in some interval [a, b] that contains the root and |φ'(x)| ≤ c < 1 in the interval, then for any choice of x₀ ∈ [a, b], the sequence < xₙ > of iterates determined from xₖ₊₁ = φ(xₖ), k = 0,1,2, ... converges to the root ξ of x = φ(x).",
+          "marks": null
+        },
+        {
+          "num": "11.",
+          "text": "Using Doolittle's method, solve the following system.\n\n28x + 4y - z = 32\nx + 3y + 10z = 24\n2x + 17y + 4z = 35.",
+          "marks": null
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Long Answer Type Questions)",
+      "instructions": "(Marks: 2X6=12)",
+      "questions": [
+        {
+          "num": "12.",
+          "text": "",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Find a real root of the equation $x \\log_{10} x = 1.2$ using Regula-False method correct upto four decimal places.",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Use the series $\\log_e \\left(\\frac{1+x}{1-x}\\right) = 2(x + \\frac{x^3}{3} + \\frac{x^5}{5} + \\cdots)$ to compute the value of log 1.2 correct to seven decimal places and find the number of terms retained.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "13.",
+          "text": "",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Develop the formula for Secant method.",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Find a real root of the equation $x^3 + 4x^2 - 10 = 0$ in the interval [1, 2] correct to four decimal places using Fixed point method.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "14.",
+          "text": "Solve the following system of equations by Gauss-Elimination method.",
+          "marks": null,
+          "table_markdown": "| 10x - 7y + 3z + 5w = 6 |\\n| -6x + 8y - z - 4w = 5 |\\n| 3x + y + 4z + 11w = 2 |\\n| 5x - 9y - 2z + 4w = 7 |",
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "21-3-17"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "9980100b117c",
+  "source_path": "01_Question_Papers (PYQs)/Department of Mathematics/M.Sc- Integrated Mathematics/Semester 04/Numerical Methods [MAC 251].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-22T00:09:48",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, First Semester, 2015\n2015\nSchool of Physical Sciences\nInt. M.Sc. Mathematics\nMAC-251\nNumerical Methods\n2Hours\n30\nAttempt all six questions in Section A. Each question carries one marks.\nSECTION: A\n(Very Short Answer Type Questions)\n(Marks:6X1=6)\n1. Given x = 1.2, y = 25.6 and z = 4.5 then the relative error in evaluating w = x² + y/z is....\n2. Find the absolute error if the number x = 0.00545828 is truncated to three decimal digits.\n3. Suggest a value of constant k, so that the iteration formula x = x + k(x² - 5) may converge at a good rate, given that x = √5 is a root.\n4. What is the rate of convergence of a method?\n5. What is ill-conditioned system?\n6. What is partial pivoting in the solution of linear simultaneous equations?\nSECTION: B\n(Short Answer Type Questions)\n(Marks: 4X3=12)\n7. Find the relative error in the function y = ax₁ᵐ¹ x₂ᵐ² ... xₙᵐⁿ .\n8. Using the Bisection method, find the approximate root of the equation sin x = 1/x in the interval (1, 1.5) . Carry out computations upto 5ᵗʰ stage.\n9. Find the cube root of 29 using Newton Raphson's method correct to four decimal places.\n10. If φ(x) is a continuous function in some interval [a, b] that contains the root and |φ'(x)| ≤ c < 1 in the interval, then for any choice of x₀ ∈ [a, b], the sequence < xₙ > of iterates determined from xₖ₊₁ = φ(xₖ), k = 0,1,2, ... converges to the root ξ of x = φ(x).\n11. Using Doolittle's method, solve the following system.\n\n28x + 4y - z = 32\nx + 3y + 10z = 24\n2x + 17y + 4z = 35.\nSECTION: C\n(Long Answer Type Questions)\n(Marks: 2X6=12)\n12.\n(a) Find a real root of the equation $x \\log_{10} x = 1.2$ using Regula-False method correct upto four decimal places.\n(b) Use the series $\\log_e \\left(\\frac{1+x}{1-x}\\right) = 2(x + \\frac{x^3}{3} + \\frac{x^5}{5} + \\cdots)$ to compute the value of log 1.2 correct to seven decimal places and find the number of terms retained.\n13.\n(a) Develop the formula for Secant method.\n(b) Find a real root of the equation $x^3 + 4x^2 - 10 = 0$ in the interval [1, 2] correct to four decimal places using Fixed point method.\n14. Solve the following system of equations by Gauss-Elimination method.\n| 10x - 7y + 3z + 5w = 6 |\\n| -6x + 8y - z - 4w = 5 |\\n| 3x + y + 4z + 11w = 2 |\\n| 5x - 9y - 2z + 4w = 7 |"
+}

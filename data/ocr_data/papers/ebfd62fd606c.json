@@ -1,0 +1,174 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Final Examination, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Social Science",
+  "program": "MSc Semester - 1st (Economics)",
+  "course_code": "SSEI-112",
+  "course_title": "Mathematical Economics-1",
+  "time_allowed": "3hrs",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt all questions"
+  ],
+  "sections": [
+    {
+      "heading": "Section - A",
+      "subheading": null,
+      "instructions": "(5x2 = 10 Marks)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Evaluate: lim (x->a) (sqrt(x-a)-sqrt(2a))/(x-a)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Show that the following points are collinear P(3,-2), Q(-1,1), R(-5,4).",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Find the coordinates of the point which divides the points P(8,9) and Q(-7,4) internally in the ratio 2:3.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Solve : (9x-2)/3 + (4x^2-7)/(4x^2+3) = (6x-1)/2",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "If A={1,2,3} & B={2,3}, prove that AxB≠BxA",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - B",
+      "subheading": null,
+      "instructions": "(5x3=15 Marks)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Find the coordinates of the circumcentre of a triangle whose coordinates are (3,-2), (4, 3), (-6, 5). Hence find the circum-radius.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Find the area of a quadrilateral whose vertices are A(1,1); B(3,4);C(5,-2) and D(4,-7).",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Evaluate the following limit: lim (x->1) (x^3-5x^2+2x+2)/(x^3+2x^2-6x+3)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "A function f(x) is defined in the interval (0,3) in the following way:\nf(x)= x^2 ; when 0<x<1\nf(x)=x ; when 1<=x<2\nf(x)=(1/4)x^3 ; when 2<=x<3\nShow that the f(x) is continuous at x=2 & x=1",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Solve the equation 4x^3-24x^2+23x+18=0\nGiven that the roots are in arithmetical progression.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "In a class of 25 students, 12 students-have taken-economics; 8 have-taken-economics but not politics. Find the number of students who have taken economics but not politics. Find the",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section-C",
+      "subheading": null,
+      "instructions": "Attempt any five questions",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "State the values of a and b if the equation: ax²+2bxy-2y²+8x+12y+6=0, represents a circle. Substituting the values of a and b in the equation, find the centre and radius of the circle.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Find the equation of the straight line through p(-4,3) such that the portion between the axis is divided by P in the ratio 5:3.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Complaints about work canteen fell into three categories. Complaints about (1)Mess, (M) (2)Food,(F) (3)Service, (S). Total complaints 173 were received as follows: n(M)=110, n(F)=55, n(S)=67, n(M∩F∩S') =20, n(M∩S∩F')=11, n(F∩S∩M')=16. Determine the complaints about (a)all the three, (b)about two or more than two.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "(a) Show that lim n→∞ 2⁻ⁿ(n²+5n+6)/(n+4)(n+5) = 0 (b) Find the limit: lim x→∞ √(3x⁴-5x³+7x+5)/4x²",
+          "marks": "(2+3)",
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Let V={0,1,2,3,4,5,6,7,8,9} X={0,2,4,6,8} Y={3,5,7} Z={3,7} Find (a) YuZ (b)(VuY)nX (c)(XuY)nZ (d)(X∪Y)nZ (e)(∅uV)n∅",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "A horse and cow were sold for ₹3040 making a profit of 25% on the horse and 10% on the cow. By selling them for ₹3070, the profit would have been 10% on the horse and 25% on the cow. Find the cost price of each.",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 27,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 27 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "ebfd62fd606c",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/M.A. Economics/Semester 01/Mathematical Economics [ssei 112].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-21T23:53:01",
+  "plain_text": "Doon University\nFinal Examination, 2016\n2016\nSchool of Social Science\nMSc Semester - 1st (Economics)\nSSEI-112\nMathematical Economics-1\n3hrs\n50\nAttempt all questions\nSection - A\n(5x2 = 10 Marks)\n1. Evaluate: lim (x->a) (sqrt(x-a)-sqrt(2a))/(x-a)\n2. Show that the following points are collinear P(3,-2), Q(-1,1), R(-5,4).\n3. Find the coordinates of the point which divides the points P(8,9) and Q(-7,4) internally in the ratio 2:3.\n4. Solve : (9x-2)/3 + (4x^2-7)/(4x^2+3) = (6x-1)/2\n5. If A={1,2,3} & B={2,3}, prove that AxB≠BxA\nSection - B\n(5x3=15 Marks)\n1. Find the coordinates of the circumcentre of a triangle whose coordinates are (3,-2), (4, 3), (-6, 5). Hence find the circum-radius.\n2. Find the area of a quadrilateral whose vertices are A(1,1); B(3,4);C(5,-2) and D(4,-7).\n3. Evaluate the following limit: lim (x->1) (x^3-5x^2+2x+2)/(x^3+2x^2-6x+3)\n4. A function f(x) is defined in the interval (0,3) in the following way:\nf(x)= x^2 ; when 0<x<1\nf(x)=x ; when 1<=x<2\nf(x)=(1/4)x^3 ; when 2<=x<3\nShow that the f(x) is continuous at x=2 & x=1\n5. Solve the equation 4x^3-24x^2+23x+18=0\nGiven that the roots are in arithmetical progression.\n6. In a class of 25 students, 12 students-have taken-economics; 8 have-taken-economics but not politics. Find the number of students who have taken economics but not politics. Find the\nSection-C\nAttempt any five questions\n1. State the values of a and b if the equation: ax²+2bxy-2y²+8x+12y+6=0, represents a circle. Substituting the values of a and b in the equation, find the centre and radius of the circle.\n2. Find the equation of the straight line through p(-4,3) such that the portion between the axis is divided by P in the ratio 5:3.\n3. Complaints about work canteen fell into three categories. Complaints about (1)Mess, (M) (2)Food,(F) (3)Service, (S). Total complaints 173 were received as follows: n(M)=110, n(F)=55, n(S)=67, n(M∩F∩S') =20, n(M∩S∩F')=11, n(F∩S∩M')=16. Determine the complaints about (a)all the three, (b)about two or more than two.\n4. (a) Show that lim n→∞ 2⁻ⁿ(n²+5n+6)/(n+4)(n+5) = 0 (b) Find the limit: lim x→∞ √(3x⁴-5x³+7x+5)/4x²\n5. Let V={0,1,2,3,4,5,6,7,8,9} X={0,2,4,6,8} Y={3,5,7} Z={3,7} Find (a) YuZ (b)(VuY)nX (c)(XuY)nZ (d)(X∪Y)nZ (e)(∅uV)n∅\n6. A horse and cow were sold for ₹3040 making a profit of 25% on the horse and 10% on the cow. By selling them for ₹3070, the profit would have been 10% on the horse and 25% on the cow. Find the cost price of each."
+}

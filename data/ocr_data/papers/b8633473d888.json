@@ -1,0 +1,206 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Sem Examination, First Semester, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Physical Sciences",
+  "program": null,
+  "course_code": "MAG-102",
+  "course_title": "Finite Element Method",
+  "time_allowed": "2 Hours",
+  "max_marks": "100",
+  "general_instructions": [
+    "Attempt all questions from section A, any four questions from section B and any two questions from section C."
+  ],
+  "sections": [
+    {
+      "heading": "Section: A",
+      "subheading": "(4×5 = 20 Marks)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "(1)",
+          "text": "Write the finite difference equivalent of the following ODE:\n\n$$y'' + y + 1 = 0.$$",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(2)",
+          "text": "Use Bender-Schmidt formula to solve the heat conduction problem\n\n$$\\frac{\\partial u}{\\partial t} = \\frac{1}{2} \\frac{\\partial^2 u}{\\partial x^2}$$\n\nwith the conditions $u(x,0) = 4x - x^2$ and $u(0,t) = u(4,t) = 0$ taking $h = 1.$",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(3)",
+          "text": "Write the possible form of the trial functions for the BVP\n\n$$y'' + e^x y = x^2, \\quad y(0) = 1, \\quad y(1) = 2.$$",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(4)",
+          "text": "Obtain the residual for the boundary-value problem\n\n$$y'' - xy' + y = 0, \\quad y(0) = 0, \\quad y(1) = 4,$$\n\nwhere the approximate solution is $y(x) = 4x + C_1 x(x-1) + C_2 x^2(x-1).$",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section: B",
+      "subheading": "(10×4 = 40 Marks)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "(1)",
+          "text": "(a) From the following table, find the value of $e^{1.4}$ using suitable interpolation formula",
+          "marks": null,
+          "table_markdown": "| x | 1.0 | 1.2 | 1.5 | 1.6 | 1.9 |\n|---|---|---|---|---|---|\n| e^x | 2.71828 | 3.32012 | 4.48169 | 4.95303 | 6.68589 |",
+          "subquestions": [
+            {
+              "label": "(b)",
+              "text": "Find the fundamental functional, $G(x, y, y')$ used in Reyleigh-Ritz method for the BVP:\n\n$$y'' - e^x y = x^2; y(a) = A, y(b) = B$$\n\nand then find the variational $I[y(x)].$",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "(2)",
+          "text": "Solve the system\n\n$$6x + y + z = 20$$\n$$x + 4y - z = 6$$\n$$x - y + 5z = 7$$\n\nusing Gauss-Seidel method.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(3)",
+          "text": "For the BVP: $y'' - 16y = 0, y(0) = 0, y(1) = 100$ the approximate solution is assumed as",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "",
+              "text": "$y(x) = 100x + C_1 x(x-1) + C_2 x^2(x-1)$",
+              "marks": null
+            },
+            {
+              "label": "",
+              "text": "Compute the coefficients by Reyleigh-Ritz method without FEM i.e. applied to whole domain [0, 1].",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "(4)",
+          "text": "Consider the BVP",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "",
+              "text": "$y'' + 2y' + y = e^x; y(0) = 2, y(1) = 6$.",
+              "marks": null
+            },
+            {
+              "label": "",
+              "text": "By taking $h = 1/2$ write the node equation, where the weight function to be multiplied is $\\phi_1(x)$.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "(5)",
+          "text": "For the BVP in (4) write the expressions for $\\frac{\\partial I}{\\partial C} = 0$ in case the problem is solved by Reyleigh-Ritz method with $h = 1/2$.",
+          "marks": null
+        }
+      ]
+    },
+    {
+      "heading": "Section: C",
+      "subheading": null,
+      "instructions": "(20 × 2 = 40 Marks)",
+      "questions": [
+        {
+          "num": "(1)",
+          "text": "Apply collocation method to solve the BVP",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "",
+              "text": "$y'' - 16y = 0, y(0) = 10, y(1) = 10$",
+              "marks": null
+            },
+            {
+              "label": "",
+              "text": "by assuming the approximate solution",
+              "marks": null
+            },
+            {
+              "label": "",
+              "text": "$y = 10x + C_1 x(x-1) + C_2 x^2(x-1)$.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "(2)",
+          "text": "Solve the BVP",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "",
+              "text": "$y'' - y = x, y(0) = 2, y(1) = 4$",
+              "marks": null
+            },
+            {
+              "label": "",
+              "text": "by Finite Element Method dividing the domain into two equal elements and choosing the basis functions as linear polynomials by Galerkin's approach.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "(3)",
+          "text": "Apply Reyleigh-Ritz method to solve the BVP",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "",
+              "text": "$y'' + y - x^2 = 0, y(0) = 0, y(1) = 2$",
+              "marks": null
+            },
+            {
+              "label": "",
+              "text": "for $h = 1/2$.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "9/12/16"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 40,
+    "declared_max_marks": 100,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 40 of 100 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "b8633473d888",
+  "source_path": "01_Question_Papers (PYQs)/Department of Mathematics/M.Sc- Integrated Mathematics/Semester 01/Finite Element Method [mag102].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-21T23:36:06",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Sem Examination, First Semester, 2016\n2016\nSchool of Physical Sciences\nMAG-102\nFinite Element Method\n2 Hours\n100\nAttempt all questions from section A, any four questions from section B and any two questions from section C.\nSection: A\n(4×5 = 20 Marks)\n(1) Write the finite difference equivalent of the following ODE:\n\n$$y'' + y + 1 = 0.$$\n(2) Use Bender-Schmidt formula to solve the heat conduction problem\n\n$$\\frac{\\partial u}{\\partial t} = \\frac{1}{2} \\frac{\\partial^2 u}{\\partial x^2}$$\n\nwith the conditions $u(x,0) = 4x - x^2$ and $u(0,t) = u(4,t) = 0$ taking $h = 1.$\n(3) Write the possible form of the trial functions for the BVP\n\n$$y'' + e^x y = x^2, \\quad y(0) = 1, \\quad y(1) = 2.$$\n(4) Obtain the residual for the boundary-value problem\n\n$$y'' - xy' + y = 0, \\quad y(0) = 0, \\quad y(1) = 4,$$\n\nwhere the approximate solution is $y(x) = 4x + C_1 x(x-1) + C_2 x^2(x-1).$\nSection: B\n(10×4 = 40 Marks)\n(1) (a) From the following table, find the value of $e^{1.4}$ using suitable interpolation formula\n| x | 1.0 | 1.2 | 1.5 | 1.6 | 1.9 |\n|---|---|---|---|---|---|\n| e^x | 2.71828 | 3.32012 | 4.48169 | 4.95303 | 6.68589 |\n(b) Find the fundamental functional, $G(x, y, y')$ used in Reyleigh-Ritz method for the BVP:\n\n$$y'' - e^x y = x^2; y(a) = A, y(b) = B$$\n\nand then find the variational $I[y(x)].$\n(2) Solve the system\n\n$$6x + y + z = 20$$\n$$x + 4y - z = 6$$\n$$x - y + 5z = 7$$\n\nusing Gauss-Seidel method.\n(3) For the BVP: $y'' - 16y = 0, y(0) = 0, y(1) = 100$ the approximate solution is assumed as\n$y(x) = 100x + C_1 x(x-1) + C_2 x^2(x-1)$\nCompute the coefficients by Reyleigh-Ritz method without FEM i.e. applied to whole domain [0, 1].\n(4) Consider the BVP\n$y'' + 2y' + y = e^x; y(0) = 2, y(1) = 6$.\nBy taking $h = 1/2$ write the node equation, where the weight function to be multiplied is $\\phi_1(x)$.\n(5) For the BVP in (4) write the expressions for $\\frac{\\partial I}{\\partial C} = 0$ in case the problem is solved by Reyleigh-Ritz method with $h = 1/2$.\nSection: C\n(20 × 2 = 40 Marks)\n(1) Apply collocation method to solve the BVP\n$y'' - 16y = 0, y(0) = 10, y(1) = 10$\nby assuming the approximate solution\n$y = 10x + C_1 x(x-1) + C_2 x^2(x-1)$.\n(2) Solve the BVP\n$y'' - y = x, y(0) = 2, y(1) = 4$\nby Finite Element Method dividing the domain into two equal elements and choosing the basis functions as linear polynomials by Galerkin's approach.\n(3) Apply Reyleigh-Ritz method to solve the BVP\n$y'' + y - x^2 = 0, y(0) = 0, y(1) = 2$\nfor $h = 1/2$."
+}

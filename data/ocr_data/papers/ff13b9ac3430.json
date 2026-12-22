@@ -1,0 +1,122 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, Sixth Semester, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated Japanese Language",
+  "course_code": "SLJ 306 (Advanced Text II)",
+  "course_title": null,
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt All Questions from Sections A, B, C."
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1",
+          "text": "以下に書かれた漢字の読み方と意味を書きなさい。",
+          "marks": "10",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.2",
+          "text": "質問に答えなさい。",
+          "marks": "5*5=25",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "①",
+              "text": "伊豆の踊子の主人公はどんな人でしたか。例を挙げながら説明しなさい。",
+              "marks": null
+            },
+            {
+              "label": "②",
+              "text": "「今のうちに一生懸命に木を育てて、木の心を取り戻さないと、日本民族は滅びます。」この文章の意味を日本語で説明しなさい。",
+              "marks": null
+            },
+            {
+              "label": "③",
+              "text": "「親譲りの無鉄砲で子供のときから損ばかりしている。」この文章の意味を例を挙げながら書きなさい。",
+              "marks": null
+            },
+            {
+              "label": "④",
+              "text": "くもの糸の教えは何ですか。具体的に書きなさい。",
+              "marks": null
+            },
+            {
+              "label": "⑤",
+              "text": "芥川龍之介に書かれた『はな』や「くもの糸」の感想文を書きなさい。",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Q.3. 英語で翻訳しなさい。点：3*5=15",
+      "questions": [
+        {
+          "num": "①",
+          "text": "道がつづらおりになって、いよいよ天城峠に近づいたと思うころ、雨脚が付きの密林を白く染めながら、すさまじい早さで麓から私を追って来た。私は二十歳、高等学校の制帽をかぶり、こんがりりのきものにはかまをはき、学生かばんを肩にかけていた。一人伊豆の旅に出てから四日目のことだった。修善寺温泉に一夜泊まり、そしてほおばの高下駄で天城に登ってきたのだった。重なり合った山々や原生林や深い渓谷の秋にみとれながらも、私は一つの期待に胸をときめかして道を急いでいるのだった。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "②",
+          "text": "母が病気で死ぬ二三日前台所で宙返りをしてへっついの角であばら骨を打って大いに痛かった。母が大層怒って、お前のようなものの顔は見たくないというから、親類へ泊まりに行ってた。するととうとう死んだという知らせが来た。そう早く死ぬとは思わなかった。そんな大病なら、もう少しおとなしくすればよかったと思って帰って来た。そうしたら例の兄がおれを親不孝だ、おれのためにおっかさんが早く死んだんと言った。悔しかったら、兄の横面を張って大変叱られた。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "③",
+          "text": "学問は生来どれもこれも好きでない。ことに語学とか文学とかいうものはまっぴら御免だ。新体詩などと来ては二十行あるうちに一行もわからない。どうせ嫌いなものなら何をやっても同じことだと思ったが、幸い物理学校の前を通りかかったら生徒募集の広告が出ていたから、なにも縁だと思って規則書をもらってすぐ入学の手続きをしてしまった。卒業してから八日目に校長が呼びにきたから、何か用だろうと思って出かけたら、四国辺のある中学校で数学の教師がいる。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "27/5/2016"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "ff13b9ac3430",
+  "source_path": "01_Question_Papers (PYQs)/Department of Japanese Studies/Semester 06/Advanced Text II [slj-306].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-22T00:00:59",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, Sixth Semester, 2016\n2016\nSchool of Languages\nM.A. Integrated Japanese Language\nSLJ 306 (Advanced Text II)\n3 Hours\n50\nAttempt All Questions from Sections A, B, C.\nSection A\nQ.1 以下に書かれた漢字の読み方と意味を書きなさい。\nSection B\nQ.2 質問に答えなさい。\n① 伊豆の踊子の主人公はどんな人でしたか。例を挙げながら説明しなさい。\n② 「今のうちに一生懸命に木を育てて、木の心を取り戻さないと、日本民族は滅びます。」この文章の意味を日本語で説明しなさい。\n③ 「親譲りの無鉄砲で子供のときから損ばかりしている。」この文章の意味を例を挙げながら書きなさい。\n④ くもの糸の教えは何ですか。具体的に書きなさい。\n⑤ 芥川龍之介に書かれた『はな』や「くもの糸」の感想文を書きなさい。\nSection C\nQ.3. 英語で翻訳しなさい。点：3*5=15\n① 道がつづらおりになって、いよいよ天城峠に近づいたと思うころ、雨脚が付きの密林を白く染めながら、すさまじい早さで麓から私を追って来た。私は二十歳、高等学校の制帽をかぶり、こんがりりのきものにはかまをはき、学生かばんを肩にかけていた。一人伊豆の旅に出てから四日目のことだった。修善寺温泉に一夜泊まり、そしてほおばの高下駄で天城に登ってきたのだった。重なり合った山々や原生林や深い渓谷の秋にみとれながらも、私は一つの期待に胸をときめかして道を急いでいるのだった。\n② 母が病気で死ぬ二三日前台所で宙返りをしてへっついの角であばら骨を打って大いに痛かった。母が大層怒って、お前のようなものの顔は見たくないというから、親類へ泊まりに行ってた。するととうとう死んだという知らせが来た。そう早く死ぬとは思わなかった。そんな大病なら、もう少しおとなしくすればよかったと思って帰って来た。そうしたら例の兄がおれを親不孝だ、おれのためにおっかさんが早く死んだんと言った。悔しかったら、兄の横面を張って大変叱られた。\n③ 学問は生来どれもこれも好きでない。ことに語学とか文学とかいうものはまっぴら御免だ。新体詩などと来ては二十行あるうちに一行もわからない。どうせ嫌いなものなら何をやっても同じことだと思ったが、幸い物理学校の前を通りかかったら生徒募集の広告が出ていたから、なにも縁だと思って規則書をもらってすぐ入学の手続きをしてしまった。卒業してから八日目に校長が呼びにきたから、何か用だろうと思って出かけたら、四国辺のある中学校で数学の教師がいる。"
+}
