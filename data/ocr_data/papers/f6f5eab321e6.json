@@ -1,0 +1,214 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "Final Semester Examination, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Social Sciences",
+  "program": "Msc Semester - II (Economics)",
+  "course_code": "SSE - 152",
+  "course_title": "Mathematical Methods in Economics II",
+  "time_allowed": "3hrs",
+  "max_marks": "50",
+  "general_instructions": [
+    "Section A consists of 7 questions of 2 marks each. All are compulsory.",
+    "Section B consists of 4 questions of 5 marks each. All are compulsory.",
+    "Section C consists of 3 questions of 8 marks each. Attempt any 2 out of them."
+  ],
+  "sections": [
+    {
+      "heading": "Section - A",
+      "subheading": "(2x7=14 marks)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "In real world, when a consumer maximizes his utility, there are some constraints. In this context explain the notation of max(x,y) subject to px + y = m, Where x and y are goods for the consumer.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Find the maximum point(value of variables x and y) for the following function F(x,y) = - 2x² - 2xy - 2y² + 36x + 42y - 158",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Define a vector. What are the different types of vectors?",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "If A = |1 2 0| and B = |0 1 2|, compute A + B, 3A and -1/2*B",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "In the previous question, also find |A| and |B|",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Let a = (1, 2, 2) and b = (0, 0, -3) and c = (-2, 4, -3) then find a + b + c and a - 2b + 2c.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "State the two methods to find out whether a function is convex or concave?",
+          "marks": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section - B",
+      "subheading": "(5x4 = 20marks)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Check the convexity/concavity of the following functions:",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "f(x) = x² - 2x + 2",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "f(x) = ax² + bx + c",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Y = Ak^a defined for all K ≥ 0. (A > 0, a > 0)",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2.",
+          "text": "Answer the following questions",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "If a = (1, -2, 3) and b = (-3, 2, 5), compute a. b.",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "If 3(x, y, z) + 5(-1, 2, 3) = (4, 1, 3), find x, y, and z.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3.",
+          "text": "Show the following vector representations graphically",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "a + b",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "a - b",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "4.",
+          "text": "For what values of x is the inner product of (x, x - 1, 3) and (x, x, 3x) equal to 0?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section – C",
+      "subheading": null,
+      "instructions": "(2x8 = 16marks)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "A consumer who has Cobb–Douglas utility function U (x, y) = Ax^a y^b faces the budget constraint px + qy = m, where A, a, b, p, q, and m are all positive constants. Find the only solution candidate to the consumer demand problem: max Ax^a y^b subject to px + qy = m",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "A firm has three factories each producing the same item. Let x, y, and z denote the respective output quantities that the three factories produce in order to fulfil an order for 2000 units in total. Hence, x + y + z = 2000. The cost functions for the three factories are C_1(x) = 200 + 1/100*x^2, C_2(y) = 200 + y + 1/300*y^3, C_3(z) = 200 + 10z. The total cost of fulfilling the order is thus C(x, y, z) = C_1(x) + C_2(y) + C_3(z). Find the values of x, y, and z that minimize C",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Answer the following:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "(a) If x + 0 = 0, what do you know about the components of x? (b) If 0x = 0, what do you know about the components of x?",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "Find the inverse of the matrix A = | a b | when it exists (|A| is not zero).",
+              "marks": null,
+              "table_markdown": "| a | b |\n| c | d |"
+            },
+            {
+              "label": "(iii)",
+              "text": "Integrate ∫1/√x and ∫5x^2",
+              "marks": null
+            },
+            {
+              "label": "(iv)",
+              "text": "Find the solution: Maximize xy subject to 2x + y = 100",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "27/5/2016"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 16,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 16 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "f6f5eab321e6",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 02/Mathematical Methods in Economics II [sse-152].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-22T04:46:33",
+  "plain_text": "Doon University\nFinal Semester Examination, 2016\n2016\nSchool of Social Sciences\nMsc Semester - II (Economics)\nSSE - 152\nMathematical Methods in Economics II\n3hrs\n50\nSection A consists of 7 questions of 2 marks each. All are compulsory.\nSection B consists of 4 questions of 5 marks each. All are compulsory.\nSection C consists of 3 questions of 8 marks each. Attempt any 2 out of them.\nSection - A\n(2x7=14 marks)\n1. In real world, when a consumer maximizes his utility, there are some constraints. In this context explain the notation of max(x,y) subject to px + y = m, Where x and y are goods for the consumer.\n2. Find the maximum point(value of variables x and y) for the following function F(x,y) = - 2x² - 2xy - 2y² + 36x + 42y - 158\n3. Define a vector. What are the different types of vectors?\n4. If A = |1 2 0| and B = |0 1 2|, compute A + B, 3A and -1/2*B\n5. In the previous question, also find |A| and |B|\n6. Let a = (1, 2, 2) and b = (0, 0, -3) and c = (-2, 4, -3) then find a + b + c and a - 2b + 2c.\n7. State the two methods to find out whether a function is convex or concave?\nSection - B\n(5x4 = 20marks)\n1. Check the convexity/concavity of the following functions:\n(a) f(x) = x² - 2x + 2\n(b) f(x) = ax² + bx + c\n(c) Y = Ak^a defined for all K ≥ 0. (A > 0, a > 0)\n2. Answer the following questions\na. If a = (1, -2, 3) and b = (-3, 2, 5), compute a. b.\nb. If 3(x, y, z) + 5(-1, 2, 3) = (4, 1, 3), find x, y, and z.\n3. Show the following vector representations graphically\na. a + b\nb. a - b\n4. For what values of x is the inner product of (x, x - 1, 3) and (x, x, 3x) equal to 0?\nSection – C\n(2x8 = 16marks)\n1. A consumer who has Cobb–Douglas utility function U (x, y) = Ax^a y^b faces the budget constraint px + qy = m, where A, a, b, p, q, and m are all positive constants. Find the only solution candidate to the consumer demand problem: max Ax^a y^b subject to px + qy = m\n2. A firm has three factories each producing the same item. Let x, y, and z denote the respective output quantities that the three factories produce in order to fulfil an order for 2000 units in total. Hence, x + y + z = 2000. The cost functions for the three factories are C_1(x) = 200 + 1/100*x^2, C_2(y) = 200 + y + 1/300*y^3, C_3(z) = 200 + 10z. The total cost of fulfilling the order is thus C(x, y, z) = C_1(x) + C_2(y) + C_3(z). Find the values of x, y, and z that minimize C\n3. Answer the following:\n(i) (a) If x + 0 = 0, what do you know about the components of x? (b) If 0x = 0, what do you know about the components of x?\n(ii) Find the inverse of the matrix A = | a b | when it exists (|A| is not zero).\n(iii) Integrate ∫1/√x and ∫5x^2\n(iv) Find the solution: Maximize xy subject to 2x + y = 100"
+}

@@ -11748,6 +11748,66 @@
       "questions": 14,
       "duration_sec": 529.0,
       "updated_at": "2026-12-22T00:09:48"
+    },
+    "01_Question_Papers (PYQs)/Department of Mathematics/M.Sc- Integrated Mathematics/Semester 01/Finite Field [mac401].pdf": {
+      "id": "fc49b0122dfb",
+      "sha256": "186235efb7e3323d",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 22,
+      "duration_sec": 857.6,
+      "updated_at": "2026-12-22T04:32:12"
+    },
+    "01_Question_Papers (PYQs)/Department of Economics/Semester 02/Mathematical Methods in Economics II [sse-152].pdf": {
+      "id": "f6f5eab321e6",
+      "sha256": "9eff7a3c9b57d60e",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 14,
+      "duration_sec": 861.9,
+      "updated_at": "2026-12-22T04:46:33"
+    },
+    "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 04/SELECTED READING-II [slc-206].pdf": {
+      "id": "b93267fe7d47",
+      "sha256": "b3904cfc24419c59",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 9,
+      "duration_sec": 658.3,
+      "updated_at": "2026-12-22T04:57:32"
+    },
+    "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 04/Selected Readings-II [slc-206]_465.pdf": {
+      "id": "832733c3ae6e",
+      "sha256": "b3904cfc24419c59",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 9,
+      "duration_sec": 168.9,
+      "updated_at": "2026-12-22T05:00:21"
+    },
+    "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 08/Literary Translation(Into Spanish) [SLS 406].pdf": {
+      "id": "9c009c77cec8",
+      "sha256": "224127e2c0a14083",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 3,
+      "duration_sec": 687.7,
+      "updated_at": "2026-12-22T05:11:48"
     }
   }
 }

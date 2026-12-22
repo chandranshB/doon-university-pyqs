@@ -1,0 +1,226 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "End Semester Examination, First Semester, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Physical Sciences",
+  "program": "M.Sc.(Mathematics)",
+  "course_code": "MAC-401",
+  "course_title": "Finite Field",
+  "time_allowed": "3 Hours",
+  "max_marks": "100",
+  "general_instructions": [
+    "Attempt All Questions from Sections A."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(10 x 2 = 20 Marks)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "The minimal polynomial for $\\sqrt[3]{2}$ over Q is .... and is of degree .... over Q.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "If $Q(\\xi_p)$ is cyclotomic field of $p^{th}$ roots of unity, where p is prime, then $[Q(\\xi_p) : Q] = ....$",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Define seprable polynomial over a field F.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Let F be a field of characteristic p. Then for any $a,b \\in F$. We have $(a+b)^p = .....$ and $(ab)^p=.....$",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Define characteristic of a field.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Define multiplicity of an element a of field K.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Let C be the field of complex numbers is algebraic over R, then $[C : R] = $ and .... are basis of C over R.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "Let $K_1$ and $K_2$ be two finite extensions of a field F contained in K. Then $[K_1K_2 : F].....[K_1 : F][K_2 : F]$.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9.",
+          "text": "A generator of a cyclic group of all $n^{th}$ roots of unity is called ....",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10.",
+          "text": "An element $a \\in F_p$ is a primitive $n^{th}$ roots of unity if and only if ....",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(7 × 5 = 35 Marks)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Show that the algebraic closure of a countable field is countable.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Show that a finite normal extension is a minimal splitting field of some polynomial.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Show that a finite extension is algebraic, however the converse is not true.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Show that $x^{p^n} - x$ is the product of monic irreducible polynomials in $F_p[x]$ of degree $d$, $d$ dividing $n$.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Prove that $\\sin m^0$ is an algebraic number for every integer m.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Find a basis of $Q(\\sqrt{3}, \\sqrt{5})$ over Q.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Prove that $60^0$ is constructable.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "Find the smallest splitting field of $x^4 + 2$ over Q. Also find its degree over Q.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(15 × 3 = 45 Marks)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Let K be a finite extension of F and L, a finite extension of K. Then show that L is a finite extension of F and [L:F] = [L:K][K:F].",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Let $a \\in K$ be algebraic over F. Then show that",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "there exist a unique monic irreducible polynomial $p(x) \\in F[x]$ such that $p(a) = 0$,",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "if there exist a nonzero polynomial $q(x) \\in F[x]$ such that $q(a) = 0$ then $p(x)$ divides $q(x)$.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "3.",
+          "text": "Let $f(x) \\in F[x]$ be of degree $n \\ge 1$. Then there exist an extension K of F such that [K:F] ≤ n! and K has n roots of f(x).",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Let F be a field of characteristic p. Then show that for any polynomial $f(x) \\in F[x]$, $f' = 0$ iff $f(x) = g(x^p)$ for some polynomial $g(x) \\in F[x]$.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "12/12/16"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 100,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "fc49b0122dfb",
+  "source_path": "01_Question_Papers (PYQs)/Department of Mathematics/M.Sc- Integrated Mathematics/Semester 01/Finite Field [mac401].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-22T04:32:12",
+  "plain_text": "DOON UNIVERSITY\nEnd Semester Examination, First Semester, 2016\n2016\nSchool of Physical Sciences\nM.Sc.(Mathematics)\nMAC-401\nFinite Field\n3 Hours\n100\nAttempt All Questions from Sections A.\nSECTION: A\n(10 x 2 = 20 Marks)\n1. The minimal polynomial for $\\sqrt[3]{2}$ over Q is .... and is of degree .... over Q.\n2. If $Q(\\xi_p)$ is cyclotomic field of $p^{th}$ roots of unity, where p is prime, then $[Q(\\xi_p) : Q] = ....$\n3. Define seprable polynomial over a field F.\n4. Let F be a field of characteristic p. Then for any $a,b \\in F$. We have $(a+b)^p = .....$ and $(ab)^p=.....$\n5. Define characteristic of a field.\n6. Define multiplicity of an element a of field K.\n7. Let C be the field of complex numbers is algebraic over R, then $[C : R] = $ and .... are basis of C over R.\n8. Let $K_1$ and $K_2$ be two finite extensions of a field F contained in K. Then $[K_1K_2 : F].....[K_1 : F][K_2 : F]$.\n9. A generator of a cyclic group of all $n^{th}$ roots of unity is called ....\n10. An element $a \\in F_p$ is a primitive $n^{th}$ roots of unity if and only if ....\nSECTION: B\n(7 × 5 = 35 Marks)\n1. Show that the algebraic closure of a countable field is countable.\n2. Show that a finite normal extension is a minimal splitting field of some polynomial.\n3. Show that a finite extension is algebraic, however the converse is not true.\n4. Show that $x^{p^n} - x$ is the product of monic irreducible polynomials in $F_p[x]$ of degree $d$, $d$ dividing $n$.\n5. Prove that $\\sin m^0$ is an algebraic number for every integer m.\n6. Find a basis of $Q(\\sqrt{3}, \\sqrt{5})$ over Q.\n7. Prove that $60^0$ is constructable.\n8. Find the smallest splitting field of $x^4 + 2$ over Q. Also find its degree over Q.\nSECTION: C\n(15 × 3 = 45 Marks)\n1. Let K be a finite extension of F and L, a finite extension of K. Then show that L is a finite extension of F and [L:F] = [L:K][K:F].\n2. Let $a \\in K$ be algebraic over F. Then show that\n(a) there exist a unique monic irreducible polynomial $p(x) \\in F[x]$ such that $p(a) = 0$,\n(b) if there exist a nonzero polynomial $q(x) \\in F[x]$ such that $q(a) = 0$ then $p(x)$ divides $q(x)$.\n3. Let $f(x) \\in F[x]$ be of degree $n \\ge 1$. Then there exist an extension K of F such that [K:F] ≤ n! and K has n roots of f(x).\n4. Let F be a field of characteristic p. Then show that for any polynomial $f(x) \\in F[x]$, $f' = 0$ iff $f(x) = g(x^p)$ for some polynomial $g(x) \\in F[x]$."
+}

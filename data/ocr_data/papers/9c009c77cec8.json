@@ -1,0 +1,97 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "Mid-Term Examination, 2017",
+  "academic_year": "2017",
+  "school_department": "Department of Spanish Studies, School of Languages",
+  "program": "M.A. Integrated Spanish Semester VIII",
+  "course_code": "SLS- 406",
+  "course_title": "Literary Translation (Into Spanish)",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt all questions from Section A, B and C"
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": "(Marks: 2x4 8)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Completa las siguientes frases\n\n………………. propuso el término Translation Studies en …………… para formular algunas apreciaciones nuevas al campo de la traducción literaria.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Escoge la opción más adecuada",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Este teórico hace un balance crítico de la problemática de “fidelidad” en el contexto de la tradición india de traducción literaria:\n\n1. Susan Bassnett 2. André Lefevere\n3 K. Ayyappa Paniker 4. Roman Jakobson",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "El llamado “cultural turn” en los estudios sobre la traducción literaria propone entender esta actividad más como un:\n\n1. Producto 2. Examen\n3 Proceso 4. Problema",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "En “The Translation of Poetry: Some Observations and a Model” este teórico propone algunas pautas para traducir poesía:\n\n1. André Lefevere 2. Susan Bassnett\n3 Octavio Paz 4. Harish Trivedi",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section",
+      "subheading": "(Marks: 5x2=10)",
+      "instructions": null,
+      "questions": []
+    },
+    {
+      "heading": "Section C",
+      "subheading": "(Marks: 12x1=12)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "...and then of course there was the towering figure of Naguib Mahfouz. To me, as to many others the world over, the situations and characters that Mahfouz wrote about were instantly recognizable, intimately familiar. One reason for this is that Mahfouz's entry into the world of his characters is often through the interior passageways of the family. Of course the family is a one of those territories the novel, as a form, has most successfully claimed for itself everywhere: all around the world there are novelists, who, like Mahfouz, build their books on families and their histories, on the endless cycle of birth, marriage and death. But in Mahfouz's hands this invitation into the family has an extra dimension of excitement. This is because in Egypt, as in India, the family is often a secret, curtained world, protected from the gaze of outsiders by walls and courtyards, by veils and laws of silence. To be taken past those doors, into the forbidden space of failed marriages and secret desires, the areas that lie most heavily curtained under the genteel ethic of family propriety, is to prepare oneself for the pleasurable tingle of the illicit.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "22/5/17"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "9c009c77cec8",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 08/Literary Translation(Into Spanish) [SLS 406].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-22T05:11:48",
+  "plain_text": "DOON UNIVERSITY\nMid-Term Examination, 2017\n2017\nDepartment of Spanish Studies, School of Languages\nM.A. Integrated Spanish Semester VIII\nSLS- 406\nLiterary Translation (Into Spanish)\n2 hours\n30\nAttempt all questions from Section A, B and C\nSection A\n(Marks: 2x4 8)\n1. Completa las siguientes frases\n\n………………. propuso el término Translation Studies en …………… para formular algunas apreciaciones nuevas al campo de la traducción literaria.\n2. Escoge la opción más adecuada\na. Este teórico hace un balance crítico de la problemática de “fidelidad” en el contexto de la tradición india de traducción literaria:\n\n1. Susan Bassnett 2. André Lefevere\n3 K. Ayyappa Paniker 4. Roman Jakobson\nb. El llamado “cultural turn” en los estudios sobre la traducción literaria propone entender esta actividad más como un:\n\n1. Producto 2. Examen\n3 Proceso 4. Problema\nc. En “The Translation of Poetry: Some Observations and a Model” este teórico propone algunas pautas para traducir poesía:\n\n1. André Lefevere 2. Susan Bassnett\n3 Octavio Paz 4. Harish Trivedi\nSection\n(Marks: 5x2=10)\nSection C\n(Marks: 12x1=12)\n1. ...and then of course there was the towering figure of Naguib Mahfouz. To me, as to many others the world over, the situations and characters that Mahfouz wrote about were instantly recognizable, intimately familiar. One reason for this is that Mahfouz's entry into the world of his characters is often through the interior passageways of the family. Of course the family is a one of those territories the novel, as a form, has most successfully claimed for itself everywhere: all around the world there are novelists, who, like Mahfouz, build their books on families and their histories, on the endless cycle of birth, marriage and death. But in Mahfouz's hands this invitation into the family has an extra dimension of excitement. This is because in Egypt, as in India, the family is often a secret, curtained world, protected from the gaze of outsiders by walls and courtyards, by veils and laws of silence. To be taken past those doors, into the forbidden space of failed marriages and secret desires, the areas that lie most heavily curtained under the genteel ethic of family propriety, is to prepare oneself for the pleasurable tingle of the illicit."
+}

@@ -1,0 +1,119 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADOON",
+  "exam_title": "Semester Examination, Forth Semester, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Chinese Language",
+  "program": null,
+  "course_code": "SLC-206",
+  "course_title": "SELECTED READING-II",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt questions from all 2 sections"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION-A",
+      "subheading": null,
+      "instructions": "10*1=10",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "造句子 (任选十题)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "完成句子 (任选十题)",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION-B",
+      "subheading": "回答问题 (任选五题)",
+      "instructions": "5*6=30",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "“我”经常去饭馆吃饭吗？为什么？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "新郎新娘举行结婚时遇到了什么可笑的事？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "徐民为什么想自办一个电器，钟表修理部？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "好的一个广告应该是怎么样？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "李群工作，生活得怎么样？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "对你来说李群那个女孩显得怎么样？你觉得“我”对她的看法有里的没有？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "宇宙飞船在返航途中发生了什么故障？当科马洛夫可以讲话时他是怎么做的？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "241572016"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 40,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 40 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "832733c3ae6e",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 04/Selected Readings-II [slc-206]_465.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-22T05:00:21",
+  "plain_text": "DOON UNIVERSITY, DEHRADOON\nSemester Examination, Forth Semester, 2016\n2016\nSchool of Chinese Language\nSLC-206\nSELECTED READING-II\n3Hours\n50\nAttempt questions from all 2 sections\nSECTION-A\n10*1=10\n1. 造句子 (任选十题)\n2. 完成句子 (任选十题)\nSECTION-B\n回答问题 (任选五题)\n5*6=30\n1. “我”经常去饭馆吃饭吗？为什么？\n2. 新郎新娘举行结婚时遇到了什么可笑的事？\n3. 徐民为什么想自办一个电器，钟表修理部？\n4. 好的一个广告应该是怎么样？\n5. 李群工作，生活得怎么样？\n6. 对你来说李群那个女孩显得怎么样？你觉得“我”对她的看法有里的没有？\n7. 宇宙飞船在返航途中发生了什么故障？当科马洛夫可以讲话时他是怎么做的？"
+}
