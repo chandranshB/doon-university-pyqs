@@ -1,0 +1,204 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "Doon University",
+  "exam_title": "End Semester Examination, December 2016",
+  "academic_year": "2016",
+  "school_department": "Department of French and Francophone Studies, School of Languages",
+  "program": "B.A. (hons.) V Semester",
+  "course_code": "SLF – 306",
+  "course_title": "Terminology of Tourism, Art and Architecture of India",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt All Questions from Sections A, B and C."
+  ],
+  "sections": [
+    {
+      "heading": "Section A (Marks : 10)",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1)",
+          "text": "Rédigez un court texte touristique / itinéraire en utilisant les termes et les expressions suivants :",
+          "marks": "(Marks : 10)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Nous découvrirons....",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Pittoresque",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Déjeuner et temps libre pour shopping",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Enchanteur",
+              "marks": null
+            },
+            {
+              "label": "e)",
+              "text": "Nous continuerons notre visite...",
+              "marks": null
+            },
+            {
+              "label": "f)",
+              "text": "La journée s'achèvera par...",
+              "marks": null
+            },
+            {
+              "label": "g)",
+              "text": "Nous nous déplacerons jusqu'à...",
+              "marks": null
+            },
+            {
+              "label": "h)",
+              "text": "De plus, nous verrons...",
+              "marks": null
+            },
+            {
+              "label": "i)",
+              "text": "Arrêt détente",
+              "marks": null
+            },
+            {
+              "label": "j)",
+              "text": "Remarquable",
+              "marks": null
+            },
+            {
+              "label": "k)",
+              "text": "Les heures creuses",
+              "marks": null
+            },
+            {
+              "label": "l)",
+              "text": "Cela vaut le coup d'œil",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": "(Marks : 20)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1)",
+          "text": "Expliquez très brièvement les termes suivants.",
+          "marks": "(Marks : 5 x 1 = 5)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Station thermale",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "Tourisme montagnard",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "Haute saison",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "Station littorale",
+              "marks": null
+            },
+            {
+              "label": "e.",
+              "text": "L'exode de vacanciers",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q.2)",
+          "text": "Quels sont les traits saillants de l'architecture indo-islamique (architecture moghole) ? Citez 6 monuments importants comme exemples.",
+          "marks": "(Marks : 5)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3)",
+          "text": "Qu'entendez-vous par le tourisme bleu ?",
+          "marks": "(Marks : 3)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.4)",
+          "text": "D'après vous, pourquoi un individu voyage-t-il ? Le voyage est-il limité à des aspects touristiques ?",
+          "marks": "(Marks : 7)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": "(Marks : 20)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q.1)",
+          "text": "Parlez d'une ville indienne qui, selon vous, accueillit des touristes médicaux.",
+          "marks": "(Marks : 3)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.2)",
+          "text": "Quel type de tourisme est le plus populaire en Inde ? Donnez des raisons précises pour soutenir votre réponse.",
+          "marks": "(Marks : 7)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q.3)",
+          "text": "Faites une brochure détaillée d'un monument indien que vous aimez le plus. N'oubliez pas de suivre le schéma que vous avez étudié au cours.",
+          "marks": "(Marks : 10)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "6/12/16"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "f03150659092",
+  "source_path": "01_Question_Papers (PYQs)/Department of French and Francophone Studies/Semester 05/Terminology of Tourism,Art and Architecture of India [SLF 306].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-24T00:22:07",
+  "plain_text": "Doon University\nEnd Semester Examination, December 2016\n2016\nDepartment of French and Francophone Studies, School of Languages\nB.A. (hons.) V Semester\nSLF – 306\nTerminology of Tourism, Art and Architecture of India\n3 Hours\n50\nAttempt All Questions from Sections A, B and C.\nSection A (Marks : 10)\nQ.1) Rédigez un court texte touristique / itinéraire en utilisant les termes et les expressions suivants :\na) Nous découvrirons....\nb) Pittoresque\nc) Déjeuner et temps libre pour shopping\nd) Enchanteur\ne) Nous continuerons notre visite...\nf) La journée s'achèvera par...\ng) Nous nous déplacerons jusqu'à...\nh) De plus, nous verrons...\ni) Arrêt détente\nj) Remarquable\nk) Les heures creuses\nl) Cela vaut le coup d'œil\nSection B\n(Marks : 20)\nQ.1) Expliquez très brièvement les termes suivants.\na. Station thermale\nb. Tourisme montagnard\nc. Haute saison\nd. Station littorale\ne. L'exode de vacanciers\nQ.2) Quels sont les traits saillants de l'architecture indo-islamique (architecture moghole) ? Citez 6 monuments importants comme exemples.\nQ.3) Qu'entendez-vous par le tourisme bleu ?\nQ.4) D'après vous, pourquoi un individu voyage-t-il ? Le voyage est-il limité à des aspects touristiques ?\nSection C\n(Marks : 20)\nQ.1) Parlez d'une ville indienne qui, selon vous, accueillit des touristes médicaux.\nQ.2) Quel type de tourisme est le plus populaire en Inde ? Donnez des raisons précises pour soutenir votre réponse.\nQ.3) Faites une brochure détaillée d'un monument indien que vous aimez le plus. N'oubliez pas de suivre le schéma que vous avez étudié au cours."
+}

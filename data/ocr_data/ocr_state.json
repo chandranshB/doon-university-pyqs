@@ -11892,6 +11892,30 @@
       "questions": 5,
       "duration_sec": 815.0,
       "updated_at": "2026-12-22T20:13:26"
+    },
+    "01_Question_Papers (PYQs)/Department of French and Francophone Studies/Semester 05/Terminology of Tourism,Art and Architecture of India [SLF 306].pdf": {
+      "id": "f03150659092",
+      "sha256": "32beefba29227030",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 8,
+      "duration_sec": 1608.4,
+      "updated_at": "2026-12-24T00:22:07"
+    },
+    "01_Question_Papers (PYQs)/Department of Economics/M.A. Economics/Semester 03/Environmental Economics [SSE 533].pdf": {
+      "id": "1d2bdf8131fa",
+      "sha256": "ae35d9077c4d28bd",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 14,
+      "duration_sec": 1604.8,
+      "updated_at": "2026-12-24T00:48:52"
     }
   }
 }
