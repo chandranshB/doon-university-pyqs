@@ -11916,6 +11916,30 @@
       "questions": 14,
       "duration_sec": 1604.8,
       "updated_at": "2026-12-24T00:48:52"
+    },
+    "01_Question_Papers (PYQs)/School of Technology/MCA/Semester 01/Digital Circuits and Systems [tmc103].pdf": {
+      "id": "22d15b011ee0",
+      "sha256": "135ac4724ee88566",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 6,
+      "duration_sec": 1488.1,
+      "updated_at": "2026-12-24T14:16:48"
+    },
+    "01_Question_Papers (PYQs)/Department of German Studies/Semester 01/Standard German Grammar I [slg-102].pdf": {
+      "id": "ca0673402071",
+      "sha256": "b36999313c57c7f9",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 8,
+      "duration_sec": 1524.1,
+      "updated_at": "2026-12-24T14:42:12"
     }
   }
 }

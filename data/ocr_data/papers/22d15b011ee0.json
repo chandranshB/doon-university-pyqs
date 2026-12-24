@@ -1,0 +1,170 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY",
+  "exam_title": "End Semester Examination, December-2016",
+  "academic_year": "2016",
+  "school_department": null,
+  "program": "MCA(Integrated): TMC-103[Digital Circuits & Systems] MSc CS(Integrated): CSC-102[Digital Electronics & System Design]",
+  "course_code": "TMC-103/CSC-102",
+  "course_title": "Digital Circuits & Systems / Digital Electronics & System Design",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Question paper is divided into three sections A, B & C. Marks distribution is given alongside.",
+    "Follow the instruction as given in each section."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Que-1",
+          "text": "",
+          "marks": "[Marks: 4*1=04]",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Draw the excitation table of J-K Flip-flop.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Represent (25)₁₀ in Excess-3 Code.",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Represent the following signed number in 2's complement method:",
+              "marks": null,
+              "subquestions": [
+                {
+                  "label": "i)",
+                  "text": "+25",
+                  "marks": null
+                },
+                {
+                  "label": "ii)",
+                  "text": "-25",
+                  "marks": null
+                }
+              ]
+            },
+            {
+              "label": "d)",
+              "text": "There are 15 address lines in a RAM. How many addressable locations are to load data into it. If this memory can accommodate 4 byte Word in any addressable location, calculate the storage capacity of this RAM.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Que-2",
+          "text": "",
+          "marks": "[Marks: 3*2=06]",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Write Verilog and VHL Code for Full Adder.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Convert (650.17)₈ into decimal, binary, base 4 and hexadecimal.",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "What do you understand by Combinational Circuits and Sequential Circuits? Discuss in detail.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Que-3",
+          "text": "Design 16:1 MUX using 4:1 MUX.",
+          "marks": "[Marks: 5*4=20]",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Que-4",
+          "text": "Explain the operation of a 4 bit shift register.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Que-8",
+          "text": "",
+          "marks": "[Marks :2*5=10]",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "What do you understand by Counters. Design the circuit diagram of 4-bit Ring-Counter",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Design a 4-bit binary comparator that accept inputs A and B and gives three outputs. G,E and L.\n(i) Output G, when A<B\n(ii) Output E, when A=B\n(iii) Output L, when A>B",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Que-9",
+          "text": "",
+          "marks": "[Marks :1*10=10]",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "",
+              "text": "Simplify using K-map, obtain minimal SOP equation and realize only by using NAND gates.\nf(A, B, C, D) = Σ (1,2,3,8,9,10,11,14) + d(7,15)",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "16/12/16"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "22d15b011ee0",
+  "source_path": "01_Question_Papers (PYQs)/School of Technology/MCA/Semester 01/Digital Circuits and Systems [tmc103].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-24T14:16:48",
+  "plain_text": "DOON UNIVERSITY\nEnd Semester Examination, December-2016\n2016\nMCA(Integrated): TMC-103[Digital Circuits & Systems] MSc CS(Integrated): CSC-102[Digital Electronics & System Design]\nTMC-103/CSC-102\nDigital Circuits & Systems / Digital Electronics & System Design\n3Hours\n50\nQuestion paper is divided into three sections A, B & C. Marks distribution is given alongside.\nFollow the instruction as given in each section.\nSECTION: A\nQue-1\na) Draw the excitation table of J-K Flip-flop.\nb) Represent (25)₁₀ in Excess-3 Code.\nc) Represent the following signed number in 2's complement method:\nd) There are 15 address lines in a RAM. How many addressable locations are to load data into it. If this memory can accommodate 4 byte Word in any addressable location, calculate the storage capacity of this RAM.\nQue-2\na) Write Verilog and VHL Code for Full Adder.\nb) Convert (650.17)₈ into decimal, binary, base 4 and hexadecimal.\nc) What do you understand by Combinational Circuits and Sequential Circuits? Discuss in detail.\nSECTION: B\nQue-3 Design 16:1 MUX using 4:1 MUX.\nQue-4 Explain the operation of a 4 bit shift register.\nSECTION: C\nQue-8\na) What do you understand by Counters. Design the circuit diagram of 4-bit Ring-Counter\nb) Design a 4-bit binary comparator that accept inputs A and B and gives three outputs. G,E and L.\n(i) Output G, when A<B\n(ii) Output E, when A=B\n(iii) Output L, when A>B\nQue-9\nSimplify using K-map, obtain minimal SOP equation and realize only by using NAND gates.\nf(A, B, C, D) = Σ (1,2,3,8,9,10,11,14) + d(7,15)"
+}

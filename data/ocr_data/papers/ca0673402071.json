@@ -1,0 +1,212 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination, 2014",
+  "academic_year": "2014",
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated German Semester I",
+  "course_code": "SLG 102",
+  "course_title": "Standard German Grammar I",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Section A: Attempt all questions.",
+    "Section B: Attempt all questions."
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "F.1",
+          "text": "Diktat",
+          "marks": "(Marks: ½ x 10=5)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "F.2",
+          "text": "Markieren Sie Nominativ und Akkusativ Sätze. Unterstreichen Sie das Nominativ Subject und Akkusativ Objekt.",
+          "marks": "(Marks: 1x5=5)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Woher kommt Peter?",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Doch, ich habe eine Mikrowelle.",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Das ist ein Tisch.",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Es gibt ein Licht und ein Ventilator.",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "Meine Telefonnummer ist 07895664321.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "F.1",
+          "text": "Bilden Sie Fragen.",
+          "marks": "(Marks: 1x10=10)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Ja, ich habe ein Auto.",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Peter isst Eis.",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Stefan geht in die Schule.",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Es ist jetzt 12 Uhr.",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "Mein Name ist Rudolf Meier.",
+              "marks": null
+            },
+            {
+              "label": "6.",
+              "text": "Eduardo kommt aus Spanien.",
+              "marks": null
+            },
+            {
+              "label": "7.",
+              "text": "Italien liegt im Süden von Europa.",
+              "marks": null
+            },
+            {
+              "label": "8.",
+              "text": "Susanne liest ein Buch.",
+              "marks": null
+            },
+            {
+              "label": "9.",
+              "text": "Petra trifft ihren Onkel.",
+              "marks": null
+            },
+            {
+              "label": "10.",
+              "text": "Friedrich sieht seine Frau.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "F.2",
+          "text": "Ergänzen Sie.",
+          "marks": "(Marks: ¼ x 20=5)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Anton sucht ______ (Schlüssel). Er findet ______ nicht.",
+              "marks": null
+            },
+            {
+              "label": "2.",
+              "text": "Unser____ Mutter kocht das Mittagessen. ____ essen ____ .",
+              "marks": null
+            },
+            {
+              "label": "3.",
+              "text": "Mira liest jeden Tag ____ Zeitung.",
+              "marks": null
+            },
+            {
+              "label": "4.",
+              "text": "Mein__ Opa brauch __ Brille. Er kann nicht gut sehen.",
+              "marks": null
+            },
+            {
+              "label": "5.",
+              "text": "Was ___ das? Das ___ ____ Kugelschreiber.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "6.",
+          "text": "Schreib___ ihr ___ Brief? Ja, ___ Handy ___",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Sie kauft ___ Fernseher und ___ Handy.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "Oma hat ___ Papagei und ___ Katze.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C: Attempt all questions.",
+      "subheading": "(Marks: 1/2 x 10 = 5)",
+      "instructions": "F.1. Bilden Sie 10 Sätze mit den folgenden Verben und Nomen.",
+      "questions": [
+        {
+          "num": "F.1.",
+          "text": null,
+          "marks": null,
+          "table_markdown": "| Verben | Nomen |\n|---|---|\n| Brauchen | Telefon |\n| Bringen | Mantel |\n| Kaufen | Blume |\n| Gehen | Briefe |\n| Schreiben | Romane |\n| Lesen | Zeitschriften |\n| Treffen | Tante |\n| Sehen | Freund |\n| Haben | Hund |\n| Essen | Eier |\n| | Fenster |\n| | Haus |\n| | Bibliothek |",
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 46,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "ca0673402071",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 01/Standard German Grammar I [slg-102].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-24T14:42:12",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination, 2014\n2014\nSchool of Languages\nM.A. Integrated German Semester I\nSLG 102\nStandard German Grammar I\n2 Hours\n30\nSection A: Attempt all questions.\nSection B: Attempt all questions.\nF.1 Diktat\nF.2 Markieren Sie Nominativ und Akkusativ Sätze. Unterstreichen Sie das Nominativ Subject und Akkusativ Objekt.\n1. Woher kommt Peter?\n2. Doch, ich habe eine Mikrowelle.\n3. Das ist ein Tisch.\n4. Es gibt ein Licht und ein Ventilator.\n5. Meine Telefonnummer ist 07895664321.\nF.1 Bilden Sie Fragen.\n1. Ja, ich habe ein Auto.\n2. Peter isst Eis.\n3. Stefan geht in die Schule.\n4. Es ist jetzt 12 Uhr.\n5. Mein Name ist Rudolf Meier.\n6. Eduardo kommt aus Spanien.\n7. Italien liegt im Süden von Europa.\n8. Susanne liest ein Buch.\n9. Petra trifft ihren Onkel.\n10. Friedrich sieht seine Frau.\nF.2 Ergänzen Sie.\n1. Anton sucht ______ (Schlüssel). Er findet ______ nicht.\n2. Unser____ Mutter kocht das Mittagessen. ____ essen ____ .\n3. Mira liest jeden Tag ____ Zeitung.\n4. Mein__ Opa brauch __ Brille. Er kann nicht gut sehen.\n5. Was ___ das? Das ___ ____ Kugelschreiber.\n6. Schreib___ ihr ___ Brief? Ja, ___ Handy ___\n7. Sie kauft ___ Fernseher und ___ Handy.\n8. Oma hat ___ Papagei und ___ Katze.\nSection C: Attempt all questions.\n(Marks: 1/2 x 10 = 5)\nF.1. Bilden Sie 10 Sätze mit den folgenden Verben und Nomen.\nF.1. None\n| Verben | Nomen |\n|---|---|\n| Brauchen | Telefon |\n| Bringen | Mantel |\n| Kaufen | Blume |\n| Gehen | Briefe |\n| Schreiben | Romane |\n| Lesen | Zeitschriften |\n| Treffen | Tante |\n| Sehen | Freund |\n| Haben | Hund |\n| Essen | Eier |\n| | Fenster |\n| | Haus |\n| | Bibliothek |"
+}
