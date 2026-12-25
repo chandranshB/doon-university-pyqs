@@ -1,0 +1,202 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, Third Semester, 2016-17",
+  "academic_year": "2016-17",
+  "school_department": "School of Physical Sciences",
+  "program": "Generic Elective test paper of 5 Year (Integrated) MSc Program",
+  "course_code": "PHG-201",
+  "course_title": "Digital, Analog and Instrumentation",
+  "time_allowed": "3Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt All Questions from Sections A, B, C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Marks: 10)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What will be the value of inputs, to get an output Y=1 from the following circuit",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [],
+          "figures": [
+            {
+              "path": "data/ocr_data/figures/a4a952817cb6_p1_f1.jpg",
+              "caption": "Logic circuit diagram with OR and AND gates"
+            }
+          ]
+        },
+        {
+          "num": "2.",
+          "text": "Differentiate between digital and analog signals.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "State De Morgan's theorems.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "What do you understand by sweep voltage?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "State whether the given expression $Y = \\overline{A}.B.C + \\overline{A}.\\overline{B}.\\overline{C}$ is min or max term. Convert into its equivalent term.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Explain the Zener and Avalanche breakdown.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Calculate the value of base current (I<sub>B</sub>) and current gain ($\\alpha$) in a common base configuration I<sub>E</sub> = 1 mA, I<sub>C</sub> = 0.95 mA.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "When Germanium is doped with trivalent and pentavalent impurities respectively, what kind of majority carriers will be in the respective doped semiconductor.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9.",
+          "text": "Draw the block diagram of OP-AMP when used as an integrator and write down the expression for the output.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Marks: 10)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "10.",
+          "text": "Subtract the following using 2 complement's method",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "10 from 12",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "50 from 40",
+              "marks": null
+            },
+            {
+              "label": "(iii)",
+              "text": "25 from 40",
+              "marks": null
+            },
+            {
+              "label": "(iv)",
+              "text": "-5 from -9",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "11.",
+          "text": "Draw the logic circuit for",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "12.",
+          "text": "Explain the current-voltage characteristics in forward and reverse bias p-n junction diode.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "13.",
+          "text": "What is an oscillator and write the Barkhausen criterion for oscillations.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "14.",
+          "text": "What is an operational amplifier (OP-AMP), briefly explain the symbolic representation of inverting and non-inverting mode of an OP-AMP.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Marks: 10)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "15.",
+          "text": "What do you understand by cathode ray oscilloscope (CRO). Discuss the main components of CRO and draw a labelled diagram of cathode ray tube with explanations.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "16.",
+          "text": "What is a transistors, explain the different symbolic representation, components and modes. Explain the current-voltage characteristics of common-emitter configuration for a PNP transistor.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": true,
+  "diagram_notes": [
+    "Circuit diagram for Question 1 showing an OR gate feeding into an AND gate with inputs A, B, C and output Y=1."
+  ],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "9-12-16"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "a4a952817cb6",
+  "source_path": "01_Question_Papers (PYQs)/Department of Physics/M.Sc- Integrated Physics/Semester 03/Digital,Analog and Instrumentation [phg201].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-25T06:39:39",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, Third Semester, 2016-17\n2016-17\nSchool of Physical Sciences\nGeneric Elective test paper of 5 Year (Integrated) MSc Program\nPHG-201\nDigital, Analog and Instrumentation\n3Hours\n30\nAttempt All Questions from Sections A, B, C.\nSECTION: A\n(Marks: 10)\n1. What will be the value of inputs, to get an output Y=1 from the following circuit\n2. Differentiate between digital and analog signals.\n3. State De Morgan's theorems.\n4. What do you understand by sweep voltage?\n5. State whether the given expression $Y = \\overline{A}.B.C + \\overline{A}.\\overline{B}.\\overline{C}$ is min or max term. Convert into its equivalent term.\n6. Explain the Zener and Avalanche breakdown.\n7. Calculate the value of base current (I<sub>B</sub>) and current gain ($\\alpha$) in a common base configuration I<sub>E</sub> = 1 mA, I<sub>C</sub> = 0.95 mA.\n8. When Germanium is doped with trivalent and pentavalent impurities respectively, what kind of majority carriers will be in the respective doped semiconductor.\n9. Draw the block diagram of OP-AMP when used as an integrator and write down the expression for the output.\nSECTION: B\n(Marks: 10)\n10. Subtract the following using 2 complement's method\n(i) 10 from 12\n(ii) 50 from 40\n(iii) 25 from 40\n(iv) -5 from -9\n11. Draw the logic circuit for\n12. Explain the current-voltage characteristics in forward and reverse bias p-n junction diode.\n13. What is an oscillator and write the Barkhausen criterion for oscillations.\n14. What is an operational amplifier (OP-AMP), briefly explain the symbolic representation of inverting and non-inverting mode of an OP-AMP.\nSECTION: C\n(Marks: 10)\n15. What do you understand by cathode ray oscilloscope (CRO). Discuss the main components of CRO and draw a labelled diagram of cathode ray tube with explanations.\n16. What is a transistors, explain the different symbolic representation, components and modes. Explain the current-voltage characteristics of common-emitter configuration for a PNP transistor."
+}

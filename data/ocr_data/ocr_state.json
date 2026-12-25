@@ -11940,6 +11940,30 @@
       "questions": 8,
       "duration_sec": 1524.1,
       "updated_at": "2026-12-24T14:42:12"
+    },
+    "01_Question_Papers (PYQs)/Department of Physics/M.Sc- Integrated Physics/Semester 03/Digital,Analog and Instrumentation [phg201].pdf": {
+      "id": "a4a952817cb6",
+      "sha256": "c93b7eba5011354e",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 16,
+      "duration_sec": 1609.5,
+      "updated_at": "2026-12-25T06:39:39"
+    },
+    "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 06/Contemporary Latin America [sls-308].pdf": {
+      "id": "cf3da41411f4",
+      "sha256": "67f7579a072a7854",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 9,
+      "duration_sec": 1548.3,
+      "updated_at": "2026-12-25T07:05:27"
     }
   }
 }

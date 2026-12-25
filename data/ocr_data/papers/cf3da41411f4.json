@@ -1,0 +1,153 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, Sixth Semester, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated (Spanish)",
+  "course_code": "SLS-308",
+  "course_title": "Contemporary Latin America",
+  "time_allowed": "3Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt All Questions from Sections A,B,C.",
+    "Responde en 800 palabras a LOS DOS siguientes preguntas."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION : A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Match the following Latin American political leaders to their Respective countries.",
+          "marks": "(Marks: 0.5x10= 5)",
+          "table_markdown": "| 1. Daniel Ortega | A. Costa Rica |\n| 2. Evo Morales | B. Argentina |\n| 3. Óscar Arias Sanchez | C. Mexico |\n| 4. Nestor García Kirchner | D. Ecuador |\n| 5. Jose Mujica | E. Brazil |\n| 6. Ollanta Humala | F. Peru |\n| 7. Carlos Salinas de Gortari | G. Uruguay |\n| 8. Michelle Bachelet | H. Bolivia |\n| 9. Lula de Silva | I. Nicaragua |\n| 10. Rafael Correa | J. Chile |",
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Rellena los huecos (puedes escribir varias palabras en algunos huecos)",
+          "marks": "(Marks: 1x5= 5)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1)",
+              "text": "___________ es un país excepcional en la América Central porque ha tenido una democracia estable y una economía fuerte.",
+              "marks": null
+            },
+            {
+              "label": "2)",
+              "text": "En 1973 en Chile el General _______________ hizo un golpe de estado para derrocar a ________________.",
+              "marks": null
+            },
+            {
+              "label": "3)",
+              "text": "La guerra fría terminó en el año _____________ después de la ________________.",
+              "marks": null
+            },
+            {
+              "label": "4)",
+              "text": "_____________ es una organización de mujeres que buscaron y reunieron los niños robados por la Junta Militar de ________________(nombre de país).",
+              "marks": null
+            },
+            {
+              "label": "5)",
+              "text": "La familia _____________ ocupó el poder en Nicaragua desde 1936 hasta 1979. Los _______________ rebelaron contra esa familia.",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": "Answer any FOUR (4) of the following questions in about 200 words.",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "¿Qué es el populismo, cuándo entra en la política de América Latina? ¿Quiénes eran los líderes populistas y qué tipo de gobierno establecieron?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "¿Cuál es la importancia de la Revolución Cubana en la historia contemporánea latinoamericana?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Elabora cómo intensifica el intervencionismo estadounidense en América Latina durante la Guerra Fría.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "¿Qué es Autoritarismo Burocrático? ¿Qué entiendes por la Guerra Sucia de Argentina?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "¿Cuál es la importancia de Hugo Chávez, Evo Morales y Fidel Castro para la política de América Latina?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION : C",
+      "subheading": null,
+      "instructions": "(Marks: 2x10=20)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Escribe un breve ensayo sobre la evolución política de los países latinoamericanos desde la década de 70 hasta el presente. Debes mencionar qué entiendes por la llamada “Pink Tide” o “Latin America’s Left Turn”. Identifica los líderes que se asocia con el Pink Tide.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "¿Cuándo y cómo entró la política de Neoliberalismo en América Latina? ¿Qué reacción recibió? Utiliza las películas del serie sobre “El neocolonialismo, el neoliberalismo y la resistencia en América Latina” has visto durante el curso.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "28/8/2016"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 34,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 34 of 50 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "cf3da41411f4",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 06/Contemporary Latin America [sls-308].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-25T07:05:27",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, Sixth Semester, 2016\n2016\nSchool of Languages\nM.A. Integrated (Spanish)\nSLS-308\nContemporary Latin America\n3Hours\n50\nAttempt All Questions from Sections A,B,C.\nResponde en 800 palabras a LOS DOS siguientes preguntas.\nSECTION : A\n1. Match the following Latin American political leaders to their Respective countries.\n| 1. Daniel Ortega | A. Costa Rica |\n| 2. Evo Morales | B. Argentina |\n| 3. Óscar Arias Sanchez | C. Mexico |\n| 4. Nestor García Kirchner | D. Ecuador |\n| 5. Jose Mujica | E. Brazil |\n| 6. Ollanta Humala | F. Peru |\n| 7. Carlos Salinas de Gortari | G. Uruguay |\n| 8. Michelle Bachelet | H. Bolivia |\n| 9. Lula de Silva | I. Nicaragua |\n| 10. Rafael Correa | J. Chile |\n2. Rellena los huecos (puedes escribir varias palabras en algunos huecos)\n1) ___________ es un país excepcional en la América Central porque ha tenido una democracia estable y una economía fuerte.\n2) En 1973 en Chile el General _______________ hizo un golpe de estado para derrocar a ________________.\n3) La guerra fría terminó en el año _____________ después de la ________________.\n4) _____________ es una organización de mujeres que buscaron y reunieron los niños robados por la Junta Militar de ________________(nombre de país).\n5) La familia _____________ ocupó el poder en Nicaragua desde 1936 hasta 1979. Los _______________ rebelaron contra esa familia.\nSECTION B\nAnswer any FOUR (4) of the following questions in about 200 words.\n1. ¿Qué es el populismo, cuándo entra en la política de América Latina? ¿Quiénes eran los líderes populistas y qué tipo de gobierno establecieron?\n2. ¿Cuál es la importancia de la Revolución Cubana en la historia contemporánea latinoamericana?\n3. Elabora cómo intensifica el intervencionismo estadounidense en América Latina durante la Guerra Fría.\n4. ¿Qué es Autoritarismo Burocrático? ¿Qué entiendes por la Guerra Sucia de Argentina?\n5. ¿Cuál es la importancia de Hugo Chávez, Evo Morales y Fidel Castro para la política de América Latina?\nSECTION : C\n(Marks: 2x10=20)\n1. Escribe un breve ensayo sobre la evolución política de los países latinoamericanos desde la década de 70 hasta el presente. Debes mencionar qué entiendes por la llamada “Pink Tide” o “Latin America’s Left Turn”. Identifica los líderes que se asocia con el Pink Tide.\n2. ¿Cuándo y cómo entró la política de Neoliberalismo en América Latina? ¿Qué reacción recibió? Utiliza las películas del serie sobre “El neocolonialismo, el neoliberalismo y la resistencia en América Latina” has visto durante el curso."
+}
