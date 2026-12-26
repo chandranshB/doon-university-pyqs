@@ -11964,6 +11964,30 @@
       "questions": 9,
       "duration_sec": 1548.3,
       "updated_at": "2026-12-25T07:05:27"
+    },
+    "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 01/Atmosphere,Weather,and Climate [ees-520].pdf": {
+      "id": "4b80e465d054",
+      "sha256": "a5ed6bcfb680c25f",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 21,
+      "duration_sec": 1696.1,
+      "updated_at": "2026-12-26T20:58:44"
+    },
+    "01_Question_Papers (PYQs)/Department of German Studies/Semester 01/Standard German Grammar I [slg 102].pdf": {
+      "id": "f131d96fa8d1",
+      "sha256": "10175f8dc46ab12f",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 5,
+      "duration_sec": 1629.5,
+      "updated_at": "2026-12-26T21:25:54"
     }
   }
 }

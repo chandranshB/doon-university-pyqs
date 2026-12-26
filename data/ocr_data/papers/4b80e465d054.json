@@ -1,0 +1,208 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, First Semester, 2012",
+  "academic_year": "2012",
+  "school_department": "School of Environment & Natural Resources",
+  "program": "M.Sc. (Natural Resource Management and Environmental Studies), PhD Environmental Science",
+  "course_code": "EES – 520",
+  "course_title": "(Atmosphere, Weather and Climate)",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [
+    "Attempt Questions from All Sections: A, B, C"
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "Answer limit – 25 words. Attempt any EIGHT Questions. (Marks: 1.5 x 8 = 12)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Why oxygen in the atmosphere appeared only after the appearance of plant life?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What is the reason for increase of temperature with height in the Stratosphere?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What type of radiation is absorbed by Greenhouse gases in the atmosphere?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Define the terms Evaporation and Condensation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Write a short note on Cirrus clouds.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "What are Cumulonimbus clouds? Why are they called convective clouds?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "Explain the Buys-Ballot's Law",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "What is a Wind Rose?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9.",
+          "text": "What are Hydrometeors?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10.",
+          "text": "Define the terms Convergence and Divergence in the atmosphere?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "Answer limit – 250-words. Attempt any SIX Questions. (Marks: 3 x 6=18)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Short wave solar radiation.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Important features of winter weather over Himalaya.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Onset and northward movement of summer Monsoon over India.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "The measurement of maximum and minimum temperatures over the earth surface.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Cyclones and Anticyclones in the atmosphere.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Effect of earth rotation on wind flow.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "What are metrological instruments launched vertically in the atmosphere with a balloon.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "Role of carbon dioxide in the atmosphere.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Answer limit = 750 words). Attempt any TWO Questions",
+      "instructions": "(Marks: 2x10=20)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Explain the vertical temperature profile in the atmosphere and roughly estimate the temperature at Tropical Tropopause starting from surface temperature of 30 °C.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "With a neat diagram explain the atmospheric General Circulation around the globe in horizontal and vertical planes.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What are the four seasons during a year in India? Explain their main features including rainfall and temperature variability.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "10/12/2012"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "4b80e465d054",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 01/Atmosphere,Weather,and Climate [ees-520].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-26T20:58:44",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, First Semester, 2012\n2012\nSchool of Environment & Natural Resources\nM.Sc. (Natural Resource Management and Environmental Studies), PhD Environmental Science\nEES – 520\n(Atmosphere, Weather and Climate)\n3 Hours\n50\nAttempt Questions from All Sections: A, B, C\nSECTION: A\nAnswer limit – 25 words. Attempt any EIGHT Questions. (Marks: 1.5 x 8 = 12)\n1. Why oxygen in the atmosphere appeared only after the appearance of plant life?\n2. What is the reason for increase of temperature with height in the Stratosphere?\n3. What type of radiation is absorbed by Greenhouse gases in the atmosphere?\n4. Define the terms Evaporation and Condensation.\n5. Write a short note on Cirrus clouds.\n6. What are Cumulonimbus clouds? Why are they called convective clouds?\n7. Explain the Buys-Ballot's Law\n8. What is a Wind Rose?\n9. What are Hydrometeors?\n10. Define the terms Convergence and Divergence in the atmosphere?\nSECTION: B\nAnswer limit – 250-words. Attempt any SIX Questions. (Marks: 3 x 6=18)\n1. Short wave solar radiation.\n2. Important features of winter weather over Himalaya.\n3. Onset and northward movement of summer Monsoon over India.\n4. The measurement of maximum and minimum temperatures over the earth surface.\n5. Cyclones and Anticyclones in the atmosphere.\n6. Effect of earth rotation on wind flow.\n7. What are metrological instruments launched vertically in the atmosphere with a balloon.\n8. Role of carbon dioxide in the atmosphere.\nSECTION: C\n(Answer limit = 750 words). Attempt any TWO Questions\n(Marks: 2x10=20)\n1. Explain the vertical temperature profile in the atmosphere and roughly estimate the temperature at Tropical Tropopause starting from surface temperature of 30 °C.\n2. With a neat diagram explain the atmospheric General Circulation around the globe in horizontal and vertical planes.\n3. What are the four seasons during a year in India? Explain their main features including rainfall and temperature variability."
+}

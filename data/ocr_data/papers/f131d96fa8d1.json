@@ -1,0 +1,159 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End-Term Examination, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Languages",
+  "program": "M.A. Integrated (German), Semester I",
+  "course_code": "SLG-102",
+  "course_title": "Standard German Grammar-I",
+  "time_allowed": "3 Hours",
+  "max_marks": "50",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "Diktat",
+          "marks": "1x10=10 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "Bitte beschreiben Sie Ihr Klassenzimmer.",
+          "marks": "10 Marks",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Q3.",
+          "text": "Konjugieren Sie das Modalverb und bitte ergänzen Sie die Lücke.",
+          "marks": "1x10=10 Marks",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1)",
+              "text": "Ich .................(können) Deutsch.",
+              "marks": null
+            },
+            {
+              "label": "2)",
+              "text": "Wir .................(wollen) Lieder singen.",
+              "marks": null
+            },
+            {
+              "label": "3)",
+              "text": "................ (dürfen) Ich hereinkommen?",
+              "marks": null
+            },
+            {
+              "label": "4)",
+              "text": "Morgen habe ich eine Prüfung. Heute .................(müssen) Ich studieren.",
+              "marks": null
+            },
+            {
+              "label": "5)",
+              "text": "...................(möchten) Sie was trinken?",
+              "marks": null
+            },
+            {
+              "label": "6)",
+              "text": "Ich .................(wollen) ein schönes Buch lesen.",
+              "marks": null
+            },
+            {
+              "label": "7)",
+              "text": "Hier .................(dürfen) man nicht rauchen.",
+              "marks": null
+            },
+            {
+              "label": "8)",
+              "text": "Er .................(sollen) sehr hart arbeiten.",
+              "marks": null
+            },
+            {
+              "label": "9)",
+              "text": "Er .................(möchten) keinen Kaffee trinken.",
+              "marks": null
+            },
+            {
+              "label": "10)",
+              "text": "...................(können) du malen?",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "Q4",
+          "text": "Ergänzen sie die Tabelle mit den richtigen Adjektivendungen.",
+          "marks": "1x12=12 Marks",
+          "table_markdown": "| | MASKULIN | FEMININ | NEUTRUM | PLURAL |\n|---|---|---|---|---|\n| NOMINATIV | der grün.... Tisch | die gelb..... Tasche | das blau...... Buch | die klein..... Brücken |\n| AKKUSATIV | den groß..... Sessel | die rot....... Tür | das schwarz....... Auto | die rot....... Äpfel |\n| DATIV | dem klein..... Balkon | der braun..... Fahrkarte | dem weiß...... Fenster | den rosa..... Blumen |",
+          "subquestions": []
+        },
+        {
+          "num": "Q5",
+          "text": "Bitte antworten Sie die Fragen.\n\nIch bin Julia und bin 16 Jahre alt. Ich habe einen Bruder. Er heißt Michael. Er ist 12. Wir wohnen mit unseren Eltern in München. München lieget in Bayern. Bayern ist ein schöner Staat im Süddeutschland. Mein Vater ist Ingenieur und meine Mutter ist Buchhalterin. Ich studiere Kunst. Ich mag malen. Michael besucht die Schule. Es ist in Klasse 6. Michael mag Mathematik. Unser Haus ist groß. Wir haben einen kleinen Garten. Jeden Abend spielen wir in dem Garten. Wir spielen Fußball.",
+          "marks": "2x4=8 Marks",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1)",
+              "text": "Wie alt sind Julia und Michael?",
+              "marks": null
+            },
+            {
+              "label": "2)",
+              "text": "Wo wohnen sie und was machen sie?",
+              "marks": null
+            },
+            {
+              "label": "3)",
+              "text": "Was machen ihre Eltern?",
+              "marks": null
+            },
+            {
+              "label": "4)",
+              "text": "Wo liegt Bayern?",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "7-12-16"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "f131d96fa8d1",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 01/Standard German Grammar I [slg 102].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-26T21:25:54",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd-Term Examination, 2016\n2016\nSchool of Languages\nM.A. Integrated (German), Semester I\nSLG-102\nStandard German Grammar-I\n3 Hours\n50\nSECTION A\nQ1. Diktat\nQ2. Bitte beschreiben Sie Ihr Klassenzimmer.\nSECTION B\nQ3. Konjugieren Sie das Modalverb und bitte ergänzen Sie die Lücke.\n1) Ich .................(können) Deutsch.\n2) Wir .................(wollen) Lieder singen.\n3) ................ (dürfen) Ich hereinkommen?\n4) Morgen habe ich eine Prüfung. Heute .................(müssen) Ich studieren.\n5) ...................(möchten) Sie was trinken?\n6) Ich .................(wollen) ein schönes Buch lesen.\n7) Hier .................(dürfen) man nicht rauchen.\n8) Er .................(sollen) sehr hart arbeiten.\n9) Er .................(möchten) keinen Kaffee trinken.\n10) ...................(können) du malen?\nQ4 Ergänzen sie die Tabelle mit den richtigen Adjektivendungen.\n| | MASKULIN | FEMININ | NEUTRUM | PLURAL |\n|---|---|---|---|---|\n| NOMINATIV | der grün.... Tisch | die gelb..... Tasche | das blau...... Buch | die klein..... Brücken |\n| AKKUSATIV | den groß..... Sessel | die rot....... Tür | das schwarz....... Auto | die rot....... Äpfel |\n| DATIV | dem klein..... Balkon | der braun..... Fahrkarte | dem weiß...... Fenster | den rosa..... Blumen |\nQ5 Bitte antworten Sie die Fragen.\n\nIch bin Julia und bin 16 Jahre alt. Ich habe einen Bruder. Er heißt Michael. Er ist 12. Wir wohnen mit unseren Eltern in München. München lieget in Bayern. Bayern ist ein schöner Staat im Süddeutschland. Mein Vater ist Ingenieur und meine Mutter ist Buchhalterin. Ich studiere Kunst. Ich mag malen. Michael besucht die Schule. Es ist in Klasse 6. Michael mag Mathematik. Unser Haus ist groß. Wir haben einen kleinen Garten. Jeden Abend spielen wir in dem Garten. Wir spielen Fußball.\n1) Wie alt sind Julia und Michael?\n2) Wo wohnen sie und was machen sie?\n3) Was machen ihre Eltern?\n4) Wo liegt Bayern?"
+}
