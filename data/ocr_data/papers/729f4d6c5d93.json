@@ -1,0 +1,180 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, 2015-16",
+  "academic_year": "2015-16",
+  "school_department": "School of Social Sciences",
+  "program": "M.Sc. Economics (Semester II)",
+  "course_code": "SSG-572 (II)",
+  "course_title": "Basics of Computer Applications II",
+  "time_allowed": "3 Hrs.",
+  "max_marks": "30",
+  "general_instructions": [
+    "Answer Any 6 Questions"
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": null,
+      "instructions": "[1×6=6 Marks]",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Define the term Network.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What is the attribute of any HTML tags?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What kind of classification method is K-means?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Define the term “Client-Server”?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "What is the use of <BR> tag in HTML?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "What is SUM() function in MS-Excel?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "How is binary search different from sequential search?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "Write various types of variables used in SPSS.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": null,
+      "instructions": "[3×4=12 Marks]",
+      "questions": [
+        {
+          "num": "9.",
+          "text": "What is the difference between supervised and unsupervised classification? Explain with an example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "Differentiate Peer to Peer computing and cloud computing. Give proper examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "11",
+          "text": "Explain any sorting method with an example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "12",
+          "text": "How can a negative number be represented in computer memory? Explain for binary numbers.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "13",
+          "text": "Explain how binary search can be applied to search the element 9 in given data:",
+          "marks": null,
+          "table_markdown": "| |4|31|17|39|12|3|10|8|52|\n|---|---|---|---|---|---|---|---|---|---|",
+          "subquestions": []
+        },
+        {
+          "num": "14",
+          "text": "Define various HTML tags applied to the text for enhancing the visual effect of text.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": null,
+      "instructions": "Answer Any 2 Questions [2×6=12 Marks]",
+      "questions": [
+        {
+          "num": "15",
+          "text": "Explain various types of Network topology. Draw appropriate diagrams.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "16",
+          "text": "How can data be sorted and filtered in MS-Excel? Explain with suitable example.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "17",
+          "text": "Create a home page of a University web site using HTML. Include appropriate content in the page.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "28/01/2016"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "729f4d6c5d93",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 02/Basics of Computer Applications II [ssg-572(II)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-27T12:37:18",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, 2015-16\n2015-16\nSchool of Social Sciences\nM.Sc. Economics (Semester II)\nSSG-572 (II)\nBasics of Computer Applications II\n3 Hrs.\n30\nAnswer Any 6 Questions\nSection A\n[1×6=6 Marks]\n1. Define the term Network.\n2. What is the attribute of any HTML tags?\n3. What kind of classification method is K-means?\n4. Define the term “Client-Server”?\n5. What is the use of <BR> tag in HTML?\n6. What is SUM() function in MS-Excel?\n7. How is binary search different from sequential search?\n8. Write various types of variables used in SPSS.\nSection B\n[3×4=12 Marks]\n9. What is the difference between supervised and unsupervised classification? Explain with an example.\n10 Differentiate Peer to Peer computing and cloud computing. Give proper examples.\n11 Explain any sorting method with an example.\n12 How can a negative number be represented in computer memory? Explain for binary numbers.\n13 Explain how binary search can be applied to search the element 9 in given data:\n| |4|31|17|39|12|3|10|8|52|\n|---|---|---|---|---|---|---|---|---|---|\n14 Define various HTML tags applied to the text for enhancing the visual effect of text.\nSection C\nAnswer Any 2 Questions [2×6=12 Marks]\n15 Explain various types of Network topology. Draw appropriate diagrams.\n16 How can data be sorted and filtered in MS-Excel? Explain with suitable example.\n17 Create a home page of a University web site using HTML. Include appropriate content in the page."
+}

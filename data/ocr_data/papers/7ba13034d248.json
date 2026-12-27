@@ -1,0 +1,166 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Semester Final Examination, Fourth Semester, 2014",
+  "academic_year": "2014",
+  "school_department": "School of Management",
+  "program": "MBA",
+  "course_code": "MMS 534",
+  "course_title": "Project Management and Entrepreneurship Development",
+  "time_allowed": "3 hrs",
+  "max_marks": "50 Marks",
+  "general_instructions": [
+    "Attempt all questions"
+  ],
+  "sections": [
+    {
+      "heading": "Section A",
+      "subheading": "[10 Marks]",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Question1",
+          "text": "Define Project Financing. What are five characteristics of Project Financing? How Project Appraisal takes place?",
+          "marks": "[5 Marks]",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "Question2",
+          "text": "What are some of the key environmental forces that have changed the way projects are managed? What has been the effect of these forces on the management of projects?",
+          "marks": "[5Marks]",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section B",
+      "subheading": "[20 Marks]",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Question3",
+          "text": "Explain the following .",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "Program for Software project Management",
+              "marks": "[5 Marks]"
+            },
+            {
+              "label": "b.",
+              "text": "Portfolio",
+              "marks": "[5 Marks]"
+            },
+            {
+              "label": "c.",
+              "text": "Project Life Cycle Phases in details",
+              "marks": "[5 Marks]"
+            },
+            {
+              "label": "d.",
+              "text": "Project Management Process in a Infrastructure project e.g. Road, Bridge",
+              "marks": "[5 Marks]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section C",
+      "subheading": "[20 Marks]",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "Question4",
+          "text": "Describe the following with examples:",
+          "marks": "(10 Marks)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "Common Personality Traits of an Entrepreneur",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Drone Entrepreneur",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "Fabian Entrepreneur",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "Entrepreneur Versus Intrapreneur",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Question5: WOMEN ENTREPRENEUR: A CASE STUDY.",
+      "subheading": "(10 Marks)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "",
+          "text": "Mrs. Renu gupta was an intelligent, creative and energetic woman. In spite of being an M.sc in chemistry, she was a homemaker. She wants to supplement her family income, but did not want to opt for a job. She met American who was interested in artificial jewelers. She got that jewellery done through local artisans and then showed them to the American fiestomer, who was highly appreciative. Later on few arrangements were made and Renu managed to get few orders from the Americans.\n\nAfter the success of one order, slowly she started expanding her business in global markets. Together with bank loans and money from friends and relatives, she floated in export markets. Besides jewellery, she tried her hand in cane furniture also. She discovered that there was less competition in case of cane furniture. She would hold exhibitions to sell out cane furniture's in domestic markets as well. Through observations, direct interactions with the customers and reading she formed practical ideas about the type that would appeal to western customers. Thus, slowly and gradually she could sell out in domestic as well as in global markets. Later on, she stopped taking part in exhibitions and thus did not allow anyone to see her designs. Only trusted employees were allowed to see the designs and since employees were happy and satisfied, there was no question of any breach of trust.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "1.",
+              "text": "Identify the working environment of Renu gupta.",
+              "marks": "(5)"
+            },
+            {
+              "label": "2.",
+              "text": "Identify the advantages of Renu gupta as a woman entrepreneur.",
+              "marks": "(5)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "location": "header",
+      "printed_text": "Fourth Semester,2014",
+      "corrected_text": "Fourth Semester, 2014",
+      "kind": "handwritten_override",
+      "likely_intent": "genuine_correction"
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "20/5/2014"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "minor_errata",
+    "score": 94,
+    "accounted_marks": 50,
+    "declared_max_marks": 50,
+    "header_errata": [
+      "'Fourth Semester,2014' corrected to 'Fourth Semester, 2014' in scan (header)"
+    ],
+    "warnings": []
+  },
+  "id": "7ba13034d248",
+  "source_path": "01_Question_Papers (PYQs)/School of Management/MBA/Semester 04/Project Management and Entrepreneurship Development [MMS-534(2014)].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-27T13:03:27",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nSemester Final Examination, Fourth Semester, 2014\n2014\nSchool of Management\nMBA\nMMS 534\nProject Management and Entrepreneurship Development\n3 hrs\n50 Marks\nAttempt all questions\nSection A\n[10 Marks]\nQuestion1 Define Project Financing. What are five characteristics of Project Financing? How Project Appraisal takes place?\nQuestion2 What are some of the key environmental forces that have changed the way projects are managed? What has been the effect of these forces on the management of projects?\nSection B\n[20 Marks]\nQuestion3 Explain the following .\na. Program for Software project Management\nb. Portfolio\nc. Project Life Cycle Phases in details\nd. Project Management Process in a Infrastructure project e.g. Road, Bridge\nSection C\n[20 Marks]\nQuestion4 Describe the following with examples:\n(a) Common Personality Traits of an Entrepreneur\n(b) Drone Entrepreneur\n(c) Fabian Entrepreneur\n(d) Entrepreneur Versus Intrapreneur\nQuestion5: WOMEN ENTREPRENEUR: A CASE STUDY.\n(10 Marks)\nMrs. Renu gupta was an intelligent, creative and energetic woman. In spite of being an M.sc in chemistry, she was a homemaker. She wants to supplement her family income, but did not want to opt for a job. She met American who was interested in artificial jewelers. She got that jewellery done through local artisans and then showed them to the American fiestomer, who was highly appreciative. Later on few arrangements were made and Renu managed to get few orders from the Americans.\n\nAfter the success of one order, slowly she started expanding her business in global markets. Together with bank loans and money from friends and relatives, she floated in export markets. Besides jewellery, she tried her hand in cane furniture also. She discovered that there was less competition in case of cane furniture. She would hold exhibitions to sell out cane furniture's in domestic markets as well. Through observations, direct interactions with the customers and reading she formed practical ideas about the type that would appeal to western customers. Thus, slowly and gradually she could sell out in domestic as well as in global markets. Later on, she stopped taking part in exhibitions and thus did not allow anyone to see her designs. Only trusted employees were allowed to see the designs and since employees were happy and satisfied, there was no question of any breach of trust.\n1. Identify the working environment of Renu gupta.\n2. Identify the advantages of Renu gupta as a woman entrepreneur."
+}

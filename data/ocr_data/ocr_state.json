@@ -11988,6 +11988,30 @@
       "questions": 5,
       "duration_sec": 1629.5,
       "updated_at": "2026-12-26T21:25:54"
+    },
+    "01_Question_Papers (PYQs)/Department of Economics/Semester 02/Basics of Computer Applications II [ssg-572(II)].pdf": {
+      "id": "729f4d6c5d93",
+      "sha256": "5abedc373396eaad",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 17,
+      "duration_sec": 1571.3,
+      "updated_at": "2026-12-27T12:37:18"
+    },
+    "01_Question_Papers (PYQs)/School of Management/MBA/Semester 04/Project Management and Entrepreneurship Development [MMS-534(2014)].pdf": {
+      "id": "7ba13034d248",
+      "sha256": "90f12bc869c27b48",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 5,
+      "duration_sec": 1569.9,
+      "updated_at": "2026-12-27T13:03:27"
     }
   }
 }
