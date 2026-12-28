@@ -1,0 +1,119 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, 2016, Semester VIII",
+  "academic_year": "2016",
+  "school_department": "School of Languages",
+  "program": "M.A Integrated (Chinese)",
+  "course_code": "SLC-412",
+  "course_title": "Selected Readings in Modern and Contemporary Chinese Literature-II",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Answer any five of the following questions."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION A",
+      "subheading": null,
+      "instructions": "Answer any five of the following questions. (Marks: 6X1=6)",
+      "questions": [
+        {
+          "num": "Q1.",
+          "text": "请把下列词语用汉语解释：（选五个）",
+          "marks": null,
+          "table_markdown": "| | |\n|---|---|\n| 1. | 说长道短 |\n| 2. | 禀性难移 |\n| 3. | 知足者常乐 |\n| 4. | 头晕眼花 |\n| 5. | 春江放舟 |\n| 6. | 一粒耗子屎坏掉一锅粥 |\n| 7. | 心甘情愿 |\n| 8. | 百看不厌 |\n| 9. | 贼风入耳 |\n| 10. | 是非模糊 |",
+          "subquestions": []
+        },
+        {
+          "num": "Q2.",
+          "text": "谁对谁说？（选五个）",
+          "marks": null,
+          "table_markdown": "| | |\n|---|---|\n| 一. | “。。。要知道，一个人对另一个人产生感情原没有什么可以非议的地方，她并没有伤害另一个人的生活。。。。” |\n| 二. | “我既然是个班主任老师，那么，他来了，我就开展工作吧。。。。” |\n| 三. | “你怎么能带走贫下中农的麦子？” |\n| 四. | “这是阶级斗争！他敢犯狂，我们就跟他斗！” |\n| 五. | “这本《牛虻》可不能说成是黄书。” |\n| 六. | “珊珊，要是你吃不准自己究竟要的是什么，我看你就是独身生活下去，也比糊里糊涂地嫁出去要好得多！” |\n| 七. | “别管人家的闲事吧！让我们耐心地等待着，等着那呼唤我们的人，即使等不到也不要糊里糊涂地结婚！不要担心这么一来独身生活会成为一种可怕的灾难。要知道，这兴许正是社会生活在文化、教养、趣味……等方面进化的一种表现！” |",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION B",
+      "subheading": "Attempt any three questions.",
+      "instructions": "(Marks: 3X6=18)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "简析《爱，是不能忘记的》中的爱情观。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "比较一下《班主任》中的典型人物，谢惠敏和宋宝琦。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "简析《爱，是不能忘记的》中的母亲与女儿关系。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "请谈谈围绕《牛虻》这本小说出现的冲突。张老师怎么处理这种问题？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "简析《班主任》中的张俊石人物形象。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "“别管人家的闲事吧！让我们耐心地等待着，等着那呼唤我们的人，即使等不到也不要糊里糊涂地结婚！不要担心这么一来独身生活会成为一种可怕的灾难。要知道，这兴许正是社会生活在文化、教养、趣味……等等方面进化的一种表现！”这句话谁对谁说？这句话有什么社会意义？",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "请谈谈《班主任》的中心思想。",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "30-3-2016"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 24,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 24 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "f8a618db4435",
+  "source_path": "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 08/Selected Reading in Modern and Contemporary Chinese Literature-II [slc-412(30.3.2016)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-28T10:19:57",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2016, Semester VIII\n2016\nSchool of Languages\nM.A Integrated (Chinese)\nSLC-412\nSelected Readings in Modern and Contemporary Chinese Literature-II\n2 Hours\n30\nAnswer any five of the following questions.\nSECTION A\nAnswer any five of the following questions. (Marks: 6X1=6)\nQ1. 请把下列词语用汉语解释：（选五个）\n| | |\n|---|---|\n| 1. | 说长道短 |\n| 2. | 禀性难移 |\n| 3. | 知足者常乐 |\n| 4. | 头晕眼花 |\n| 5. | 春江放舟 |\n| 6. | 一粒耗子屎坏掉一锅粥 |\n| 7. | 心甘情愿 |\n| 8. | 百看不厌 |\n| 9. | 贼风入耳 |\n| 10. | 是非模糊 |\nQ2. 谁对谁说？（选五个）\n| | |\n|---|---|\n| 一. | “。。。要知道，一个人对另一个人产生感情原没有什么可以非议的地方，她并没有伤害另一个人的生活。。。。” |\n| 二. | “我既然是个班主任老师，那么，他来了，我就开展工作吧。。。。” |\n| 三. | “你怎么能带走贫下中农的麦子？” |\n| 四. | “这是阶级斗争！他敢犯狂，我们就跟他斗！” |\n| 五. | “这本《牛虻》可不能说成是黄书。” |\n| 六. | “珊珊，要是你吃不准自己究竟要的是什么，我看你就是独身生活下去，也比糊里糊涂地嫁出去要好得多！” |\n| 七. | “别管人家的闲事吧！让我们耐心地等待着，等着那呼唤我们的人，即使等不到也不要糊里糊涂地结婚！不要担心这么一来独身生活会成为一种可怕的灾难。要知道，这兴许正是社会生活在文化、教养、趣味……等方面进化的一种表现！” |\nSECTION B\nAttempt any three questions.\n(Marks: 3X6=18)\n1. 简析《爱，是不能忘记的》中的爱情观。\n2. 比较一下《班主任》中的典型人物，谢惠敏和宋宝琦。\n3. 简析《爱，是不能忘记的》中的母亲与女儿关系。\n4. 请谈谈围绕《牛虻》这本小说出现的冲突。张老师怎么处理这种问题？\n5. 简析《班主任》中的张俊石人物形象。\n6. “别管人家的闲事吧！让我们耐心地等待着，等着那呼唤我们的人，即使等不到也不要糊里糊涂地结婚！不要担心这么一来独身生活会成为一种可怕的灾难。要知道，这兴许正是社会生活在文化、教养、趣味……等等方面进化的一种表现！”这句话谁对谁说？这句话有什么社会意义？\n7. 请谈谈《班主任》的中心思想。"
+}

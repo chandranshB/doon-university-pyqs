@@ -1,0 +1,146 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Examination, First Semester, 2015",
+  "academic_year": "2015",
+  "school_department": "School of Physical Sciences",
+  "program": "M.Sc.",
+  "course_code": "MAG-102",
+  "course_title": "Finite Element Method",
+  "time_allowed": "3 Hours",
+  "max_marks": "100",
+  "general_instructions": [
+    "Attempt all questions from Sections A."
+  ],
+  "sections": [
+    {
+      "heading": "Section: A (5 × 4 = 20 Marks)",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "(1)",
+          "text": "Write the Forward approximation formula for $\\frac{du}{dx}$ and $\\frac{d^2u}{dx^2}$ at $x = x_i$.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "(2)",
+          "text": "Write down the Crank-Nicholson formula to solve $\\frac{\\partial u}{\\partial t} = \\frac{\\partial^2u}{\\partial u^2}$.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "(3)",
+          "text": "Consider the differential equation defined on [0,1] with its boundary conditions (which represents a diffusion-reaction equation in chemistry) given by $\\frac{d^2y}{dx^2} + \\frac{dy}{dx} - y = 0, y'(0) = 0, y(1) = 1$. By choosing $\\phi_1(x) = 1$ and $\\phi_2(x) = (1 - x^2)$ as the basis function, find the weighted residual R(x).",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "(4)",
+          "text": "For the two-point BVP $u''(x) = f(x), 0 < x < 1, u(0) = 0, u(1) = 0$, construct a variational or weak formulation.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "(5)",
+          "text": "Write the formula for the shape functions, $\\phi_1(x)$ and $\\phi_2(x)$ shown in following figure",
+          "marks": null,
+          "subquestions": [],
+          "figures": [
+            {
+              "path": "data/ocr_data/figures/357345bf0fb2_p1_f1.jpg",
+              "caption": "Shape functions diagram"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Section: B (10 × 4 = 40 Marks)",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "(1)",
+          "text": "Apply collocation method to solve the BVP $\\frac{d^2y}{dx^2} - y = 0, y(0) = 0, y(1) = 1$ by taking $\\phi_1(x) = x(1-x), \\phi_2(x) = x^2(1-x)$ and $\\phi_3(x) = x^3(1-x)$.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "(2)",
+          "text": "Solve the BVP of (1) by Galerkin method and taking only $\\phi_1(x)$ and $\\phi_2(x)$ as the basis functions.",
+          "marks": null,
+          "subquestions": []
+        },
+        {
+          "num": "(3)",
+          "text": "By Cranck-Nicholson method solve the equation",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(4)",
+          "text": "Suppose the weighted residual for a BVP is given by",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Section: C (20 x 2 = 40 Marks)",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "(1)",
+          "text": "Solve",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(2)",
+          "text": "Using the five point formula",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "(3)",
+          "text": "Solve the BVP",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": true,
+  "diagram_notes": [
+    "Figure showing shape functions $\\phi_1(x)$, $\\phi_2(x)$, and $\\phi_3(x)$ with nodes at x=0, x=h, x=2h."
+  ],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "16/12/2015"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 100,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "357345bf0fb2",
+  "source_path": "01_Question_Papers (PYQs)/Department of Mathematics/M.Sc- Integrated Mathematics/Semester 01/Finite Element Method [mag-102].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-28T10:47:41",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, First Semester, 2015\n2015\nSchool of Physical Sciences\nM.Sc.\nMAG-102\nFinite Element Method\n3 Hours\n100\nAttempt all questions from Sections A.\nSection: A (5 × 4 = 20 Marks)\n(1) Write the Forward approximation formula for $\\frac{du}{dx}$ and $\\frac{d^2u}{dx^2}$ at $x = x_i$.\n(2) Write down the Crank-Nicholson formula to solve $\\frac{\\partial u}{\\partial t} = \\frac{\\partial^2u}{\\partial u^2}$.\n(3) Consider the differential equation defined on [0,1] with its boundary conditions (which represents a diffusion-reaction equation in chemistry) given by $\\frac{d^2y}{dx^2} + \\frac{dy}{dx} - y = 0, y'(0) = 0, y(1) = 1$. By choosing $\\phi_1(x) = 1$ and $\\phi_2(x) = (1 - x^2)$ as the basis function, find the weighted residual R(x).\n(4) For the two-point BVP $u''(x) = f(x), 0 < x < 1, u(0) = 0, u(1) = 0$, construct a variational or weak formulation.\n(5) Write the formula for the shape functions, $\\phi_1(x)$ and $\\phi_2(x)$ shown in following figure\nSection: B (10 × 4 = 40 Marks)\n(1) Apply collocation method to solve the BVP $\\frac{d^2y}{dx^2} - y = 0, y(0) = 0, y(1) = 1$ by taking $\\phi_1(x) = x(1-x), \\phi_2(x) = x^2(1-x)$ and $\\phi_3(x) = x^3(1-x)$.\n(2) Solve the BVP of (1) by Galerkin method and taking only $\\phi_1(x)$ and $\\phi_2(x)$ as the basis functions.\n(3) By Cranck-Nicholson method solve the equation\n(4) Suppose the weighted residual for a BVP is given by\nSection: C (20 x 2 = 40 Marks)\n(1) Solve\n(2) Using the five point formula\n(3) Solve the BVP"
+}

@@ -12036,6 +12036,30 @@
       "questions": 16,
       "duration_sec": 1758.5,
       "updated_at": "2026-12-28T03:10:09"
+    },
+    "01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 08/Selected Reading in Modern and Contemporary Chinese Literature-II [slc-412(30.3.2016)].pdf": {
+      "id": "f8a618db4435",
+      "sha256": "4aa847f50649e7a5",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 9,
+      "duration_sec": 1617.2,
+      "updated_at": "2026-12-28T10:19:57"
+    },
+    "01_Question_Papers (PYQs)/Department of Mathematics/M.Sc- Integrated Mathematics/Semester 01/Finite Element Method [mag-102].pdf": {
+      "id": "357345bf0fb2",
+      "sha256": "f46b53987998bb75",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 12,
+      "duration_sec": 1663.5,
+      "updated_at": "2026-12-28T10:47:41"
     }
   }
 }
