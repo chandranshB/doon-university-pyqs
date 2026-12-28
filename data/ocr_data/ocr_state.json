@@ -12012,6 +12012,30 @@
       "questions": 5,
       "duration_sec": 1569.9,
       "updated_at": "2026-12-27T13:03:27"
+    },
+    "01_Question_Papers (PYQs)/Department of Economics/Semester 03/Statistical Methods (practical)-III [SSEI 215 Practical (III)].pdf": {
+      "id": "409c99c21a53",
+      "sha256": "214269e9a05d8cc0",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 4,
+      "duration_sec": 1545.1,
+      "updated_at": "2026-12-28T02:40:50"
+    },
+    "01_Question_Papers (PYQs)/Department of Physics/M.Sc- Integrated Physics/Semester 02/Electricity and Magnetism [PHC 151].pdf": {
+      "id": "fd708fa34673",
+      "sha256": "5e7a8d43da5b794f",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 16,
+      "duration_sec": 1758.5,
+      "updated_at": "2026-12-28T03:10:09"
     }
   }
 }

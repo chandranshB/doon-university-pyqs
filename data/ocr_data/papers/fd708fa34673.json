@@ -1,0 +1,236 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Second Semester, 2016-17",
+  "academic_year": "2016-17",
+  "school_department": "School of Physical Sciences",
+  "program": "Core Physics test paper of 5 Years (Integrated) MSc Programmes",
+  "course_code": "PHC-151",
+  "course_title": "Electricity & Magnetism",
+  "time_allowed": "2Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt All Questions from Sections A, B, C."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Marks: 1 X 6 =6)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Define static and dynamic resistance.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "State Kirchhoff's current law.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "By saying that the electrostatic field is conservative, we do not mean that",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "It is the gradient of a scalar function (V.V)",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Its circulation is identically zero",
+              "marks": null
+            },
+            {
+              "label": "(c)",
+              "text": "The work done in a closed path inside the field is zero",
+              "marks": null
+            },
+            {
+              "label": "(d)",
+              "text": "The potential difference between any two points is zero",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "4.",
+          "text": "The dielectric constant of a polar dielectric (a) higher (b) smaller (d) same as that of a non polar molecule.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Why is the Electric field inside a conductor zero?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Why are electric field lines perpendicular to the surface of the conductor?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Marks: 12)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "7.",
+          "text": "Draw frequency-versus current for parallel LCR resonant network. Write expression for its admittance.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "A series RC circuit have C = 10µF, R=120 Ω and V= 100V at 50 Hz. Calculate phase, current and power in the circuit.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9.",
+          "text": "Using superposition theorem, determine current in 3 Ω resistance.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [],
+          "figures": [
+            {
+              "path": "data/ocr_data/figures/fd708fa34673_p1_f1.jpg",
+              "caption": "Circuit diagram for superposition theorem problem"
+            }
+          ]
+        },
+        {
+          "num": "10.",
+          "text": "For following circuit, what should be value of RL for maximum power transfer and calculate the value of power for the following circuit.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [],
+          "figures": [
+            {
+              "path": "data/ocr_data/figures/fd708fa34673_p1_f2.jpg",
+              "caption": "Circuit diagram for maximum power transfer problem"
+            }
+          ]
+        },
+        {
+          "num": "11.",
+          "text": "What is an isolated conductor? Derive the capacitance of an isolated spherical conductor of radius 2R and charge Q/4.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "12.",
+          "text": "Explain the behaviour of a dielectric material when it is placed in a uniform electric field between the two plates of a capacitor.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Marks: 12)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "13.",
+          "text": "Derive the expression for Gauss’s law. What are the two forms of the law?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "14.",
+          "text": "Derive the Electric field for a spherical shell of inner radius a and outer radius b, using Gauss law for the following three regions:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "r < a",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "a < r < b",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "r > b",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "15.",
+          "text": "Solve the following:",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "The potential of a certain charge configuration is expressed by V = 2x + 12y² + 2yz. Find the electric field intensity at (2, 2, 1).",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Suppose a point charge +q is held at a distance d above an infinite grounded conducting plane connected to earth.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "16.",
+          "text": "How uniqueness theorem is applied for conductors. Differentiate between Poisson’s and Laplace equation. How does Poisson’s equation behave for a conductor?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": true,
+  "diagram_notes": [
+    "Figure 1: Circuit diagram with two voltage sources (30V and 24V) and resistors (6Ω, 12Ω, 3Ω).",
+    "Figure 2: Circuit diagram with a voltage source (16V), resistors (6Ω, 3Ω, 2Ω), and load resistor RL."
+  ],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "23/3/17"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "fd708fa34673",
+  "source_path": "01_Question_Papers (PYQs)/Department of Physics/M.Sc- Integrated Physics/Semester 02/Electricity and Magnetism [PHC 151].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-28T03:10:09",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Second Semester, 2016-17\n2016-17\nSchool of Physical Sciences\nCore Physics test paper of 5 Years (Integrated) MSc Programmes\nPHC-151\nElectricity & Magnetism\n2Hours\n30\nAttempt All Questions from Sections A, B, C.\nSECTION: A\n(Marks: 1 X 6 =6)\n1. Define static and dynamic resistance.\n2. State Kirchhoff's current law.\n3. By saying that the electrostatic field is conservative, we do not mean that\n(a) It is the gradient of a scalar function (V.V)\n(b) Its circulation is identically zero\n(c) The work done in a closed path inside the field is zero\n(d) The potential difference between any two points is zero\n4. The dielectric constant of a polar dielectric (a) higher (b) smaller (d) same as that of a non polar molecule.\n5. Why is the Electric field inside a conductor zero?\n6. Why are electric field lines perpendicular to the surface of the conductor?\nSECTION: B\n(Marks: 12)\n7. Draw frequency-versus current for parallel LCR resonant network. Write expression for its admittance.\n8. A series RC circuit have C = 10µF, R=120 Ω and V= 100V at 50 Hz. Calculate phase, current and power in the circuit.\n9. Using superposition theorem, determine current in 3 Ω resistance.\n10. For following circuit, what should be value of RL for maximum power transfer and calculate the value of power for the following circuit.\n11. What is an isolated conductor? Derive the capacitance of an isolated spherical conductor of radius 2R and charge Q/4.\n12. Explain the behaviour of a dielectric material when it is placed in a uniform electric field between the two plates of a capacitor.\nSECTION: C\n(Marks: 12)\n13. Derive the expression for Gauss’s law. What are the two forms of the law?\n14. Derive the Electric field for a spherical shell of inner radius a and outer radius b, using Gauss law for the following three regions:\na. r < a\nb. a < r < b\nc. r > b\n15. Solve the following:\n(a) The potential of a certain charge configuration is expressed by V = 2x + 12y² + 2yz. Find the electric field intensity at (2, 2, 1).\n(b) Suppose a point charge +q is held at a distance d above an infinite grounded conducting plane connected to earth.\n16. How uniqueness theorem is applied for conductors. Differentiate between Poisson’s and Laplace equation. How does Poisson’s equation behave for a conductor?"
+}

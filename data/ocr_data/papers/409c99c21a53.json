@@ -1,0 +1,111 @@
+{
+  "has_university_crest": false,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Final Semester Examination, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Social Sciences",
+  "program": "Msc.Economics Integrated (Third Semester)",
+  "course_code": "SSEI-215 Statistical Methods (Practical) III",
+  "course_title": "Statistical Methods (Practical) III",
+  "time_allowed": "1 Hour",
+  "max_marks": "15",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": "(Set B)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "With the following data calculate the value of",
+          "marks": null,
+          "table_markdown": "| X | 3 | 4 | 5 | 8 | 7 | 9 | 6 | 2 | 1 |\n| Y | 5 | 3 | 4 | 7 | 8 | 7 | 6 | 9 | 2 |",
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Mean",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Standard Deviation",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Range",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "Quartile Deviation",
+              "marks": null
+            },
+            {
+              "label": "e)",
+              "text": "β1 & β2",
+              "marks": null
+            },
+            {
+              "label": "f)",
+              "text": "Correlation between X and Y. Interpret the values",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2.",
+          "text": "Ten students were given intensive coaching for a month in statistics. The scores were obtained in test 1 and test 5. Does the score from test 1 to test 5 shows an improvement? Test at 5% level of significance. Also mention the p value. Test the hypothesis and interpret whether you will accept or reject H0?",
+          "marks": null,
+          "table_markdown": "| S. No. | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |\n| Marks in 1st test | 50 | 52 | 53 | 60 | 65 | 67 | 48 | 69 | 72 | 80 |\n| Marks in 5th Test | 65 | 55 | 65 | 65 | 60 | 67 | 49 | 82 | 74 | 86 |",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": null,
+      "subheading": "(Set A)",
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "A group of 5 patients is treated with medicine A weight 42, 39, 48, 60 and 41 kg. A group of another 7 people from the same hospital with medicine B weight 38, 42, 56, 64, 68, 69 and 62 kg . Do you agree with the claim that the medicine B increases the weight significantly? Construct a null hypothesis and test at 5 L.O.S. Interpret the values of the test and mention whether you will accept or reject the null hypothesis and why?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "A salesman is expected to effect an average sales of Rs. 3500. A sample test revealed that a particular salesman had made the following sales Rs.3700, Rs.2500, Rs.5200, Rs.3000 and Rs.2000. Using 0.05 L.O.S, conclude whether his work is below standard or not? Construct the null hypothesis and mention whether you accept or reject the null hypothesis?How? Also calculate the descriptive statistics for the data.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "17/12/16"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 15,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "409c99c21a53",
+  "source_path": "01_Question_Papers (PYQs)/Department of Economics/Semester 03/Statistical Methods (practical)-III [SSEI 215 Practical (III)].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-28T02:40:50",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nFinal Semester Examination, 2016\n2016\nSchool of Social Sciences\nMsc.Economics Integrated (Third Semester)\nSSEI-215 Statistical Methods (Practical) III\nStatistical Methods (Practical) III\n1 Hour\n15\n(Set B)\n1. With the following data calculate the value of\n| X | 3 | 4 | 5 | 8 | 7 | 9 | 6 | 2 | 1 |\n| Y | 5 | 3 | 4 | 7 | 8 | 7 | 6 | 9 | 2 |\na) Mean\nb) Standard Deviation\nc) Range\nd) Quartile Deviation\ne) β1 & β2\nf) Correlation between X and Y. Interpret the values\n2. Ten students were given intensive coaching for a month in statistics. The scores were obtained in test 1 and test 5. Does the score from test 1 to test 5 shows an improvement? Test at 5% level of significance. Also mention the p value. Test the hypothesis and interpret whether you will accept or reject H0?\n| S. No. | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |\n| Marks in 1st test | 50 | 52 | 53 | 60 | 65 | 67 | 48 | 69 | 72 | 80 |\n| Marks in 5th Test | 65 | 55 | 65 | 65 | 60 | 67 | 49 | 82 | 74 | 86 |\n(Set A)\n1. A group of 5 patients is treated with medicine A weight 42, 39, 48, 60 and 41 kg. A group of another 7 people from the same hospital with medicine B weight 38, 42, 56, 64, 68, 69 and 62 kg . Do you agree with the claim that the medicine B increases the weight significantly? Construct a null hypothesis and test at 5 L.O.S. Interpret the values of the test and mention whether you will accept or reject the null hypothesis and why?\n2. A salesman is expected to effect an average sales of Rs. 3500. A sample test revealed that a particular salesman had made the following sales Rs.3700, Rs.2500, Rs.5200, Rs.3000 and Rs.2000. Using 0.05 L.O.S, conclude whether his work is below standard or not? Construct the null hypothesis and mention whether you accept or reject the null hypothesis?How? Also calculate the descriptive statistics for the data."
+}
