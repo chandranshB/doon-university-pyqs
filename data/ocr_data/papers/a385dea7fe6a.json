@@ -1,0 +1,138 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Languages",
+  "program": "M.A. integrated Semester IV",
+  "course_code": "SLS-210",
+  "course_title": "Latin America: History and Culture II (Colonization till date) (in English)",
+  "time_allowed": "2 hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": null,
+      "instructions": "(8)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Who fought for the independence of Venezuela and several other countries?",
+          "marks": "1",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "What are Encomienda & Haciendas? Explain briefly.",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Explain the social structure of Latin America?",
+          "marks": "2",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Name five important Leaders of Independence revolutions for Latin-America.",
+          "marks": "1",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "Who was Toussaint L'Ouverture and how was he important to the struggle for independence?",
+          "marks": "1",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "Known today as the \"Father of Mexican Independence\", _______________ gathered an army of Indians to fight against the Spanish for the control of Mexico.",
+          "marks": "1",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": null,
+      "instructions": "(4+4=8)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What was the Monroe Doctrine? What were the 'true' reasons behind the doctrine?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Why did the Latin American countries take a much longer time to develop 50 years after independence compared to where the United States or India were 50 years after their independence?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": null,
+      "instructions": "(7+7=14)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Why did the Spanish Monarchy lose control of most of its American domains between 1810 and 1825? Be sure to discuss the problems of the Spanish royal government, the major independence movements in the Americas & all the possible reasons for the revolutions. Your essay will be evaluated on your responses to each of these issues.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Why did the caudillo emerge as the typical political leader in Spanish America in the early independence period? Illustrate your thesis with several examples.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "What were the major causes of instability in post-independence Latin American politics in the 19th century?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "4 Apr 2016"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 19,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 19 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "a385dea7fe6a",
+  "source_path": "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 04/Latin America _ History and Culture-II [sls-210].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-29T04:10:04",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination, 2016\n2016\nSchool of Languages\nM.A. integrated Semester IV\nSLS-210\nLatin America: History and Culture II (Colonization till date) (in English)\n2 hours\n30\nSECTION: A\n(8)\n1. Who fought for the independence of Venezuela and several other countries?\n2. What are Encomienda & Haciendas? Explain briefly.\n3. Explain the social structure of Latin America?\n4. Name five important Leaders of Independence revolutions for Latin-America.\n5. Who was Toussaint L'Ouverture and how was he important to the struggle for independence?\n6. Known today as the \"Father of Mexican Independence\", _______________ gathered an army of Indians to fight against the Spanish for the control of Mexico.\nSECTION: B\n(4+4=8)\n1. What was the Monroe Doctrine? What were the 'true' reasons behind the doctrine?\n2. Why did the Latin American countries take a much longer time to develop 50 years after independence compared to where the United States or India were 50 years after their independence?\nSECTION: C\n(7+7=14)\n1. Why did the Spanish Monarchy lose control of most of its American domains between 1810 and 1825? Be sure to discuss the problems of the Spanish royal government, the major independence movements in the Americas & all the possible reasons for the revolutions. Your essay will be evaluated on your responses to each of these issues.\n2. Why did the caudillo emerge as the typical political leader in Spanish America in the early independence period? Illustrate your thesis with several examples.\n3. What were the major causes of instability in post-independence Latin American politics in the 19th century?"
+}
