@@ -1,0 +1,111 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "End Semester Exam 2016, B.A(5th Semester)",
+  "academic_year": "2016",
+  "school_department": null,
+  "program": "B.A",
+  "course_code": "SLG - 301",
+  "course_title": "History of German Literature - 1",
+  "time_allowed": "3 hrs",
+  "max_marks": "50",
+  "general_instructions": [
+    "Bitte beantworten Sie alle Fragen."
+  ],
+  "sections": [
+    {
+      "heading": "Teil A :",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Eine Rose gebrochen, ehe der Sturm sie entblättert von Emilia Galotti. Wie kann man das interpretieren? Welches Motiv könnte der Vater am Ende haben, als er seine Tochter Emilia ermordet?",
+          "marks": "(15*1= 15)",
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Teil B :",
+      "subheading": null,
+      "instructions": "Beantworten Sie nur zwei Fragen in Ihren eigenen Worten! (jeweils mindestens 100 Wörter)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Das Herz schlägt schneller, als unser Kopf denkt, welche literarische Epoche passt Ihrer Meinung nach zu dieser Zeile? Erläutern Sie die entsprechende Epoche und die Merkmalen ?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "Worum geht es in der Ballade Der Fischer von Goethe?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Charakterisieren Sie die Hauptfigur von dem Briefroman die Leiden des jungen Werthers! Warum hat er am Ende Freitod ausgewählt?",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "Teil C:",
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Bitte, analysieren Sie diese naturmagische Ballade Der Erlkönig/dieses Gedicht Heidenröslein mit Rücksicht auf inhaltliche und formale Aspekte in ihren eigenen Worten!",
+          "marks": "( 15*1=15)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "",
+          "text": "\"Mein Vater, mein Vater, und hörest du nicht,\nWas Erlenkönig mir leise verspricht?\" –\n\"Sei ruhig, bleibe ruhig, mein Kind;\nIn dürren Blättern säuselt der Wind.\" –\n\n\"Willst, feiner Knabe, du mit mir gehn?\nMeine Töchter sollen dich warten schön;\nMeine Töchter führen den nächtlichen Reihn,\nUnd wiegen und tanzen und singen dich ein.\" –\n\n\"Mein Vater, mein Vater, und siehst du nicht dort\nErlkönigs Töchter am düstern Ort?\" –\n\"Mein Sohn, mein Sohn, ich seh' es genau:\nEs scheinen die alten Weiden so grau.\"\n\n\"Ich liebe dich, mich reizt deine schöne Gestalt;\nUnd bist du nicht willig, so brauch' ich Gewalt.\" –\n\"Mein Vater, mein Vater, jetzt faßt er mich an!\nErlkönig hat mir ein Leids getan!\" –\n\nDem Vater grauset's, er reitet geschwind,\nEr hält in Armen das ächzende Kind,\nErreicht den Hof mit Müh' und Not;\nIn seinen Armen das Kind war tot.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "",
+          "text": "Oder\n\nHeidenröslein\nSah ein Knab' ein Röslein stehn,\nRöslein auf der Heiden,\nWar so jung und morgenschön,\nLief er schnell es nah zu sehn,\nSah's mit vielen Freuden.\nRöslein, Röslein, Röslein rot,\nRöslein auf der Heiden.\n\nKnabe sprach: \"Ich breche dich,\nRöslein auf der Heiden.\"\nRöslein sprach: \"Ich steche dich,\nDass du ewig denkst an mich,\nUnd ich will's nicht leiden.\"\nRöslein, Röslein, Röslein rot,\nRöslein auf der Heiden.\n\nUnd der wilde Knabe brach\n's Röslein auf der Heiden;\nRöslein wehrte sich und stach,\nHalf ihr doch kein Weh und Ach,\nMusste es eben leiden.\nRöslein, Röslein, Röslein rot,\nRöslein auf der Heiden.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "6/12/16",
+    "..................................-->>@ Alles Gute! @<<--................................"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 130,
+    "declared_max_marks": 50,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "2d59cd08150b",
+  "source_path": "01_Question_Papers (PYQs)/Department of German Studies/Semester 05/History of German Literature-I [slg 301].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-29T20:02:10",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Exam 2016, B.A(5th Semester)\n2016\nB.A\nSLG - 301\nHistory of German Literature - 1\n3 hrs\n50\nBitte beantworten Sie alle Fragen.\nTeil A :\n1. Eine Rose gebrochen, ehe der Sturm sie entblättert von Emilia Galotti. Wie kann man das interpretieren? Welches Motiv könnte der Vater am Ende haben, als er seine Tochter Emilia ermordet?\nTeil B :\nBeantworten Sie nur zwei Fragen in Ihren eigenen Worten! (jeweils mindestens 100 Wörter)\n1. Das Herz schlägt schneller, als unser Kopf denkt, welche literarische Epoche passt Ihrer Meinung nach zu dieser Zeile? Erläutern Sie die entsprechende Epoche und die Merkmalen ?\n2. Worum geht es in der Ballade Der Fischer von Goethe?\n3. Charakterisieren Sie die Hauptfigur von dem Briefroman die Leiden des jungen Werthers! Warum hat er am Ende Freitod ausgewählt?\nTeil C:\n1. Bitte, analysieren Sie diese naturmagische Ballade Der Erlkönig/dieses Gedicht Heidenröslein mit Rücksicht auf inhaltliche und formale Aspekte in ihren eigenen Worten!\n\"Mein Vater, mein Vater, und hörest du nicht,\nWas Erlenkönig mir leise verspricht?\" –\n\"Sei ruhig, bleibe ruhig, mein Kind;\nIn dürren Blättern säuselt der Wind.\" –\n\n\"Willst, feiner Knabe, du mit mir gehn?\nMeine Töchter sollen dich warten schön;\nMeine Töchter führen den nächtlichen Reihn,\nUnd wiegen und tanzen und singen dich ein.\" –\n\n\"Mein Vater, mein Vater, und siehst du nicht dort\nErlkönigs Töchter am düstern Ort?\" –\n\"Mein Sohn, mein Sohn, ich seh' es genau:\nEs scheinen die alten Weiden so grau.\"\n\n\"Ich liebe dich, mich reizt deine schöne Gestalt;\nUnd bist du nicht willig, so brauch' ich Gewalt.\" –\n\"Mein Vater, mein Vater, jetzt faßt er mich an!\nErlkönig hat mir ein Leids getan!\" –\n\nDem Vater grauset's, er reitet geschwind,\nEr hält in Armen das ächzende Kind,\nErreicht den Hof mit Müh' und Not;\nIn seinen Armen das Kind war tot.\nOder\n\nHeidenröslein\nSah ein Knab' ein Röslein stehn,\nRöslein auf der Heiden,\nWar so jung und morgenschön,\nLief er schnell es nah zu sehn,\nSah's mit vielen Freuden.\nRöslein, Röslein, Röslein rot,\nRöslein auf der Heiden.\n\nKnabe sprach: \"Ich breche dich,\nRöslein auf der Heiden.\"\nRöslein sprach: \"Ich steche dich,\nDass du ewig denkst an mich,\nUnd ich will's nicht leiden.\"\nRöslein, Röslein, Röslein rot,\nRöslein auf der Heiden.\n\nUnd der wilde Knabe brach\n's Röslein auf der Heiden;\nRöslein wehrte sich und stach,\nHalf ihr doch kein Weh und Ach,\nMusste es eben leiden.\nRöslein, Röslein, Röslein rot,\nRöslein auf der Heiden."
+}

@@ -12108,6 +12108,30 @@
       "questions": 11,
       "duration_sec": 1779.6,
       "updated_at": "2026-12-29T12:39:30"
+    },
+    "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 01/Statistic and Computer Applications [ees-524].pdf": {
+      "id": "423dac80b160",
+      "sha256": "6406816377ad2b13",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 15,
+      "duration_sec": 1454.2,
+      "updated_at": "2026-12-29T19:37:39"
+    },
+    "01_Question_Papers (PYQs)/Department of German Studies/Semester 05/History of German Literature-I [slg 301].pdf": {
+      "id": "2d59cd08150b",
+      "sha256": "42d3705f423e6fbe",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 7,
+      "duration_sec": 1470.4,
+      "updated_at": "2026-12-29T20:02:10"
     }
   }
 }

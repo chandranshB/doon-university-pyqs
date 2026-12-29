@@ -1,0 +1,152 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Term Examination, First Semester, 2012",
+  "academic_year": "2012",
+  "school_department": "School of Environment & Natural Resources",
+  "program": "M.Sc. Environmental Science (EVS & NRM)",
+  "course_code": "EES – 524",
+  "course_title": "Statistics & Computer Applications",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "All questions are compulsory. Answer in the space provided."
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "subheading": null,
+      "instructions": null,
+      "questions": [
+        {
+          "num": "1.",
+          "text": "The distribution used when there are two outcomes of an experiment is the",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "2.",
+          "text": "The probability of obtaining a sum of 6 when two dice are thrown is ____________",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "The error committed when a false null hypothesis is accepted is known as the",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "If the total number of observations in testing the significance of differences amongst three populations is 39, the degrees of freedom due to error are ____________",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "5.",
+          "text": "The entity that represents the value having maximum frequency is known as",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "6.",
+          "text": "In an experiment designed to test the efficacy of feed on milk production, total yield from 12 cows was measured before and after the feed was given. The test used to test the hypothesis is ____________",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "7.",
+          "text": "The design used when there is a one-sided gradient in the experimental area is",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "8.",
+          "text": "The events which do not affect the outcome of each other are known as",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "9.",
+          "text": "The standard deviation of a binomial distribution with parameters n = 18 and p = 0.23 is ____________",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "10",
+          "text": "The set of all possible outcomes of an experiment is known as",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "11",
+          "text": "Hypotheses are expressed in terms of",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "12",
+          "text": "The observations are said to be in scale when the relation 'greater or less than' exists but it is not known by how much.",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "13",
+          "text": "The parameters of a normal distribution are",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "14",
+          "text": "The mean of a Standard Normal Variate is and variance is",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "15",
+          "text": "The test-statistic used to test the significance of means of three of more treatments is",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "29/10/2012"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 0,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "423dac80b160",
+  "source_path": "01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 01/Statistic and Computer Applications [ees-524].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-29T19:37:39",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Term Examination, First Semester, 2012\n2012\nSchool of Environment & Natural Resources\nM.Sc. Environmental Science (EVS & NRM)\nEES – 524\nStatistics & Computer Applications\n2 Hours\n30\nAll questions are compulsory. Answer in the space provided.\n1. The distribution used when there are two outcomes of an experiment is the\n2. The probability of obtaining a sum of 6 when two dice are thrown is ____________\n3. The error committed when a false null hypothesis is accepted is known as the\n4. If the total number of observations in testing the significance of differences amongst three populations is 39, the degrees of freedom due to error are ____________\n5. The entity that represents the value having maximum frequency is known as\n6. In an experiment designed to test the efficacy of feed on milk production, total yield from 12 cows was measured before and after the feed was given. The test used to test the hypothesis is ____________\n7. The design used when there is a one-sided gradient in the experimental area is\n8. The events which do not affect the outcome of each other are known as\n9. The standard deviation of a binomial distribution with parameters n = 18 and p = 0.23 is ____________\n10 The set of all possible outcomes of an experiment is known as\n11 Hypotheses are expressed in terms of\n12 The observations are said to be in scale when the relation 'greater or less than' exists but it is not known by how much.\n13 The parameters of a normal distribution are\n14 The mean of a Standard Normal Variate is and variance is\n15 The test-statistic used to test the significance of means of three of more treatments is"
+}
