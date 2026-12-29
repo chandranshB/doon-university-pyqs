@@ -1,0 +1,159 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, Fourth Semester, 2015-16",
+  "academic_year": "2015-16",
+  "school_department": "School of Technology",
+  "program": "Integrated M.C.A.",
+  "course_code": "STM-525",
+  "course_title": "Operational Research",
+  "time_allowed": "2Hours",
+  "max_marks": "30",
+  "general_instructions": [
+    "Attempt all four questions in Section A. Each question carries 1.5 marks."
+  ],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Very Short Answer Type Questions)",
+      "instructions": "(Marks: 4X1.5=6)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Define the following terms",
+          "marks": null,
+          "subquestions": [
+            {
+              "label": "(i)",
+              "text": "Simplex",
+              "marks": null
+            },
+            {
+              "label": "(ii)",
+              "text": "Basic feasible solution",
+              "marks": null
+            },
+            {
+              "label": "(iii)",
+              "text": "Hyperplane.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2.",
+          "text": "Use graphical method to solve the problem:",
+          "marks": null,
+          "subquestions": [],
+          "table_markdown": "| Maximize | Z = 5x₁ + 3x₂ |\n| :--- | :--- |\n| Subjected to: | 4x₁ + 5x₂ ≤ 10 |\n| | 5x₁ + 2x₂ ≤ 10 |\n| | 3x₁ + 8x₂ ≤ 12 |\n| | x₁, x₂ ≥ 0 |"
+        },
+        {
+          "num": "3.",
+          "text": "Write the dual of the linear programming problem",
+          "marks": null,
+          "subquestions": [],
+          "table_markdown": "| Minimize | Z = 2x₁ + 3x₂ + 4x₃ |\n| :--- | :--- |\n| Subjected to : | 2x₁ + 2x₂ + 3x₃ ≤ 4 |\n| | 3x₁ + 4x₂ + 5x₃ ≥ 5 |\n| | x₁ + x₂ + x₃ = 7 |\n| | x₁, x₂, x₃ ≥ 0. |"
+        },
+        {
+          "num": "4.",
+          "text": "Prove that the dual of the dual is primal.",
+          "marks": null,
+          "subquestions": [],
+          "table_markdown": null
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Short Answer Type Questions)",
+      "instructions": "(Marks: 3X4=12)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Show that S = {(x₁, x₂, x₃): x₁² + x₂² + x₃² ≤ 1} ⊂ R³ is a convex set.",
+          "marks": null,
+          "subquestions": [],
+          "table_markdown": null
+        },
+        {
+          "num": "2.",
+          "text": "Use Simplex method to solve the following LPP:",
+          "marks": null,
+          "subquestions": [],
+          "table_markdown": "| Minimize | Z = 5x₁ + 3x₂ |\n| :--- | :--- |\n| Subjected to: | 4x₁ + 5x₂ ≤ 10 |\n| | 5x₁ + 2x₂ ≤ 10 |\n| | 3x₁ + 8x₂ ≤ 12 |\n| | x₁, x₂ ≥ 0 |"
+        },
+        {
+          "num": "3.",
+          "text": "Use Dual-simplex method to solve the following LPP:\nMinimize Z = -x1 - 4x2 + 3x3\nSubjected to: 2x1 + x2 - 6x3 = 20\n6x1 + 5x2 + 10x3 ≤ 76\n8x1 - 3x2 + 6x3 ≤ 50\nx1, x2, x3 ≥ 0",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "4.",
+          "text": "Solve the following minimal assignment problem:",
+          "marks": null,
+          "table_markdown": "| | Man |\n|---|---|\n| | 1 | 2 | 3 | 4 |\n| I | 12 | 30 | 21 | 15 |\n| II | 18 | 33 | 9 | 31 |\n| Job III | 44 | 25 | 24 | 21 |\n| IV | 23 | 30 | 28 | 14 |",
+          "subquestions": []
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Long Answer Type Questions)",
+      "instructions": "(Marks: 2X6=12)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "(a) Solve the following L.P.P. using Big-M method.\nMinimize Z = 2x1 + x2\nSubjected to: 3x1 + x2 = 3\n4x1 + 3x2 ≥ 6\nx1 + 2x2 ≤ 3\nx1, x2 ≥ 0",
+          "marks": "(4+2)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "(b)",
+              "text": "Discuss the effect on the optimal solution of question 1(a) when the vector b is changed from (3,6,3)^T to (5,5,3)^T.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2.",
+          "text": "Solve the following L.P.P. using Two-Phase method\nMaximize Z = 4x1 + x2\nSubjected to: 2x1 + x2 ≤ 6\nx1 + 2x2 ≤ 5\nx1 + x2 ≥ 1\nx1 + 4x2 ≥ 2\nx1, x2 ≥ 0",
+          "marks": null,
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Solve the following transportation problem to maximize profit\nProfit(Rs.)/Unit\nDestination\nOrigin 1 2 3 4 Supply\nA 40 25 22 33 100\nB 44 35 30 30 30\nC 38 38 28 30 70\nDemand 40 20 60 30",
+          "marks": null,
+          "table_markdown": "| Origin | 1 | 2 | 3 | 4 | Supply |\n|---|---|---|---|---|---|\n| A | 40 | 25 | 22 | 33 | 100 |\n| B | 44 | 35 | 30 | 30 | 30 |\n| C | 38 | 38 | 28 | 30 | 70 |\n| Demand | 40 | 20 | 60 | 30 | |",
+          "subquestions": []
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "2/4/2016"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "clean",
+    "score": 100,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": []
+  },
+  "id": "e8d27073cebd",
+  "source_path": "01_Question_Papers (PYQs)/School of Technology/MCA/Semester 04/Operational Research [STM-525]_777.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2026-12-29T12:39:30",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Fourth Semester, 2015-16\n2015-16\nSchool of Technology\nIntegrated M.C.A.\nSTM-525\nOperational Research\n2Hours\n30\nAttempt all four questions in Section A. Each question carries 1.5 marks.\nSECTION: A\n(Very Short Answer Type Questions)\n(Marks: 4X1.5=6)\n1. Define the following terms\n(i) Simplex\n(ii) Basic feasible solution\n(iii) Hyperplane.\n2. Use graphical method to solve the problem:\n| Maximize | Z = 5x₁ + 3x₂ |\n| :--- | :--- |\n| Subjected to: | 4x₁ + 5x₂ ≤ 10 |\n| | 5x₁ + 2x₂ ≤ 10 |\n| | 3x₁ + 8x₂ ≤ 12 |\n| | x₁, x₂ ≥ 0 |\n3. Write the dual of the linear programming problem\n| Minimize | Z = 2x₁ + 3x₂ + 4x₃ |\n| :--- | :--- |\n| Subjected to : | 2x₁ + 2x₂ + 3x₃ ≤ 4 |\n| | 3x₁ + 4x₂ + 5x₃ ≥ 5 |\n| | x₁ + x₂ + x₃ = 7 |\n| | x₁, x₂, x₃ ≥ 0. |\n4. Prove that the dual of the dual is primal.\nSECTION: B\n(Short Answer Type Questions)\n(Marks: 3X4=12)\n1. Show that S = {(x₁, x₂, x₃): x₁² + x₂² + x₃² ≤ 1} ⊂ R³ is a convex set.\n2. Use Simplex method to solve the following LPP:\n| Minimize | Z = 5x₁ + 3x₂ |\n| :--- | :--- |\n| Subjected to: | 4x₁ + 5x₂ ≤ 10 |\n| | 5x₁ + 2x₂ ≤ 10 |\n| | 3x₁ + 8x₂ ≤ 12 |\n| | x₁, x₂ ≥ 0 |\n3. Use Dual-simplex method to solve the following LPP:\nMinimize Z = -x1 - 4x2 + 3x3\nSubjected to: 2x1 + x2 - 6x3 = 20\n6x1 + 5x2 + 10x3 ≤ 76\n8x1 - 3x2 + 6x3 ≤ 50\nx1, x2, x3 ≥ 0\n4. Solve the following minimal assignment problem:\n| | Man |\n|---|---|\n| | 1 | 2 | 3 | 4 |\n| I | 12 | 30 | 21 | 15 |\n| II | 18 | 33 | 9 | 31 |\n| Job III | 44 | 25 | 24 | 21 |\n| IV | 23 | 30 | 28 | 14 |\nSECTION: C\n(Long Answer Type Questions)\n(Marks: 2X6=12)\n1. (a) Solve the following L.P.P. using Big-M method.\nMinimize Z = 2x1 + x2\nSubjected to: 3x1 + x2 = 3\n4x1 + 3x2 ≥ 6\nx1 + 2x2 ≤ 3\nx1, x2 ≥ 0\n(b) Discuss the effect on the optimal solution of question 1(a) when the vector b is changed from (3,6,3)^T to (5,5,3)^T.\n2. Solve the following L.P.P. using Two-Phase method\nMaximize Z = 4x1 + x2\nSubjected to: 2x1 + x2 ≤ 6\nx1 + 2x2 ≤ 5\nx1 + x2 ≥ 1\nx1 + 4x2 ≥ 2\nx1, x2 ≥ 0\n3. Solve the following transportation problem to maximize profit\nProfit(Rs.)/Unit\nDestination\nOrigin 1 2 3 4 Supply\nA 40 25 22 33 100\nB 44 35 30 30 30\nC 38 38 28 30 70\nDemand 40 20 60 30\n| Origin | 1 | 2 | 3 | 4 | Supply |\n|---|---|---|---|---|---|\n| A | 40 | 25 | 22 | 33 | 100 |\n| B | 44 | 35 | 30 | 30 | 30 |\n| C | 38 | 38 | 28 | 30 | 70 |\n| Demand | 40 | 20 | 60 | 30 | |"
+}

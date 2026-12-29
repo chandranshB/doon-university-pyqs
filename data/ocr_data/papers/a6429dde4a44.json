@@ -1,0 +1,100 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Integrated MCA, Second Semester, Mid Semester Examination, 2016",
+  "academic_year": "2016",
+  "school_department": "School of Technology",
+  "program": "Integrated MCA",
+  "course_code": "STM-513",
+  "course_title": "Object Oriented Programming (C++)",
+  "time_allowed": "2 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION A (Short Answer Type Questions)",
+      "subheading": null,
+      "instructions": "(Total Marks: 06)",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "State True/False.",
+          "marks": "(2)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "A friend function can access the protected members of the class.",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Every function can be inlined.",
+              "marks": null
+            },
+            {
+              "label": "c)",
+              "text": "Constructors can't be overloaded.",
+              "marks": null
+            },
+            {
+              "label": "d)",
+              "text": "A static data member exists before any object of its class is created.",
+              "marks": null
+            }
+          ]
+        },
+        {
+          "num": "2.",
+          "text": "What output does the following program produce? Give the order of various function calls.\nclass test {\n    int id;\npublic:\n    test(int x) { id = x; cout << \"\\nConstructing \" << id; }\n    ~test() { cout << \"\\nDestructing \" << id; }\n    void setId(int x) { id = x; }\n    int getId() { return id; }\n};\nvoid fun(test o) {\n    o.setId(2);\n    cout << endl << o.getId;\n}\nint main() {\n    test ob(1);\n    fun(ob);\n    cout << endl << ob.getId;\n    return 0;\n}",
+          "marks": "(2)",
+          "table_markdown": null,
+          "subquestions": []
+        },
+        {
+          "num": "3.",
+          "text": "Choose the correct option(s).",
+          "marks": "(2)",
+          "table_markdown": null,
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "The new operator can be used to allocate memory for\nA) an array of objects\nB) a single object\nC) an array of pointers\nD) an array of references",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Which of the following are inherited by a derived class?\nA) friends\nB) constructor-and-destructor\nC) private members\nD) none",
+              "marks": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "3P-3-2016"
+  ],
+  "page_count": 2,
+  "integrity": {
+    "verdict": "incomplete",
+    "score": 70,
+    "accounted_marks": 6,
+    "declared_max_marks": 30,
+    "header_errata": [],
+    "warnings": [
+      "Incomplete marks coverage: visible sections total 6 of 30 marks (a section or page may be missing or cropped)."
+    ]
+  },
+  "id": "a6429dde4a44",
+  "source_path": "01_Question_Papers (PYQs)/School of Technology/MCA/Semester 02/Object Oriented Programming (C++) [STM-513]_775.pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-29T12:09:50",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nIntegrated MCA, Second Semester, Mid Semester Examination, 2016\n2016\nSchool of Technology\nIntegrated MCA\nSTM-513\nObject Oriented Programming (C++)\n2 Hours\n30\nSECTION A (Short Answer Type Questions)\n(Total Marks: 06)\n1. State True/False.\na) A friend function can access the protected members of the class.\nb) Every function can be inlined.\nc) Constructors can't be overloaded.\nd) A static data member exists before any object of its class is created.\n2. What output does the following program produce? Give the order of various function calls.\nclass test {\n    int id;\npublic:\n    test(int x) { id = x; cout << \"\\nConstructing \" << id; }\n    ~test() { cout << \"\\nDestructing \" << id; }\n    void setId(int x) { id = x; }\n    int getId() { return id; }\n};\nvoid fun(test o) {\n    o.setId(2);\n    cout << endl << o.getId;\n}\nint main() {\n    test ob(1);\n    fun(ob);\n    cout << endl << ob.getId;\n    return 0;\n}\n3. Choose the correct option(s).\na) The new operator can be used to allocate memory for\nA) an array of objects\nB) a single object\nC) an array of pointers\nD) an array of references\nb) Which of the following are inherited by a derived class?\nA) friends\nB) constructor-and-destructor\nC) private members\nD) none"
+}

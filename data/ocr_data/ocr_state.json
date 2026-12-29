@@ -12084,6 +12084,30 @@
       "questions": 11,
       "duration_sec": 1503.6,
       "updated_at": "2026-12-29T04:35:07"
+    },
+    "01_Question_Papers (PYQs)/School of Technology/MCA/Semester 02/Object Oriented Programming (C++) [STM-513]_775.pdf": {
+      "id": "a6429dde4a44",
+      "sha256": "5ebb15b09595b45d",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 3,
+      "duration_sec": 1454.6,
+      "updated_at": "2026-12-29T12:09:50"
+    },
+    "01_Question_Papers (PYQs)/School of Technology/MCA/Semester 04/Operational Research [STM-525]_777.pdf": {
+      "id": "e8d27073cebd",
+      "sha256": "9bc8fa936caa1c0f",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "pages": 2,
+      "questions": 11,
+      "duration_sec": 1779.6,
+      "updated_at": "2026-12-29T12:39:30"
     }
   }
 }
