@@ -1,24 +1,32 @@
+import argparse
 import csv
+import hashlib
 import json
 import os
 import re
 import threading
 import time
+from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
-from urllib.parse import unquote
+from urllib.parse import parse_qs, unquote, urlsplit
 
 import requests
 from bs4 import BeautifulSoup
+from pypdf import PdfReader
+
+if __package__:
+    from .organize_archive import classify_record
+else:
+    from organize_archive import classify_record
 
 BASE_URL = "http://14.139.238.229:8080"
 REPO_ROOT = Path(__file__).resolve().parent.parent
 OUTPUT_ROOT = REPO_ROOT / "data"
 STATE_FILE = OUTPUT_ROOT / ".scraper_state.json"
 INDEX_CSV = OUTPUT_ROOT / "INDEX.csv"
-README_MD = REPO_ROOT / "ARCHIVE_SUMMARY.md"
 
-MAX_WORKERS = 12
+MAX_WORKERS = 5
 TIMEOUT = 30
 
 SEM_MAP = {
@@ -36,7 +44,6 @@ SEM_MAP = {
 
 _thread_local = threading.local()
 _state_lock = threading.Lock()
-_print_lock = threading.Lock()
 
 
 def get_session() -> requests.Session:
@@ -144,20 +151,29 @@ def fetch_collection_items(col_href: str):
         soup = get_soup(url)
         ul = soup.find("ul", class_="ds-artifact-list")
         if not ul:
-            break
+            if not offset and re.search(r"no items|no results|collection is empty|no entries", soup.get_text(" "), re.I):
+                break
+            raise ValueError(f"Missing listing at {url}")
         batch = []
         for li in ul.find_all("li", class_="ds-artifact-item", recursive=False):
             a = li.find("a", href=True)
             if a and "/handle/" in a["href"]:
                 batch.append((a["href"], a.get_text(strip=True)))
+        if not batch or set(dict(batch)) & set(dict(items)):
+            raise ValueError(f"Empty or repeated page at {url}")
         items.extend(batch)
 
         p_info = soup.find("p", class_="pagination-info")
         if p_info:
-            m = re.search(r"of\s+(\d+)", p_info.get_text(strip=True))
-            if m and offset + rpp < int(m.group(1)):
-                offset += rpp
+            m = re.search(r"of\s+([\d,]+)", p_info.get_text(" ", strip=True).replace(",", ""), re.I)
+            if not m:
+                raise ValueError(f"Unrecognized pagination at {url}")
+            if m and len(items) < int(m.group(1)):
+                offset += len(batch)
                 continue
+        elif soup.select_one('a[rel="next"], a.next-page-link'):
+            offset += len(batch)
+            continue
         break
     return items
 
@@ -185,7 +201,7 @@ def fetch_item_details(item_href: str):
     seen_urls = set()
     for a in soup.find_all("a", href=True):
         href = a["href"]
-        if "/bitstream/" in href:
+        if href.startswith("/xmlui/bitstream/"):
             clean_href = href.split("?")[0]
             if clean_href not in seen_urls:
                 seen_urls.add(clean_href)
@@ -216,7 +232,23 @@ def build_filename(title: str, bitstream_href: str, idx: int, total_bs: int) -> 
     if total_bs > 1:
         base = f"{base}_part{idx+1}"
 
-    return f"{base}{ext}"
+    return base + "." + sanitize_name(ext.lstrip("."), 12)
+
+
+def valid_file(path, suffix):
+    if not path.is_file() or not path.stat().st_size:
+        return False
+    with path.open("rb") as stream:
+        head = stream.read(1024).lower()
+        if b"<html" in head or b"<!doctype html" in head:
+            return False
+        if suffix.lower() == ".pdf":
+            stream.seek(max(0, path.stat().st_size - 4096))
+            if b"%pdf-" not in head or b"%%EOF" not in stream.read():
+                return False
+            stream.seek(0)
+            return len(PdfReader(stream).pages) > 0
+    return True
 
 
 def download_file(url: str, dest: Path) -> int:
@@ -231,6 +263,8 @@ def download_file(url: str, dest: Path) -> int:
                     for chunk in r.iter_content(chunk_size=65536):
                         if chunk:
                             f.write(chunk)
+            if not valid_file(tmp, dest.suffix):
+                raise ValueError(f"Invalid download {url}")
             tmp.replace(dest)
             return dest.stat().st_size
         except Exception:
@@ -247,34 +281,38 @@ def process_item(norm_parts, col_dir: Path, item_href: str, item_text: str, stat
     title = details["title"] or item_text
     bitstreams = details["bitstreams"]
     if not bitstreams:
-        return [], 0, 0
+        raise ValueError(f"No files at {item_href}")
 
     item_records = []
     dl_count = 0
     skip_count = 0
 
     for idx, bs_href in enumerate(bitstreams):
+        if "n" in parse_qs(urlsplit(bs_href).query).get("isAllowed", []):
+            with _state_lock:
+                state["restricted"].append(bs_href)
+            continue
         bs_key = f"{item_href}::{bs_href.split('?')[0]}"
         with _state_lock:
             existing = state["downloaded"].get(bs_key)
         if existing:
-            prev_path = OUTPUT_ROOT / existing["local_path"]
-            if prev_path.exists() and prev_path.stat().st_size > 0:
+            prev_path = REPO_ROOT / existing["local_path"]
+            if valid_record(existing):
                 skip_count += 1
                 item_records.append(existing)
                 continue
 
         filename = build_filename(title, bs_href, idx, len(bitstreams))
-        dest = col_dir / filename
-        if dest.exists():
-            stem, ext = os.path.splitext(filename)
-            handle_id = item_href.rstrip("/").rsplit("/", 1)[-1]
-            dest = col_dir / f"{stem}_{handle_id}{ext}"
-
+        stem, ext = os.path.splitext(filename)
+        tag = hashlib.sha256(bs_key.encode()).hexdigest()[:12]
+        dest = col_dir / f"{stem[:max(10, 228-len(str(col_dir)))]}_{tag}{ext}"
+        if existing and prev_path.resolve().is_relative_to(OUTPUT_ROOT):
+            dest = prev_path
         dl_url = f"{BASE_URL}{bs_href}"
         size = download_file(dl_url, dest)
         dl_count += 1
         rec = {
+            "category": col_dir.relative_to(OUTPUT_ROOT).parts[0],
             "department": norm_parts[0] if len(norm_parts) > 0 else "",
             "program_or_sub": "/".join(norm_parts[1:-1]) if len(norm_parts) > 2 else "",
             "semester": norm_parts[-1] if len(norm_parts) > 1 else "",
@@ -282,7 +320,7 @@ def process_item(norm_parts, col_dir: Path, item_href: str, item_text: str, stat
             "date": details["date"],
             "subjects": "; ".join(details["subjects"]),
             "size_bytes": size,
-            "local_path": str(dest.relative_to(OUTPUT_ROOT)).replace("\\", "/"),
+            "local_path": str(dest.relative_to(REPO_ROOT)).replace("\\", "/"),
             "source_url": details["url"],
             "bitstream_url": dl_url,
         }
@@ -293,116 +331,124 @@ def process_item(norm_parts, col_dir: Path, item_href: str, item_text: str, stat
     return item_records, dl_count, skip_count
 
 
+def valid_record(row):
+    path = REPO_ROOT / row["local_path"]
+    try:
+        return path.is_file() and path.stat().st_size == int(row["size_bytes"]) and valid_file(path, path.suffix)
+    except Exception:
+        return False
+
+
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--papers-only", action="store_true", help="Only sync question-paper collections")
+    parser.add_argument("--cached", action="store_true", help="Skip attachment discovery for valid cached items")
+    args = parser.parse_args()
     OUTPUT_ROOT.mkdir(parents=True, exist_ok=True)
-
-    state = {"downloaded": {}, "errors": []}
-    if STATE_FILE.exists():
-        try:
-            state = json.loads(STATE_FILE.read_text(encoding="utf-8"))
-        except Exception:
-            pass
-
-    print("1. Fetching ALL collections from community-list...")
+    state = json.loads(STATE_FILE.read_text(encoding="utf-8")) if STATE_FILE.exists() else {"downloaded": {}}
+    cached = {}
+    for key, rec in state["downloaded"].items():
+        cached.setdefault(key.split("::")[0], []).append(rec)
+    if not args.papers_only:
+        state["restricted"] = []
+    state.setdefault("restricted", [])
+    errors = state["paper_errors" if args.papers_only else "errors"] = []
     collections = fetch_all_collections()
-    print(f"   Found {len(collections)} collections total.")
-
-    # Phase 1: Parallel collection listing
-    print(f"2. Listing items across {len(collections)} collections ({MAX_WORKERS} workers)...")
-    tasks = []
-    errors = []
-
-    def list_col(ci, raw_path, norm_parts, col_href):
-        items = fetch_collection_items(col_href)
-        return ci, norm_parts, col_href, items
-
-    with ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
-        futures = [
-            pool.submit(list_col, ci, raw_path, norm_parts, col_href)
-            for ci, (raw_path, norm_parts, col_href) in enumerate(collections, 1)
-        ]
-        for fut in as_completed(futures):
+    if not collections:
+        raise ValueError("No collections discovered")
+    tasks = {}
+    print("Collections", len(collections))
+    with ThreadPoolExecutor(MAX_WORKERS) as pool:
+        jobs = [(parts, href, pool.submit(fetch_collection_items, href)) for _, parts, href in collections]
+        for parts, href, job in jobs:
             try:
-                ci, norm_parts, col_href, items = fut.result()
-                col_dir = OUTPUT_ROOT.joinpath(*norm_parts)
-                for item_href, item_text in items:
-                    tasks.append((norm_parts, col_dir, item_href, item_text))
-            except Exception as e:
-                errors.append({"type": "collection", "error": str(e)})
+                for handle, title in job.result():
+                    tasks.setdefault(handle, (parts, title))
+            except Exception as exc:
+                errors.append({"collection": href, "error": str(exc)})
+    site = dict(fetch_collection_items("/xmlui"))
+    missing = sorted(site.keys() - tasks.keys())
+    if missing:
+        errors.append({"unclassified": missing})
+    print("Site-wide", len(site), "unclassified", len(missing))
+    print("Discovered", len(tasks), "errors", len(errors))
 
-    print(f"   Found {len(tasks)} item entries across all collections! Downloading with {MAX_WORKERS} parallel workers...")
-
-    # Phase 2: Parallel item metadata + bitstream download
-    records = []
-    downloaded_count = 0
-    skipped_count = 0
-    error_count = len(errors)
-    completed = 0
-
-    with ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
-        futures = [
-            pool.submit(process_item, norm_parts, col_dir, item_href, item_text, state)
-            for (norm_parts, col_dir, item_href, item_text) in tasks
-        ]
-        for fut in as_completed(futures):
-            completed += 1
+    # Legacy parallel downloads could share a case-insensitive Windows path.
+    # Fetch every conflicting attachment independently, including equal-size files.
+    groups = defaultdict(list)
+    for key, row in state["downloaded"].items():
+        if args.papers_only and not row["category"].startswith("01_"):
+            continue
+        groups[row["local_path"].casefold()].append((key, row))
+    collisions = [entries for entries in groups.values() if len(entries) > 1]
+    print("Shared paths", len(collisions))
+    def repair(entries):
+        for idx, (key, row) in enumerate(entries):
+            path = REPO_ROOT / row["local_path"]
+            if idx:
+                tag = hashlib.sha256(key.encode()).hexdigest()[:12]
+                path = path.with_name(f"{path.stem[:max(10, 228-len(str(path.parent)))]}_{tag}{path.suffix}")
             try:
-                item_recs, dl_c, sk_c = fut.result()
-                records.extend(item_recs)
-                downloaded_count += dl_c
-                skipped_count += sk_c
-            except Exception as e:
-                error_count += 1
-                errors.append({"type": "item", "error": str(e)})
+                if "n" in parse_qs(urlsplit(row["bitstream_url"]).query).get("isAllowed", []):
+                    raise ValueError("Restricted attachment")
+                size = download_file(row["bitstream_url"], path)
+                row.update(local_path=path.relative_to(REPO_ROOT).as_posix(), size_bytes=size)
+            except Exception as exc:
+                errors.append({"attachment": key, "error": str(exc)})
 
-            if completed % 100 == 0 or completed == len(tasks):
-                with _print_lock:
-                    print(f"   Progress: {completed}/{len(tasks)} items | New: {downloaded_count} | Skipped: {skipped_count} | Errors: {error_count}")
-                with _state_lock:
-                    state["errors"] = errors
-                    STATE_FILE.write_text(json.dumps(state, indent=2, ensure_ascii=False), encoding="utf-8")
+    with ThreadPoolExecutor(MAX_WORKERS) as pool:
+        list(pool.map(repair, collisions))
 
-    # Write INDEX.csv
-    if records:
-        fieldnames = [
-            "department", "program_or_sub", "semester", "title",
-            "date", "subjects", "size_bytes", "local_path", "source_url", "bitstream_url"
-        ]
-        with open(INDEX_CSV, "w", newline="", encoding="utf-8-sig") as f:
-            writer = csv.DictWriter(f, fieldnames=fieldnames)
+    def sync(handle):
+        parts, title = tasks[handle]
+        rows = cached.get(handle)
+        if rows and args.cached and all(map(valid_record, rows)):
+            return 0
+        category, folders = classify_record(dict(department=parts[0], program_or_sub="/".join(parts[1:-1]), semester=parts[-1] if len(parts)>1 else ""))
+        if args.papers_only and not category.startswith("01_"):
+            return 0
+        return process_item(parts, OUTPUT_ROOT.joinpath(category, *folders), handle, title, state)[1]
+
+    def checkpoint():
+        with _state_lock:
+            tmp = STATE_FILE.with_suffix(".tmp")
+            tmp.write_text(json.dumps(state, indent=2, ensure_ascii=False), encoding="utf-8")
+            tmp.replace(STATE_FILE)
+
+    count = 0
+    with ThreadPoolExecutor(MAX_WORKERS) as pool:
+        futures = {pool.submit(sync, h): h for h in tasks}
+        for i, future in enumerate(as_completed(futures), 1):
+            try:
+                count += future.result()
+            except Exception as exc:
+                errors.append({"item": futures[future], "error": str(exc)})
+            if i % 250 == 0:
+                print(i, "downloads", count, "errors", len(errors))
+                checkpoint()
+    for row in state["downloaded"].values():
+        path = REPO_ROOT / row["local_path"]
+        if path.is_file():
+            row["local_path"] = path.resolve().relative_to(REPO_ROOT).as_posix()
+    checkpoint()
+    rows = dict(state["downloaded"])
+    paths = {r["local_path"].casefold() for r in rows.values()}
+    if INDEX_CSV.exists():
+        with INDEX_CSV.open(encoding="utf-8-sig", newline="") as source:
+            for row in csv.DictReader(source):
+                if row["local_path"].casefold() not in paths and (REPO_ROOT / row["local_path"]).is_file():
+                    rows.setdefault(row["local_path"], row)
+    if rows and tasks:
+        fields = "category department program_or_sub semester title date subjects size_bytes local_path source_url bitstream_url".split()
+        tmp = INDEX_CSV.with_suffix(".tmp")
+        with tmp.open("w", newline="", encoding="utf-8-sig") as stream:
+            writer = csv.DictWriter(stream, fieldnames=fields, lineterminator="\n")
             writer.writeheader()
-            writer.writerows(sorted(records, key=lambda r: r["local_path"]))
-
-    # Write README.md summary
-    dept_counts = {}
-    total_bytes = 0
-    for r in records:
-        d = r["department"]
-        dept_counts[d] = dept_counts.get(d, 0) + 1
-        total_bytes += r.get("size_bytes", 0)
-
-    lines = [
-        "# Doon University Digital Repository — Complete Archive",
-        "",
-        f"- **Source**: {BASE_URL}/xmlui/",
-        f"- **Total Files Archived**: {len(records)}",
-        f"- **Total Size**: {total_bytes / (1024*1024):.2f} MB",
-        f"- **Collections Scanned**: {len(collections)}",
-        "",
-        "## Breakdown by Department / School / Category",
-        "",
-        "| Department / School / Category | Files |",
-        "| --- | ---: |",
-    ]
-    for d in sorted(dept_counts):
-        lines.append(f"| {d} | {dept_counts[d]} |")
-    lines.extend(["", "See `INDEX.csv` for the complete searchable catalog of all files.", ""])
-    README_MD.write_text("\n".join(lines), encoding="utf-8")
-
-    print("\n=== DONE ===")
-    print(f"Downloaded: {downloaded_count}, Skipped (existing): {skipped_count}, Errors: {error_count}")
-    print(f"Total records in INDEX.csv: {len(records)}")
-    print(f"Saved to: {OUTPUT_ROOT}")
+            writer.writerows(sorted(rows.values(), key=lambda r: r["local_path"]))
+        tmp.replace(INDEX_CSV)
+    print("Downloaded", count, "indexed", len(rows), "errors", len(errors))
+    if errors or not tasks:
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":

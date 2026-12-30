@@ -17,7 +17,7 @@ on:
       max_minutes:
         description: "Soft time budget in minutes before saving and exiting"
         required: false
-        default: "45"
+        default: "32"
       backend:
         description: "Backend (auto, ollama, gemini, openai-compat)"
         required: false
@@ -37,8 +37,8 @@ concurrency:
 
 jobs:
   run-ocr:
-    runs-on: ${{ vars.OCR_RUNNER || 'ubuntu-latest' }}
-    timeout-minutes: 58
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
     env:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -69,7 +69,7 @@ jobs:
         if: runner.os == 'Linux'
         uses: actions/cache@v4
         with:
-          path: ~/.ollama
+          path: ~/.ollama/models
           key: ollama-qwen35-9b-${{ runner.os }}
 
       - name: Install and start Ollama (local rate-limit fallback)
@@ -87,17 +87,33 @@ jobs:
           done
           ollama pull "${PYQ_OCR_MODEL}"
 
+      - name: Restore unfinished page transcriptions
+        uses: actions/cache/restore@v4
+        with:
+          path: data/ocr_data/checkpoints
+          key: ocr-pages-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: ocr-pages-
       - name: Run resumable Vision-OCR batch
+        env:
+          DEPT: ${{ inputs.dept }}
+          LIMIT: ${{ inputs.limit }}
+          BACKEND: ${{ inputs.backend || 'auto' }}
+          MINUTES: ${{ inputs.max_minutes || '32' }}
+        shell: bash
         run: |
-          ARGS="--backend ${{ github.event.inputs.backend || 'auto' }} --model ${PYQ_OCR_MODEL} --max-minutes ${{ github.event.inputs.max_minutes || '48' }}"
-          if [ -n "${{ github.event.inputs.dept }}" ]; then
-            ARGS="$ARGS --dept \"${{ github.event.inputs.dept }}\""
-          fi
-          if [ -n "${{ github.event.inputs.limit }}" ]; then
-            ARGS="$ARGS --limit ${{ github.event.inputs.limit }}"
-          fi
-          eval python scripts/ocr_pipeline.py $ARGS
+          args=(--refresh-revision --backend "$BACKEND" --model "$PYQ_OCR_MODEL" --max-minutes "$MINUTES")
+          if [[ -n "$DEPT" ]]; then args+=(--dept "$DEPT"); fi
+          if [[ -n "$LIMIT" ]]; then args+=(--limit "$LIMIT"); fi
+          rc=0
+          timeout --kill-after=15s 38m python -u scripts/ocr_pipeline.py "${args[@]}" || rc=$?
+          if [[ "$rc" != 0 && "$rc" != 124 ]]; then exit "$rc"; fi
           python scripts/ocr_pipeline.py --status
+      - name: Save unfinished pages
+        uses: actions/cache/save@v4
+        if: always() && hashFiles('data/ocr_data/checkpoints/**/*.json') != ''
+        with:
+          path: data/ocr_data/checkpoints
+          key: ocr-pages-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Commit and push OCR progress
         run: |
@@ -105,7 +121,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
-          if git status --porcelain data/ocr_data/ | grep -q .; then
+          if [[ -n "$(git status --porcelain data/ocr_data/)" ]]; then
             mkdir -p /tmp/ocr_sync
             cp -a data/ocr_data /tmp/ocr_sync/
           else
@@ -154,6 +170,7 @@ jobs:
 
           ocr_pipeline.rebuild_index()
           PY
+            python scripts/question_bank.py
             git add data/ocr_data/
             if git diff --cached --quiet; then
               echo "No new OCR changes after merge."

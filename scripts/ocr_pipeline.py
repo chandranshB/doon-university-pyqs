@@ -21,11 +21,12 @@ import sys
 import time
 import urllib.error
 import urllib.request
+from urllib.parse import quote
 from pathlib import Path
 from typing import Any, Callable
 
 from PIL import Image, ImageFilter
-import pypdf
+import pymupdf
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = json.loads((ROOT / "config" / "project.json").read_text(encoding="utf-8"))
@@ -43,10 +44,12 @@ CREST_PATH = ROOT / CONFIG["paths"]["crest_png"]
 
 OLLAMA_URL = os.environ.get("OLLAMA_URL", "http://127.0.0.1:11434/api/chat")
 DEFAULT_MODEL = os.environ.get("PYQ_OCR_MODEL", CONFIG["ocr"]["default_model"])
+OCR_REVISION = 2
 
 PAGE_PROMPT = """You are a meticulous academic archivist creating an exact 1:1 transcription of a scanned university question paper page.
 Transcribe EVERY visible word, equation, table, code snippet, and mark weight faithfully.
 Rules:
+- Read the printed exam year and semester verbatim from the header only. Never infer them from course codes, handwritten dates or filenames. Use null when absent. Keep all OR alternatives, question labels, continuations and subparts, including their marks. Do not solve or paraphrase.
 - Preserve exact question numbering, sub-questions (a, b, i, ii, OR choices), and right-aligned marks.
 - Preserve Indic scripts (Sanskrit/Hindi Devanagari with exact matras, visarga, halant), Urdu/foreign languages, and math notation faithfully — NEVER substitute similar words.
 - Handle handwritten pen edits and strikethroughs carefully:
@@ -55,6 +58,7 @@ Rules:
 - Extract clean metadata WITHOUT field-label prefixes (omit "Course Code with Title:", "Programme Name:", "Department Name:") and do NOT repeat words in "exam_title".
 - Put paper-wide notes in "general_instructions"; put section-specific rules (e.g. "Attempt any 4", "निम्नलिखितेषु षड् प्रश्नाः समाधेयाः", "(7×2=14)") inside THAT section's "instructions" ONLY (do NOT copy them into "general_instructions").
 - Preserve mathematical notation cleanly (plain Unicode ≤, ≥, ×, ÷, Σ, ∫, √, subscripts/superscripts or clear LaTeX $...$).
+- Include a source_regions entry for EACH table and displayed equation with all labels and borders, in normalized [ymin,xmin,ymax,xmax] coordinates (0..1000). Use [] if none. Transcribe these regions too. Check every sign, decimal, exponent, Greek letter and unit against the scan. Escape literal pipes within cells with a backslash.
 - Preserve tables as clean markdown pipe tables including any blank spacer rows ("| | |") exactly as printed.
 - Preserve page & table layout accurately:
   * Never place a numbered question ("1.", "2.", "Q.1") into section "heading"/"subheading" — use "heading": null when a paper has no SECTION/PART dividers, and put numbered items in "questions".
@@ -73,6 +77,8 @@ Return ONLY valid JSON matching this schema:
   "university": string | null,
   "exam_title": string | null,
   "academic_year": string | null,
+  "exam_year": string | null,
+  "semester": string | null,
   "school_department": string | null,
   "program": string | null,
   "course_code": string | null,
@@ -91,6 +97,7 @@ Return ONLY valid JSON matching this schema:
           "text": string,
           "marks": string | null,
           "table_markdown": string | null,
+          "source_regions": [{"kind": "table" | "equation", "bbox_1000": [integer, integer, integer, integer]}],
           "subquestions": [
             {
               "label": string,
@@ -269,7 +276,7 @@ def load_state() -> dict[str, Any]:
     return state
 
 
-def resize_for_vlm(img_bytes: bytes, max_dim: int = 1680) -> str:
+def resize_for_vlm(img_bytes: bytes, max_dim: int = 2560) -> str:
     with Image.open(io.BytesIO(img_bytes)) as im:
         im = im.convert("RGB")
         w, h = im.size
@@ -277,19 +284,18 @@ def resize_for_vlm(img_bytes: bytes, max_dim: int = 1680) -> str:
         if scale < 1.0:
             im = im.resize((int(w * scale), int(h * scale)), Image.Resampling.LANCZOS)
         buf = io.BytesIO()
-        im.save(buf, format="JPEG", quality=92)
+        im.save(buf, format="PNG")
         return base64.b64encode(buf.getvalue()).decode("ascii")
 
 
 def extract_pdf_page_images(pdf_path: Path) -> list[bytes]:
-    reader = pypdf.PdfReader(str(pdf_path))
-    pages_bytes: list[bytes] = []
-    for page in reader.pages:
-        imgs = list(page.images)
-        if not imgs:
-            continue
-        largest = max(imgs, key=lambda im: len(im.data))
-        pages_bytes.append(largest.data)
+    # Render the complete composited page, including rotation, vectors and masks.
+    pages_bytes = []
+    with pymupdf.open(pdf_path) as pdf:
+        for page in pdf:
+            scale = min(300 / 72, 4096 / max(page.rect.width, page.rect.height))
+            pix = page.get_pixmap(matrix=pymupdf.Matrix(scale, scale), alpha=False)
+            pages_bytes.append(pix.tobytes("png"))
     return pages_bytes
 
 
@@ -387,7 +393,7 @@ def _call_openai_compat(
                 "role": "user",
                 "content": [
                     {"type": "text", "text": prompt},
-                    {"type": "image_url", "image_url": {"url": f"data:image/jpeg;base64,{b64_img}"}},
+                    {"type": "image_url", "image_url": {"url": f"data:image/png;base64,{b64_img}"}},
                 ],
             }
         ],
@@ -420,7 +426,7 @@ def _call_gemini(b64_img: str, model: str, prompt: str, num_predict: int) -> dic
             {
                 "parts": [
                     {"text": prompt},
-                    {"inline_data": {"mime_type": "image/jpeg", "data": b64_img}},
+                    {"inline_data": {"mime_type": "image/png", "data": b64_img}},
                 ]
             }
         ],
@@ -549,7 +555,7 @@ def _parse_section_or_q_marks(expr: str) -> float:
     txt = str(expr or "").strip()
     if not txt:
         return 0.0
-    m_prod = re.search(r"(\d+(?:\.\d+)?)\s*[×xX*]\s*(\d+(?:\.\d+)?)\s*(?:=\s*(\d+(?:\.\d+)?))?", txt)
+    m_prod = re.search(r"(\d+(?:\.\d+)?)\s*[Qq]?\s*[×xX*]\s*(\d+(?:\.\d+)?)\s*(?:=\s*(\d+(?:\.\d+)?))?", txt)
     if m_prod:
         if m_prod.group(3):
             return float(m_prod.group(3))
@@ -942,11 +948,8 @@ def crop_figure_from_scan(img_bytes: bytes, bbox_1000: list[Any], out_path: Path
             g_px = list(g.get_flattened_data() if hasattr(g, "get_flattened_data") else g.getdata())
             if sum(1 for p in g_px if p < 200) < 8:
                 return False
-            if crop.width > 880:
-                nh = max(1, int(crop.height * 880 / crop.width))
-                crop = crop.resize((880, nh), Image.Resampling.LANCZOS)
             out_path.parent.mkdir(parents=True, exist_ok=True)
-            crop.save(out_path, format="JPEG", quality=90)
+            crop.save(out_path, format="PNG")
             return True
     except Exception:
         return False
@@ -957,53 +960,59 @@ def extract_and_attach_figures(page_docs: list[dict[str, Any]], page_imgs: list[
     for scan_idx, (doc, img_bytes) in enumerate(zip(page_docs, page_imgs), 1):
         figs_raw = [f for f in (doc.get("figures") or []) if isinstance(f, dict)]
         has_diag = bool(doc.get("has_diagrams")) or bool(doc.get("diagram_notes")) or bool(figs_raw)
-        if not has_diag:
+        for section in doc.get("sections", []):
+            for q in section.get("questions", []):
+                for region in q.get("source_regions") or []:
+                    if region.get("kind") in ("table", "equation"):
+                        figs_raw.append(dict(region, question_num=q.get("num"),
+                                             caption="Original " + region["kind"]))
+        if not has_diag and not figs_raw:
             doc["_cropped_figures"] = []
             continue
 
         avoid_crest = bool(doc.get("is_cover_header_page") or doc.get("has_university_crest"))
-        det_boxes = detect_diagram_candidates(img_bytes, avoid_crest=avoid_crest)
+        det_boxes = detect_diagram_candidates(img_bytes, avoid_crest=avoid_crest) if has_diag else []
 
         if not figs_raw and det_boxes:
             note = str((doc.get("diagram_notes") or ["Diagram from original scan"])[0])
             m_q = re.match(r"^(Q?\d+(?:\([a-z0-9]+\))?)[:\.\s]", note, re.I)
-            figs_raw = [{"question_num": m_q.group(1) if m_q else None, "caption": note, "bbox_1000": det_boxes[0]}]
+            figs_raw = [{"question_num": m_q.group(1) if m_q else None, "caption": note, "bbox_1000": candidate} for candidate in det_boxes]
 
         cropped_list: list[dict[str, Any]] = []
         used_det: set[int] = set()
         for f_idx, fg in enumerate(figs_raw, 1):
             box: list[int] | None = None
             vlm_box = fg.get("bbox_1000")
-            # Prefer exact pixel connected-component bounds over small-VLM coordinate guesses
-            if det_boxes:
-                chosen_idx = next((idx for idx in range(len(det_boxes)) if idx not in used_det), 0)
-                if isinstance(vlm_box, (list, tuple)) and len(vlm_box) == 4:
-                    try:
-                        vy = (float(vlm_box[0]) + float(vlm_box[2])) / 2
-                        avail = [idx for idx in range(len(det_boxes)) if idx not in used_det]
-                        if avail:
-                            chosen_idx = min(avail, key=lambda idx: abs((det_boxes[idx][0] + det_boxes[idx][2]) / 2 - vy))
-                    except (TypeError, ValueError):
-                        pass
-                used_det.add(chosen_idx)
-                box = det_boxes[chosen_idx]
-            elif isinstance(vlm_box, (list, tuple)) and len(vlm_box) == 4:
-                try:
-                    y0, x0, y1, x1 = [int(float(v)) for v in vlm_box]
-                    if 0.06 <= (x1 - x0) / 1000 <= 0.85 and 0.05 <= (y1 - y0) / 1000 <= 0.55:
-                        if not (avoid_crest and y1 < 200):
-                            box = [y0, x0, y1, x1]
-                except (TypeError, ValueError):
-                    pass
-
+            # Match both axes. A detector may cover only a fragment of a labelled plot.
+            try:
+                y0, x0, y1, x1 = [int(float(v)) for v in vlm_box]
+                if 0 <= x0 < x1 <= 1000 and 0 <= y0 < y1 <= 1000:
+                    box = [y0, x0, y1, x1]
+            except (TypeError, ValueError, OverflowError):
+                pass
+            # Some models transpose coordinates. Reject narrow text strips.
+            if box and (y1-y0) > 2.5 * (x1-x0):
+                box = None
+                doc.setdefault("_crop_warnings", []).append("check coordinates against scan")
+            for idx, (a, b, c, d) in enumerate(det_boxes):
+                if fg.get("kind") or idx in used_det:
+                    continue
+                if box and not (y0 <= (a+c)/2 <= y1 and x0 <= (b+d)/2 <= x1):
+                    continue
+                used_det.add(idx)
+                if not box:
+                    box = [a, b, c, d]
+                break
             if not box:
                 continue
-            fname = f"{fid}_p{scan_idx}_f{f_idx}.jpg"
+            fname = f"{fid}_p{scan_idx}_f{f_idx}.png"
             out_path = FIGURES_DIR / fname
             if not crop_figure_from_scan(img_bytes, box, out_path):
                 continue
             cropped_list.append({
-                "path": f"data/ocr_data/figures/{fname}",
+                "path": f"data/{OCR_DIR.name}/figures/{fname}",
+                "pdf_page": scan_idx,
+                "bbox_1000": box,
                 "caption": str(fg.get("caption") or "Figure from original question paper scan").strip(),
                 "question_num": str(fg.get("question_num") or "").strip() or None,
                 "top_pct": int(float(box[0])),
@@ -1016,6 +1025,8 @@ def _norm_qkey(num: str | None) -> str:
 
 
 def merge_pages(pages: list[dict[str, Any]]) -> dict[str, Any]:
+    for number, page in enumerate(pages, 1):
+        page["_pdf_page"] = number
     pages, order_info = sort_pages_by_logical_order(pages)
     merged: dict[str, Any] = {
         "has_university_crest": any(bool(p.get("has_university_crest")) for p in pages),
@@ -1039,7 +1050,7 @@ def merge_pages(pages: list[dict[str, Any]]) -> dict[str, Any]:
         "page_count": len(pages),
     }
     header_keys = [
-        "university", "exam_title", "academic_year", "school_department",
+        "university", "exam_title", "academic_year", "exam_year", "semester", "school_department",
         "program", "course_code", "course_title", "time_allowed", "max_marks",
     ]
     prev_last_q: dict[str, Any] | None = None
@@ -1047,7 +1058,7 @@ def merge_pages(pages: list[dict[str, Any]]) -> dict[str, Any]:
 
     for pg_idx, p in enumerate(pages):
         for k in header_keys:
-            if not merged[k] and p.get(k):
+            if not merged.get(k) and p.get(k):
                 val = str(p[k]).strip()
                 if k == "course_code":
                     val = val.rstrip("-: ").strip()
@@ -1121,13 +1132,20 @@ def merge_pages(pages: list[dict[str, Any]]) -> dict[str, Any]:
                 })
                 page_questions.extend(qs_in_sec)
 
+        for question in page_questions:
+            question["pdf_page"] = p["_pdf_page"]
+            question["printed_page"] = p.get("printed_page_number")
         all_questions.extend(page_questions)
         for fg in p.get("_cropped_figures") or []:
-            fig_entry = {"path": fg["path"], "caption": fg["caption"]}
+            fig_entry = {k: fg[k] for k in ("path", "caption", "pdf_page", "bbox_1000") if k in fg}
             target_q: dict[str, Any] | None = None
             qkey = _norm_qkey(fg.get("question_num"))
             if qkey:
-                target_q = next((q for q in reversed(all_questions) if _norm_qkey(q.get("num")) == qkey), None)
+                matches = [q for q in page_questions if _norm_qkey(q.get("num")) == qkey]
+                if len(matches) > 1:
+                    merged["unplaced_figures"].append(fig_entry)
+                    continue
+                target_q = matches[0] if matches else next((q for q in reversed(all_questions) if _norm_qkey(q.get("num")) == qkey), None)
             if target_q is None and pg_idx > 0 and fg.get("top_pct", 999) < 380 and prev_last_q is not None:
                 target_q = prev_last_q
             if target_q is None and page_questions:
@@ -1161,7 +1179,8 @@ def flatten_plain_text(doc: dict[str, Any]) -> str:
         for q in sec.get("questions") or []:
             if not isinstance(q, dict):
                 continue
-            parts.append(f"{q.get('num', '')} {q.get('text', '')}".strip())
+            stem = clean_question_stem(str(q.get("text") or ""), q.get("subquestions") or [])
+            parts.append(f"{q.get('num', '')} {stem}".strip())
             if q.get("table_markdown"):
                 parts.append(str(q["table_markdown"]))
             for sq in q.get("subquestions") or []:
@@ -1180,8 +1199,8 @@ def format_rich_text(text: str) -> str:
         expr = re.sub(r"_\{([^}]+)\}", r"<sub>\1</sub>", expr)
         expr = re.sub(r"_([A-Za-z0-9]+)", r"<sub>\1</sub>", expr)
         expr = re.sub(r"\^\{([^}]+)\}", r"<sup>\1</sup>", expr)
-        expr = re.sub(r"\^([A-Za-z0-9\*\+]+)", r"<sup>\1</sup>", expr)
-        return f'<span class="math-inline">{expr.replace("{", "").replace("}", "")}</span>'
+        expr = re.sub(r"\^([A-Za-z0-9])", r"<sup>\1</sup>", expr)
+        return f'<span class="math-inline">{expr}</span>'
     s = re.sub(r"\$\$(.+?)\$\$", _clean_math, s)
     s = re.sub(r"\$(.+?)\$", _clean_math, s)
     s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
@@ -1195,6 +1214,8 @@ def clean_question_stem(text: str, subquestions: list[dict[str, Any]]) -> str:
     if not first_label:
         return text
     idx = text.find(first_label)
+    if idx == 0 and all(str(s.get("text") or "").strip() in text for s in subquestions):
+        return ""
     if idx > 15 and len(subquestions) >= 2 and str(subquestions[1].get("label") or "").strip() in text[idx:]:
         return text[:idx].rstrip(" :-")
     return text
@@ -1203,7 +1224,7 @@ def clean_question_stem(text: str, subquestions: list[dict[str, Any]]) -> str:
 def render_markdown_table(md: str) -> str:
     lines = [ln.strip() for ln in md.strip().splitlines() if ln.strip()]
     rows = [
-        [c.strip() for c in ln.strip("|").split("|")]
+        [c.strip().replace(r"\|", "|") for c in re.split(r"(?<!\\)\|", ln.removeprefix("|").removesuffix("|"))]
         for ln in lines
         if "|" in ln and not (re.match(r"^[\|\s:\-]+$", ln) and "-" in ln)
     ]
@@ -1306,7 +1327,7 @@ def render_paper_html(doc: dict[str, Any], rel_path: str, crest_uri: str) -> str
                 if fpath.exists():
                     b64f = base64.b64encode(fpath.read_bytes()).decode("ascii")
                     cap = esc(str(fg.get("caption") or ""))
-                    parts.append(f'<figure class="q-figure"><img src="data:image/jpeg;base64,{b64f}" alt="{cap}">' + (f'<figcaption>{cap}</figcaption>' if cap else "") + '</figure>')
+                    parts.append(f'<figure class="q-figure"><img src="data:image/{"png" if b64f.startswith("iVBOR") else "jpeg"};base64,{b64f}" alt="{cap}">' + (f'<figcaption>{cap}</figcaption>' if cap else "") + '</figure>')
         parts.append("</section>")
         sec_blocks.append("".join(parts))
 
@@ -1317,10 +1338,14 @@ def render_paper_html(doc: dict[str, Any], rel_path: str, crest_uri: str) -> str
         if fpath.exists():
             b64f = base64.b64encode(fpath.read_bytes()).decode("ascii")
             cap = esc(str(fg.get("caption") or ""))
-            diag_banner += f'<figure class="q-figure"><img src="data:image/jpeg;base64,{b64f}" alt="{cap}">' + (f'<figcaption>{cap}</figcaption>' if cap else "") + '</figure>'
+            diag_banner += f'<figure class="q-figure"><img src="data:image/{"png" if b64f.startswith("iVBOR") else "jpeg"};base64,{b64f}" alt="{cap}">' + (f'<figcaption>{cap}</figcaption>' if cap else "") + '</figure>'
     if doc.get("has_diagrams") and doc.get("diagram_notes"):
         notes = "; ".join(esc(str(n)) for n in doc["diagram_notes"])
         diag_banner += f'<div class="scan-note"><strong>Diagram / Figure in Original Scan:</strong> {notes}</div>'
+    if doc.get("verified") is False:
+        diag_banner += '<div class="scan-note">Machine transcription. Check symbols, values and labels against the original PDF.</div>'
+    for flag in doc.get("review_flags") or []:
+        diag_banner += f'<div class="scan-note">PDF page {int(flag["pdf_page"])} — {esc(", ".join(flag["issues"]))}</div>'
     integrity = doc.get("integrity") or {}
     if integrity.get("warnings"):
         wtxt = "; ".join(esc(str(w)) for w in integrity["warnings"])
@@ -1407,6 +1432,7 @@ def render_paper_html(doc: dict[str, Any], rel_path: str, crest_uri: str) -> str
 
 def rebuild_index() -> int:
     OCR_DIR.mkdir(parents=True, exist_ok=True)
+    records = json.loads(STATE_FILE.read_text(encoding="utf-8"))["papers"] if STATE_FILE.exists() else {}
     index: dict[str, Any] = {}
     for jf in sorted(PAPERS_DIR.glob("*.json")):
         try:
@@ -1414,9 +1440,15 @@ def rebuild_index() -> int:
             rel = doc.get("source_path")
             if not rel:
                 continue
+            record = records.get(rel, {})
+            if record.get("status") == "failed":
+                continue
+            expected = record.get("sha256")
+            if expected and (not (DATA_DIR / rel).is_file() or pdf_sha256_short(DATA_DIR / rel) != expected):
+                continue
             index[rel] = {
                 "id": doc.get("id", jf.stem),
-                "html_path": f"data/ocr_data/html/{jf.stem}.html",
+                "html_path": f"data/{OCR_DIR.name}/html/{jf.stem}.html",
                 "course_code": doc.get("course_code"),
                 "course_title": doc.get("course_title"),
                 "exam_title": doc.get("exam_title"),
@@ -1432,7 +1464,7 @@ def rebuild_index() -> int:
                         "university", "exam_title", "academic_year", "school_department",
                         "program", "course_code", "course_title", "time_allowed",
                         "max_marks", "general_instructions", "sections", "corrections",
-                        "integrity", "has_diagrams", "diagram_notes", "unplaced_figures", "handwritten_notes",
+                        "integrity", "verified", "review_flags", "has_diagrams", "diagram_notes", "unplaced_figures", "handwritten_notes",
                     ]
                 },
             }
@@ -1458,10 +1490,10 @@ def process_single_pdf(
     pdf_path = pdf_path.resolve()
     rel = str(pdf_path.relative_to(DATA_DIR.resolve())).replace("\\", "/")
     fid = file_id(rel)
-    emit({"stage": "extracting", "percent": 6, "page": 0, "total_pages": 0, "model": model, "message": "Extracting embedded scan pages from PDF..."})
+    emit({"stage": "extracting", "percent": 6, "page": 0, "total_pages": 0, "model": model, "message": "Rendering complete pages from PDF..."})
     page_imgs = extract_pdf_page_images(pdf_path)
     if not page_imgs:
-        raise RuntimeError("No embedded page images found in PDF")
+        raise RuntimeError("No pages found in PDF")
 
     total = len(page_imgs)
     emit({"stage": "pages_ready", "percent": 14, "page": 0, "total_pages": total, "model": model, "message": f"Found {total} page{'s' if total != 1 else ''}. Preparing {model}..."})
@@ -1481,22 +1513,50 @@ def process_single_pdf(
         def on_ret(next_attempt: int, _err: str, _i: int = i, _s: int = start_pct) -> None:
             emit({"stage": "retrying", "percent": _s, "page": _i, "total_pages": total, "model": model, "message": f"Page {_i} of {total} retry {next_attempt}: {_err[:140]}"})
 
-        doc = call_vision_with_retry(
-            b64_img,
-            backend,
-            model,
-            i,
-            total,
-            on_token=on_tok if progress_cb is not None else None,
-            on_retry=on_ret if progress_cb is not None else None,
-        )
+        cache_key = hashlib.sha256(f"{backend}:{model}:{i}/{total}:{PAGE_PROMPT}:{b64_img}".encode()).hexdigest()
+        cache = OCR_DIR / "checkpoints" / fid / f"{i}-{cache_key}.json"
+        if cache.exists():
+            doc = parse_json_payload(cache.read_text(encoding="utf-8"))
+        else:
+            doc = call_vision_with_retry(
+                b64_img, backend, model, i, total,
+                on_token=on_tok if progress_cb is not None else None,
+                on_retry=on_ret if progress_cb is not None else None,
+            )
+            atomic_write_json(cache, doc)
         page_docs.append(doc)
         q_so_far = sum(len(s.get("questions") or []) for pd in page_docs for s in (pd.get("sections") or []))
         emit({"stage": "page_done", "percent": end_pct, "page": i, "total_pages": total, "questions": q_so_far, "model": model, "message": f"Completed page {i} of {total} ({q_so_far} questions extracted)."})
 
     emit({"stage": "rendering", "percent": 92, "page": total, "total_pages": total, "model": model, "message": "Cropping diagrams, formatting tables, and Doon University crest..."})
     extract_and_attach_figures(page_docs, page_imgs, fid)
+    review = []
+    for number, page in enumerate(page_docs, 1):
+        questions = [q for sec in page["sections"] for q in sec["questions"]]
+        issues = list(page.get("_crop_warnings", []))
+        if not questions:
+            issues.append("no questions detected")
+        if "[unclear]" in json.dumps(page).lower():
+            issues.append("unclear text")
+        expected = max(int(bool(page.get("has_diagrams"))), len(page.get("figures") or []))
+        for q in questions:
+            regions = q.get("source_regions") or []
+            expected += len(regions)
+            if q.get("table_markdown") and not any(r.get("kind") == "table" for r in regions):
+                issues.append("table without scan crop")
+        if len(page["_cropped_figures"]) < expected:
+            issues.append("missing crop")
+        if issues:
+            review.append({"pdf_page": number, "issues": issues})
     merged = merge_pages(page_docs)
+    if not any(s.get("questions") for s in merged.get("sections", [])):
+        raise ValueError("Empty transcription, retry required")
+    merged["ocr_revision"] = OCR_REVISION
+    merged["source_sha256"] = hashlib.sha256(pdf_path.read_bytes()).hexdigest()
+    for figure in merged.get("unplaced_figures", []):
+        review.append({"pdf_page": figure["pdf_page"], "issues": ["confirm diagram placement"]})
+    merged["review_flags"] = review
+    merged["verified"] = False
     merged["id"] = fid
     merged["source_path"] = rel
     merged["backend"] = backend
@@ -1507,7 +1567,13 @@ def process_single_pdf(
     PAPERS_DIR.mkdir(parents=True, exist_ok=True)
     HTML_DIR.mkdir(parents=True, exist_ok=True)
     atomic_write_json(PAPERS_DIR / f"{fid}.json", merged)
-    atomic_write_text(HTML_DIR / f"{fid}.html", render_paper_html(merged, rel, crest_data_uri()))
+    sheet = render_paper_html(merged, rel, crest_data_uri())
+    if OCR_DIR.name == "ocr_drafts":
+        source = "../../" + quote(rel)
+        sheet = sheet.replace("<body>", f'<body><p style="text-align:center"><a href="{source}" target="_blank">Open original PDF to verify this draft</a></p>')
+    atomic_write_text(HTML_DIR / f"{fid}.html", sheet)
+    for completed in (OCR_DIR / "checkpoints" / fid).glob("*.json"):
+        completed.unlink(missing_ok=True)
     return merged
 
 
@@ -1837,9 +1903,13 @@ def run_batch(args: argparse.Namespace) -> None:
     # Order all untracked PDFs first (by priority votes desc -> priority dept -> size asc),
     # then round-robin previously failed PDFs only after every PDF is tracked at least once.
     prio_votes = {r["path"]: int(r.get("votes") or 1) for r in load_priority_queue()}
+    queue_state = state
+    if getattr(args, "refresh_revision", False):
+        queue_state = {"papers": {k: v for k, v in state["papers"].items()
+                                  if v.get("ocr_revision") == OCR_REVISION}}
     queue = build_ocr_queue(
         pdfs,
-        state,
+        queue_state,
         prio_votes=prio_votes,
         priority_dept=args.priority_dept or "",
         max_retries=args.max_retries,
@@ -1852,6 +1922,9 @@ def run_batch(args: argparse.Namespace) -> None:
     processed_ok = 0
 
     for idx, (pdf_path, rel, sha) in enumerate(queue, 1):
+        if (OCR_DIR / "PAUSE").exists():
+            print("Paused before next PDF.", flush=True)
+            break
         if args.max_minutes and (time.time() - t_start) >= args.max_minutes * 60:
             print(f"Time budget reached ({args.max_minutes}m). Stopping gracefully for next cron run.", flush=True)
             break
@@ -1884,17 +1957,21 @@ def run_batch(args: argparse.Namespace) -> None:
 
         prev_rec = state["papers"].get(rel) or {}
         prev_attempts = int(prev_rec.get("attempts") or 0) if prev_rec.get("sha256") == sha else 0
+        if getattr(args, "refresh_revision", False) and prev_rec.get("ocr_revision") != OCR_REVISION:
+            prev_attempts = 0
         try:
             merged = process_single_pdf(pdf_path, cur_backend, cur_model, progress_cb=log_progress)
             dt = time.time() - t0
             q_cnt = sum(len(s.get("questions") or []) for s in merged.get("sections") or [])
             state["papers"][rel] = {
                 "id": merged["id"],
+                "ocr_revision": OCR_REVISION,
                 "sha256": sha,
                 "status": "done",
                 "attempts": prev_attempts + 1,
                 "backend": backend,
                 "model": model,
+                "review_flags": merged.get("review_flags", []),
                 "pages": merged.get("page_count", 1),
                 "questions": q_cnt,
                 "duration_sec": round(dt, 1),
@@ -1914,6 +1991,7 @@ def run_batch(args: argparse.Namespace) -> None:
             exhausted = new_attempts >= args.max_retries
             err_rec: dict[str, Any] = {
                 "id": file_id(rel),
+                "ocr_revision": OCR_REVISION,
                 "sha256": sha,
                 "status": "failed",
                 "attempts": new_attempts,
@@ -1944,6 +2022,7 @@ def run_batch(args: argparse.Namespace) -> None:
 
 
 def main() -> None:
+    global OCR_DIR, PAPERS_DIR, HTML_DIR, FIGURES_DIR, STATE_FILE, PRIORITY_FILE
     parser = argparse.ArgumentParser(description="Resumable Vision-OCR pipeline for Doon University PYQs")
     parser.add_argument("--dept", default="", help="Process only PDFs matching department substring")
     parser.add_argument("--priority-dept", default=CONFIG["ocr"]["priority_department"], help="Department to process first")
@@ -1954,12 +2033,22 @@ def main() -> None:
     parser.add_argument("--max-retries", type=int, default=CONFIG["ocr"]["max_retries"])
     parser.add_argument("--retry-failed", action="store_true", help="Reset retry counts on previously failed PDFs")
     parser.add_argument("--force", action="store_true", help="Reprocess already completed PDFs")
+    parser.add_argument("--refresh-revision", action="store_true", help="Reprocess older OCR once per revision")
     parser.add_argument("--status", action="store_true", help="Print OCR progress across all departments")
     parser.add_argument("--rerender-html", action="store_true", help="Re-render HTML sheets from cached JSON")
     parser.add_argument("--rebuild-index-only", action="store_true", help="Rebuild OCR index only")
     parser.add_argument("--file-review-issues", action="store_true", help="Create GitHub issues for repeatedly failed PDFs")
     parser.add_argument("--dry-run", action="store_true", help="Preview --file-review-issues without calling GitHub API")
-    run_batch(parser.parse_args())
+    parser.add_argument("--drafts", action="store_true", help="Isolate unverified OCR under data/ocr_drafts")
+    args = parser.parse_args()
+    if args.drafts:
+        OCR_DIR = DATA_DIR / "ocr_drafts"
+        PAPERS_DIR = OCR_DIR / "papers"
+        HTML_DIR = OCR_DIR / "html"
+        FIGURES_DIR = OCR_DIR / "figures"
+        STATE_FILE = OCR_DIR / "ocr_state.json"
+        PRIORITY_FILE = OCR_DIR / "priority_queue.json"
+    run_batch(args)
 
 
 if __name__ == "__main__":

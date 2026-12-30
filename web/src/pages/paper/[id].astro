@@ -28,7 +28,7 @@ const hasOcr = Boolean(ocrDoc);
 const isQueued = ((archive as ArchiveData).priorityQueue || []).includes(paper.path);
 const cleanHtml = hasOcr ? renderCleanPaperHtml(ocrDoc, withBase("crest.png")) : "";
 const plainText = hasOcr ? String(ocrDoc.plain_text || "") : "";
-const initialMode = hasOcr ? "clean" : "scan";
+const initialMode = "scan";
 const siteOrigin = Astro.site ? new URL(withBase(""), Astro.site).toString() : "https://doon-archive.vercel.app/";
 const seoTitle = `${title}${paper.dt ? ` (${paper.dt})` : ""} — Doon University PYQ`;
 const seoDesc = `Doon University previous year question paper for ${paper.t}${paper.code ? ` (${paper.code})` : ""}, ${paper.d}${paper.s ? `, ${paper.s}` : ""}${paper.dt ? `, ${paper.dt}` : ""}. View original PDF${hasOcr ? " and clean Vision-OCR text" : ""}.`;
@@ -80,9 +80,9 @@ const paperJsonLd = [
       <div class="reader-controls">
         {hasOcr && (
           <div class="seg-group" id="viewSeg" role="tablist" aria-label="View mode">
-            <button class="seg-btn active" type="button" role="tab" aria-selected="true" data-mode="clean" id="segClean">Clean Paper</button>
+            <button class="seg-btn" type="button" role="tab" aria-selected="false" data-mode="clean" id="segClean">OCR draft</button>
             <button class="seg-btn" type="button" role="tab" aria-selected="false" data-mode="split" id="segSplit">Side by Side</button>
-            <button class="seg-btn" type="button" role="tab" aria-selected="false" data-mode="scan" id="segScan">Original PDF</button>
+            <button class="seg-btn active" type="button" role="tab" aria-selected="true" data-mode="scan" id="segScan">Original PDF</button>
           </div>
         )}
         <button class="icon-circle" id="readerStarBtn" type="button" aria-label="Bookmark this document" aria-pressed="false">
@@ -132,7 +132,7 @@ const paperJsonLd = [
               <span>Tap to view PDF full screen:</span>
               <a class="pill-btn primary" href={rawPdfUrl} target="_blank" rel="noopener">Open PDF</a>
             </div>
-            <iframe class="pdf-frame" data-src={rawPdfUrl} src={hasOcr ? undefined : rawPdfUrl} title="Original PDF scan"></iframe>
+            <iframe class="pdf-frame" data-src={rawPdfUrl} src={rawPdfUrl} title="Original PDF scan"></iframe>
           </>
         ) : (
           <div class="ocr-empty">

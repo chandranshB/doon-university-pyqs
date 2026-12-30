@@ -2211,6 +2211,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/1124::/xmlui/bitstream/handle/123456789/1124/slc-409.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "Department of Chinese Studies",
       "program_or_sub": "",
       "semester": "Semester 07",
@@ -2220,8 +2221,7 @@
       "size_bytes": 89236,
       "local_path": "data/01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 07/History of Modern Chinese Literature [slc-409].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/1124",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/1124/slc-409.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/1124/slc-409.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/205::/xmlui/bitstream/handle/123456789/205/slc-509.pdf": {
       "department": "Department of Chinese Studies",
@@ -2263,6 +2263,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/203::/xmlui/bitstream/handle/123456789/203/slc-409.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "Department of Chinese Studies",
       "program_or_sub": "",
       "semester": "Semester 07",
@@ -2270,10 +2271,9 @@
       "date": "2014",
       "subjects": "School of Languages; Chinese Language; Seventh Semester; SLC-409; History of Modern Chinese Literature",
       "size_bytes": 101447,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 07/History of Modern Chinese Literature [slc-409].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 07/History of Modern Chinese Literature [slc-409]_ea92d51d98d8.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/203",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/203/slc-409.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/203/slc-409.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/1609::/xmlui/bitstream/handle/123456789/1609/SLC-411.pdf": {
       "department": "Department of Chinese Studies",
@@ -2387,7 +2387,7 @@
       "date": "2016",
       "subjects": "Old question paper; History of Contemporary Chinese Literature; Language; SLC-410; 2016; Eighth Semester; School of Languages; M.A.Integrated (Chinese)",
       "size_bytes": 72399,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 08/History of Contemporary Chinese Literature [slc-410].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 08/History of Contemporary Chinese Literature [slc-410]_6bd12ee17b21.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/586",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/586/slc-410.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -2400,7 +2400,7 @@
       "date": "2016",
       "subjects": "Old question paper; Readings in Modern and Contemporary Chinese Literature-II; Language; SLC-412; 2016; Eighth Semester; School of Languages; M.A.Integrated (Chinese)",
       "size_bytes": 79498,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 08/Readings in Modern and Contemporary Chinese Literature-II [slc-412].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 08/Readings in Modern and Contemporary Chinese Literature-II [slc-412]_b189a223cb30.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/587",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/587/slc-412.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -2413,7 +2413,7 @@
       "date": "2017",
       "subjects": "End Sem; old question paper; M.A Integrated (Chinese); 7th sem; History of Modern Chinese Literature; School of Languages; SLC-409; Department of Chinese Studies; 2017",
       "size_bytes": 347803,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 07/History of Modern Chinese Literature [SLC-409].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 07/History of Modern Chinese Literature [SLC-409]_6a1d8ea2cb49.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/1608",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/1608/SLC-409.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -2653,6 +2653,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/3372::/xmlui/bitstream/handle/123456789/3372/B.Sc.%20%20Computer%20Science%20%20Hons%202nd%20Sem%202025%20Programming%20Using%20Python.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "Department of Computer Science",
       "program_or_sub": "B.Sc. Computer Science",
       "semester": "Semester 02",
@@ -2662,8 +2663,7 @@
       "size_bytes": 265892,
       "local_path": "data/01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 02/Programming Using Python [B.Sc. Computer Science Hons 2nd Sem].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3372",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3372/B.Sc.%20%20Computer%20Science%20%20Hons%202nd%20Sem%202025%20Programming%20Using%20Python.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3372/B.Sc.%20%20Computer%20Science%20%20Hons%202nd%20Sem%202025%20Programming%20Using%20Python.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/536::/xmlui/bitstream/handle/123456789/536/slc-210%282013%29.pdf": {
       "department": "Department of Chinese Studies",
@@ -2933,7 +2933,7 @@
       "date": "2025-03-22",
       "subjects": "CSC-153",
       "size_bytes": 264941,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 02/Programming Using Python [B.Sc. Computer Science Hons 2nd Sem].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 02/Programming Using Python [B.Sc. Computer Science Hons 2nd Sem]_1c64b7f7bcfc.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3383",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3383/B.Sc.%20Computer%20Science%20Hons%202nd%20Sem%202025%20Programming%20Using%20Python.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -3635,7 +3635,7 @@
       "date": "2025-03-20",
       "subjects": "CEC-152",
       "size_bytes": 948711,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of Computer Science/B.Tech. Computer Science & Engineering/Semester 02/Discrete Mathematics [B.Tech.Computer Science 2nd Sem 202].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of Computer Science/B.Tech. Computer Science & Engineering/Semester 02/Discrete Mathematics [B.Tech.Computer Science 2nd Sem 202]_3a3563be1239.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3399",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3399/B.Tech.Computer%20Science%202nd%20Sem%202025%20%20Discrete%20Mathematics.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -3875,6 +3875,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/3404::/xmlui/bitstream/handle/123456789/3404/B.Tech%20Computer%20Science%20%26%20Engineering%204th%20Sem%202025%20Design%20and%20Analysis%20of%20Algorithms.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "Department of Computer Science",
       "program_or_sub": "B.Tech. Computer Science & Engineering",
       "semester": "Semester 04",
@@ -3884,8 +3885,7 @@
       "size_bytes": 229419,
       "local_path": "data/01_Question_Papers (PYQs)/Department of Computer Science/B.Tech. Computer Science & Engineering/Semester 04/Design and Analysis of Algorithms [B.Tech Computer Science & Engineeri].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3404",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3404/B.Tech%20Computer%20Science%20%26%20Engineering%204th%20Sem%202025%20Design%20and%20Analysis%20of%20Algorithms.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3404/B.Tech%20Computer%20Science%20%26%20Engineering%204th%20Sem%202025%20Design%20and%20Analysis%20of%20Algorithms.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/3411::/xmlui/bitstream/handle/123456789/3411/B.Tech.%20Computer%20Science%20%204th%20Sem%202025%20Numerical%20and%20Satistical%20Computing.pdf": {
       "department": "Department of Computer Science",
@@ -3927,6 +3927,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/3401::/xmlui/bitstream/handle/123456789/3401/B.Tech%20%20Computer%20Science%204th%20Sem%202025%20Introduction%20to%20Cloud%20Computing.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "Department of Computer Science",
       "program_or_sub": "B.Tech. Computer Science & Engineering",
       "semester": "Semester 04",
@@ -3936,8 +3937,7 @@
       "size_bytes": 375637,
       "local_path": "data/01_Question_Papers (PYQs)/Department of Computer Science/B.Tech. Computer Science & Engineering/Semester 04/Introduction to Cloud Computing [B.Tech Computer Science 4th Sem 202].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3401",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3401/B.Tech%20%20Computer%20Science%204th%20Sem%202025%20Introduction%20to%20Cloud%20Computing.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3401/B.Tech%20%20Computer%20Science%204th%20Sem%202025%20Introduction%20to%20Cloud%20Computing.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/1248::/xmlui/bitstream/handle/123456789/1248/cs-102.pdf": {
       "department": "Department of Computer Science",
@@ -3986,7 +3986,7 @@
       "date": "2025-05-24",
       "subjects": "CSE-109",
       "size_bytes": 418866,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of Computer Science/B.Tech. Computer Science & Engineering/Semester 04/Introduction to Cloud Computing [B.Tech Computer Science 4th Sem 202].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of Computer Science/B.Tech. Computer Science & Engineering/Semester 04/Introduction to Cloud Computing [B.Tech Computer Science 4th Sem 202]_3e50c156fddb.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3407",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3407/B.Tech%20Computer%20Science%204th%20Sem%202025%20Introduction%20to%20Cloud%20Computing.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -4051,7 +4051,7 @@
       "date": "2025-05-31",
       "subjects": "CEC-253",
       "size_bytes": 535955,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of Computer Science/B.Tech. Computer Science & Engineering/Semester 04/Design and Analysis of Algorithms [B.Tech Computer Science & Engineeri].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of Computer Science/B.Tech. Computer Science & Engineering/Semester 04/Design and Analysis of Algorithms [B.Tech Computer Science & Engineeri]_c4f7d98148e6.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3403",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3403/B.Tech%20Computer%20Science%20%26%20Engineering%204th%20Sem%202025%20Design%20and%20Analysis%20fo%20Algorithms.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -4129,7 +4129,7 @@
       "date": "2023-12-12",
       "subjects": "Doon University; 1st semester; CEC-102",
       "size_bytes": 356742,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 01/Digital System Design [CEC102].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 01/Digital System Design [CEC102]_4651aeedaf7e.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/2600",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/2600/CEC102.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -4220,7 +4220,7 @@
       "date": "2023-12-15",
       "subjects": "Problem solving concepts and programming in C; CEC-101; Doon University; December",
       "size_bytes": 455455,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 01/Problem solving concepts and programming in C [CEC101].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 01/Problem solving concepts and programming in C [CEC101]_bf49d241b9cb.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/2630",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/2630/CEC101.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -4843,7 +4843,7 @@
       "title": "Advanced Macroeconomics",
       "date": "2016",
       "subjects": "Old question paper; Advanced Macroeconomics; Economics; SSEI-521; 2016; Eighth Semester; School of Social Sciences; Final Examination; Msc-Economics",
-      "size_bytes": 97070,
+      "size_bytes": 135764,
       "local_path": "data/01_Question_Papers (PYQs)/Department of Economics/Semester 08/Advanced Macroeconomics [ssei-521].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/743",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/743/ssei-521.pdf?sequence=1&isAllowed=y",
@@ -4857,7 +4857,7 @@
       "date": "2016",
       "subjects": "Old question paper; Advanced Macroeconomics; Economics; SSEI-521; 2016; Eighth Semester; School of Social Sciences; Mid semester Examination; M.Sc. Economics",
       "size_bytes": 97070,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of Economics/Semester 08/Advanced Macroeconomics [ssei-521].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of Economics/Semester 08/Advanced Macroeconomics [ssei-521]_fa86ba071f0e.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/761",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/761/ssei-521.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -4967,6 +4967,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/1280::/xmlui/bitstream/handle/123456789/1280/ssei-310.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "Department of Economics",
       "program_or_sub": "",
       "semester": "Semester 05",
@@ -4976,8 +4977,7 @@
       "size_bytes": 58292,
       "local_path": "data/01_Question_Papers (PYQs)/Department of Economics/Semester 05/Economic Growth [ssei-310].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/1280",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/1280/ssei-310.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/1280/ssei-310.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/853::/xmlui/bitstream/handle/123456789/853/ssei-310.pdf": {
       "department": "Department of Economics",
@@ -4987,7 +4987,7 @@
       "date": "2014",
       "subjects": "Old question paper; Economics; School of Social Sciences; Economic Growth; SSEI-310; 2014; Fifth semester; M.Sc. Economics; Mid semester Examination",
       "size_bytes": 61152,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of Economics/Semester 05/Economic Growth [ssei-310].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of Economics/Semester 05/Economic Growth [ssei-310]_64370bdffbec.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/853",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/853/ssei-310.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -5260,7 +5260,7 @@
       "date": "2014",
       "subjects": "Chinese Language; M.A-Integrated Chinese; Newspaper Chinese; SLC-303",
       "size_bytes": 96505,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 05/Newspaper Chinese - I [slc-303].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 05/Newspaper Chinese - I [slc-303]_0f34dc1ee534.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/63",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/63/slc-303.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -5351,7 +5351,7 @@
       "date": "2016",
       "subjects": "School of Languages; 2016; Chinese Language; Newspaper Translation-II; SLC-307; Fifth Semester",
       "size_bytes": 149760,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 05/Newspaper Translation-II [slc-307].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of Chinese Studies/Semester 05/Newspaper Translation-II [slc-307]_8bb3c95126a1.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/470",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/470/slc-307.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -5435,6 +5435,7 @@
       "category": "05_University_News_Reports_and_Misc"
     },
     "/xmlui/handle/123456789/453::/xmlui/bitstream/handle/123456789/453/ssei-322.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "Department of Economics",
       "program_or_sub": "",
       "semester": "Semester 06",
@@ -5444,8 +5445,7 @@
       "size_bytes": 38568,
       "local_path": "data/01_Question_Papers (PYQs)/Department of Economics/Semester 06/Indian Economy-II [ssei-322].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/453",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/453/ssei-322.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/453/ssei-322.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/696::/xmlui/bitstream/handle/123456789/696/sse-655.pdf": {
       "department": "Department of Economics",
@@ -5474,6 +5474,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/716::/xmlui/bitstream/handle/123456789/716/ssei-321.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "Department of Economics",
       "program_or_sub": "",
       "semester": "Semester 06",
@@ -5483,8 +5484,7 @@
       "size_bytes": 133223,
       "local_path": "data/01_Question_Papers (PYQs)/Department of Economics/Semester 06/Development Economics [ssei-321].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/716",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/716/ssei-321.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/716/ssei-321.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/1605::/xmlui/bitstream/handle/123456789/1605/SLC-301.pdf": {
       "department": "Department of Chinese Studies",
@@ -5507,7 +5507,7 @@
       "date": "2016",
       "subjects": "Sixth Semester; SSEI-321; School of Social Sciences; Development Economics; 2016; Economics",
       "size_bytes": 109976,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of Economics/Semester 06/Development Economics [ssei-321].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of Economics/Semester 06/Development Economics [ssei-321]_8bb9fb08bf58.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/452",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/452/ssei-321.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -5520,7 +5520,7 @@
       "date": "2016",
       "subjects": "Old question paper; INDIAN ECONOMY-II; Economics; SSEI-322; 2016; Sixth Semester; School of Social Sciences; Final Examination; Msc-Economics",
       "size_bytes": 65705,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of Economics/Semester 06/INDIAN ECONOMY-II [ssei-322].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of Economics/Semester 06/INDIAN ECONOMY-II [ssei-322]_484aef0d11df.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/727",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/727/ssei-322.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -5578,6 +5578,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/855::/xmlui/bitstream/handle/123456789/855/ssei-512.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "Department of Economics",
       "program_or_sub": "",
       "semester": "Semester 07",
@@ -5587,8 +5588,7 @@
       "size_bytes": 62776,
       "local_path": "data/01_Question_Papers (PYQs)/Department of Economics/Semester 07/Econometric Theory [ssei-512].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/855",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/855/ssei-512.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/855/ssei-512.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/1400::/xmlui/bitstream/handle/123456789/1400/SSEI%20532.pdf": {
       "department": "Department of Economics",
@@ -5702,7 +5702,7 @@
       "date": "2015",
       "subjects": "Old question paper; Economics; SSEI-512; Econometric Theory; 2015; Seventh Semester; School of Social Sciences; Final Semester Examination; M.Sc. Economics",
       "size_bytes": 96126,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of Economics/Semester 07/Econometric Theory [ssei-512].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of Economics/Semester 07/Econometric Theory [ssei-512]_c065c3ac6448.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/1282",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/1282/ssei-512.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -6033,6 +6033,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/700::/xmlui/bitstream/handle/123456789/700/ssei-221.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "Department of Economics",
       "program_or_sub": "",
       "semester": "Semester 04",
@@ -6042,8 +6043,7 @@
       "size_bytes": 120201,
       "local_path": "data/01_Question_Papers (PYQs)/Department of Economics/Semester 04/Public Economics II [ssei-221].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/700",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/700/ssei-221.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/700/ssei-221.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/1403::/xmlui/bitstream/handle/123456789/1403/SSEI%20638.pdf": {
       "department": "Department of Economics",
@@ -6092,7 +6092,7 @@
       "date": "2018",
       "subjects": "old question paper; 2018; Mid Sem; School of Social Sciences; Public Economics II; Integrated M.Sc. Economics; Department of Economics; SSEI-221; 4th semester",
       "size_bytes": 390612,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of Economics/Semester 04/Public Economics II [SSEI-221].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of Economics/Semester 04/Public Economics II [SSEI-221]_926883dbbf78.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/1814",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/1814/SSEI-221.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -6839,6 +6839,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/848::/xmlui/bitstream/handle/123456789/848/ssei-114.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "Department of Economics",
       "program_or_sub": "",
       "semester": "Semester 01",
@@ -6848,8 +6849,7 @@
       "size_bytes": 117161,
       "local_path": "data/01_Question_Papers (PYQs)/Department of Economics/Semester 01/Statistical Methods [ssei-114].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/848",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/848/ssei-114.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/848/ssei-114.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/1272::/xmlui/bitstream/handle/123456789/1272/ssei-110.pdf": {
       "department": "Department of Economics",
@@ -6872,7 +6872,7 @@
       "date": "2014",
       "subjects": "Old question paper; Economics; Statistical Methods; SSEI-114; 2014; First Semester; School of Social Sciences; M.Sc.Integrated Economics; Makeup Exam",
       "size_bytes": 104135,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of Economics/Semester 01/Statistical Methods [ssei-114].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of Economics/Semester 01/Statistical Methods [ssei-114]_7726b9dec160.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/917",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/917/ssei-114.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -6969,6 +6969,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/1275::/xmlui/bitstream/handle/123456789/1275/ssei-114.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "Department of Economics",
       "program_or_sub": "",
       "semester": "Semester 01",
@@ -6978,8 +6979,7 @@
       "size_bytes": 126368,
       "local_path": "data/01_Question_Papers (PYQs)/Department of Economics/Semester 01/Statistical Methods I [ssei-114].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/1275",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/1275/ssei-114.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/1275/ssei-114.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/811::/xmlui/bitstream/handle/123456789/811/sse-530%282013%29.pdf": {
       "department": "Department of Economics",
@@ -7171,7 +7171,7 @@
       "date": "2017",
       "subjects": "End Sem; old question paper; 2017; Department of Economics; Integrated M.Sc. Economics; School of Social Sciences; 1st semester; SSEI-114; Statistical Methods I",
       "size_bytes": 453168,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of Economics/Semester 01/Statistical Methods I [SSEI-114].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of Economics/Semester 01/Statistical Methods I [SSEI-114]_6c754a44803e.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/1649",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/1649/SSEI-114.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -7281,6 +7281,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/841::/xmlui/bitstream/handle/123456789/841/sse-512.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "Department of Economics",
       "program_or_sub": "M.A. Economics",
       "semester": "Semester 01",
@@ -7290,8 +7291,7 @@
       "size_bytes": 102563,
       "local_path": "data/01_Question_Papers (PYQs)/Department of Economics/M.A. Economics/Semester 01/Statistics-I [sse-512].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/841",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/841/sse-512.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/841/sse-512.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/856::/xmlui/bitstream/handle/123456789/856/ssei-513.pdf": {
       "department": "Department of Economics",
@@ -7379,7 +7379,7 @@
       "date": "2015",
       "subjects": "Old question paper; Economics; SSE-512; Statistics-I; 2015; First Semester; School of Social Sciences; Final Semester Examination; M.A. Economics",
       "size_bytes": 141310,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of Economics/M.A. Economics/Semester 01/Statistics-I [sse-512].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of Economics/M.A. Economics/Semester 01/Statistics-I [sse-512]_c18321578b3c.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/1269",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/1269/sse-512.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -7528,6 +7528,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/921::/xmlui/bitstream/handle/123456789/921/ssei-213.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "Department of Economics",
       "program_or_sub": "",
       "semester": "Semester 03",
@@ -7537,8 +7538,7 @@
       "size_bytes": 63501,
       "local_path": "data/01_Question_Papers (PYQs)/Department of Economics/Semester 03/History of Economic Thought [ssei-213].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/921",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/921/ssei-213.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/921/ssei-213.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/1356::/xmlui/bitstream/handle/123456789/1356/ssei-242.pdf": {
       "department": "Department of Economics",
@@ -7626,7 +7626,7 @@
       "date": "2014",
       "subjects": "Old question paper; Economics; School of Social Sciences; History of Economic Thought; SSEI-213; 2014; M.Sc. Economics; Mid-term Examination; Third Semester",
       "size_bytes": 64406,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of Economics/Semester 03/History of Economic Thought [ssei-213].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of Economics/Semester 03/History of Economic Thought [ssei-213]_131336e4d5dc.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/852",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/852/ssei-213.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -7788,6 +7788,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/1276::/xmlui/bitstream/handle/123456789/1276/ssei-210.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "Department of Economics",
       "program_or_sub": "",
       "semester": "Semester 03",
@@ -7797,8 +7798,7 @@
       "size_bytes": 105938,
       "local_path": "data/01_Question_Papers (PYQs)/Department of Economics/Semester 03/Public Economics I [ssei-210].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/1276",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/1276/ssei-210.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/1276/ssei-210.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/1087::/xmlui/bitstream/handle/123456789/1087/SSEI%20215.pdf": {
       "department": "Department of Economics",
@@ -7827,6 +7827,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/842::/xmlui/bitstream/handle/123456789/842/sse-652.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "Department of Economics",
       "program_or_sub": "M.A. Economics",
       "semester": "Semester 03",
@@ -7836,8 +7837,7 @@
       "size_bytes": 51357,
       "local_path": "data/01_Question_Papers (PYQs)/Department of Economics/M.A. Economics/Semester 03/International Trade and International Finance [sse-652].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/842",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/842/sse-652.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/842/sse-652.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/843::/xmlui/bitstream/handle/123456789/843/sse-658.pdf": {
       "department": "Department of Economics",
@@ -7860,7 +7860,7 @@
       "date": "2015",
       "subjects": "Old question paper; Economics; SSE-652; International Trade and International Finance; 2015; Third Semester; School of Social Sciences; Final Term Examination; M.A. Economics",
       "size_bytes": 53957,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of Economics/M.A. Economics/Semester 03/International Trade and International Finance [sse-652].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of Economics/M.A. Economics/Semester 03/International Trade and International Finance [sse-652]_5cff8a56cd9c.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/1271",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/1271/sse-652.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -7990,7 +7990,7 @@
       "date": "2017",
       "subjects": "Public Economics I; End Sem; old question paper; 2017; 3rd sem; School of Social Sciences; Department of Economics; Integrated M.Sc. Economics; SSEI-210",
       "size_bytes": 356050,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of Economics/Semester 03/Public Economics I [SSEI-210].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of Economics/Semester 03/Public Economics I [SSEI-210]_771719f743a8.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/1650",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/1650/SSEI-210.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -9004,7 +9004,7 @@
       "date": "2024-05-29",
       "subjects": "English Drama; 2024; Doon University; question paper",
       "size_bytes": 445921,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of English/BA Hons/Semester 04/English Drama [ENC-251].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of English/BA Hons/Semester 04/English Drama [ENC-251]_e0243518f827.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3092",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3092/ENC-251.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -9556,6 +9556,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/1129::/xmlui/bitstream/handle/123456789/1129/slf-102.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "Department of French and Francophone Studies",
       "program_or_sub": "",
       "semester": "Semester 01",
@@ -9565,8 +9566,7 @@
       "size_bytes": 89253,
       "local_path": "data/01_Question_Papers (PYQs)/Department of French and Francophone Studies/Semester 01/French Through Creative Activities-I [slf-102].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/1129",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/1129/slf-102.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/1129/slf-102.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/1127::/xmlui/bitstream/handle/123456789/1127/slf-102.pdf": {
       "department": "Department of French and Francophone Studies",
@@ -9576,7 +9576,7 @@
       "date": "2015",
       "subjects": "Old question paper; 2015; 2015-2016; Language; School of Languages; Final Semester Examination; First Semester; 5 year Integrated M.A.; SLF-102; French Through Creative Activities-I",
       "size_bytes": 90333,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of French and Francophone Studies/Semester 01/French Through Creative Activities-I [slf-102].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of French and Francophone Studies/Semester 01/French Through Creative Activities-I [slf-102]_7365363305b9.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/1127",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/1127/slf-102.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -14054,6 +14054,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/620::/xmlui/bitstream/handle/123456789/620/slg-505.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "Department of German Studies",
       "program_or_sub": "",
       "semester": "Semester 10",
@@ -14063,8 +14064,7 @@
       "size_bytes": 56736,
       "local_path": "data/01_Question_Papers (PYQs)/Department of German Studies/Semester 10/Introduction to Philosophy-II [slg-505].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/620",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/620/slg-505.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/620/slg-505.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/2036::/xmlui/bitstream/handle/123456789/2036/Gandhi%2c%20die%20Politik%20und%20wir.pdf": {
       "department": "Department of German Studies",
@@ -14087,7 +14087,7 @@
       "date": "2016",
       "subjects": "Old question paper; Introduction to Philosophy-II; German Language; SLG-505; 2016; Tenth Semester; School of Languages; Mid semester Examination; M.A.(5 Years Integrated) in German",
       "size_bytes": 53337,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of German Studies/Semester 10/Introduction to Philosophy-II [slg-505].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of German Studies/Semester 10/Introduction to Philosophy-II [slg-505]_b4b77ac53643.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/632",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/632/slg-505.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -14210,6 +14210,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/236::/xmlui/bitstream/handle/123456789/236/slg-307%282013%29.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "Department of German Studies",
       "program_or_sub": "",
       "semester": "Semester 06",
@@ -14219,8 +14220,7 @@
       "size_bytes": 92936,
       "local_path": "data/01_Question_Papers (PYQs)/Department of German Studies/Semester 06/Tourism and Traslation [slg-307(2013)].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/236",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/236/slg-307%282013%29.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/236/slg-307%282013%29.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/248::/xmlui/bitstream/handle/123456789/248/slg-307%282013%29.pdf": {
       "department": "Department of German Studies",
@@ -14230,7 +14230,7 @@
       "date": "2013",
       "subjects": "German Language; School of Languages; Tourism and Translation; SLG-307; Sixth Semester",
       "size_bytes": 66150,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of German Studies/Semester 06/Tourism and Traslation [slg-307(2013)].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of German Studies/Semester 06/Tourism and Traslation [slg-307(2013)]_eb8dea9e3b23.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/248",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/248/slg-307%282013%29.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -14262,6 +14262,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/617::/xmlui/bitstream/handle/123456789/617/slg-308.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "Department of German Studies",
       "program_or_sub": "",
       "semester": "Semester 06",
@@ -14271,8 +14272,7 @@
       "size_bytes": 42169,
       "local_path": "data/01_Question_Papers (PYQs)/Department of German Studies/Semester 06/Social and Cultural History of German Speaking Countries-II [slg-308].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/617",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/617/slg-308.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/617/slg-308.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/391::/xmlui/bitstream/handle/123456789/391/slg-305.pdf": {
       "department": "Department of German Studies",
@@ -14308,7 +14308,7 @@
       "date": "2016",
       "subjects": "School of Languages; German Language; Social and Cultural History of German Speaking Countries-II; Sixth Semester; 2016; SLG-308",
       "size_bytes": 148001,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of German Studies/Semester 06/Social and Cultural History of German Speaking Countries-II [slg-308].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of German Studies/Semester 06/Social and Cultural History of German Speaking Countries-II [slg-308]_9616abf511f4.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/393",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/393/slg-308.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -14769,6 +14769,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/1149::/xmlui/bitstream/handle/123456789/1149/slg-404.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "Department of German Studies",
       "program_or_sub": "",
       "semester": "Semester 07",
@@ -14778,8 +14779,7 @@
       "size_bytes": 53417,
       "local_path": "data/01_Question_Papers (PYQs)/Department of German Studies/Semester 07/German History through Films and_or Texts [slg-404].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/1149",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/1149/slg-404.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/1149/slg-404.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/3589::/xmlui/bitstream/handle/123456789/3589/B.A%20Hons%20German%206th%20Sem%202025%20Reading%20German%20Text%20-II%20%2822%29.pdf": {
       "department": "Department of German Studies",
@@ -14802,7 +14802,7 @@
       "date": "2017",
       "subjects": "End Sem; old question paper; 2017; School of Languages; Department of German Studies; 7th sem; German History through Films and/or Texts; SLG-404; Integrated M.A (German)",
       "size_bytes": 236329,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of German Studies/Semester 07/German History through Films and_or Texts [SLG-404].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of German Studies/Semester 07/German History through Films and_or Texts [SLG-404]_69e04e1b505c.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/1696",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/1696/SLG-404.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -14886,6 +14886,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/70::/xmlui/bitstream/handle/123456789/70/slg-102.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "Department of German Studies",
       "program_or_sub": "",
       "semester": "Semester 01",
@@ -14895,8 +14896,7 @@
       "size_bytes": 98981,
       "local_path": "data/01_Question_Papers (PYQs)/Department of German Studies/Semester 01/Standard German Grammar I [slg-102].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/70",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/70/slg-102.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/70/slg-102.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/2034::/xmlui/bitstream/handle/123456789/2034/Einzelkommentare.pdf": {
       "department": "Department of German Studies",
@@ -14919,7 +14919,7 @@
       "date": "2014",
       "subjects": "Old question paper; Language; Standard German Grammar I; SLG-102; 2014; First Semester; School of Languages; M.A.Integrated German; Mid Term Examination",
       "size_bytes": 86651,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of German Studies/Semester 01/Standard German Grammar I [slg-102].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of German Studies/Semester 01/Standard German Grammar I [slg-102]_d64fcfdd9620.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/913",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/913/slg-102.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -16069,6 +16069,7 @@
       "category": "04_EBooks_Journals_and_Constitution"
     },
     "/xmlui/handle/123456789/242::/xmlui/bitstream/handle/123456789/242/slg-207%282013%29.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "Department of German Studies",
       "program_or_sub": "",
       "semester": "Semester 04",
@@ -16078,8 +16079,7 @@
       "size_bytes": 41101,
       "local_path": "data/01_Question_Papers (PYQs)/Department of German Studies/Semester 04/Specialized Language [slg-207(2013)].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/242",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/242/slg-207%282013%29.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/242/slg-207%282013%29.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/245::/xmlui/bitstream/handle/123456789/245/slg-210%282013%29.pdf": {
       "department": "Department of German Studies",
@@ -16154,7 +16154,7 @@
       "date": "2013",
       "subjects": "German Language; School of Languages; SLG-207; Fourth Semester; Specialized Language",
       "size_bytes": 272967,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of German Studies/Semester 04/Specialized Language [slg-207(2013)].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of German Studies/Semester 04/Specialized Language [slg-207(2013)]_a8fcd3530352.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/230",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/230/slg-207%282013%29.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -17317,6 +17317,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/625::/xmlui/bitstream/handle/123456789/625/slg-110.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "Department of German Studies",
       "program_or_sub": "",
       "semester": "Semester 02",
@@ -17326,8 +17327,7 @@
       "size_bytes": 29508,
       "local_path": "data/01_Question_Papers (PYQs)/Department of German Studies/Semester 02/India and Germany-II [slg-110].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/625",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/625/slg-110.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/625/slg-110.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/611::/xmlui/bitstream/handle/123456789/611/slg-110.pdf": {
       "department": "Department of German Studies",
@@ -17337,7 +17337,7 @@
       "date": "2016",
       "subjects": "Old question paper; India and Germany-II; Language; SLG-110; 2016; Second Semester; School of Languages; M.A.Integrated (German)",
       "size_bytes": 35743,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of German Studies/Semester 02/India and Germany-II [slg-110].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of German Studies/Semester 02/India and Germany-II [slg-110]_03d6ecb6eddf.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/611",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/611/slg-110.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -17441,7 +17441,7 @@
       "date": "2016",
       "subjects": "Old question paper; Standard German Grammar; Language; SLG-107; 2016; Second Semester; School of Languages; M.A.Integrated German; Mid semester Examination",
       "size_bytes": 119401,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of German Studies/Semester 02/Standard German Grammar [slg-107].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of German Studies/Semester 02/Standard German Grammar [slg-107]_671e33f0f9e8.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/623",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/623/slg-107.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -20886,7 +20886,7 @@
       "date": "2024-06-01",
       "subjects": "2024; Doon University; Physics; question paper",
       "size_bytes": 489832,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of Physics/B.Sc Honors/Semester 02/Electrical Circuit Analysis [PHC-153 PHY].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of Physics/B.Sc Honors/Semester 02/Electrical Circuit Analysis [PHC-153 PHY]_f46a472c0731.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/2970",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/2970/PHC-153%20PHY.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -20970,6 +20970,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/2807::/xmlui/bitstream/handle/123456789/2807/MAG-201.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "Department of Mathematics",
       "program_or_sub": "M.Sc- Integrated Mathematics",
       "semester": "Semester 03",
@@ -20979,8 +20980,7 @@
       "size_bytes": 286611,
       "local_path": "data/01_Question_Papers (PYQs)/Department of Mathematics/M.Sc- Integrated Mathematics/Semester 03/Application of Algebra [MAG-201].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/2807",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/2807/MAG-201.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/2807/MAG-201.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/3333::/xmlui/bitstream/handle/123456789/3333/B.Sc.%20%20Physics%20%20Hons%202nd%20Sem%202025%20Introduction%20to%20Electromagnetic%20theory.pdf": {
       "department": "Department of Physics",
@@ -21055,7 +21055,7 @@
       "date": "2017",
       "subjects": "End Sem; old question paper; 2017; 3rd sem; School of Physical Sciences; Department of Mathematics; Application of Algebra; M.Sc Integrated (Mathematics); MAG-201",
       "size_bytes": 441260,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of Mathematics/M.Sc- Integrated Mathematics/Semester 03/Application of Algebra [MAG-201].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of Mathematics/M.Sc- Integrated Mathematics/Semester 03/Application of Algebra [MAG-201]_7f3830bf8e30.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/1723",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/1723/MAG-201.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -22946,6 +22946,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/556::/xmlui/bitstream/handle/123456789/556/sls-308%282013%29.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "Department of Spanish Studies",
       "program_or_sub": "",
       "semester": "Semester 06",
@@ -22955,8 +22956,7 @@
       "size_bytes": 45037,
       "local_path": "data/01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 06/Contemporary Latin America [sls-308(2013)].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/556",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/556/sls-308%282013%29.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/556/sls-308%282013%29.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/128::/xmlui/bitstream/handle/123456789/128/sls-307%282013%29.pdf": {
       "department": "Department of Spanish Studies",
@@ -22972,6 +22972,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/555::/xmlui/bitstream/handle/123456789/555/sls-306%282013%29.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "Department of Spanish Studies",
       "program_or_sub": "",
       "semester": "Semester 06",
@@ -22981,8 +22982,7 @@
       "size_bytes": 68823,
       "local_path": "data/01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 06/Literary Translation [sls-306(2013)].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/555",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/555/sls-306%282013%29.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/555/sls-306%282013%29.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/129::/xmlui/bitstream/handle/123456789/129/sls-308%282013%29.pdf": {
       "department": "Department of Spanish Studies",
@@ -22992,7 +22992,7 @@
       "date": "2013",
       "subjects": "Spanish Language; School of Languages; Sixth Semester; SLS-308; Contemporary Latin America",
       "size_bytes": 82126,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 06/Contemporary Latin America [sls-308(2013)].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 06/Contemporary Latin America [sls-308(2013)]_45cf27b84516.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/129",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/129/sls-308%282013%29.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -23031,7 +23031,7 @@
       "date": "2013",
       "subjects": "Spanish Language; School of Languages; SLS-306; Sixth Semester; Literary Translation",
       "size_bytes": 140106,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 06/Literary Translation [sls-306(2013)].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 06/Literary Translation [sls-306(2013)]_3d899e04c79d.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/127",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/127/sls-306%282013%29.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -23063,6 +23063,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/801::/xmlui/bitstream/handle/123456789/801/sls-308.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "Department of Spanish Studies",
       "program_or_sub": "",
       "semester": "Semester 06",
@@ -23072,10 +23073,10 @@
       "size_bytes": 45949,
       "local_path": "data/01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 06/Contemporary Latin America [sls-308].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/801",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/801/sls-308.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/801/sls-308.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/426::/xmlui/bitstream/handle/123456789/426/sls-308.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "Department of Spanish Studies",
       "program_or_sub": "",
       "semester": "Semester 06",
@@ -23083,10 +23084,9 @@
       "date": "2016",
       "subjects": "Spanish Language; School of Languages; SLS-308; Contemporary Latin America; Sixth Semester; 2016",
       "size_bytes": 45949,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 06/Contemporary Latin America [sls-308].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 06/Contemporary Latin America [sls-308]_519ab6a728a4.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/426",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/426/sls-308.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/426/sls-308.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/667::/xmlui/bitstream/handle/123456789/667/sls-308.pdf": {
       "department": "Department of Spanish Studies",
@@ -23096,7 +23096,7 @@
       "date": "2016",
       "subjects": "Old question paper; Contemporary Latin America; Language; SLS-308; 2016; Sixth Semester; School of Languages; Final Semester Examination; M.A.Integrated Spanish",
       "size_bytes": 86703,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 06/Contemporary Latin America [sls-308].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 06/Contemporary Latin America [sls-308]_f19060ca3652.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/667",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/667/sls-308.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -23284,6 +23284,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/428::/xmlui/bitstream/handle/123456789/428/sls-406.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "Department of Spanish Studies",
       "program_or_sub": "",
       "semester": "Semester 08",
@@ -23293,10 +23294,10 @@
       "size_bytes": 147179,
       "local_path": "data/01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 08/Literary Translation [sls-406].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/428",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/428/sls-406.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/428/sls-406.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/668::/xmlui/bitstream/handle/123456789/668/sls-405.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "Department of Spanish Studies",
       "program_or_sub": "",
       "semester": "Semester 08",
@@ -23306,8 +23307,7 @@
       "size_bytes": 129169,
       "local_path": "data/01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 08/Spanish Literature_Golden Age [sls-405].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/668",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/668/sls-405.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/668/sls-405.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/671::/xmlui/bitstream/handle/123456789/671/sls-408.pdf": {
       "department": "Department of Spanish Studies",
@@ -23343,7 +23343,7 @@
       "date": "2016",
       "subjects": "Old question paper; Spanish Literature:Golden Age; School of Languages; Mid semester Examination; Eighth Semester; SLS-405; 2016; M.A.Integrated Spanish; M.A",
       "size_bytes": 51618,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 08/Spanish Literature_Golden Age [sls-405].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 08/Spanish Literature_Golden Age [sls-405]_536133d1bd53.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/802",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/802/sls-405.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -23382,7 +23382,7 @@
       "date": "2016",
       "subjects": "Old question paper; Literary Translation; Language; SLS-406; 2016; Eighth Semester; School of Languages; Final Semester Examination; M.A.Integrated Spanish",
       "size_bytes": 286475,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 08/Literary Translation [sls-406].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 08/Literary Translation [sls-406]_f4ab4859d39c.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/669",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/669/sls-406.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -23609,6 +23609,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/674::/xmlui/bitstream/handle/123456789/674/sls-509.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "Department of Spanish Studies",
       "program_or_sub": "",
       "semester": "Semester 10",
@@ -23618,8 +23619,7 @@
       "size_bytes": 36044,
       "local_path": "data/01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 10/Applied Linguistics with reference to Spanish as foreign language teaching [sls-509].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/674",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/674/sls-509.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/674/sls-509.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/916::/xmlui/bitstream/handle/123456789/916/sls-501.pdf": {
       "department": "Department of Spanish Studies",
@@ -23648,6 +23648,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/805::/xmlui/bitstream/handle/123456789/805/sls-506.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "Department of Spanish Studies",
       "program_or_sub": "",
       "semester": "Semester 10",
@@ -23657,8 +23658,7 @@
       "size_bytes": 32984,
       "local_path": "data/01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 10/Spanish Literature-II_20th Century [sls-506].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/805",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/805/sls-506.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/805/sls-506.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/806::/xmlui/bitstream/handle/123456789/806/sls-509.pdf": {
       "department": "Department of Spanish Studies",
@@ -23668,7 +23668,7 @@
       "date": "2016",
       "subjects": "Old question paper; Applied Linguistics with reference to Spanish as foreign language teaching; School of Languages; Mid semester Examination; Department of Spanish Studies; M.A.Integrated Spanish; SLS-508; 2016; M.A; Tenth Semester",
       "size_bytes": 29109,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 10/Applied Linguistics with reference to Spanish as foreign language teaching [sls-509].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 10/Applied Linguistics with reference to Spanish as foreign language teaching [sls-509]_5ada1862e6ba.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/806",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/806/sls-509.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -23720,7 +23720,7 @@
       "date": "2016",
       "subjects": "Old question paper; Spanish Literature-II:20th Century; Language; SLS-506; 2016; Tenth Semester; School of Languages; Final Semester Examination; M.A.Integrated Spanish",
       "size_bytes": 56578,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 10/Spanish Literature-II_20th Century [sls-506].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 10/Spanish Literature-II_20th Century [sls-506]_f2951127bfa3.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/672",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/672/sls-506.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -24337,6 +24337,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/125::/xmlui/bitstream/handle/123456789/125/sls-209%282013%29.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "Department of Spanish Studies",
       "program_or_sub": "",
       "semester": "Semester 04",
@@ -24346,8 +24347,7 @@
       "size_bytes": 242275,
       "local_path": "data/01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 04/Written Expression II [sls-209(2013)].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/125",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/125/sls-209%282013%29.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/125/sls-209%282013%29.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/550::/xmlui/bitstream/handle/123456789/550/sls-207%282013%29.pdf": {
       "department": "Department of Spanish Studies",
@@ -24396,7 +24396,7 @@
       "date": "2013",
       "subjects": "Old question paper; Written Expression II; Languages; SLS-209; 2013; Fourth Semester; School of Languages; M.A. Integrated Spanish",
       "size_bytes": 47698,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 04/Written Expression II [sls-209(2013)].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 04/Written Expression II [sls-209(2013)]_3fc8ff85afb2.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/552",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/552/sls-209%282013%29.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -24695,7 +24695,7 @@
       "date": "2016",
       "subjects": "Old question paper; Written Expression; School of Languages; Mid semester Examination; Fourth Semester; SLS-209; 2016; M.A.Integrated Spanish; M.A",
       "size_bytes": 537202,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 04/Written Expression [sls-209].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 04/Written Expression [sls-209]_8c11f6118531.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/798",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/798/sls-209.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -25065,6 +25065,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/545::/xmlui/bitstream/handle/123456789/545/sls-107%282013%29.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "Department of Spanish Studies",
       "program_or_sub": "",
       "semester": "Semester 02",
@@ -25074,8 +25075,7 @@
       "size_bytes": 126147,
       "local_path": "data/01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 02/Spanish through Audio Visual [sls-107(2013)].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/545",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/545/sls-107%282013%29.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/545/sls-107%282013%29.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/546::/xmlui/bitstream/handle/123456789/546/sls-108%282013%29.pdf": {
       "department": "Department of Spanish Studies",
@@ -25098,7 +25098,7 @@
       "date": "2013",
       "subjects": "Spanish through Audio- Visual; Second Semester; School of Languages; Spanish Language; SLS-107",
       "size_bytes": 328144,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 02/Spanish through Audio Visual [sls-107(2013)].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 02/Spanish through Audio Visual [sls-107(2013)]_86b3aa78cc6e.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/116",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/116/sls-107%282013%29.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -25514,7 +25514,7 @@
       "date": "2018",
       "subjects": "old question paper; 2018; Mid Sem; School of Languages; Department of Spanish Studies; M.A Integrated (Spanish); History and Culture II; 2nd semester; SLS-110",
       "size_bytes": 318099,
-      "local_path": "data/01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 02/History and Culture II [sls-110].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 02/History and Culture II [sls-110]_7e3e7f071af9.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/2005",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/2005/sls-110.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -25917,7 +25917,7 @@
       "date": "",
       "subjects": "Environmental Science",
       "size_bytes": 16057114,
-      "local_path": "data/04_EBooks_Journals_and_Constitution/Journals/Terra Green/Terra Green [TG_September-October_2024_Complete].pdf",
+      "local_path": "data/04_EBooks_Journals_and_Constitution/Journals/Terra Green/Terra Green [TG_September-October_2024_Complete]_36bab730d969.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3204",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3204/TG_September-October_2024_Complete.pdf?sequence=1&isAllowed=y",
       "category": "04_EBooks_Journals_and_Constitution"
@@ -26287,6 +26287,7 @@
       "category": "04_EBooks_Journals_and_Constitution"
     },
     "/xmlui/handle/123456789/3345::/xmlui/bitstream/handle/123456789/3345/B.SC%20Biological%20Science%202nd%20Sem%202025%20%2cNatural%20Resource%20Management.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "School of Biological Sciences",
       "program_or_sub": "B.Sc. Biological Sciences with Research",
       "semester": "Semester 02",
@@ -26296,8 +26297,7 @@
       "size_bytes": 330977,
       "local_path": "data/01_Question_Papers (PYQs)/School of Biological Sciences/B.Sc. Biological Sciences with Research/Semester 02/Natural Resource Management [B.SC Biological Science 2nd Sem 202].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3345",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3345/B.SC%20Biological%20Science%202nd%20Sem%202025%20%2cNatural%20Resource%20Management.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3345/B.SC%20Biological%20Science%202nd%20Sem%202025%20%2cNatural%20Resource%20Management.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/3676::/xmlui/bitstream/handle/123456789/3676/B.Sc%20Biological%20Sciences%20%202nd%20Sem%202025%20Chemistry%20-II.pdf": {
       "department": "School of Biological Sciences",
@@ -26320,7 +26320,7 @@
       "date": "2025-03-25",
       "subjects": "BSG-102",
       "size_bytes": 452663,
-      "local_path": "data/01_Question_Papers (PYQs)/School of Biological Sciences/B.Sc. Biological Sciences with Research/Semester 02/Natural Resource Management [B.Sc Biological Science 2nd Sem 202].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/School of Biological Sciences/B.Sc. Biological Sciences with Research/Semester 02/Natural Resource Management [B.Sc Biological Science 2nd Sem 202]_4b7c4eb06df7.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3347",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3347/B.Sc%20Biological%20Science%202nd%20Sem%202025%20Natural%20Resource%20Management.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -26378,6 +26378,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/3349::/xmlui/bitstream/handle/123456789/3349/B.Sc%20Biological%20Science%204th%20Sem%202025%20Environment%20and%20Public%20Health.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "School of Biological Sciences",
       "program_or_sub": "B.Sc. Biological Sciences with Research",
       "semester": "Semester 04",
@@ -26387,8 +26388,7 @@
       "size_bytes": 452332,
       "local_path": "data/01_Question_Papers (PYQs)/School of Biological Sciences/B.Sc. Biological Sciences with Research/Semester 04/Environment and Public Health [B.Sc Biological Science 4th Sem 202].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3349",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3349/B.Sc%20Biological%20Science%204th%20Sem%202025%20Environment%20and%20Public%20Health.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3349/B.Sc%20Biological%20Science%204th%20Sem%202025%20Environment%20and%20Public%20Health.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/3354::/xmlui/bitstream/handle/123456789/3354/B.Sc%20Biological%20Sciences%204th%202025%20Molecular%20Biology.pdf": {
       "department": "School of Biological Sciences",
@@ -26450,7 +26450,7 @@
       "date": "2025-05-24",
       "subjects": "BSG-104",
       "size_bytes": 334111,
-      "local_path": "data/01_Question_Papers (PYQs)/School of Biological Sciences/B.Sc. Biological Sciences with Research/Semester 04/Environment and Public Health [B.Sc Biological Science 4th Sem 202].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/School of Biological Sciences/B.Sc. Biological Sciences with Research/Semester 04/Environment and Public Health [B.Sc Biological Science 4th Sem 202]_a2839088fb1c.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3351",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3351/B.Sc%20Biological%20Science%204th%20Sem%202025%2c%20Environment%20and%20Public%20Health.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -29160,6 +29160,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/1021::/xmlui/bitstream/handle/123456789/1021/EGC%20571.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "School of Environment and Natural Resources",
       "program_or_sub": "",
       "semester": "Semester 01",
@@ -29169,8 +29170,7 @@
       "size_bytes": 104487,
       "local_path": "data/01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 01/Environmental Issues,Laws and Policies [EGC 571].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/1021",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/1021/EGC%20571.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/1021/EGC%20571.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/1078::/xmlui/bitstream/handle/123456789/1078/ees110.pdf": {
       "department": "School of Environment and Natural Resources",
@@ -29206,7 +29206,7 @@
       "date": "2016",
       "subjects": "Old question paper; 2016; School of Environment and Natural Resources; First Semester; EGC-571; Environmental Issues,Laws and Policies; M.SC.Environmental Studies; Environmental Studies; End Semester Examination",
       "size_bytes": 100343,
-      "local_path": "data/01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 01/Environmental Issues,Laws and Policies [EGC 571].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 01/Environmental Issues,Laws and Policies [EGC 571]_86531cff9510.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/1099",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/1099/EGC%20571.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -30785,6 +30785,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/923::/xmlui/bitstream/handle/123456789/923/etc-500.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "School of Environment and Natural Resources",
       "program_or_sub": "M.Tech",
       "semester": "Semester 01",
@@ -30794,8 +30795,7 @@
       "size_bytes": 99775,
       "local_path": "data/01_Question_Papers (PYQs)/School of Environment and Natural Resources/M.Tech/Semester 01/Fundamental of Biological Proccess and Environmentfal Engineering [etc-500].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/923",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/923/etc-500.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/923/etc-500.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/1219::/xmlui/bitstream/handle/123456789/1219/etc-500.pdf": {
       "department": "School of Environment and Natural Resources",
@@ -30805,12 +30805,13 @@
       "date": "2015",
       "subjects": "Old question paper; Environmental Technology; Fundamental of Biological Proccess and Environmentfal Engineering; ETC-500; 2015; First Semester; School of Environment and Natural Resources; End Semester Examination; Aug-Dec; M.Tech Environmental Technology",
       "size_bytes": 62503,
-      "local_path": "data/01_Question_Papers (PYQs)/School of Environment and Natural Resources/M.Tech/Semester 01/Fundamental of Biological Proccess and Environmentfal Engineering [etc-500].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/School of Environment and Natural Resources/M.Tech/Semester 01/Fundamental of Biological Proccess and Environmentfal Engineering [etc-500]_0aba36f0b2a3.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/1219",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/1219/etc-500.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/1195::/xmlui/bitstream/handle/123456789/1195/etc-530.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "School of Environment and Natural Resources",
       "program_or_sub": "M.Tech",
       "semester": "Semester 01",
@@ -30820,8 +30821,7 @@
       "size_bytes": 50822,
       "local_path": "data/01_Question_Papers (PYQs)/School of Environment and Natural Resources/M.Tech/Semester 01/Solid And Hazardous Waste Management [etc-530].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/1195",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/1195/etc-530.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/1195/etc-530.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/687::/xmlui/bitstream/handle/123456789/687/ETC-560.pdf": {
       "department": "School of Environment and Natural Resources",
@@ -30870,7 +30870,7 @@
       "date": "2014",
       "subjects": "Old question paper; Environmental Technology; Technology; Solid and Hazardous Waste Management; ETC-530; 2014; First Semester; M.Tech (Environmental Technology); Mid semester Examination",
       "size_bytes": 63766,
-      "local_path": "data/01_Question_Papers (PYQs)/School of Environment and Natural Resources/M.Tech/Semester 01/Solid And Hazardous Waste Management [etc-530].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/School of Environment and Natural Resources/M.Tech/Semester 01/Solid And Hazardous Waste Management [etc-530]_3c29c2ead3d5.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/925",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/925/etc-530.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -31643,6 +31643,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/899::/xmlui/bitstream/handle/123456789/899/ees-521.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "School of Environment and Natural Resources",
       "program_or_sub": "",
       "semester": "Semester 02",
@@ -31652,8 +31653,7 @@
       "size_bytes": 51413,
       "local_path": "data/01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 02/Earth Surface and its Processes [ees-521].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/899",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/899/ees-521.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/899/ees-521.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/407::/xmlui/bitstream/handle/123456789/407/enr-516.pdf": {
       "department": "School of Environment and Natural Resources",
@@ -31702,7 +31702,7 @@
       "date": "2014",
       "subjects": "Old question paper; Environmental Studies; Earth Surface and its Processes; EES-521; 2014; Second Semester; School of Environment and Natural Resources; M.SC.Environmental Study; Mid semester Examination",
       "size_bytes": 143050,
-      "local_path": "data/01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 02/Earth Surface and its Processes [ees-521].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 02/Earth Surface and its Processes [ees-521]_c6bb91409fdc.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/865",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/865/ees-521.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -31806,7 +31806,7 @@
       "date": "2016",
       "subjects": "Old question paper; Aquatic Environment; Environmental Science; EES-513; 2016; Second Semester; School of Environment Science and Natural Resources; Mid semester Examination; M.Sc.(Environmental science)",
       "size_bytes": 44640,
-      "local_path": "data/01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 02/Aquatic Environment [ees-513].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/School of Environment and Natural Resources/Semester 02/Aquatic Environment [ees-513]_052fa6d9df6d.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/689",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/689/ees-513.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -32261,7 +32261,7 @@
       "date": "2016",
       "subjects": "Old question paper; BUSINESS POLICY; IMBA-601; 2016; Sixth Semester; Management; School of Management; Mid semester Examination; IMBA",
       "size_bytes": 19231,
-      "local_path": "data/01_Question_Papers (PYQs)/School of Management/IMBA/Semester 06/BUSINESS POLICY [imba-601].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/School of Management/IMBA/Semester 06/BUSINESS POLICY [imba-601]_db4939332814.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/653",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/653/imba-601.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -32560,7 +32560,7 @@
       "date": "2016",
       "subjects": "Old question paper; Foundation of International Business; Management; IMBA-403; 2016; Fourth Semester; School of Management; Mid semester Examination; IMBA",
       "size_bytes": 27761,
-      "local_path": "data/01_Question_Papers (PYQs)/School of Management/IMBA/Semester 04/Foundation of International Business [imba-403].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/School of Management/IMBA/Semester 04/Foundation of International Business [imba-403]_3124be5dd7d4.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/650",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/650/imba-403.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -32872,7 +32872,7 @@
       "date": "2016",
       "subjects": "Management; Integrated Management Programme; 2016; Fundamental of Organizational Behavior; IMBA-205; School of Management",
       "size_bytes": 20460,
-      "local_path": "data/01_Question_Papers (PYQs)/School of Management/IMBA/Semester 02/Foundation of Organizational Behavior [imba-205].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/School of Management/IMBA/Semester 02/Foundation of Organizational Behavior [imba-205]_6a55da03fae8.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/300",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/300/imba-205.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -33359,6 +33359,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/1585::/xmlui/bitstream/handle/123456789/1585/comm-301.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "School of Media and Communication Studies",
       "program_or_sub": "",
       "semester": "Semester 05",
@@ -33368,8 +33369,7 @@
       "size_bytes": 52513,
       "local_path": "data/01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 05/Contemporary Issues and Mass Media [comm-301].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/1585",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/1585/comm-301.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/1585/comm-301.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/479::/xmlui/bitstream/handle/123456789/479/mms-511%282013%29.pdf": {
       "department": "School of Management",
@@ -33496,7 +33496,7 @@
       "date": "2017",
       "subjects": "End Sem; old question paper; 2017; Integrated MA Communication; School of Media and Communication Studies; COMM-301; Contemporary Issues and Mass Media; 5th sem",
       "size_bytes": 209954,
-      "local_path": "data/01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 05/Contemporary Issues and Mass Media [COMM-301].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 05/Contemporary Issues and Mass Media [COMM-301]_362ad6d406a2.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/1626",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/1626/COMM-301.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -33593,6 +33593,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/654::/xmlui/bitstream/handle/123456789/654/mms-512.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "School of Management",
       "program_or_sub": "MBA",
       "semester": "Semester 02",
@@ -33602,8 +33603,7 @@
       "size_bytes": 38061,
       "local_path": "data/01_Question_Papers (PYQs)/School of Management/MBA/Semester 02/Accounting for Managerial Decisions [mms-512].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/654",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/654/mms-512.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/654/mms-512.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/311::/xmlui/bitstream/handle/123456789/311/mms-510.pdf": {
       "department": "School of Management",
@@ -33808,7 +33808,7 @@
       "date": "2018",
       "subjects": "old question paper; Mid Sem; 2018; School of Management; 2th semester; MMS-512; MBA; Accounting For Managerial decisions",
       "size_bytes": 467292,
-      "local_path": "data/01_Question_Papers (PYQs)/School of Management/MBA/Semester 02/Accounting For Managerial Decisions [MMS-512].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/School of Management/MBA/Semester 02/Accounting For Managerial Decisions [MMS-512]_ca7299d3b103.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/1934",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/1934/MMS-512.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -33944,6 +33944,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/337::/xmlui/bitstream/handle/123456789/337/comm-254.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "School of Media and Communication Studies",
       "program_or_sub": "",
       "semester": "Semester 04",
@@ -33953,8 +33954,7 @@
       "size_bytes": 32361,
       "local_path": "data/01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 04/Television Production [comm-254].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/337",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/337/comm-254.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/337/comm-254.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/1622::/xmlui/bitstream/handle/123456789/1622/COMM-105.pdf": {
       "department": "School of Media and Communication Studies",
@@ -33970,6 +33970,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/338::/xmlui/bitstream/handle/123456789/338/comm-255.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "School of Media and Communication Studies",
       "program_or_sub": "",
       "semester": "Semester 04",
@@ -33979,8 +33980,7 @@
       "size_bytes": 30804,
       "local_path": "data/01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 04/Radio Production [comm-255].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/338",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/338/comm-255.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/338/comm-255.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/2848::/xmlui/bitstream/handle/123456789/2848/MSC-103.pdf": {
       "department": "School of Media and Communication Studies",
@@ -34055,7 +34055,7 @@
       "date": "2018",
       "subjects": "old question paper; Radio Production; 4th semester; COMM-255; Integrated MA Communication; Mid Sem; School of Media and Communication Studies; 2018",
       "size_bytes": 180647,
-      "local_path": "data/01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 04/Radio Production [comm-255].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 04/Radio Production [comm-255]_3d259eef2978.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/1784",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/1784/comm-255.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -34107,7 +34107,7 @@
       "date": "2018",
       "subjects": "old question paper; Mid Sem; COMM-254; Television Production; Integrated MA Communication; 4th semester; School of Media and Communication Studies; 2018",
       "size_bytes": 167934,
-      "local_path": "data/01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 04/Television Production [comm-254].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/School of Media and Communication Studies/Semester 04/Television Production [comm-254]_9a493a944816.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/1783",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/1783/comm-254.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -35881,6 +35881,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/272::/xmlui/bitstream/handle/123456789/272/comm-622%282013%29.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "School of Media and Communication Studies",
       "program_or_sub": "M.A. in Communication",
       "semester": "Semester 04",
@@ -35890,8 +35891,7 @@
       "size_bytes": 48111,
       "local_path": "data/01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 04/Global Communication [comm-622(2013)].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/272",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/272/comm-622%282013%29.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/272/comm-622%282013%29.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/565::/xmlui/bitstream/handle/123456789/565/comm-253%282013%29.pdf": {
       "department": "School of Media and Communication Studies",
@@ -35927,7 +35927,7 @@
       "date": "2013",
       "subjects": "Communication; School of Communication; Comm-622; Global Communication; M.A-Communication; 2013",
       "size_bytes": 46499,
-      "local_path": "data/01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 04/Global Communication [comm-622(2013)].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 04/Global Communication [comm-622(2013)]_bcc206e1ef3e.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/282",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/282/comm-622%282013%29.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -36219,6 +36219,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/269::/xmlui/bitstream/handle/123456789/269/comm-519%282013%29.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "School of Media and Communication Studies",
       "program_or_sub": "M.A. in Communication",
       "semester": "Semester 02",
@@ -36228,8 +36229,7 @@
       "size_bytes": 43163,
       "local_path": "data/01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 02/Science Communication [comm-519(2013)].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/269",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/269/comm-519%282013%29.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/269/comm-519%282013%29.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/279::/xmlui/bitstream/handle/123456789/279/comm-519%282013%29.pdf": {
       "department": "School of Media and Communication Studies",
@@ -36239,7 +36239,7 @@
       "date": "2013",
       "subjects": "Communication; School of Communication; Second Semester; M.A-Communication; 2013; Science Communication; Comm-519",
       "size_bytes": 55103,
-      "local_path": "data/01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 02/Science Communication [comm-519(2013)].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 02/Science Communication [comm-519(2013)]_729d6c498657.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/279",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/279/comm-519%282013%29.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -37545,6 +37545,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/827::/xmlui/bitstream/handle/123456789/827/comm-100.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "School of Media and Communication Studies",
       "program_or_sub": "M.A. in Communication",
       "semester": "Semester 01",
@@ -37554,8 +37555,7 @@
       "size_bytes": 110306,
       "local_path": "data/01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 01/Language Skills [comm-100].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/827",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/827/comm-100.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/827/comm-100.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/894::/xmlui/bitstream/handle/123456789/894/comm-105.pdf": {
       "department": "School of Media and Communication Studies",
@@ -37578,7 +37578,7 @@
       "date": "2014",
       "subjects": "Old question paper; Language Skills; COMM-100; First Semester; School of Media and Communication Studies; 2014; October 2014; Makeup Exam; M.A.Integrated",
       "size_bytes": 40636,
-      "local_path": "data/01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 01/Language Skills [comm-100].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 01/Language Skills [comm-100]_5e14c326a84d.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/889",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/889/comm-100.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -37649,6 +37649,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/829::/xmlui/bitstream/handle/123456789/829/comm-102.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "School of Media and Communication Studies",
       "program_or_sub": "M.A. in Communication",
       "semester": "Semester 01",
@@ -37658,8 +37659,7 @@
       "size_bytes": 48670,
       "local_path": "data/01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 01/Introduction to Communication [comm-102].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/829",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/829/comm-102.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/829/comm-102.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/1220::/xmlui/bitstream/handle/123456789/1220/comm-100.pdf": {
       "department": "School of Media and Communication Studies",
@@ -37721,7 +37721,7 @@
       "date": "2015",
       "subjects": "Old question paper; Communication; Introduction to Communication; COMM-102; 2015; First Semester; School of Communication; Final Semester Examination; 5 year Integrated M.A.",
       "size_bytes": 53639,
-      "local_path": "data/01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 01/Introduction to Communication [comm-102].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 01/Introduction to Communication [comm-102]_9e2dca99bd34.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/1222",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/1222/comm-102.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -37766,6 +37766,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/1321::/xmlui/bitstream/handle/123456789/1321/comm-500.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "School of Media and Communication Studies",
       "program_or_sub": "M.A. in Communication",
       "semester": "Semester 01",
@@ -37775,8 +37776,7 @@
       "size_bytes": 45267,
       "local_path": "data/01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 01/Principles of Communication [comm-500].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/1321",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/1321/comm-500.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/1321/comm-500.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/1038::/xmlui/bitstream/handle/123456789/1038/comm%20518.pdf": {
       "department": "School of Media and Communication Studies",
@@ -37812,7 +37812,7 @@
       "date": "2015",
       "subjects": "Old question paper; Communication; Principles of Communication; COMM-500; 2015; First Semester; School of Communication; End Semester Examination; M.A. Communication",
       "size_bytes": 58425,
-      "local_path": "data/01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 01/Principles of Communication [comm-500].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 01/Principles of Communication [comm-500]_da4ffc794726.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/1229",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/1229/comm-500.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -38117,6 +38117,7 @@
       "category": "01_Question_Papers (PYQs)"
     },
     "/xmlui/handle/123456789/3472::/xmlui/bitstream/handle/123456789/3472/B.Sc.%20Economics%202nd%20Sem%202025%20Foundation%20of%20Macroeconomics%20II.pdf": {
+      "category": "01_Question_Papers (PYQs)",
       "department": "School of Social Science",
       "program_or_sub": "B.Sc. Economics",
       "semester": "Semester 02",
@@ -38126,8 +38127,7 @@
       "size_bytes": 273095,
       "local_path": "data/01_Question_Papers (PYQs)/School of Social Science/B.Sc. Economics/Semester 02/Foundation of Microeconomics II [B.Sc. Economics 2nd Sem 2025 Founda].pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3472",
-      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3472/B.Sc.%20Economics%202nd%20Sem%202025%20Foundation%20of%20Macroeconomics%20II.pdf?sequence=1&isAllowed=y",
-      "category": "01_Question_Papers (PYQs)"
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3472/B.Sc.%20Economics%202nd%20Sem%202025%20Foundation%20of%20Macroeconomics%20II.pdf?sequence=1&isAllowed=y"
     },
     "/xmlui/handle/123456789/367::/xmlui/bitstream/handle/123456789/367/M.Phill%28sser-705.pdf": {
       "department": "School of Social Science",
@@ -38189,7 +38189,7 @@
       "date": "2025-03-17",
       "subjects": "ECC-151",
       "size_bytes": 636625,
-      "local_path": "data/01_Question_Papers (PYQs)/School of Social Science/B.Sc. Economics/Semester 02/Foundation of Microeconomics II [B.Sc. Economics 2nd Sem 2025 Founda].pdf",
+      "local_path": "data/01_Question_Papers (PYQs)/School of Social Science/B.Sc. Economics/Semester 02/Foundation of Microeconomics II [B.Sc. Economics 2nd Sem 2025 Founda]_5a924d236264.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3471",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3471/B.Sc.%20Economics%202nd%20Sem%202025%20%20Foundations%20of%20Microeconomics.pdf?sequence=1&isAllowed=y",
       "category": "01_Question_Papers (PYQs)"
@@ -42921,7 +42921,7 @@
       "date": "2023-10-20",
       "subjects": "Amar Ujala; Rajyapal; Kulapati; 20 october",
       "size_bytes": 599778,
-      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/Har Viswavidhyalay Karega Rajyahit main ek shodh _ Rajyapal [Amar ujala 20 october 2023].pdf",
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/Har Viswavidhyalay Karega Rajyahit main ek shodh _ Rajyapal [Amar ujala 20 october 2023]_4b4fccd77be8.pdf",
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/2303",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/2303/Amar%20ujala%2020%20october%202023.pdf?sequence=2&isAllowed=y",
       "category": "05_University_News_Reports_and_Misc"
@@ -48476,7 +48476,587 @@
       "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/2352",
       "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/2352/Learning%20Management%20System%20Workshop%20%282022-03-03%2022_01%20GMT-8%29.mp4?sequence=1&isAllowed=y",
       "category": "03_Dissertations_and_Publications"
+    },
+    "/xmlui/handle/123456789/3847::/xmlui/bitstream/handle/123456789/3847/14%20aug%2026.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "Youwan ko badalti takneek ke sath future ready ban-nana hoga",
+      "date": "2026-01-02",
+      "subjects": "Doon University Library inauguration",
+      "size_bytes": 985144,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/Youwan ko badalti takneek ke sath future ready ban-nana hoga [14 aug 26]_67d51ac24ead.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3847",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3847/14%20aug%2026.pdf?sequence=1&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3876::/xmlui/bitstream/handle/123456789/3876/20%20march%20gp.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "Doon varsity showcase talent at National level",
+      "date": "2026-03-20",
+      "subjects": "",
+      "size_bytes": 1878167,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/Doon varsity showcase talent at National level [20 march gp]_700516578b5f.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3876",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3876/20%20march%20gp.pdf?sequence=1&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3868::/xmlui/bitstream/handle/123456789/3868/14%20april%20gp.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "Equality needs fraternity to survive: justice Dhulia highlights Ambedkar's enduring vision",
+      "date": "2026-04-11",
+      "subjects": "Dr Ambedkar",
+      "size_bytes": 1873164,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/Equality needs fraternity to survive_ justice Dhulia highlights Ambedkar's enduring v [14 april gp]_ceba12922430.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3868",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3868/14%20april%20gp.pdf?sequence=1&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3875::/xmlui/bitstream/handle/123456789/3875/19%20march%20gp.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "UQAM & Doon varsity sign MOU on jt research",
+      "date": "2026-03-19",
+      "subjects": "MOU",
+      "size_bytes": 1590043,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/UQAM & Doon varsity sign MOU on jt research [19 march gp]_92da43118797.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3875",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3875/19%20march%20gp.pdf?sequence=1&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3870::/xmlui/bitstream/handle/123456789/3870/17april%20gp.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "COE at Doon University is driving transformative change:VC",
+      "date": "2026-04-17",
+      "subjects": "COE",
+      "size_bytes": 1596134,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/COE at Doon University is driving transformative change_VC [17april gp]_926cd308e4a5.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3870",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3870/17april%20gp.pdf?sequence=1&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3872::/xmlui/bitstream/handle/123456789/3872/12%20april%20gp.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "Doon University host 200th birth anniversary of Phule,calls for education led social transformation",
+      "date": "2026-04-12",
+      "subjects": "Jyotiba Phule",
+      "size_bytes": 1174139,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/Doon University host 200th birth anniversary of Phule,calls for education led social [12 april gp]_705da8fd377a.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3872",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3872/12%20april%20gp.pdf?sequence=1&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3871::/xmlui/bitstream/handle/123456789/3871/28%20april%20gp.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "Doon Varsity academic council meet several courses",
+      "date": "2026-04-28",
+      "subjects": "Academic council",
+      "size_bytes": 1315787,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/Doon Varsity academic council meet several courses [28 april gp]_1f74f2f39615.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3871",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3871/28%20april%20gp.pdf?sequence=1&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3866::/xmlui/bitstream/handle/123456789/3866/8%20may%20hindustan.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "'Operation sindoor' abhegy raksha pradli ka pramarn: Prof Surekha",
+      "date": "2026-05-08",
+      "subjects": "Operation sindoor",
+      "size_bytes": 780438,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/'Operation sindoor' abhegy raksha pradli ka pramarn_ Prof Surekha [8 may hindustan]_e316eee22fdf.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3866",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3866/8%20may%20hindustan.pdf?sequence=1&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3863::/xmlui/bitstream/handle/123456789/3863/8%20may%20gp.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "First anniversary of 'Operation Sindoor\" celebrated at Doon University",
+      "date": "2026-05-08",
+      "subjects": "Operation sindoor",
+      "size_bytes": 1800337,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/First anniversary of 'Operation Sindoor_ celebrated at Doon University [8 may gp]_6cebfc5ba66f.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3863",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3863/8%20may%20gp.pdf?sequence=1&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3869::/xmlui/bitstream/handle/123456789/3869/14%20april%20amar%20ujala.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "Samaaj mei smanta ke leye bhaichara jaruri",
+      "date": "2026-04-14",
+      "subjects": "Dr Ambedkar",
+      "size_bytes": 708307,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/Samaaj mei smanta ke leye bhaichara jaruri [14 april amar ujala]_5419703b5c72.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3869",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3869/14%20april%20amar%20ujala.pdf?sequence=1&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3858::/xmlui/bitstream/handle/123456789/3858/19%20may%20gp.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "Value based education is foundation for viksit bharat@2047: Prof Surekha Dangwal",
+      "date": "2026-05-19",
+      "subjects": "",
+      "size_bytes": 1388833,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/Value based education is foundation for viksit bharat@2047_ Prof Surekha Dangwal [19 may gp]_344fd05becf1.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3858",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3858/19%20may%20gp.pdf?sequence=3&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3867::/xmlui/bitstream/handle/123456789/3867/13%20april%20gp.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "Doon University announces academic calendar for 2026-2027",
+      "date": "2026-04-13",
+      "subjects": "Academic calender",
+      "size_bytes": 1458985,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/Doon University announces academic calendar for 2026-2027 [13 april gp]_3a37ea6670fe.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3867",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3867/13%20april%20gp.pdf?sequence=1&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3865::/xmlui/bitstream/handle/123456789/3865/27%20may%20dj.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "Governance and niyojan mei swanway aham",
+      "date": "2026-05-27",
+      "subjects": "PM Gati shakti",
+      "size_bytes": 839800,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/Governance and niyojan mei swanway aham [27 may dj]_cf1877582505.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3865",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3865/27%20may%20dj.pdf?sequence=1&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3861::/xmlui/bitstream/handle/123456789/3861/30%20may%20gp.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "BRICS academic mid term conference held at Doon University",
+      "date": "2026-05-30",
+      "subjects": "BRICS",
+      "size_bytes": 1824512,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/BRICS academic mid term conference held at Doon University [30 may gp]_e7e6cc641bf8.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3861",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3861/30%20may%20gp.pdf?sequence=3&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3860::/xmlui/bitstream/handle/123456789/3860/25%20may%20hindustan.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "Doon Vishwavidyalaya k 75 se adhik chattrro ka chayan",
+      "date": "2026-05-25",
+      "subjects": "Placement",
+      "size_bytes": 685566,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/Doon Vishwavidyalaya k 75 se adhik chattrro ka chayan [25 may hindustan]_536ebbfae1b2.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3860",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3860/25%20may%20hindustan.pdf?sequence=3&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3854::/xmlui/bitstream/handle/123456789/3854/6%20june%20gp.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "Public participation essential for Environmental conservation: T S Rawat",
+      "date": "2026-06-06",
+      "subjects": "conservation",
+      "size_bytes": 1672328,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/Public participation essential for Environmental conservation_ T S Rawat [6 june gp]_9fa04c16bfb8.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3854",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3854/6%20june%20gp.pdf?sequence=1&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3859::/xmlui/bitstream/handle/123456789/3859/25%20may%20gp.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "Doon university emerging as preferred choice of Industry: Prof Surekha Dangwal",
+      "date": "",
+      "subjects": "Campus placement",
+      "size_bytes": 1871375,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/Doon university emerging as preferred choice of Industry_ Prof Surekha Dangwal [25 may gp]_08da0a5d0e14.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3859",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3859/25%20may%20gp.pdf?sequence=3&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3864::/xmlui/bitstream/handle/123456789/3864/28%20may%20danik%20j.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "Brics acadamic madhyavdhi samellan ki mejbani karega Doon",
+      "date": "2026-05-28",
+      "subjects": "BRICS",
+      "size_bytes": 957080,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/Brics acadamic madhyavdhi samellan ki mejbani karega Doon [28 may danik j]_ea6000b3c1fc.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3864",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3864/28%20may%20danik%20j.pdf?sequence=1&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3855::/xmlui/bitstream/handle/123456789/3855/7%20june%20DJ.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "Doon vishvidyalaya-IIT Madras ki sajhidhari se shodh ko milegi naye disha",
+      "date": "2026-06-07",
+      "subjects": "Shodh,IIT Madras",
+      "size_bytes": 615887,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/Doon vishvidyalaya-IIT Madras ki sajhidhari se shodh ko milegi naye disha [7 june DJ]_3e857161c2ae.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3855",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3855/7%20june%20DJ.pdf?sequence=1&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3862::/xmlui/bitstream/handle/123456789/3862/11%20may%20gp.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "Doon University's Dr Ambedkar chair & SDSU Naikhari campus empower marginalized youth",
+      "date": "2026-05-11",
+      "subjects": "Dr Ambedkar Chair",
+      "size_bytes": 1839075,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/Doon University's Dr Ambedkar chair & SDSU Naikhari campus empower marginalized youth [11 may gp]_9e50e5164b3a.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3862",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3862/11%20may%20gp.pdf?sequence=1&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3853::/xmlui/bitstream/handle/123456789/3853/7%20june%20gp.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "Doon varsity hosts national workshop on convergence of AI,cyber secutiry for smart manufacturing",
+      "date": "2026-06-07",
+      "subjects": "national workshop,AI",
+      "size_bytes": 2029073,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/Doon varsity hosts national workshop on convergence of AI,cyber secutiry for smart ma [7 june gp]_2668af5b8efb.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3853",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3853/7%20june%20gp.pdf?sequence=1&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3851::/xmlui/bitstream/handle/123456789/3851/8%20aug%20and%20au.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "New session of media studies begins with orientation at Doon University",
+      "date": "2026-08-08",
+      "subjects": "orientation, Media and communication studies",
+      "size_bytes": 1108972,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/New session of media studies begins with orientation at Doon University [8 aug and au]_4e1de5b92739.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3851",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3851/8%20aug%20and%20au.pdf?sequence=1&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3852::/xmlui/bitstream/handle/123456789/3852/3%20july%20GP.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "Hindu studies in Doon Varsity prepare youth for meaningful life:Prof H C Purohit",
+      "date": "2026-07-03",
+      "subjects": "HIndu studies",
+      "size_bytes": 2139173,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/Hindu studies in Doon Varsity prepare youth for meaningful life_Prof H C Purohit [3 july GP]_8c1aefdfd05d.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3852",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3852/3%20july%20GP.pdf?sequence=1&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3848::/xmlui/bitstream/handle/123456789/3848/14%20aug%20hindustan.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "aap 'Zeng' ke sath 'eng' bhi:CM",
+      "date": "2026-08-14",
+      "subjects": "",
+      "size_bytes": 804808,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/aap 'Zeng' ke sath 'eng' bhi_CM [14 aug hindustan]_3e6fa09906fc.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3848",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3848/14%20aug%20hindustan.pdf?sequence=1&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3846::/xmlui/bitstream/handle/123456789/3846/2%20sept%20dj.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "YOUKA award mei doon university ke rangkarmiyon ka jalwa",
+      "date": "2026-09-02",
+      "subjects": "Doon University; theatre",
+      "size_bytes": 708466,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/YOUKA award mei doon university ke rangkarmiyon ka jalwa [2 sept dj]_6d7d69d694a5.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3846",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3846/2%20sept%20dj.pdf?sequence=1&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3850::/xmlui/bitstream/handle/123456789/3850/28%20aug%20GP.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "Doon Varsity launches capacity building initiatives for marginalized students",
+      "date": "2026-08-28",
+      "subjects": "Capacity building",
+      "size_bytes": 1527082,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/Doon Varsity launches capacity building initiatives for marginalized students [28 aug GP]_f29c94f856a0.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3850",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3850/28%20aug%20GP.pdf?sequence=1&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3844::/xmlui/bitstream/handle/123456789/3844/24%20sept%20DJ.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "Doon university ke chattro ne LIBASANA mei samjhi prashasanik vyastha",
+      "date": "2026-09-24",
+      "subjects": "",
+      "size_bytes": 650985,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/Doon university ke chattro ne LIBASANA mei samjhi prashasanik vyastha [24 sept DJ]_b210cd953add.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3844",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3844/24%20sept%20DJ.pdf?sequence=3&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3839::/xmlui/bitstream/handle/123456789/3839/20%20oct%20DJ.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "Ambedkar ke arthik sedhanto se niklega krishi sankat ka samadhan:Prof Subrat Shankar",
+      "date": "2026-10-20",
+      "subjects": "Dr Ambedkar Chair",
+      "size_bytes": 901223,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/Ambedkar ke arthik sedhanto se niklega krishi sankat ka samadhan_Prof Subrat Shankar [20 oct DJ]_b4fc099c81e6.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3839",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3839/20%20oct%20DJ.pdf?sequence=1&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3849::/xmlui/bitstream/handle/123456789/3849/14%20aug%20GP.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "CM innaugrates Rs. 28.59 crore facilities at Doon Varsity,announces initiatives for students",
+      "date": "2026-08-14",
+      "subjects": "Inauguration of Doon University library, biological science department, Community radio",
+      "size_bytes": 2243283,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/CM innaugrates Rs. 28.59 crore facilities at Doon Varsity,announces initiatives for s [14 aug GP]_8f26db8bbe12.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3849",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3849/14%20aug%20GP.pdf?sequence=1&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3843::/xmlui/bitstream/handle/123456789/3843/13%20sept%20gp.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "Doon University-CINVESTAV MoU is step towards global research synergy: Governor",
+      "date": "2026-09-13",
+      "subjects": "CINVESTAV",
+      "size_bytes": 1832059,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/Doon University-CINVESTAV MoU is step towards global research synergy_ Governor [13 sept gp]_f3b08848af36.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3843",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3843/13%20sept%20gp.pdf?sequence=1&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3840::/xmlui/bitstream/handle/123456789/3840/21%20oct%20AU.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "Doon vishvidayalaya mei navachar se Uddyam banane ka aahavahan",
+      "date": "2026-10-21",
+      "subjects": "",
+      "size_bytes": 734059,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/Doon vishvidayalaya mei navachar se Uddyam banane ka aahavahan [21 oct AU]_7cacbaffb0fb.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3840",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3840/21%20oct%20AU.pdf?sequence=1&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3842::/xmlui/bitstream/handle/123456789/3842/29%20sept%20gp1.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "100 foot National flag hoisted at Doon University campus",
+      "date": "2026-09-29",
+      "subjects": "Nation Flag",
+      "size_bytes": 1833061,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/100 foot National flag hoisted at Doon University campus [29 sept gp1]_993ffaba88b8.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3842",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3842/29%20sept%20gp1.pdf?sequence=1&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3838::/xmlui/bitstream/handle/123456789/3838/30%20oct%20DJ.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "Maldives ke adhikareyon ne jana shushasan model",
+      "date": "2026-10-30",
+      "subjects": "Maldeives;Governence",
+      "size_bytes": 580325,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/Maldives ke adhikareyon ne jana shushasan model [30 oct DJ]_8bbbe7038655.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3838",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3838/30%20oct%20DJ.pdf?sequence=1&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3857::/xmlui/bitstream/handle/123456789/3857/16%20dec%20dj.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "Doon vishvidyaly ke naye kulsachiv Dinesh Chandra ne samhala karyabhar",
+      "date": "2026-12-16",
+      "subjects": "Registrar",
+      "size_bytes": 670424,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/Doon vishvidyaly ke naye kulsachiv Dinesh Chandra ne samhala karyabhar [16 dec dj]_70b799899903.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3857",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3857/16%20dec%20dj.pdf?sequence=1&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3873::/xmlui/bitstream/handle/123456789/3873/chattrvati%20ke%20leye%20avedan%20ki%20antim%20tethi%2030%20december.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "Chattrivati ke leye avedan ki antim tethi 30 dec",
+      "date": "2026-12-21",
+      "subjects": "Scholarship",
+      "size_bytes": 827866,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/Chattrivati ke leye avedan ki antim tethi 30 dec [chattrvati ke leye avedan ki antim]_125d07a886e5.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3873",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3873/chattrvati%20ke%20leye%20avedan%20ki%20antim%20tethi%2030%20december.pdf?sequence=1&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3841::/xmlui/bitstream/handle/123456789/3841/5%20dec%20GP.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "Doon University concludes two-day Capacity Building Programme",
+      "date": "2026-12-05",
+      "subjects": "Capacity Building,PM Gati shakti",
+      "size_bytes": 1268607,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/Doon University concludes two-day Capacity Building Programme [5 dec GP]_c7c2a229169a.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3841",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3841/5%20dec%20GP.pdf?sequence=1&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3856::/xmlui/bitstream/handle/123456789/3856/13%20dec%20dj.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "Vishesyagyo ne ki sadak suraksha manako ki jaanch",
+      "date": "2026-12-13",
+      "subjects": "",
+      "size_bytes": 1076000,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/Vishesyagyo ne ki sadak suraksha manako ki jaanch [13 dec dj]_bdecf1695173.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3856",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3856/13%20dec%20dj.pdf?sequence=1&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3877::/xmlui/bitstream/handle/123456789/3877/22%20dec%20gp.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "Women's leadership training programme \" Tejaswani\" inaugurated at Doon varsity",
+      "date": "2026-12-22",
+      "subjects": "Tejaswani",
+      "size_bytes": 1289269,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/Women's leadership training programme _ Tejaswani_ inaugurated at Doon varsity [22 dec gp]_dccb41a8d53e.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3877",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3877/22%20dec%20gp.pdf?sequence=1&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3879::/xmlui/bitstream/handle/123456789/3879/25%20dec%20hin.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "Doon vishvidaylaya aur himalaye sansthan karenge shodh",
+      "date": "2026-12-25",
+      "subjects": "MOU between Doon University and Govind ballav Pant Rastriya Himalaye parayavaran sansthan",
+      "size_bytes": 647585,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/Doon vishvidaylaya aur himalaye sansthan karenge shodh [25 dec hin]_df615c2d2bc6.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3879",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3879/25%20dec%20hin.pdf?sequence=1&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3878::/xmlui/bitstream/handle/123456789/3878/22%20dec%20DJ.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "Bharatiya maa sabse shaktishali leader: Prof Surekha Dangwal",
+      "date": "2026-12-22",
+      "subjects": "Tejaswani",
+      "size_bytes": 716113,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/Bharatiya maa sabse shaktishali leader_ Prof Surekha Dangwal [22 dec DJ]_918184e427e6.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3878",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3878/22%20dec%20DJ.pdf?sequence=1&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3845::/xmlui/bitstream/handle/123456789/3845/NEWS%207%20.12.26.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "Doon University observes Mahaparinirvan Diwas with tributes to Dr BR Ambedkar",
+      "date": "2026-12-07",
+      "subjects": "Mahaparinirvan",
+      "size_bytes": 2201754,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/Doon University observes Mahaparinirvan Diwas with tributes to Dr BR Ambedkar [NEWS 7 .12.26]_ffa008f89dfa.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3845",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3845/NEWS%207%20.12.26.pdf?sequence=1&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3880::/xmlui/bitstream/handle/123456789/3880/30%20DECDJ.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "Doon vishvidayalaya mei ab snatak star par bhi hogi bartiya gyan parmpara vishay ki padhaye",
+      "date": "2026-12-30",
+      "subjects": "Hindu studies",
+      "size_bytes": 806250,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/Doon vishvidayalaya mei ab snatak star par bhi hogi bartiya gyan parmpara vishay ki p [30 DECDJ]_cd7cfbc713a0.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3880",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3880/30%20DECDJ.pdf?sequence=1&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3881::/xmlui/bitstream/handle/123456789/3881/30DEC%20GP.pdf": {
+      "category": "05_University_News_Reports_and_Misc",
+      "department": "Doon University in news",
+      "program_or_sub": "",
+      "semester": "News",
+      "title": "Doon varsity's Nukkad natak spreads message of \"every vote counts\"",
+      "date": "2026-12-30",
+      "subjects": "Theater department",
+      "size_bytes": 1014937,
+      "local_path": "data/05_University_News_Reports_and_Misc/Doon University in news/News/Doon varsity's Nukkad natak spreads message of _every vote counts_ [30DEC GP]_20d8f78517dc.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3881",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3881/30DEC%20GP.pdf?sequence=1&isAllowed=y"
+    },
+    "/xmlui/handle/123456789/3874::/xmlui/bitstream/handle/123456789/3874/TG_October_2026_Complete.pdf": {
+      "category": "04_EBooks_Journals_and_Constitution",
+      "department": "Journals",
+      "program_or_sub": "",
+      "semester": "Terra Green",
+      "title": "Terra Green",
+      "date": "2026-10-01",
+      "subjects": "Environmental Science",
+      "size_bytes": 12938680,
+      "local_path": "data/04_EBooks_Journals_and_Constitution/Journals/Terra Green/Terra Green [TG_October_2026_Complete]_ec689745c642.pdf",
+      "source_url": "http://14.139.238.229:8080/xmlui/handle/123456789/3874",
+      "bitstream_url": "http://14.139.238.229:8080/xmlui/bitstream/handle/123456789/3874/TG_October_2026_Complete.pdf?sequence=1&isAllowed=y"
     }
   },
-  "errors": []
+  "errors": [
+    {
+      "item": "/xmlui/handle/123456789/2788",
+      "error": "startxref not found"
+    }
+  ],
+  "restricted": [
+    "/xmlui/bitstream/handle/123456789/3/Linux_Basics.pdf?sequence=2&isAllowed=n"
+  ]
 }

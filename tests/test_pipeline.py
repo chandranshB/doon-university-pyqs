@@ -178,7 +178,7 @@ class TestOCRFormatting(unittest.TestCase):
             q4 = merged["sections"][0]["questions"][0]
             self.assertEqual(q4["num"], "4.")
             self.assertEqual(len(q4.get("figures") or []), 1)
-            self.assertTrue((fig_dir / "testfid_p1_f1.jpg").exists())
+            self.assertTrue((fig_dir / "testfid_p1_f1.png").exists())
             q5 = merged["sections"][0]["questions"][1]
             self.assertEqual(q5["num"], "5.")
             self.assertEqual(q5["subquestions"][0]["label"], "1.")

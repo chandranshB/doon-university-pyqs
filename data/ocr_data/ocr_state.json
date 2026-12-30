@@ -125,7 +125,7 @@
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 02/Programming Using Python [B.Sc. Computer Science Hons 2nd Sem].pdf": {
       "id": "efde56e0e179",
       "sha256": "66c3c2b5eb3004ff",
-      "status": "done",
+      "status": "stale",
       "attempts": 1,
       "backend": "ollama",
       "model": "qwen3.5:4b",
@@ -148,7 +148,7 @@
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Tech. Computer Science & Engineering/Semester 04/Design and Analysis of Algorithms [B.Tech Computer Science & Engineeri].pdf": {
       "id": "c33cec319327",
       "sha256": "ba3ec75b0286a4d0",
-      "status": "done",
+      "status": "stale",
       "attempts": 2,
       "backend": "ollama",
       "model": "qwen3.5:4b",
@@ -196,7 +196,7 @@
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Tech. Computer Science & Engineering/Semester 04/Introduction to Cloud Computing [B.Tech Computer Science 4th Sem 202].pdf": {
       "id": "4044bce9ba4d",
       "sha256": "8fd595ef39e7cbcd",
-      "status": "done",
+      "status": "stale",
       "attempts": 2,
       "backend": "ollama",
       "model": "qwen3.5:4b",
@@ -522,12 +522,13 @@
       "sha256": "17c9523df396e9f0",
       "status": "done",
       "attempts": 1,
-      "backend": "gemini",
-      "model": "gemini-2.5-pro",
+      "backend": "ollama",
+      "model": "qwen3.5:4b",
+      "review_flags": [],
       "pages": 2,
-      "questions": 14,
-      "duration_sec": 655.0,
-      "updated_at": "2026-12-04T17:03:05"
+      "questions": 12,
+      "duration_sec": 101.8,
+      "updated_at": "2026-12-31T00:01:20"
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 01/Programming Fundamentals Using C_C++ [csc-101].pdf": {
       "id": "4a40a0efd234",
@@ -1612,7 +1613,7 @@
     "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 10/Applied Linguistics with reference to Spanish as foreign language teaching [sls-509].pdf": {
       "id": "48251fd21f2d",
       "sha256": "65b8f57c8d3cbcf7",
-      "status": "done",
+      "status": "stale",
       "attempts": 1,
       "backend": "gemini",
       "model": "gemini-2.5-pro",
@@ -2596,7 +2597,7 @@
     "01_Question_Papers (PYQs)/Department of German Studies/Semester 02/India and Germany-II [slg-110].pdf": {
       "id": "346a0b340d3f",
       "sha256": "30ba62a66f2ef351",
-      "status": "done",
+      "status": "stale",
       "attempts": 1,
       "backend": "gemini",
       "model": "gemini-2.5-pro",
@@ -3724,7 +3725,7 @@
     "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 01/Language Skills [comm-100].pdf": {
       "id": "8abed2a467ae",
       "sha256": "a6c2edba66b5906c",
-      "status": "done",
+      "status": "stale",
       "attempts": 1,
       "backend": "gemini",
       "model": "gemini-2.5-pro",
@@ -5404,7 +5405,7 @@
     "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 04/Global Communication [comm-622(2013)].pdf": {
       "id": "2a18b6841988",
       "sha256": "1d3bac6597cd80a3",
-      "status": "done",
+      "status": "stale",
       "attempts": 1,
       "backend": "gemini",
       "model": "gemini-2.5-pro",
@@ -5800,7 +5801,7 @@
     "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 04/Written Expression II [sls-209(2013)].pdf": {
       "id": "ab5f82c0b545",
       "sha256": "fc7e5fc186dba960",
-      "status": "done",
+      "status": "stale",
       "attempts": 1,
       "backend": "gemini",
       "model": "gemini-2.5-pro",
@@ -5920,7 +5921,7 @@
     "01_Question_Papers (PYQs)/Department of Mathematics/M.Sc- Integrated Mathematics/Semester 03/Application of Algebra [MAG-201].pdf": {
       "id": "b82405e58396",
       "sha256": "fbb66e1611f31e7c",
-      "status": "done",
+      "status": "stale",
       "attempts": 1,
       "backend": "gemini",
       "model": "gemini-2.5-pro",
@@ -6772,7 +6773,7 @@
     "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 08/Spanish Literature_Golden Age [sls-405].pdf": {
       "id": "1e20698a2ada",
       "sha256": "ff3e7387bebfe78d",
-      "status": "done",
+      "status": "stale",
       "attempts": 1,
       "backend": "gemini",
       "model": "gemini-2.5-pro",
@@ -7360,7 +7361,7 @@
     "01_Question_Papers (PYQs)/Department of German Studies/Semester 10/Introduction to Philosophy-II [slg-505].pdf": {
       "id": "89f55ed45700",
       "sha256": "3428687231f7047c",
-      "status": "done",
+      "status": "stale",
       "attempts": 1,
       "backend": "gemini",
       "model": "gemini-2.5-pro",
@@ -7444,7 +7445,7 @@
     "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 01/Introduction to Communication [comm-102].pdf": {
       "id": "000a46ad49ca",
       "sha256": "c7b1becf1c4a2c01",
-      "status": "done",
+      "status": "stale",
       "attempts": 1,
       "backend": "gemini",
       "model": "gemini-2.5-pro",
@@ -7516,7 +7517,7 @@
     "01_Question_Papers (PYQs)/Department of Economics/M.A. Economics/Semester 03/International Trade and International Finance [sse-652].pdf": {
       "id": "32773e0eda66",
       "sha256": "e97765820ad2097a",
-      "status": "done",
+      "status": "stale",
       "attempts": 1,
       "backend": "gemini",
       "model": "gemini-2.5-pro",
@@ -7828,7 +7829,7 @@
     "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 02/Science Communication [comm-519(2013)].pdf": {
       "id": "e652d4563f00",
       "sha256": "af8dbbc19e6d55c9",
-      "status": "done",
+      "status": "stale",
       "attempts": 1,
       "backend": "gemini",
       "model": "gemini-2.5-pro",
@@ -8164,7 +8165,7 @@
     "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 10/Spanish Literature-II_20th Century [sls-506].pdf": {
       "id": "57d1630444b5",
       "sha256": "31140b323a3b7a79",
-      "status": "done",
+      "status": "stale",
       "attempts": 1,
       "backend": "gemini",
       "model": "gemini-2.5-pro",
@@ -8536,7 +8537,7 @@
     "01_Question_Papers (PYQs)/School of Media and Communication Studies/M.A. in Communication/Semester 01/Principles of Communication [comm-500].pdf": {
       "id": "9e45c340a03b",
       "sha256": "b246a10a71c94c48",
-      "status": "done",
+      "status": "stale",
       "attempts": 1,
       "backend": "gemini",
       "model": "gemini-2.5-pro",
@@ -9028,7 +9029,7 @@
     "01_Question_Papers (PYQs)/Department of Economics/Semester 05/Economic Growth [ssei-310].pdf": {
       "id": "b299e432b636",
       "sha256": "1236272f04655d22",
-      "status": "done",
+      "status": "stale",
       "attempts": 1,
       "backend": "gemini",
       "model": "gemini-2.5-pro",
@@ -9304,7 +9305,7 @@
     "01_Question_Papers (PYQs)/School of Environment and Natural Resources/M.Tech/Semester 01/Fundamental of Biological Proccess and Environmentfal Engineering [etc-500].pdf": {
       "id": "fd782e2a997a",
       "sha256": "ebbebfd7346971fc",
-      "status": "done",
+      "status": "stale",
       "attempts": 1,
       "backend": "gemini",
       "model": "gemini-2.5-pro",
@@ -9508,7 +9509,7 @@
     "01_Question_Papers (PYQs)/School of Environment and Natural Resources/M.Tech/Semester 01/Solid And Hazardous Waste Management [etc-530].pdf": {
       "id": "ce0edb2b86ea",
       "sha256": "9b4dccdf57ae4cee",
-      "status": "done",
+      "status": "stale",
       "attempts": 1,
       "backend": "gemini",
       "model": "gemini-2.5-pro",
@@ -9604,7 +9605,7 @@
     "01_Question_Papers (PYQs)/Department of Economics/Semester 03/History of Economic Thought [ssei-213].pdf": {
       "id": "5aafa8983a64",
       "sha256": "f42cfc4bf344a424",
-      "status": "done",
+      "status": "stale",
       "attempts": 1,
       "backend": "gemini",
       "model": "gemini-2.5-pro",
@@ -9844,7 +9845,7 @@
     "01_Question_Papers (PYQs)/Department of Economics/Semester 06/Indian Economy-II [ssei-322].pdf": {
       "id": "4cd8f1526df8",
       "sha256": "6ebaf94d30a25ccc",
-      "status": "done",
+      "status": "stale",
       "attempts": 1,
       "backend": "gemini",
       "model": "gemini-2.5-pro",
@@ -9904,7 +9905,7 @@
     "01_Question_Papers (PYQs)/Department of German Studies/Semester 06/Tourism and Traslation [slg-307(2013)].pdf": {
       "id": "9c71b9c84e45",
       "sha256": "3502095e144542ff",
-      "status": "done",
+      "status": "stale",
       "attempts": 1,
       "backend": "gemini",
       "model": "gemini-2.5-pro",
@@ -11512,7 +11513,7 @@
     "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 06/Contemporary Latin America [sls-308(2013)].pdf": {
       "id": "277cb0d21211",
       "sha256": "8b7392cf5db42186",
-      "status": "done",
+      "status": "stale",
       "attempts": 1,
       "backend": "gemini",
       "model": "gemini-2.5-pro",
@@ -11932,7 +11933,7 @@
     "01_Question_Papers (PYQs)/Department of German Studies/Semester 01/Standard German Grammar I [slg-102].pdf": {
       "id": "ca0673402071",
       "sha256": "b36999313c57c7f9",
-      "status": "done",
+      "status": "stale",
       "attempts": 1,
       "backend": "gemini",
       "model": "gemini-2.5-pro",
@@ -11956,7 +11957,7 @@
     "01_Question_Papers (PYQs)/Department of Spanish Studies/Semester 06/Contemporary Latin America [sls-308].pdf": {
       "id": "cf3da41411f4",
       "sha256": "67f7579a072a7854",
-      "status": "done",
+      "status": "stale",
       "attempts": 1,
       "backend": "gemini",
       "model": "gemini-2.5-pro",

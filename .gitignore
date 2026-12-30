@@ -8,6 +8,8 @@ web/src/data/archive.json
 __pycache__/
 *.py[cod]
 *.tmp
+data/ocr_drafts/
+data/ocr_data/checkpoints/
 *.part_*
 .DS_Store
 Thumbs.db

@@ -482,9 +482,9 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       </div>
       <div class="reader-controls">
         <div class="seg-group" id="viewSeg" role="tablist" aria-label="View mode">
-          <button class="seg-btn active" type="button" role="tab" aria-selected="true" data-mode="clean" id="segClean">Clean Paper</button>
+          <button class="seg-btn" type="button" role="tab" aria-selected="false" data-mode="clean" id="segClean">OCR draft</button>
           <button class="seg-btn" type="button" role="tab" aria-selected="false" data-mode="split" id="segSplit">Side by Side</button>
-          <button class="seg-btn" type="button" role="tab" aria-selected="false" data-mode="scan" id="segScan">Original PDF</button>
+          <button class="seg-btn active" type="button" role="tab" aria-selected="true" data-mode="scan" id="segScan">Original PDF</button>
         </div>
         <button class="icon-circle" id="readerStarBtn" type="button" aria-label="Bookmark this document" aria-pressed="false">
           <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 3H7c-1.1 0-2 .9-2 2v16l7-3 7 3V5c0-1.1-.9-2-2-2z"/></svg>
@@ -542,7 +542,7 @@ let showAllDepts = false;
 let currentPage = 0;
 const PAGE_SIZE = 50;
 let selectedItem = null;
-let viewMode = "clean";
+let viewMode = "scan";
 let savedPaths = new Set(JSON.parse(localStorage.getItem("du_pyq_saved") || "[]"));
 
 function showToast(msg) {
@@ -1035,7 +1035,7 @@ function openReader(item) {
     el("printBtn").hidden = false;
     el("reportOcrBtn").hidden = false;
     el("ocrContent").innerHTML = renderCleanPaperHtml(ocr.doc, getQuery().trim());
-    setViewMode(window.innerWidth <= 960 ? "clean" : (viewMode === "scan" ? "clean" : viewMode));
+    setViewMode("scan");
   } else {
     el("segClean").hidden = item.ext !== "pdf" || !isLiveServer;
     el("segSplit").hidden = true;

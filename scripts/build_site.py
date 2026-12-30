@@ -73,6 +73,8 @@ def sync_tree(src_root: Path, dst_root: Path) -> int:
 
 
 def build_data() -> dict:
+    ledger = DATA_DIR / "ocr_data" / "ocr_state.json"
+    records = json.loads(ledger.read_text(encoding="utf-8"))["papers"] if ledger.exists() else {}
     ocr_by_path: dict[str, dict] = {}
     ocr_search: dict[str, str] = {}
     if OCR_PAPERS_DIR.exists():
@@ -80,6 +82,13 @@ def build_data() -> dict:
             doc = json.loads(jf.read_text(encoding="utf-8"))
             src_path = (doc.get("source_path") or "").replace("\\", "/")
             if not src_path:
+                continue
+            record = records.get(src_path, {})
+            if record.get("status") == "failed":
+                continue
+            expected = record.get("sha256")
+            source = DATA_DIR / src_path
+            if expected and (not source.is_file() or hashlib.sha256(source.read_bytes()).hexdigest()[:16] != expected):
                 continue
             fid = doc.get("id") or jf.stem
             ocr_by_path[src_path] = {"id": fid}
@@ -327,9 +336,9 @@ INDEX_HTML = """<!DOCTYPE html>
       </div>
       <div class="reader-controls">
         <div class="seg-group" id="viewSeg" role="tablist" aria-label="View mode">
-          <button class="seg-btn active" type="button" role="tab" aria-selected="true" data-mode="clean" id="segClean">Clean Paper</button>
+          <button class="seg-btn" type="button" role="tab" aria-selected="false" data-mode="clean" id="segClean">OCR draft</button>
           <button class="seg-btn" type="button" role="tab" aria-selected="false" data-mode="split" id="segSplit">Side by Side</button>
-          <button class="seg-btn" type="button" role="tab" aria-selected="false" data-mode="scan" id="segScan">Original PDF</button>
+          <button class="seg-btn active" type="button" role="tab" aria-selected="true" data-mode="scan" id="segScan">Original PDF</button>
         </div>
         <button class="icon-circle" id="readerStarBtn" type="button" aria-label="Bookmark this paper" aria-pressed="false">
           <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 3H7c-1.1 0-2 .9-2 2v16l7-3 7 3V5c0-1.1-.9-2-2-2z"/></svg>
@@ -723,7 +732,7 @@ let showAllDepts = false;
 let currentPage = 0;
 const PAGE_SIZE = 50;
 let selectedItem = null;
-let viewMode = "clean";
+let viewMode = "scan";
 let savedPaths = new Set(JSON.parse(localStorage.getItem("du_pyq_saved") || "[]"));
 let loadGen = 0;
 
@@ -1150,7 +1159,7 @@ async function openReader(item, skipHash) {
     el("copyBtn").hidden = false;
     el("printBtn").hidden = false;
     el("ocrContent").innerHTML = `<div class="ocr-empty"><p>Loading clean paper...</p></div>`;
-    setViewMode(window.innerWidth <= 960 ? "clean" : (viewMode === "scan" ? "clean" : viewMode));
+    setViewMode("scan");
     try {
       let doc = ocrPaperCache.get(item.oid);
       if (!doc) {
@@ -1393,11 +1402,14 @@ def prepare_astro_assets(manifest: dict, rows: list[dict], ocr_search: dict[str,
     pyq_src = DATA_DIR / "01_Question_Papers (PYQs)"
     pyq_cnt = sync_tree(pyq_src, pub_dir / "01_Question_Papers (PYQs)")
 
+    active_ids = {row["oid"] for row in rows if row.get("oid")}
     ocr_docs: dict[str, dict] = {}
     if OCR_PAPERS_DIR.exists():
         for jf in sorted(OCR_PAPERS_DIR.glob("*.json")):
             doc = json.loads(jf.read_text(encoding="utf-8"))
             fid = doc.get("id") or jf.stem
+            if fid not in active_ids:
+                continue
             ocr_docs[fid] = {
                 k: doc.get(k)
                 for k in (

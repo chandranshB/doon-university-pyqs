@@ -1,0 +1,70 @@
+name: Archive sync and searchable PDFs
+on:
+  schedule:
+    - cron: "23 2 * * *"
+    - cron: "8 */3 * * *"
+  workflow_dispatch:
+    inputs:
+      sync:
+        description: Refresh repository listings
+        type: boolean
+        default: true
+      minutes:
+        description: OCR budget in minutes
+        default: "18"
+permissions:
+  contents: write
+concurrency:
+  group: archive-sync
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    env:
+      OMP_THREAD_LIMIT: "2"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - name: Refresh public exam attachments
+        id: scrape
+        if: github.event.schedule == '23 2 * * *' || inputs.sync
+        continue-on-error: true
+        timeout-minutes: 25
+        run: |
+          python -u scripts/scrape_pyqs.py --papers-only
+          python scripts/build_archive.py
+      - name: Install offline recognition languages
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y tesseract-ocr tesseract-ocr-{eng,hin,chi-sim,chi-tra,jpn,deu,spa,fra,san}
+      - name: Generate and verify invisible text layers
+        id: layers
+        continue-on-error: true
+        timeout-minutes: 28
+        env:
+          MINUTES: ${{ inputs.minutes || '18' }}
+        run: python -u scripts/searchable.py --minutes "$MINUTES"
+      - name: Save completed work
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if [[ "${{ steps.scrape.outcome }}" == success ]]; then
+            git add data/.scraper_state.json data/INDEX.csv "data/01_Question_Papers (PYQs)" Browse_Archive.html
+          fi
+          if [[ -d data/search_layers ]]; then git add data/search_layers; fi
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh exam archive and verified PDF text layers"
+            for attempt in 1 2 3; do
+              git pull --rebase origin main && git push origin HEAD:main && exit 0
+              sleep 3
+            done
+            exit 1
+          fi
+      - name: Report incomplete stages
+        if: steps.scrape.outcome == 'failure' || steps.layers.outcome == 'failure'
+        run: exit 1
