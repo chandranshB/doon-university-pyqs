@@ -1,9 +1,9 @@
 {
   "revision": 2,
   "total_pdfs": 2345,
-  "transcribed_pdfs": 2,
-  "questions": 28,
-  "flagged_questions": 28,
+  "transcribed_pdfs": 4,
+  "questions": 48,
+  "flagged_questions": 48,
   "papers": {
     "01_Question_Papers (PYQs)/AECC and Value Added Courses/Computer Science/Semester 01/IOT [CSS-101].pdf": {
       "status": "pending",
@@ -1896,9 +1896,9 @@
       "flagged": 0
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 02/Data Structures Using C [CSG 151].pdf": {
-      "status": "pending",
-      "questions": 0,
-      "flagged": 0
+      "status": "draft",
+      "questions": 15,
+      "flagged": 15
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 02/Programming in C [CSC-151].pdf": {
       "status": "pending",
@@ -1911,9 +1911,9 @@
       "flagged": 0
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 02/Technical Writing [STM-510].pdf": {
-      "status": "pending",
-      "questions": 0,
-      "flagged": 0
+      "status": "draft",
+      "questions": 5,
+      "flagged": 5
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 03/HTML and XML Programming [cyc201].pdf": {
       "status": "pending",

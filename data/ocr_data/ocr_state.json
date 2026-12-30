@@ -439,27 +439,38 @@
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 02/Technical Writing [STM-510].pdf": {
       "id": "56a0d54255cc",
+      "ocr_revision": 2,
       "sha256": "57ecdadc98de1878",
       "status": "done",
       "attempts": 1,
       "backend": "gemini",
-      "model": "gemini-4-neon",
+      "model": "gemini-2.5-pro",
+      "review_flags": [
+        {
+          "pdf_page": 1,
+          "issues": [
+            "check paper coverage: previous OCR had 8 questions, new OCR has 5"
+          ]
+        }
+      ],
       "pages": 1,
-      "questions": 8,
-      "duration_sec": 148.6,
-      "updated_at": "2026-12-04T14:34:06"
+      "questions": 5,
+      "duration_sec": 467.2,
+      "updated_at": "2026-12-30T21:52:07"
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 02/Data Structures Using C [CSG 151].pdf": {
       "id": "2e26856de94c",
+      "ocr_revision": 2,
       "sha256": "2c0cb5419da0a6fe",
       "status": "done",
       "attempts": 1,
       "backend": "gemini",
-      "model": "gemini-4-neon",
+      "model": "gemini-2.5-pro",
+      "review_flags": [],
       "pages": 2,
       "questions": 15,
-      "duration_sec": 80.6,
-      "updated_at": "2026-12-04T14:35:31"
+      "duration_sec": 843.6,
+      "updated_at": "2026-12-30T22:06:11"
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 01/Basic Mathematics [csc103].pdf": {
       "id": "4b0b8fc612a6",

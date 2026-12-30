@@ -2,69 +2,81 @@
   "has_university_crest": false,
   "page_order_repaired": null,
   "university": "DOON UNIVERSITY",
-  "exam_title": "MID-TERM EXAMS",
-  "academic_year": "MARCH 2016",
+  "exam_title": "MID-TERM EXAMS MARCH 2016, SCHOOL OF TECHNOLOGY",
+  "academic_year": "2016",
   "school_department": "SCHOOL OF TECHNOLOGY",
-  "program": "MSc. INTEGRATED, 2nd SEMESTER",
+  "program": "MSc. INTEGRATED",
   "course_code": "STM-510",
   "course_title": "TECHNICAL WRITING",
   "time_allowed": "2hrs",
   "max_marks": "30",
-  "general_instructions": [],
+  "general_instructions": [
+    "Do not use more than 25 words in any answer related to this section.",
+    "Do not use more than 100 words in any answer of this section."
+  ],
   "sections": [
     {
       "heading": "Section-A",
       "subheading": null,
-      "instructions": "Do not use more than 25 words in any answer related to this section.\n\nDefine the following terms with suitable examples: (2x4=8)",
+      "instructions": "(2x4=8)",
       "questions": [
         {
           "num": "1.",
-          "text": "Communication.",
+          "text": "Define the following terms with suitable examples:",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
-        },
-        {
-          "num": "2.",
-          "text": "Levels of Communication.",
-          "marks": null,
-          "table_markdown": null,
-          "subquestions": []
-        },
-        {
-          "num": "3.",
-          "text": "Non-Verbal Communication.",
-          "marks": null,
-          "table_markdown": null,
-          "subquestions": []
-        },
-        {
-          "num": "4.",
-          "text": "Technology enabled Communication.",
-          "marks": null,
-          "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [
+            {
+              "label": "",
+              "text": "Communication.",
+              "marks": null
+            },
+            {
+              "label": "",
+              "text": "Levels of Communication.",
+              "marks": null
+            },
+            {
+              "label": "",
+              "text": "Non-Verbal Communication.",
+              "marks": null
+            },
+            {
+              "label": "",
+              "text": "Technology enabled Communication.",
+              "marks": null
+            }
+          ],
+          "pdf_page": 1,
+          "printed_page": null
         }
       ]
     },
     {
       "heading": "Section-B",
       "subheading": null,
-      "instructions": "Do not use more than 100 words in any answer of this section. (5x2=10)",
+      "instructions": "(5x2=10)",
       "questions": [
         {
           "num": "5.",
           "text": "Write a letter to an MNC giving details about your inability to deliver their order for certain computer software programmes.",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         },
         {
           "num": "6.",
           "text": "You work for a certain MNC with branches in various countries. What kinds of communication barriers do you need to overcome in your professional life?",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         }
       ]
     },
@@ -75,17 +87,23 @@
       "questions": [
         {
           "num": "7.",
-          "text": "You are an expert in your field of work and have been invited to be a part of the interview panel selecting new candidates for your department. What kind of oral communication skills would you keep in mind while assessing the candidate’s potential?",
+          "text": "You are an expert in your field of work and have been invited to be a part of the interview panel selecting new candidates for your department. What kind of oral communication skills would you keep in mind while assessing the candidate's potential?",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         },
         {
           "num": "8.",
           "text": "You are the Head of your Department which has been blamed for incompetency in managing an important project and misusing funds. How would you conduct a meeting to find out and rectify the problem? Explain in the form of dialogues spoken by you and your subordinates. (You may name them A, B, C, D etc.)",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         }
       ]
     }
@@ -98,18 +116,33 @@
     "30-3-2016"
   ],
   "page_count": 1,
+  "exam_year": "2016",
+  "semester": "2nd SEMESTER",
   "integrity": {
-    "verdict": "clean",
-    "score": 100,
+    "verdict": "incomplete",
+    "score": 70,
     "accounted_marks": 30,
     "declared_max_marks": 30,
     "header_errata": [],
-    "warnings": []
+    "warnings": [
+      "Non-contiguous question sequence: skipped Q2, Q3, Q4."
+    ]
   },
+  "ocr_revision": 2,
+  "source_sha256": "57ecdadc98de187859902643046320ed5be5c31724cb9c71bf002d8090098651",
+  "review_flags": [
+    {
+      "pdf_page": 1,
+      "issues": [
+        "check paper coverage: previous OCR had 8 questions, new OCR has 5"
+      ]
+    }
+  ],
+  "verified": false,
   "id": "56a0d54255cc",
   "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 02/Technical Writing [STM-510].pdf",
   "backend": "gemini",
-  "model": "gemini-4-neon",
-  "processed_at": "2026-12-04T14:34:06",
-  "plain_text": "DOON UNIVERSITY\nMID-TERM EXAMS\nMARCH 2016\nSCHOOL OF TECHNOLOGY\nMSc. INTEGRATED, 2nd SEMESTER\nSTM-510\nTECHNICAL WRITING\n2hrs\n30\nSection-A\nDo not use more than 25 words in any answer related to this section.\n\nDefine the following terms with suitable examples: (2x4=8)\n1. Communication.\n2. Levels of Communication.\n3. Non-Verbal Communication.\n4. Technology enabled Communication.\nSection-B\nDo not use more than 100 words in any answer of this section. (5x2=10)\n5. Write a letter to an MNC giving details about your inability to deliver their order for certain computer software programmes.\n6. You work for a certain MNC with branches in various countries. What kinds of communication barriers do you need to overcome in your professional life?\nSection- C\n(6x2=12)\n7. You are an expert in your field of work and have been invited to be a part of the interview panel selecting new candidates for your department. What kind of oral communication skills would you keep in mind while assessing the candidate’s potential?\n8. You are the Head of your Department which has been blamed for incompetency in managing an important project and misusing funds. How would you conduct a meeting to find out and rectify the problem? Explain in the form of dialogues spoken by you and your subordinates. (You may name them A, B, C, D etc.)"
+  "model": "gemini-2.5-pro",
+  "processed_at": "2026-12-30T21:52:07",
+  "plain_text": "DOON UNIVERSITY\nMID-TERM EXAMS MARCH 2016, SCHOOL OF TECHNOLOGY\n2016\nSCHOOL OF TECHNOLOGY\nMSc. INTEGRATED\nSTM-510\nTECHNICAL WRITING\n2hrs\n30\nDo not use more than 25 words in any answer related to this section.\nDo not use more than 100 words in any answer of this section.\nSection-A\n(2x4=8)\n1. Define the following terms with suitable examples:\nCommunication.\nLevels of Communication.\nNon-Verbal Communication.\nTechnology enabled Communication.\nSection-B\n(5x2=10)\n5. Write a letter to an MNC giving details about your inability to deliver their order for certain computer software programmes.\n6. You work for a certain MNC with branches in various countries. What kinds of communication barriers do you need to overcome in your professional life?\nSection- C\n(6x2=12)\n7. You are an expert in your field of work and have been invited to be a part of the interview panel selecting new candidates for your department. What kind of oral communication skills would you keep in mind while assessing the candidate's potential?\n8. You are the Head of your Department which has been blamed for incompetency in managing an important project and misusing funds. How would you conduct a meeting to find out and rectify the problem? Explain in the form of dialogues spoken by you and your subordinates. (You may name them A, B, C, D etc.)"
 }
