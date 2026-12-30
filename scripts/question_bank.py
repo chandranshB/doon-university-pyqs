@@ -41,8 +41,10 @@ def records(doc, row, page_text=None):
     if doc.get("semester") and row.get("semester"):
         def sem(value):
             words = "first second third fourth fifth sixth seventh eighth ninth tenth".split()
+            roman = "i ii iii iv v vi vii viii ix x".split()
             return {int(v) for v in re.findall(r"\d+", value)} | {
-                i for i, w in enumerate(words, 1) if w in value.lower()}
+                i for i, w in enumerate(words, 1) if w in value.lower()} | {
+                i for i, v in enumerate(roman, 1) if v in value.lower().split()}
         if sem(semester) != sem(row["semester"]):
             issues.append("semester conflict")
     if doc.get("unplaced_figures"):
@@ -79,6 +81,8 @@ def records(doc, row, page_text=None):
                 "id": uid, "paper_id": doc["id"], "paper": row["title"],
                 "course_code": doc.get("course_code"), "course_title": doc.get("course_title"),
                 "year": year, "academic_year": doc.get("academic_year"),
+                "year_evidence": doc.get("year_evidence") or ("OCR header" if year else None),
+                "transcription_source": doc.get("transcription_source", "vision_ocr"),
                 "semester": semester, "printed_semester": doc.get("semester"),
                 "catalog_semester": row.get("semester"), "exam": doc.get("exam_title"),
                 "department": row["department"], "program": doc.get("program") or row["program_or_sub"],
@@ -107,25 +111,66 @@ def main():
     with (o.DATA_DIR / "INDEX.csv").open(encoding="utf-8-sig", newline="") as stream:
         rows = {r["local_path"].removeprefix("data/"): r for r in csv.DictReader(stream)}
     state = json.loads(o.STATE_FILE.read_text(encoding="utf8"))["papers"]
+    references = {}
+    for path in o.OCR_DIR.glob("reference_*.json"):
+        ref = json.loads(path.read_text(encoding="utf8"))
+        rel = ref["source_path"]
+        if rel in rows and hashlib.sha256((o.DATA_DIR / rel).read_bytes()).hexdigest() == ref["source_sha256"]:
+            ref.update(id=o.file_id(rel), ocr_revision=o.OCR_REVISION, transcription_source="scan_checked_reference")
+            references[rel] = ref
     output = o.OCR_DIR / "questions.jsonl"
     count = papers = flagged = 0
+    coverage = {}
+    for rel, row in rows.items():
+        if row["category"].startswith("01_") and rel.lower().endswith(".pdf"):
+            rec = state.get(rel, {})
+            status = "failed" if rec.get("ocr_revision") == o.OCR_REVISION and rec.get("status") == "failed" else "pending"
+            coverage[rel] = {"status": status, "questions": 0, "flagged": 0}
     tmp = output.with_suffix(".tmp")
     with tmp.open("w", encoding="utf8", newline="\n") as out:
-        for rel, rec in sorted(state.items()):
-            if rec.get("ocr_revision") != o.OCR_REVISION or rec["status"] != "done":
+        for rel in sorted(set(state) | set(references)):
+            rec = state.get(rel, {})
+            fresh = rec.get("ocr_revision") == o.OCR_REVISION and rec.get("status") == "done"
+            if not fresh and rel not in references:
                 continue
-            doc = json.loads((o.PAPERS_DIR / (rec["id"] + ".json")).read_text(encoding="utf8"))
+            doc = json.loads((o.PAPERS_DIR / (rec["id"] + ".json")).read_text(encoding="utf8")) if fresh else references[rel]
+            if rel not in coverage:
+                print(f"::warning::Missing PDF catalog entry: {rel}")
+                continue
             if doc["source_path"] != rel or doc["source_sha256"] != hashlib.sha256((o.DATA_DIR / rel).read_bytes()).hexdigest():
-                raise ValueError(f"Source mismatch: {rel}")
+                coverage[rel]["status"] = "source_changed"
+                continue
             layer = o.DATA_DIR / "search_layers" / (doc["source_sha256"] + ".pdf")
             with o.pymupdf.open(layer if layer.exists() else o.DATA_DIR / rel) as pdf:
                 page_text = {p.number + 1: p.get_text() for p in pdf}
+            if rel in references:
+                if fresh:
+                    def texts(source):
+                        return ["".join(r["question_text"].split()) for r in records(source, rows[rel])]
+                    expected, actual = texts(references[rel]), texts(doc)
+                    coverage[rel]["exact_text_matches"] = sum(a == b for a, b in zip(expected, actual))
+                    coverage[rel]["ocr_questions"] = len(actual)
+                doc = references[rel]
             for item in records(doc, rows[rel], page_text):
                 out.write(json.dumps(item, ensure_ascii=False) + "\n")
                 count += 1
-                flagged += bool(item["review_flags"] or item["paper_warnings"])
-            papers += 1
+                review = bool(item["review_flags"] or item["paper_warnings"] or item["paper_review"])
+                flagged += review
+                coverage[rel]["questions"] += 1
+                coverage[rel]["flagged"] += review
+            if coverage[rel]["questions"]:
+                papers += int(fresh)
+                if fresh:
+                    coverage[rel]["status"] = "draft"
+                if rel in references:
+                    coverage[rel]["reference"] = True
+            else:
+                coverage[rel]["status"] = "empty"
     tmp.replace(output)
+    o.atomic_write_json(o.OCR_DIR / "question_coverage.json", {
+        "revision": o.OCR_REVISION, "total_pdfs": len(coverage), "transcribed_pdfs": papers,
+        "questions": count, "flagged_questions": flagged, "papers": coverage,
+    })
     print(f"{papers} fresh papers, {count} questions, {flagged} flagged")
 
 

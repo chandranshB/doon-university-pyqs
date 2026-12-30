@@ -1,0 +1,46 @@
+{
+  "source_sha256": "bfeb0051910fa3bfc3367e5376c563da1f4e7bfebe850c835ad27f9ba9dfacf9",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 04/Computer Networks [CSC 253].pdf",
+  "exam_title": "Mid Semester Examination",
+  "course_code": "CSC 253",
+  "course_title": "Computer Networks",
+  "program": "Integrated MSc Computer Science",
+  "semester": "Semester IV",
+  "exam_year": "2017",
+  "year_evidence": "Handwritten 23/3/17 and catalog subject 2017",
+  "max_marks": "30",
+  "sections": [
+    {
+      "heading": "Section A",
+      "instructions": "1 x 6",
+      "questions": [
+        {"num":"1.", "text":"A sine wave is a _______.", "marks":"1", "pdf_page":1},
+        {"num":"2.", "text":"Expand a)SCTP b)RARP.", "marks":"1", "pdf_page":1},
+        {"num":"3.", "text":"What is baud rate/signalrate?", "marks":"1", "pdf_page":1},
+        {"num":"4.", "text":"Name the techniques used for Digital to Analog conversion.", "marks":"1", "pdf_page":1},
+        {"num":"5.", "text":"What are the steps in PCM?", "marks":"1", "pdf_page":1},
+        {"num":"6.", "text":"Encode 110100011110 in Manchester Scheme.", "marks":"1", "pdf_page":1}
+      ]
+    },
+    {
+      "heading": "Section B",
+      "instructions": "3 x 4. Attempt any four questions",
+      "questions": [
+        {"num":"1.", "text":"Explain about characteristics/parameters of sine waves with diagram.", "marks":"3", "pdf_page":1},
+        {"num":"2.", "text":"Discuss about Twisted pair and Coaxial cable with its applications.", "marks":"3", "pdf_page":1},
+        {"num":"3.", "text":"Briefly explain about circuit switched networks.", "marks":"3", "pdf_page":1},
+        {"num":"4.", "text":"Explain Frequency Division Multiplexing.", "marks":"3", "pdf_page":1},
+        {"num":"5.", "text":"Write about unguided transmission media.", "marks":"3", "pdf_page":1}
+      ]
+    },
+    {
+      "heading": "Section C",
+      "instructions": "6 x 2. Attempt any two questions",
+      "questions": [
+        {"num":"1.", "text":"Briefly Explain ISO/OSI model .Explain in detail about transport layer and data link layer.", "marks":"6", "pdf_page":1},
+        {"num":"2.", "text":"Explain about time division multiplexing in detail.", "marks":"6", "pdf_page":1},
+        {"num":"3.", "text":"Discuss about virtual-circuit networks.", "marks":"6", "pdf_page":1}
+      ]
+    }
+  ]
+}
