@@ -1148,8 +1148,8 @@ def merge_pages(pages: list[dict[str, Any]]) -> dict[str, Any]:
                 target_q = matches[0] if matches else next((q for q in reversed(all_questions) if _norm_qkey(q.get("num")) == qkey), None)
             if target_q is None and pg_idx > 0 and fg.get("top_pct", 999) < 380 and prev_last_q is not None:
                 target_q = prev_last_q
-            if target_q is None and page_questions:
-                target_q = page_questions[-1]
+            if target_q is None and len(page_questions) == 1 and not qkey:
+                target_q = page_questions[0]
             if target_q is not None:
                 target_q.setdefault("figures", []).append(fig_entry)
             else:
@@ -1523,7 +1523,8 @@ def process_single_pdf(
                 on_token=on_tok if progress_cb is not None else None,
                 on_retry=on_ret if progress_cb is not None else None,
             )
-            atomic_write_json(cache, doc)
+            if any(sec.get("questions") for sec in doc["sections"]):
+                atomic_write_json(cache, doc)
         page_docs.append(doc)
         q_so_far = sum(len(s.get("questions") or []) for pd in page_docs for s in (pd.get("sections") or []))
         emit({"stage": "page_done", "percent": end_pct, "page": i, "total_pages": total, "questions": q_so_far, "model": model, "message": f"Completed page {i} of {total} ({q_so_far} questions extracted)."})
@@ -1553,6 +1554,14 @@ def process_single_pdf(
         raise ValueError("Empty transcription, retry required")
     merged["ocr_revision"] = OCR_REVISION
     merged["source_sha256"] = hashlib.sha256(pdf_path.read_bytes()).hexdigest()
+    previous = PAPERS_DIR / f"{fid}.json"
+    if previous.is_file():
+        old = json.loads(previous.read_text(encoding="utf-8"))
+        old_count = sum(len(s.get("questions") or []) for s in old.get("sections") or [])
+        new_count = sum(len(s.get("questions") or []) for s in merged["sections"])
+        if new_count < old_count:
+            review.append({"pdf_page": 1, "issues": [
+                f"check paper coverage: previous OCR had {old_count} questions, new OCR has {new_count}"]})
     for figure in merged.get("unplaced_figures", []):
         review.append({"pdf_page": figure["pdf_page"], "issues": ["confirm diagram placement"]})
     merged["review_flags"] = review

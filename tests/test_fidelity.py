@@ -95,3 +95,9 @@ class ArchiveTests(unittest.TestCase):
         self.assertIn("β", first["table_markdown"])
         doc.pop("exam_year")
         self.assertIsNone(next(question_bank.records(doc, row))["year"])
+
+    def test_cross_check_symbols_and_decimals(self):
+        from question_bank import cross_check
+        self.assertEqual(cross_check("α = 0.25", "α=0.25"), [])
+        self.assertIn("check numerical values or symbols", cross_check("β = 0.25", "α=0.35"))
+        self.assertIn("independent page text unavailable", cross_check("α", ""))

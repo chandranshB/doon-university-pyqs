@@ -1400,6 +1400,9 @@ def prepare_astro_assets(manifest: dict, rows: list[dict], ocr_search: dict[str,
         sync_tree(OCR_FIGURES_DIR, pub_dir / "ocr_data" / "figures")
 
     pyq_src = DATA_DIR / "01_Question_Papers (PYQs)"
+    bank = DATA_DIR / "ocr_data" / "questions.jsonl"
+    if bank.is_file():
+        shutil.copyfile(bank, pub_data / "questions.jsonl")
     pyq_cnt = sync_tree(pyq_src, pub_dir / "01_Question_Papers (PYQs)")
 
     active_ids = {row["oid"] for row in rows if row.get("oid")}

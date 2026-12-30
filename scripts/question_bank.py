@@ -3,6 +3,7 @@ import csv
 import hashlib
 import json
 import re
+import unicodedata
 from pathlib import Path
 
 if __package__:
@@ -11,10 +12,27 @@ else:
     import ocr_pipeline as o
 
 
-def records(doc, row):
+def cross_check(text, source):
+    """Flag disagreements, never silently correct scientific content from another OCR."""
+    def compact(value):
+        return "".join(unicodedata.normalize("NFC", value).casefold().split())
+    if not source.strip():
+        return ["independent page text unavailable"]
+    if compact(text) in compact(source):
+        return []
+    flags = ["page text differs from independent OCR"]
+    critical = re.findall(r"\d+(?:[.,]\d+)?|[α-ωΑ-Ω⁰-₉∂∫∑√±×÷≤≥≠∞−]", text)
+    if any(token not in source for token in critical):
+        flags.append("check numerical values or symbols")
+    return flags
+
+
+def records(doc, row, page_text=None):
     year = str(doc.get("exam_year") or "").strip()
     semester = doc.get("semester") or row.get("semester") or None
     issues = []
+    if not doc.get("course_code"):
+        issues.append("missing course code")
     if not re.fullmatch(r"(?:19|20)\d\d", year):
         year = None
         issues.append("missing or ambiguous exam year")
@@ -33,7 +51,8 @@ def records(doc, row):
         previous = None
         alternative = False
         for qi, q in enumerate(section.get("questions") or [], 1):
-            if str(q.get("num") or "").strip().upper() == "OR" and not q.get("text"):
+            if str(q.get("num") or "").strip().upper() == "OR" and not any(
+                    q.get(key) for key in ("text", "subquestions", "figures", "table_markdown")):
                 alternative = True
                 continue
             page = q.get("pdf_page")
@@ -43,10 +62,18 @@ def records(doc, row):
                     flags.extend(flag["issues"])
             if not page:
                 flags.append("missing source page")
+            if not q.get("num"):
+                flags.append("unnumbered or continued question")
             parts = q.get("subquestions") or []
             stem = o.clean_question_stem(str(q.get("text") or ""), parts)
             if not stem and not parts and not q.get("table_markdown"):
                 flags.append("empty question")
+            check_text = " ".join([stem, *(str(part.get("text") or "") for part in parts)]).strip()
+            flags.extend(cross_check(check_text, (page_text or {}).get(page, "")))
+            if q.get("table_markdown"):
+                flags.append("verify table against source")
+            if q.get("figures"):
+                flags.append("verify figure placement")
             uid = f"{doc['id']}-s{si}-q{qi}"
             yield {
                 "id": uid, "paper_id": doc["id"], "paper": row["title"],
@@ -60,13 +87,17 @@ def records(doc, row):
                 "section": section.get("heading"), "subheading": section.get("subheading"),
                 "instructions": section.get("instructions"), "number": q.get("num"),
                 "alternative_to": previous if alternative else None,
-                "question": stem, "subquestions": parts, "marks": q.get("marks"),
+                "question": stem, "raw_question": q.get("text"), "subquestions": parts, "marks": q.get("marks"),
+                "question_text": "\n".join(filter(None, [stem, *(
+                    f"{part.get('label') or ''} {part.get('text') or ''}".strip() for part in parts),
+                    q.get("table_markdown")])),
                 "table_markdown": q.get("table_markdown"), "figures": q.get("figures") or [],
                 "pdf_page": page, "printed_page": q.get("printed_page"),
                 "source_path": row["local_path"], "source_url": row.get("source_url"),
                 "pdf_url": row.get("bitstream_url"), "sha256": doc["source_sha256"],
                 "verified": False, "review_flags": flags,
                 "paper_warnings": (doc.get("integrity") or {}).get("warnings", []),
+                "paper_review": doc.get("review_flags", []),
                 "ocr_revision": doc["ocr_revision"], "processed_at": doc.get("processed_at"),
             }
             previous, alternative = uid, False
@@ -86,7 +117,10 @@ def main():
             doc = json.loads((o.PAPERS_DIR / (rec["id"] + ".json")).read_text(encoding="utf8"))
             if doc["source_path"] != rel or doc["source_sha256"] != hashlib.sha256((o.DATA_DIR / rel).read_bytes()).hexdigest():
                 raise ValueError(f"Source mismatch: {rel}")
-            for item in records(doc, rows[rel]):
+            layer = o.DATA_DIR / "search_layers" / (doc["source_sha256"] + ".pdf")
+            with o.pymupdf.open(layer if layer.exists() else o.DATA_DIR / rel) as pdf:
+                page_text = {p.number + 1: p.get_text() for p in pdf}
+            for item in records(doc, rows[rel], page_text):
                 out.write(json.dumps(item, ensure_ascii=False) + "\n")
                 count += 1
                 flagged += bool(item["review_flags"] or item["paper_warnings"])
