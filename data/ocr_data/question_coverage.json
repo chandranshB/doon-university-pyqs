@@ -1,9 +1,9 @@
 {
   "revision": 2,
   "total_pdfs": 2345,
-  "transcribed_pdfs": 1,
-  "questions": 14,
-  "flagged_questions": 14,
+  "transcribed_pdfs": 2,
+  "questions": 28,
+  "flagged_questions": 28,
   "papers": {
     "01_Question_Papers (PYQs)/AECC and Value Added Courses/Computer Science/Semester 01/IOT [CSS-101].pdf": {
       "status": "pending",
@@ -1921,9 +1921,9 @@
       "flagged": 0
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 03/Microprocessor and Assembly Programming [csc202].pdf": {
-      "status": "pending",
-      "questions": 0,
-      "flagged": 0
+      "status": "draft",
+      "questions": 14,
+      "flagged": 14
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 03/Software Engineering [CSC-203].pdf": {
       "status": "pending",

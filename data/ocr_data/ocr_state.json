@@ -420,20 +420,22 @@
       "review_flags": [],
       "pages": 1,
       "questions": 14,
-      "duration_sec": 1212.8,
-      "updated_at": "2026-12-30T19:16:16"
+      "duration_sec": 1184.4,
+      "updated_at": "2026-12-30T19:40:35"
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 03/Microprocessor and Assembly Programming [csc202].pdf": {
       "id": "742de2f127d6",
+      "ocr_revision": 2,
       "sha256": "9c13216416085cd8",
       "status": "done",
       "attempts": 1,
       "backend": "gemini",
-      "model": "gemini-4-neon",
+      "model": "gemini-2.5-pro",
+      "review_flags": [],
       "pages": 1,
       "questions": 14,
-      "duration_sec": 32.5,
-      "updated_at": "2026-12-04T14:31:33"
+      "duration_sec": 806.0,
+      "updated_at": "2026-12-30T19:54:01"
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 02/Technical Writing [STM-510].pdf": {
       "id": "56a0d54255cc",
