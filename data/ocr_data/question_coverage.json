@@ -1,7 +1,7 @@
 {
   "revision": 2,
   "total_pdfs": 2345,
-  "transcribed_pdfs": 0,
+  "transcribed_pdfs": 1,
   "questions": 14,
   "flagged_questions": 14,
   "papers": {
@@ -1931,9 +1931,11 @@
       "flagged": 0
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 04/Computer Networks [CSC 253].pdf": {
-      "status": "pending",
+      "status": "draft",
       "questions": 14,
       "flagged": 14,
+      "exact_text_matches": 13,
+      "ocr_questions": 14,
       "reference": true
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 04/Discrete Mathematical Structures [CSC-153].pdf": {
