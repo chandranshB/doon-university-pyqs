@@ -474,15 +474,17 @@
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 01/Basic Mathematics [csc103].pdf": {
       "id": "4b0b8fc612a6",
+      "ocr_revision": 2,
       "sha256": "fd17e9536006a99d",
       "status": "done",
       "attempts": 1,
       "backend": "gemini",
-      "model": "gemini-4-neon",
+      "model": "gemini-2.5-pro",
+      "review_flags": [],
       "pages": 2,
-      "questions": 14,
-      "duration_sec": 758.4,
-      "updated_at": "2026-12-04T14:48:13"
+      "questions": 15,
+      "duration_sec": 820.2,
+      "updated_at": "2026-12-31T02:13:19"
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 01/Computer System Architecture [cs-102].pdf": {
       "id": "eee0a0adc17e",
