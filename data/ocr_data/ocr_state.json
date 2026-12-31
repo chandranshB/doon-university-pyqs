@@ -531,40 +531,52 @@
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 01/Programming in C [csc101].pdf": {
       "id": "6a6c41daf01a",
+      "ocr_revision": 2,
       "sha256": "15d218409b05bb7f",
       "status": "done",
       "attempts": 1,
       "backend": "gemini",
-      "model": "gemini-4-neon",
+      "model": "gemini-2.5-pro",
+      "review_flags": [],
       "pages": 2,
       "questions": 14,
-      "duration_sec": 885.8,
-      "updated_at": "2026-12-04T15:07:38"
+      "duration_sec": 694.6,
+      "updated_at": "2026-12-31T17:46:10"
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 03/HTML and XML Programming [cyc201].pdf": {
       "id": "5453bd039e54",
+      "ocr_revision": 2,
       "sha256": "37a89d995a128bfa",
       "status": "done",
       "attempts": 1,
       "backend": "gemini",
-      "model": "gemini-4-neon",
+      "model": "gemini-2.5-pro",
+      "review_flags": [],
       "pages": 2,
       "questions": 17,
-      "duration_sec": 289.0,
-      "updated_at": "2026-12-04T15:12:32"
+      "duration_sec": 699.7,
+      "updated_at": "2026-12-31T17:57:50"
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 01/Generic Chemistry -I [cyg-101].pdf": {
       "id": "8b216435cfe7",
+      "ocr_revision": 2,
       "sha256": "17c9523df396e9f0",
       "status": "done",
       "attempts": 1,
-      "backend": "ollama",
-      "model": "qwen3.5:4b",
-      "review_flags": [],
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "review_flags": [
+        {
+          "pdf_page": 2,
+          "issues": [
+            "confirm diagram placement"
+          ]
+        }
+      ],
       "pages": 2,
-      "questions": 12,
-      "duration_sec": 101.8,
-      "updated_at": "2026-12-31T00:01:20"
+      "questions": 16,
+      "duration_sec": 618.8,
+      "updated_at": "2026-12-31T18:08:09"
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 01/Programming Fundamentals Using C_C++ [csc-101].pdf": {
       "id": "4a40a0efd234",
