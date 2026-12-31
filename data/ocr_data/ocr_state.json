@@ -488,27 +488,46 @@
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 01/Computer System Architecture [cs-102].pdf": {
       "id": "eee0a0adc17e",
+      "ocr_revision": 2,
       "sha256": "2567354d56d76a82",
       "status": "done",
       "attempts": 1,
       "backend": "gemini",
-      "model": "gemini-4-neon",
+      "model": "gemini-2.5-pro",
+      "review_flags": [
+        {
+          "pdf_page": 1,
+          "issues": [
+            "missing crop"
+          ]
+        }
+      ],
       "pages": 2,
       "questions": 13,
-      "duration_sec": 191.3,
-      "updated_at": "2026-12-04T14:51:28"
+      "duration_sec": 1041.8,
+      "updated_at": "2026-12-31T09:44:33"
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 01/Programming in C [csg101].pdf": {
       "id": "67b743a87558",
+      "ocr_revision": 2,
       "sha256": "c7e52687da135524",
       "status": "done",
       "attempts": 1,
       "backend": "gemini",
-      "model": "gemini-4-neon",
+      "model": "gemini-2.5-pro",
+      "review_flags": [
+        {
+          "pdf_page": 2,
+          "issues": [
+            "check coordinates against scan",
+            "missing crop"
+          ]
+        }
+      ],
       "pages": 2,
       "questions": 16,
-      "duration_sec": 76.2,
-      "updated_at": "2026-12-04T14:52:49"
+      "duration_sec": 916.0,
+      "updated_at": "2026-12-31T09:59:49"
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 01/Programming in C [csc101].pdf": {
       "id": "6a6c41daf01a",
