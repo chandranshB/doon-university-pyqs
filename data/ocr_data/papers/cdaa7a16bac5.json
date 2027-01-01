@@ -1,28 +1,30 @@
 {
   "has_university_crest": true,
+  "page_order_repaired": null,
   "university": "DOON UNIVERSITY, DEHRADUN",
   "exam_title": "Mid Semester Examination, Semester 2025",
-  "academic_year": "Academic Year 2025-26 (Even Semester)",
-  "school_department": "School of Technology\nComputer Science",
-  "program": "B.Tech (Computer Science &Engineering)\nSemester: 2",
-  "course_code": "Course Name: Optimization Techniques-(722421)\nCode: MAG-152",
-  "course_title": null,
+  "academic_year": "2025-26 (Even Semester)",
+  "school_department": "School of Technology, Computer Science",
+  "program": "B.Tech (Computer Science &Engineering)",
+  "course_code": "MAG-152",
+  "course_title": "Optimization Techniques-(722421)",
   "time_allowed": "1.5 Hours",
   "max_marks": "30",
   "general_instructions": [
-    "Note: Attempt all Questions."
+    "Attempt all Questions."
   ],
   "sections": [
     {
       "heading": "SECTION: A",
       "subheading": null,
-      "instructions": "(3×2= 6)",
+      "instructions": null,
       "questions": [
         {
           "num": "Q1.",
           "text": "(Very Short Answer Type Questions)",
-          "marks": null,
+          "marks": "(3×2= 6)",
           "table_markdown": null,
+          "source_regions": [],
           "subquestions": [
             {
               "label": "a)",
@@ -39,20 +41,23 @@
               "text": "What is feasible solution?",
               "marks": null
             }
-          ]
+          ],
+          "pdf_page": 1,
+          "printed_page": null
         }
       ]
     },
     {
       "heading": "SECTION: B",
       "subheading": null,
-      "instructions": "(3×4= 12)",
+      "instructions": null,
       "questions": [
         {
           "num": "Q2.",
           "text": "(Short Answer Type Questions)",
-          "marks": null,
+          "marks": "(3×4= 12)",
           "table_markdown": null,
+          "source_regions": [],
           "subquestions": [
             {
               "label": "a)",
@@ -69,24 +74,27 @@
               "text": "What is optimization technique? What are the applications of optimization technique in various fields?",
               "marks": null
             }
-          ]
+          ],
+          "pdf_page": 1,
+          "printed_page": null
         }
       ]
     },
     {
       "heading": "SECTION: C",
       "subheading": null,
-      "instructions": "(2×6= 12)",
+      "instructions": null,
       "questions": [
         {
           "num": "Q3.",
           "text": "(Long Answer Type Questions)",
-          "marks": null,
+          "marks": "(2×6= 12)",
           "table_markdown": null,
+          "source_regions": [],
           "subquestions": [
             {
               "label": "a)",
-              "text": "Prove that the set B = {(x1, x2, x3) : 2x1 − x2 + x3 ≤ 4} ⊂ R3 is a convex set.",
+              "text": "Prove that the set B = {(x₁, x₂, x₃) : 2x₁ - x₂ + x₃ ≤ 4} ⊂ R³ is a convex set.",
               "marks": null
             },
             {
@@ -94,23 +102,23 @@
               "text": "What is Basic descent method? Explain Gradient descent method with diagram.",
               "marks": null
             }
-          ]
+          ],
+          "pdf_page": 1,
+          "printed_page": null
         }
       ]
     }
   ],
+  "corrections": [],
   "has_diagrams": false,
   "diagram_notes": [],
+  "unplaced_figures": [],
   "handwritten_notes": [
     "27/03/2025"
   ],
   "page_count": 1,
-  "id": "cdaa7a16bac5",
-  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Tech. Computer Science & Engineering/Semester 02/Optimization Techniques [B.Tech Computer Science & Engineeri].pdf",
-  "backend": "ollama",
-  "model": "qwen3.5:4b",
-  "processed_at": "2026-12-03T22:29:23",
-  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Semester 2025\nAcademic Year 2025-26 (Even Semester)\nSchool of Technology\nComputer Science\nB.Tech (Computer Science &Engineering)\nSemester: 2\nCourse Name: Optimization Techniques-(722421)\nCode: MAG-152\n1.5 Hours\n30\nNote: Attempt all Questions.\nSECTION: A\n(3×2= 6)\nQ1. (Very Short Answer Type Questions)\na) What is convex set?\nb) Write the name of any three Exact algorithms.\nc) What is feasible solution?\nSECTION: B\n(3×4= 12)\nQ2. (Short Answer Type Questions)\na) What is algorithm? What are the key properties of the algorithm?\nb) What is optimization problem? Explain Unconstrained and Constrained Optimization.\nc) What is optimization technique? What are the applications of optimization technique in various fields?\nSECTION: C\n(2×6= 12)\nQ3. (Long Answer Type Questions)\na) Prove that the set B = {(x1, x2, x3) : 2x1 − x2 + x3 ≤ 4} ⊂ R3 is a convex set.\nb) What is Basic descent method? Explain Gradient descent method with diagram.",
+  "exam_year": "2025",
+  "semester": "2",
   "integrity": {
     "verdict": "clean",
     "score": 100,
@@ -118,5 +126,15 @@
     "declared_max_marks": 30,
     "header_errata": [],
     "warnings": []
-  }
+  },
+  "ocr_revision": 2,
+  "source_sha256": "d3afb7171272975598b1efcb54b08c229b387af544cdadace02dbc3fb574d4ca",
+  "review_flags": [],
+  "verified": false,
+  "id": "cdaa7a16bac5",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Tech. Computer Science & Engineering/Semester 02/Optimization Techniques [B.Tech Computer Science & Engineeri].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2027-01-01T12:58:35",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, Semester 2025\n2025-26 (Even Semester)\nSchool of Technology, Computer Science\nB.Tech (Computer Science &Engineering)\nMAG-152\nOptimization Techniques-(722421)\n1.5 Hours\n30\nAttempt all Questions.\nSECTION: A\nQ1. (Very Short Answer Type Questions)\na) What is convex set?\nb) Write the name of any three Exact algorithms.\nc) What is feasible solution?\nSECTION: B\nQ2. (Short Answer Type Questions)\na) What is algorithm? What are the key properties of the algorithm?\nb) What is optimization problem? Explain Unconstrained and Constrained Optimization.\nc) What is optimization technique? What are the applications of optimization technique in various fields?\nSECTION: C\nQ3. (Long Answer Type Questions)\na) Prove that the set B = {(x₁, x₂, x₃) : 2x₁ - x₂ + x₃ ≤ 4} ⊂ R³ is a convex set.\nb) What is Basic descent method? Explain Gradient descent method with diagram."
 }

@@ -1,9 +1,9 @@
 {
   "revision": 2,
   "total_pdfs": 2345,
-  "transcribed_pdfs": 14,
-  "questions": 181,
-  "flagged_questions": 148,
+  "transcribed_pdfs": 18,
+  "questions": 209,
+  "flagged_questions": 165,
   "papers": {
     "01_Question_Papers (PYQs)/AECC and Value Added Courses/Computer Science/Semester 01/IOT [CSS-101].pdf": {
       "status": "pending",
@@ -1616,9 +1616,9 @@
       "flagged": 0
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 01/Introduction to IoT [CSS-101].pdf": {
-      "status": "pending",
-      "questions": 0,
-      "flagged": 0
+      "status": "draft",
+      "questions": 12,
+      "flagged": 1
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 02/Computer Architecture [B.Sc. Computer Science 2ndSem 2025].pdf": {
       "status": "pending",
@@ -1661,9 +1661,9 @@
       "flagged": 0
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 04/Database Management System [B.Sc. Computer Science 4th Sem 2025].pdf": {
-      "status": "pending",
-      "questions": 0,
-      "flagged": 0
+      "status": "draft",
+      "questions": 10,
+      "flagged": 10
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 04/Database System [B.Tech ,B.Sc Computer Science 4th S].pdf": {
       "status": "pending",
@@ -1786,9 +1786,9 @@
       "flagged": 0
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Tech. Computer Science & Engineering/Semester 02/Optimization Techniques [B.Tech Computer Science & Engineeri].pdf": {
-      "status": "pending",
-      "questions": 0,
-      "flagged": 0
+      "status": "draft",
+      "questions": 3,
+      "flagged": 3
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Tech. Computer Science & Engineering/Semester 04/Database Management System [B.Tech. Computer Science 4th Sem 20].pdf": {
       "status": "draft",
@@ -1796,9 +1796,9 @@
       "flagged": 10
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Tech. Computer Science & Engineering/Semester 04/Design and Analysis of Algorithms [B.Tech Computer Science & Engineeri].pdf": {
-      "status": "pending",
-      "questions": 0,
-      "flagged": 0
+      "status": "draft",
+      "questions": 3,
+      "flagged": 3
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Tech. Computer Science & Engineering/Semester 04/Design and Analysis of Algorithms [B.Tech Computer Science & Engineeri]_c4f7d98148e6.pdf": {
       "status": "pending",

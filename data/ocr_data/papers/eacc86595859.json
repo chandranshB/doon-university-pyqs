@@ -1,12 +1,13 @@
 {
   "has_university_crest": true,
-  "university": "DOON UNIVERSITY",
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
   "exam_title": "Mid-Sem Examination",
   "academic_year": "2024-2025 (Even Semester)",
   "school_department": "Department of Computer Science, School of Technology",
   "program": "B.Sc. (Hons) (Computer Science), 4th semester",
   "course_code": "CSC251: Database Management System",
-  "course_title": "Database Management System",
+  "course_title": null,
   "time_allowed": "1.30 Hours",
   "max_marks": "30",
   "general_instructions": [],
@@ -19,30 +20,42 @@
         {
           "num": "Q1",
           "text": "What are the advantages of DBMS with compare to file system?",
-          "marks": null,
+          "marks": "2",
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         },
         {
-          "num": "Q2",
+          "num": "Q.2",
           "text": "Differentiate between super key, candidate key, and primary key.",
-          "marks": null,
+          "marks": "2",
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         },
         {
-          "num": "Q3",
+          "num": "Q.3",
           "text": "What is weak entities? Explain it with example.",
-          "marks": null,
+          "marks": "2",
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         },
         {
-          "num": "Q4",
+          "num": "Q.4",
           "text": "Explain functional dependency with an example.",
-          "marks": null,
+          "marks": "2",
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         }
       ]
     },
@@ -52,32 +65,44 @@
       "instructions": null,
       "questions": [
         {
-          "num": "Q5",
+          "num": "Q.5",
           "text": "Explain the Physical Data independence and logical data independence .",
-          "marks": null,
+          "marks": "3",
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         },
         {
-          "num": "Q6",
+          "num": "Q.6",
           "text": "Construct a E-R Diagram of University Management System in detail.",
-          "marks": null,
+          "marks": "3",
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         },
         {
-          "num": "Q7",
+          "num": "Q.7",
           "text": "Explain Three Schema Architecture in DBMS.",
-          "marks": null,
+          "marks": "3",
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         },
         {
-          "num": "Q8",
+          "num": "Q.8",
           "text": "explain different data models in database",
-          "marks": null,
+          "marks": "3",
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         }
       ]
     },
@@ -87,39 +112,64 @@
       "instructions": null,
       "questions": [
         {
-          "num": "Q9",
+          "num": "Q.9",
           "text": "What is Normalisation? Explain First, Second and Third Normal form with an example.",
-          "marks": null,
+          "marks": "5",
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         },
         {
-          "num": "Q10",
+          "num": "Q.10",
           "text": "Explain the languages used in DBMS.",
-          "marks": null,
+          "marks": "5",
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         }
       ]
     }
   ],
+  "corrections": [
+    {
+      "location": "header",
+      "printed_text": "18/3/25",
+      "corrected_text": null,
+      "kind": "handwritten_override",
+      "likely_intent": "genuine_correction"
+    }
+  ],
   "has_diagrams": false,
   "diagram_notes": [],
+  "unplaced_figures": [],
   "handwritten_notes": [
     "18/3/25"
   ],
   "page_count": 1,
+  "exam_year": "2024-2025",
+  "semester": "Even Semester",
+  "integrity": {
+    "verdict": "minor_errata",
+    "score": 94,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [
+      "'18/3/25' struck out in scan (header)"
+    ],
+    "warnings": []
+  },
+  "ocr_revision": 2,
+  "source_sha256": "4bcc071c4bac0a499d913fd34559d49cbac757e2566e4f4a5d790b401e3ee88a",
+  "review_flags": [],
+  "verified": false,
   "id": "eacc86595859",
   "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 04/Database Management System [B.Sc. Computer Science 4th Sem 2025].pdf",
-  "model": "qwen3.5:4b",
-  "processed_at": "2026-12-03T18:07:15",
-  "plain_text": "DOON UNIVERSITY\nMid-Sem Examination\n2024-2025 (Even Semester)\nDepartment of Computer Science, School of Technology\nB.Sc. (Hons) (Computer Science), 4th semester\nCSC251: Database Management System\nDatabase Management System\n1.30 Hours\n30\nSECTION: A\n(Very Short Answer Type Questions each carry 2 marks)\nQ1 What are the advantages of DBMS with compare to file system?\nQ2 Differentiate between super key, candidate key, and primary key.\nQ3 What is weak entities? Explain it with example.\nQ4 Explain functional dependency with an example.\nSECTION: B\n(Short Answer Type Questions each carry 3 marks)\nQ5 Explain the Physical Data independence and logical data independence .\nQ6 Construct a E-R Diagram of University Management System in detail.\nQ7 Explain Three Schema Architecture in DBMS.\nQ8 explain different data models in database\nSECTION: C\n(Long Answer Type Questions each carry 5 marks)\nQ9 What is Normalisation? Explain First, Second and Third Normal form with an example.\nQ10 Explain the languages used in DBMS.",
-  "integrity": {
-    "verdict": "clean",
-    "score": 100,
-    "accounted_marks": 0,
-    "declared_max_marks": 30,
-    "header_errata": [],
-    "warnings": []
-  }
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2027-01-01T13:07:41",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Sem Examination\n2024-2025 (Even Semester)\nDepartment of Computer Science, School of Technology\nB.Sc. (Hons) (Computer Science), 4th semester\nCSC251: Database Management System\n1.30 Hours\n30\nSECTION: A\n(Very Short Answer Type Questions each carry 2 marks)\nQ1 What are the advantages of DBMS with compare to file system?\nQ.2 Differentiate between super key, candidate key, and primary key.\nQ.3 What is weak entities? Explain it with example.\nQ.4 Explain functional dependency with an example.\nSECTION: B\n(Short Answer Type Questions each carry 3 marks)\nQ.5 Explain the Physical Data independence and logical data independence .\nQ.6 Construct a E-R Diagram of University Management System in detail.\nQ.7 Explain Three Schema Architecture in DBMS.\nQ.8 explain different data models in database\nSECTION: C\n(Long Answer Type Questions each carry 5 marks)\nQ.9 What is Normalisation? Explain First, Second and Third Normal form with an example.\nQ.10 Explain the languages used in DBMS."
 }
