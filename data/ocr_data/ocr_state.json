@@ -99,14 +99,17 @@
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 04/Database System [B.Tech ,B.Sc Computer Science 4th S].pdf": {
       "id": "de37e08a6f1d",
+      "ocr_revision": 2,
       "sha256": "7b145155d16aee7f",
       "status": "done",
       "attempts": 1,
-      "backend": "ollama",
-      "model": "qwen3.5:4b",
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "review_flags": [],
       "pages": 1,
       "questions": 8,
-      "updated_at": "2026-12-03T18:07:36"
+      "duration_sec": 568.0,
+      "updated_at": "2027-01-01T21:12:10"
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 04/Database Management System [B.Sc. Computer Science 4th Sem 2025].pdf": {
       "id": "eacc86595859",
@@ -262,15 +265,17 @@
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 06/Research Methodology [B.Sc Computer Science 6th Sem 2025].pdf": {
       "id": "2421c2c14a88",
+      "ocr_revision": 2,
       "sha256": "80a350b97a69ceb7",
       "status": "done",
-      "attempts": 2,
-      "backend": "ollama",
-      "model": "qwen3.5:4b",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "review_flags": [],
       "pages": 1,
       "questions": 11,
-      "duration_sec": 21.2,
-      "updated_at": "2026-12-03T22:29:04"
+      "duration_sec": 580.6,
+      "updated_at": "2027-01-01T21:30:32"
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Tech. Computer Science & Engineering/Semester 02/Optimization Techniques [B.Tech Computer Science & Engineeri].pdf": {
       "id": "cdaa7a16bac5",
@@ -674,27 +679,31 @@
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 06/Computer Networks [B.SC. Computer Science 6th Sem 2025].pdf": {
       "id": "62c399bfba13",
+      "ocr_revision": 2,
       "sha256": "432907106bcb0560",
       "status": "done",
       "attempts": 1,
       "backend": "gemini",
       "model": "gemini-2.5-pro",
+      "review_flags": [],
       "pages": 1,
       "questions": 9,
-      "duration_sec": 33.3,
-      "updated_at": "2026-12-04T17:17:27"
+      "duration_sec": 533.0,
+      "updated_at": "2027-01-01T21:02:42"
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 02/Computer Architecture [CSC-152].pdf": {
       "id": "5c4f767f46bc",
+      "ocr_revision": 2,
       "sha256": "7c888ee216d4fb6b",
       "status": "done",
       "attempts": 1,
       "backend": "gemini",
       "model": "gemini-2.5-pro",
+      "review_flags": [],
       "pages": 1,
       "questions": 3,
-      "duration_sec": 29.3,
-      "updated_at": "2026-12-04T17:17:56"
+      "duration_sec": 521.2,
+      "updated_at": "2027-01-01T21:20:51"
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 06/Optimization Techniques [CSC-353].pdf": {
       "id": "3afc515a2389",

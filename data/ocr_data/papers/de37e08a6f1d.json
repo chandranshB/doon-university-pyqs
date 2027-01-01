@@ -1,8 +1,9 @@
 {
   "has_university_crest": false,
+  "page_order_repaired": null,
   "university": "DOON UNIVERSITY, DEHRADUN",
   "exam_title": "END Semester Examination, 4th Semester, 2024",
-  "academic_year": "Academic Year 2023-24 (Even Semester)",
+  "academic_year": "2023-24 (Even Semester)",
   "school_department": "School of Technology Computer Science",
   "program": "Bachelor of Technology (B. Tech)/B.Sc(Computer Science)",
   "course_code": "CEC251/CSC251",
@@ -21,21 +22,30 @@
           "text": "What are the different types of database locks?",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": 1
         },
         {
           "num": "2.",
           "text": "What is a subquery in SQL? Provide an example.",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": 1
         },
         {
           "num": "3.",
           "text": "What is the difference between DBMS and RDBMS?",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": 1
         }
       ]
     },
@@ -49,21 +59,30 @@
           "text": "What is a View in DBMS? How does it differ from a table? Explain in detail.",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": 1
         },
         {
           "num": "2.",
           "text": "Explain the concept of B-Tree and B+Tree. Create a B-Tree of order 5 for the following set of key values--- 1,12,8,2,25,6,14,28,17,7,52,16,48,68,3.",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": 1
         },
         {
           "num": "3.",
           "text": "What is the ACID property in DBMS? Explain with an example.",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": 1
         }
       ]
     },
@@ -74,40 +93,65 @@
       "questions": [
         {
           "num": "1.",
-          "text": "What is Lossless Join Decomposition and Dependency Preservation? Consider a schema R(A,B,C,D) and functional dependencies--A → B and C → D. Then the decomposition of R in R1(AB) and R2(CD).",
+          "text": "What is Lossless Join Decomposition and Dependency Preservation? Consider a schema R(A,B,C,D) and functional dependencies--A -> B and C -> D. Then the decomposition of R in R1(AB) and R2(CD).",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": 1
         },
         {
           "num": "2.",
           "text": "Explain Concurrency Control Technique in details.",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": 1
         }
       ]
     }
   ],
+  "corrections": [
+    {
+      "location": "header",
+      "printed_text": "26/5/25",
+      "corrected_text": null,
+      "kind": "handwritten_override",
+      "likely_intent": "genuine_correction"
+    }
+  ],
   "has_diagrams": false,
   "diagram_notes": [],
+  "unplaced_figures": [],
   "handwritten_notes": [
     "26/5/25"
   ],
   "page_count": 1,
-  "id": "de37e08a6f1d",
-  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 04/Database System [B.Tech ,B.Sc Computer Science 4th S].pdf",
-  "model": "qwen3.5:4b",
-  "processed_at": "2026-12-03T18:07:36",
-  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEND Semester Examination, 4th Semester, 2024\nAcademic Year 2023-24 (Even Semester)\nSchool of Technology Computer Science\nBachelor of Technology (B. Tech)/B.Sc(Computer Science)\nCEC251/CSC251\nDatabase System\n2:00 Hours\n30\nSECTION: A\nNote: (Each question carry 2 marks).\n1. What are the different types of database locks?\n2. What is a subquery in SQL? Provide an example.\n3. What is the difference between DBMS and RDBMS?\nSECTION: B\nNote: (Each question carry 4 marks).\n1. What is a View in DBMS? How does it differ from a table? Explain in detail.\n2. Explain the concept of B-Tree and B+Tree. Create a B-Tree of order 5 for the following set of key values--- 1,12,8,2,25,6,14,28,17,7,52,16,48,68,3.\n3. What is the ACID property in DBMS? Explain with an example.\nSECTION: C\nNote: (Each question carry 6 marks).\n1. What is Lossless Join Decomposition and Dependency Preservation? Consider a schema R(A,B,C,D) and functional dependencies--A → B and C → D. Then the decomposition of R in R1(AB) and R2(CD).\n2. Explain Concurrency Control Technique in details.",
+  "exam_year": "2024",
+  "semester": "4th Semester",
   "integrity": {
     "verdict": "incomplete",
     "score": 70,
     "accounted_marks": 12,
     "declared_max_marks": 30,
-    "header_errata": [],
+    "header_errata": [
+      "'26/5/25' struck out in scan (header)"
+    ],
     "warnings": [
       "Incomplete marks coverage: visible sections total 12 of 30 marks (a section or page may be missing or cropped)."
     ]
-  }
+  },
+  "ocr_revision": 2,
+  "source_sha256": "7b145155d16aee7ff4616b4412d91602e86588852ff70ea554bd05f61adcd686",
+  "review_flags": [],
+  "verified": false,
+  "id": "de37e08a6f1d",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 04/Database System [B.Tech ,B.Sc Computer Science 4th S].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2027-01-01T21:12:10",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEND Semester Examination, 4th Semester, 2024\n2023-24 (Even Semester)\nSchool of Technology Computer Science\nBachelor of Technology (B. Tech)/B.Sc(Computer Science)\nCEC251/CSC251\nDatabase System\n2:00 Hours\n30\nSECTION: A\nNote: (Each question carry 2 marks).\n1. What are the different types of database locks?\n2. What is a subquery in SQL? Provide an example.\n3. What is the difference between DBMS and RDBMS?\nSECTION: B\nNote: (Each question carry 4 marks).\n1. What is a View in DBMS? How does it differ from a table? Explain in detail.\n2. Explain the concept of B-Tree and B+Tree. Create a B-Tree of order 5 for the following set of key values--- 1,12,8,2,25,6,14,28,17,7,52,16,48,68,3.\n3. What is the ACID property in DBMS? Explain with an example.\nSECTION: C\nNote: (Each question carry 6 marks).\n1. What is Lossless Join Decomposition and Dependency Preservation? Consider a schema R(A,B,C,D) and functional dependencies--A -> B and C -> D. Then the decomposition of R in R1(AB) and R2(CD).\n2. Explain Concurrency Control Technique in details."
 }
