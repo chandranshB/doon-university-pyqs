@@ -1,9 +1,9 @@
 {
   "revision": 2,
   "total_pdfs": 2345,
-  "transcribed_pdfs": 10,
-  "questions": 139,
-  "flagged_questions": 114,
+  "transcribed_pdfs": 14,
+  "questions": 181,
+  "flagged_questions": 148,
   "papers": {
     "01_Question_Papers (PYQs)/AECC and Value Added Courses/Computer Science/Semester 01/IOT [CSS-101].pdf": {
       "status": "pending",
@@ -1676,9 +1676,9 @@
       "flagged": 0
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 04/Design and Analysis of Algorithms [B.Sc. Computer ScienceHons 4th Sem].pdf": {
-      "status": "pending",
-      "questions": 0,
-      "flagged": 0
+      "status": "draft",
+      "questions": 3,
+      "flagged": 3
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 04/Introduction to Data Science [CSG-111].pdf": {
       "status": "pending",
@@ -1746,8 +1746,8 @@
       "flagged": 0
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 06/Research Methodology [B.Sc. Computer Science 6th Sem 2025].pdf": {
-      "status": "pending",
-      "questions": 0,
+      "status": "draft",
+      "questions": 8,
       "flagged": 0
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Tech. Computer Science & Engineering/Semester 02/Computer Architecture [B.Tech. 2nd Sem 2025 Computer Archi].pdf": {
@@ -1791,9 +1791,9 @@
       "flagged": 0
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Tech. Computer Science & Engineering/Semester 04/Database Management System [B.Tech. Computer Science 4th Sem 20].pdf": {
-      "status": "pending",
-      "questions": 0,
-      "flagged": 0
+      "status": "draft",
+      "questions": 10,
+      "flagged": 10
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Tech. Computer Science & Engineering/Semester 04/Design and Analysis of Algorithms [B.Tech Computer Science & Engineeri].pdf": {
       "status": "pending",
@@ -1866,9 +1866,9 @@
       "flagged": 0
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 01/Programming Fundamentals Using C_C++ [csc-101].pdf": {
-      "status": "pending",
-      "questions": 0,
-      "flagged": 0
+      "status": "draft",
+      "questions": 21,
+      "flagged": 21
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 01/Programming in C [CSC101]_2601.pdf": {
       "status": "pending",

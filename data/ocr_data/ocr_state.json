@@ -3,14 +3,30 @@
   "papers": {
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 04/Design and Analysis of Algorithms [B.Sc. Computer ScienceHons 4th Sem].pdf": {
       "id": "130df8d5da11",
+      "ocr_revision": 2,
       "sha256": "7b6c740944a19543",
       "status": "done",
       "attempts": 1,
-      "backend": "ollama",
-      "model": "qwen3.5:4b",
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "review_flags": [
+        {
+          "pdf_page": 1,
+          "issues": [
+            "check coordinates against scan"
+          ]
+        },
+        {
+          "pdf_page": 1,
+          "issues": [
+            "confirm diagram placement"
+          ]
+        }
+      ],
       "pages": 1,
       "questions": 3,
-      "updated_at": "2026-12-03T18:08:30"
+      "duration_sec": 464.1,
+      "updated_at": "2027-01-01T04:21:04"
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 04/Design and Analysis of Algorithms [B.Sc Computer Science Hons 4th Sem].pdf": {
       "id": "28c95f044f77",
@@ -580,39 +596,52 @@
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 01/Programming Fundamentals Using C_C++ [csc-101].pdf": {
       "id": "4a40a0efd234",
+      "ocr_revision": 2,
       "sha256": "12cd50f317836b12",
       "status": "done",
       "attempts": 1,
       "backend": "gemini",
       "model": "gemini-2.5-pro",
+      "review_flags": [
+        {
+          "pdf_page": 2,
+          "issues": [
+            "missing crop"
+          ]
+        }
+      ],
       "pages": 4,
-      "questions": 19,
-      "duration_sec": 777.1,
-      "updated_at": "2026-12-04T17:16:02"
+      "questions": 21,
+      "duration_sec": 480.5,
+      "updated_at": "2027-01-01T03:58:20"
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 06/Research Methodology [B.Sc. Computer Science 6th Sem 2025].pdf": {
       "id": "10b48c7d8c2e",
+      "ocr_revision": 2,
       "sha256": "e344fd56537e8989",
       "status": "done",
       "attempts": 1,
       "backend": "gemini",
       "model": "gemini-2.5-pro",
+      "review_flags": [],
       "pages": 1,
       "questions": 8,
-      "duration_sec": 30.0,
-      "updated_at": "2026-12-04T17:16:32"
+      "duration_sec": 441.7,
+      "updated_at": "2027-01-01T04:05:42"
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Tech. Computer Science & Engineering/Semester 04/Database Management System [B.Tech. Computer Science 4th Sem 20].pdf": {
       "id": "d38b731928f7",
+      "ocr_revision": 2,
       "sha256": "c3565b867e807183",
       "status": "done",
       "attempts": 1,
       "backend": "gemini",
       "model": "gemini-2.5-pro",
+      "review_flags": [],
       "pages": 1,
       "questions": 10,
-      "duration_sec": 22.0,
-      "updated_at": "2026-12-04T17:16:54"
+      "duration_sec": 458.6,
+      "updated_at": "2027-01-01T04:13:20"
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 06/Computer Networks [B.SC. Computer Science 6th Sem 2025].pdf": {
       "id": "62c399bfba13",

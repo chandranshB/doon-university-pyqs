@@ -14,83 +14,115 @@
   "sections": [
     {
       "heading": "SECTION: A",
-      "subheading": null,
-      "instructions": "(Very Short Answer Type Questions each carry 2 marks)",
+      "subheading": "(Very Short Answer Type Questions each carry 2 marks)",
+      "instructions": null,
       "questions": [
         {
           "num": "Q1.",
           "text": "What is the Philosophy of Science?",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         },
         {
           "num": "Q2.",
           "text": "What is the Creative Thinking?",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         },
         {
           "num": "Q3.",
           "text": "What are the different Types of Research?",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         },
         {
           "num": "Q4.",
           "text": "What is Research Design?",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         }
       ]
     },
     {
       "heading": "SECTION: B",
-      "subheading": null,
-      "instructions": "(Short Answer Type Questions each carry 4 marks)",
+      "subheading": "(Short Answer Type Questions each carry 4 marks)",
+      "instructions": null,
       "questions": [
         {
           "num": "Q1.",
           "text": "How to perform a literature review explain it?",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         },
         {
           "num": "Q2.",
           "text": "Explain the different Sampling Methods.",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         },
         {
           "num": "Q3.",
           "text": "What is Hypothesis- testing Explain it in detail.",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         }
       ]
     },
     {
       "heading": "SECTION: C",
-      "subheading": null,
-      "instructions": "(Long Answer Type Questions each carry 10 marks)",
+      "subheading": "(Long Answer Type Questions each carry 10 marks)",
+      "instructions": null,
       "questions": [
         {
           "num": "Q1.",
           "text": "What are the Definition and Objectives of Research? Explain the Various Steps in Scientific Research.",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         }
       ]
     }
   ],
-  "corrections": [],
+  "corrections": [
+    {
+      "location": "header",
+      "printed_text": "24/3/25",
+      "corrected_text": null,
+      "kind": "handwritten_override",
+      "likely_intent": "genuine_correction"
+    }
+  ],
   "has_diagrams": false,
   "diagram_notes": [],
   "unplaced_figures": [],
@@ -98,20 +130,26 @@
     "24/3/25"
   ],
   "page_count": 1,
+  "exam_year": "2024",
+  "semester": "Sixth Semester",
   "integrity": {
-    "verdict": "incomplete",
-    "score": 70,
-    "accounted_marks": 16,
+    "verdict": "minor_errata",
+    "score": 94,
+    "accounted_marks": 0,
     "declared_max_marks": 30,
-    "header_errata": [],
-    "warnings": [
-      "Incomplete marks coverage: visible sections total 16 of 30 marks (a section or page may be missing or cropped)."
-    ]
+    "header_errata": [
+      "'24/3/25' struck out in scan (header)"
+    ],
+    "warnings": []
   },
+  "ocr_revision": 2,
+  "source_sha256": "e344fd56537e8989205ed1c2a69c91ffff143afe95618965247bd6fe990ae5f0",
+  "review_flags": [],
+  "verified": false,
   "id": "10b48c7d8c2e",
   "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 06/Research Methodology [B.Sc. Computer Science 6th Sem 2025].pdf",
-  "backend": "gemini",
-  "model": "gemini-2.5-pro",
-  "processed_at": "2026-12-04T17:16:32",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2027-01-01T04:05:42",
   "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid-Term Examination\n2024-2025 (Sixth Semester)\nSchool of Technology Computer science\nB.Sc. (Computer Science)\nCSE-131\nResearch Methodology\n1.3 Hours\n30\nSECTION: A\n(Very Short Answer Type Questions each carry 2 marks)\nQ1. What is the Philosophy of Science?\nQ2. What is the Creative Thinking?\nQ3. What are the different Types of Research?\nQ4. What is Research Design?\nSECTION: B\n(Short Answer Type Questions each carry 4 marks)\nQ1. How to perform a literature review explain it?\nQ2. Explain the different Sampling Methods.\nQ3. What is Hypothesis- testing Explain it in detail.\nSECTION: C\n(Long Answer Type Questions each carry 10 marks)\nQ1. What are the Definition and Objectives of Research? Explain the Various Steps in Scientific Research."
 }
