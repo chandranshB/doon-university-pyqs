@@ -1,9 +1,9 @@
 {
   "revision": 2,
   "total_pdfs": 2345,
-  "transcribed_pdfs": 32,
-  "questions": 328,
-  "flagged_questions": 263,
+  "transcribed_pdfs": 34,
+  "questions": 349,
+  "flagged_questions": 264,
   "papers": {
     "01_Question_Papers (PYQs)/AECC and Value Added Courses/Computer Science/Semester 01/IOT [CSS-101].pdf": {
       "status": "pending",
@@ -1944,9 +1944,9 @@
       "flagged": 0
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 04/Programming in Java [CSC-251].pdf": {
-      "status": "pending",
-      "questions": 0,
-      "flagged": 0
+      "status": "draft",
+      "questions": 13,
+      "flagged": 1
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 04/Programming in Java [CSG-251].pdf": {
       "status": "pending",
@@ -1954,8 +1954,8 @@
       "flagged": 0
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 04/Server-Side Web Technologies [CSS-250].pdf": {
-      "status": "pending",
-      "questions": 0,
+      "status": "draft",
+      "questions": 8,
       "flagged": 0
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 06/Computer Graphics [CSC-352].pdf": {

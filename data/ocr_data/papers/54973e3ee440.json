@@ -3,7 +3,7 @@
   "page_order_repaired": null,
   "university": "DOON UNIVERSITY, DEHRADUN",
   "exam_title": "Mid Semester Examination, IV Semester, 2018",
-  "academic_year": "Academic Year 2017-18 ( Even Semester)",
+  "academic_year": "2017-18 (Even Semester)",
   "school_department": "School of Physical Sciences, Computer Science",
   "program": "Integrated MSC",
   "course_code": "CSS-250",
@@ -15,101 +15,141 @@
     {
       "heading": "SECTION: A",
       "subheading": null,
-      "instructions": "(Total Marks: 3 × 2 = 6)",
+      "instructions": "(Total Marks: 3 x 2 = 6)",
       "questions": [
         {
-          "num": "Question 1",
+          "num": "1",
           "text": "How functions are created in php ?",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         },
         {
-          "num": "Question 2",
+          "num": "2",
           "text": "What is the difference between GET and POST?",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         },
         {
-          "num": "Question 3",
+          "num": "3",
           "text": "What is use of isset ( ) function?",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         }
       ]
     },
     {
       "heading": "SECTION: B",
       "subheading": null,
-      "instructions": "(Total Marks: 3× 4 = 12)",
+      "instructions": "(Total Marks: 3 x 4 = 12)",
       "questions": [
         {
-          "num": "Question 1",
+          "num": "1",
           "text": "The value of the variable input is a string 1,2,3,4,5,6,7. How would you get the sum of the integers contained inside input?",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         },
         {
-          "num": "Question 2",
+          "num": "2",
           "text": "Discuss different operators available in PHP?",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         },
         {
-          "num": "Question 3",
+          "num": "3",
           "text": "Discuss the super global variable in PHP with example?",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         }
       ]
     },
     {
       "heading": "SECTION: C",
       "subheading": null,
-      "instructions": "(Total Marks: 2 × 6 = 12)",
+      "instructions": "(Total Marks: 2 x 6 = 12)",
       "questions": [
         {
-          "num": "Question 1",
+          "num": "1",
           "text": "Write a program in php to insert user inputted value into the database. Take field firstname, age?",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         },
         {
-          "num": "Question 2",
+          "num": "2",
           "text": "How array are created in PHP? Discuss any three functions of array in php?",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         }
       ]
     }
   ],
-  "corrections": [],
+  "corrections": [
+    {
+      "location": "header",
+      "printed_text": "27/31/2018",
+      "corrected_text": null,
+      "kind": "handwritten_override",
+      "likely_intent": "genuine_correction"
+    }
+  ],
   "has_diagrams": false,
   "diagram_notes": [],
   "unplaced_figures": [],
   "handwritten_notes": [
-    "27/3/2018"
+    "27/31/2018"
   ],
   "page_count": 1,
+  "exam_year": "2018",
+  "semester": "IV",
   "integrity": {
-    "verdict": "clean",
-    "score": 100,
+    "verdict": "minor_errata",
+    "score": 94,
     "accounted_marks": 30,
     "declared_max_marks": 30,
-    "header_errata": [],
+    "header_errata": [
+      "'27/31/2018' struck out in scan (header)"
+    ],
     "warnings": []
   },
+  "ocr_revision": 2,
+  "source_sha256": "bfaa8e078ca1428a878eaffbb008d3209104ab4cdaf6871812e33d904e044d6f",
+  "review_flags": [],
+  "verified": false,
   "id": "54973e3ee440",
   "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 04/Server-Side Web Technologies [CSS-250].pdf",
   "backend": "nvidia",
   "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-  "processed_at": "2026-12-04T17:23:22",
-  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, IV Semester, 2018\nAcademic Year 2017-18 ( Even Semester)\nSchool of Physical Sciences, Computer Science\nIntegrated MSC\nCSS-250\nServer-Side Web Technologies\n2Hours\n30\nSECTION: A\n(Total Marks: 3 × 2 = 6)\nQuestion 1 How functions are created in php ?\nQuestion 2 What is the difference between GET and POST?\nQuestion 3 What is use of isset ( ) function?\nSECTION: B\n(Total Marks: 3× 4 = 12)\nQuestion 1 The value of the variable input is a string 1,2,3,4,5,6,7. How would you get the sum of the integers contained inside input?\nQuestion 2 Discuss different operators available in PHP?\nQuestion 3 Discuss the super global variable in PHP with example?\nSECTION: C\n(Total Marks: 2 × 6 = 12)\nQuestion 1 Write a program in php to insert user inputted value into the database. Take field firstname, age?\nQuestion 2 How array are created in PHP? Discuss any three functions of array in php?"
+  "processed_at": "2027-01-02T16:42:59",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, IV Semester, 2018\n2017-18 (Even Semester)\nSchool of Physical Sciences, Computer Science\nIntegrated MSC\nCSS-250\nServer-Side Web Technologies\n2Hours\n30\nSECTION: A\n(Total Marks: 3 x 2 = 6)\n1 How functions are created in php ?\n2 What is the difference between GET and POST?\n3 What is use of isset ( ) function?\nSECTION: B\n(Total Marks: 3 x 4 = 12)\n1 The value of the variable input is a string 1,2,3,4,5,6,7. How would you get the sum of the integers contained inside input?\n2 Discuss different operators available in PHP?\n3 Discuss the super global variable in PHP with example?\nSECTION: C\n(Total Marks: 2 x 6 = 12)\n1 Write a program in php to insert user inputted value into the database. Take field firstname, age?\n2 How array are created in PHP? Discuss any three functions of array in php?"
 }
