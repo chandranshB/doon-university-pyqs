@@ -52,14 +52,17 @@
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 02/Discrete Mathematics [CEC-152].pdf": {
       "id": "6b699888c105",
+      "ocr_revision": 2,
       "sha256": "66b4476f94a516dc",
       "status": "done",
       "attempts": 1,
-      "backend": "ollama",
-      "model": "qwen3.5:4b",
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "review_flags": [],
       "pages": 1,
       "questions": 13,
-      "updated_at": "2026-12-03T18:05:00"
+      "duration_sec": 392.3,
+      "updated_at": "2027-01-02T09:37:34"
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 01/Introduction to IoT [CSS-101].pdf": {
       "id": "6fda96aafbad",
@@ -149,14 +152,17 @@
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 02/Programming Using Python [B.Sc. Computer Science Hons 2nd Sem].pdf": {
       "id": "efde56e0e179",
-      "sha256": "66c3c2b5eb3004ff",
-      "status": "stale",
+      "ocr_revision": 2,
+      "sha256": "78ed8e979218b73b",
+      "status": "done",
       "attempts": 1,
-      "backend": "ollama",
-      "model": "qwen3.5:4b",
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "review_flags": [],
       "pages": 1,
       "questions": 8,
-      "updated_at": "2026-12-03T18:06:54"
+      "duration_sec": 327.5,
+      "updated_at": "2027-01-02T09:20:16"
     },
     "01_Question_Papers (PYQs)/AECC and Value Added Courses/Semester 02/French Language-II [DUA-107 FRENCH].pdf": {
       "id": "70e9e8e6c64d",
@@ -231,15 +237,17 @@
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 04/Introduction to Data [B.Sc Generic Computer Science 4th S].pdf": {
       "id": "d13a10cfbe2e",
+      "ocr_revision": 2,
       "sha256": "332bae6e7038ecb6",
       "status": "done",
-      "attempts": 2,
-      "backend": "ollama",
-      "model": "qwen3.5:4b",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "review_flags": [],
       "pages": 1,
       "questions": 14,
-      "duration_sec": 26.8,
-      "updated_at": "2026-12-03T22:15:03"
+      "duration_sec": 372.3,
+      "updated_at": "2027-01-02T09:14:48"
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Tech. Computer Science & Engineering/Semester 04/Introduction to Cloud Computing [B.Tech Computer Science 4th Sem 202].pdf": {
       "id": "4044bce9ba4d",
@@ -255,15 +263,17 @@
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Tech. Computer Science & Engineering/Semester 02/Electrical Circuit Analysis [B.Tech Computer Science 2nd Sem 202]_3406.pdf": {
       "id": "c4b326a714f4",
+      "ocr_revision": 2,
       "sha256": "0c5dfb61825ff04a",
       "status": "done",
-      "attempts": 2,
-      "backend": "ollama",
-      "model": "qwen3.5:4b",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "review_flags": [],
       "pages": 1,
       "questions": 9,
-      "duration_sec": 31.4,
-      "updated_at": "2026-12-03T22:28:23"
+      "duration_sec": 343.6,
+      "updated_at": "2027-01-02T09:31:02"
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 06/Research Methodology [B.Sc Computer Science 6th Sem 2025].pdf": {
       "id": "2421c2c14a88",
@@ -737,27 +747,38 @@
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Tech. Computer Science & Engineering/Semester 02/Fundamentals of Electronics [B.Tech. Computer Science and Engine].pdf": {
       "id": "e08430f0ea66",
+      "ocr_revision": 2,
       "sha256": "ec2c6bf599d66312",
       "status": "done",
       "attempts": 1,
       "backend": "gemini",
       "model": "gemini-2.5-pro",
+      "review_flags": [],
       "pages": 1,
       "questions": 8,
-      "duration_sec": 35.5,
-      "updated_at": "2026-12-04T17:20:43"
+      "duration_sec": 302.8,
+      "updated_at": "2027-01-02T09:25:18"
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 04/Introduction to Data Science [CSG-111].pdf": {
       "id": "9689db9f12cc",
+      "ocr_revision": 2,
       "sha256": "a2a40fa16bef0fae",
       "status": "done",
       "attempts": 1,
       "backend": "gemini",
       "model": "gemini-2.5-pro",
+      "review_flags": [
+        {
+          "pdf_page": 1,
+          "issues": [
+            "check paper coverage: previous OCR had 9 questions, new OCR has 8"
+          ]
+        }
+      ],
       "pages": 2,
-      "questions": 9,
-      "duration_sec": 55.2,
-      "updated_at": "2026-12-04T17:21:38"
+      "questions": 8,
+      "duration_sec": 462.8,
+      "updated_at": "2027-01-02T09:45:18"
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 04/Programming in Java [CSC-251].pdf": {
       "id": "cbe59c2ec0f0",

@@ -1,12 +1,13 @@
 {
   "has_university_crest": true,
+  "page_order_repaired": null,
   "university": "DOON UNIVERSITY, DEHRADUN",
-  "exam_title": "Mid Semester Examination, IIInd Semester 2025",
+  "exam_title": "Mid Semester Examination, IInd Semester 2025",
   "academic_year": "Academic Year 2024-25 (Even Semester)",
   "school_department": "School of Technology, Department of Computer Science",
-  "program": "Programme Name B.Sc. (Hons. / With Research) Computer Science",
-  "course_code": "CSC153 - Programming Using Python",
-  "course_title": null,
+  "program": "B.Sc. (Hons. / With Research) Generic",
+  "course_code": "CSG153",
+  "course_title": "Programming Using Python",
   "time_allowed": "1.5 Hours",
   "max_marks": "30",
   "general_instructions": [],
@@ -14,92 +15,136 @@
     {
       "heading": "SECTION: A",
       "subheading": "(Very Short Answer Type Questions)",
-      "instructions": "3×2= 6",
+      "instructions": "3x2=6",
       "questions": [
         {
           "num": "1.",
-          "text": "What is the bitwise OR of 42 and 21 ?",
+          "text": "What is the final result of the given expression : 42 >> 4 ?",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         },
         {
           "num": "2.",
-          "text": "Why do we use the strip() function in strings?",
+          "text": "What is the use of extend function in the list?",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         },
         {
           "num": "3.",
-          "text": "Discuss about different types of insert methods of list.",
+          "text": "Which method is used to store unique values?",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         }
       ]
     },
     {
       "heading": "SECTION: B",
       "subheading": "(Short Answer Type Questions)",
-      "instructions": "3×4= 12",
+      "instructions": "3x4=12",
       "questions": [
         {
           "num": "1.",
-          "text": "Why do we use dictionary data types rather than other data types? Also discuss different types of methods used in the dictionary.",
+          "text": "Difference between mutable and immutable data types.",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         },
         {
           "num": "2.",
-          "text": "What are tuples? How tuples are different from strings? Write a program to count and display unique characters of a string.",
+          "text": "What is Recursion? How is head recursion different from tail recursion? Distinguish with the help of a program.",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         },
         {
           "num": "3.",
-          "text": "What are the rules to follow to make functions? Describe some benefits of functions. In how many ways can we define functions?",
+          "text": "What are strings? Write a program to count the numbers of characters and words from the string. ( Note: String is input by user )",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         }
       ]
     },
     {
       "heading": "SECTION: C",
       "subheading": "(Long Answer Type Questions)",
-      "instructions": "2×6= 12",
+      "instructions": "2x6=12",
       "questions": [
         {
           "num": "1.",
-          "text": "Distinguish between indirect and tree recursion. Explain both types of recursion with program and tree representation.",
+          "text": "Discuss about logical, bitwise, comparison, identity and membership operators.",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         },
         {
           "num": "2.",
-          "text": "What are sets? Discuss about some benefits and limitations of sets. Write a program to find the second largest and second smallest element of the set.",
+          "text": "Use a match statement to allow the user to choose and execute one of these functions.",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [
+            {
+              "label": "a.",
+              "text": "FACT() for calculating the factorial of a number",
+              "marks": null
+            },
+            {
+              "label": "b.",
+              "text": "PER() for computing the percentage",
+              "marks": null
+            },
+            {
+              "label": "c.",
+              "text": "SUM1() for finding the sum of the first N natural numbers",
+              "marks": null
+            },
+            {
+              "label": "d.",
+              "text": "DISDUP() for displaying duplicate values in a list L1 = [1,1,2,3,3,3,4,1,5,1,5,5,6,6]",
+              "marks": null
+            }
+          ],
+          "pdf_page": 1,
+          "printed_page": null
         }
       ]
     }
   ],
+  "corrections": [],
   "has_diagrams": false,
   "diagram_notes": [],
+  "unplaced_figures": [],
   "handwritten_notes": [
-    "22/3/25"
+    "25/3/25"
   ],
   "page_count": 1,
-  "id": "efde56e0e179",
-  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 02/Programming Using Python [B.Sc. Computer Science Hons 2nd Sem].pdf",
-  "model": "qwen3.5:4b",
-  "processed_at": "2026-12-03T18:06:54",
-  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, IIInd Semester 2025\nAcademic Year 2024-25 (Even Semester)\nSchool of Technology, Department of Computer Science\nProgramme Name B.Sc. (Hons. / With Research) Computer Science\nCSC153 - Programming Using Python\n1.5 Hours\n30\nSECTION: A\n(Very Short Answer Type Questions)\n3×2= 6\n1. What is the bitwise OR of 42 and 21 ?\n2. Why do we use the strip() function in strings?\n3. Discuss about different types of insert methods of list.\nSECTION: B\n(Short Answer Type Questions)\n3×4= 12\n1. Why do we use dictionary data types rather than other data types? Also discuss different types of methods used in the dictionary.\n2. What are tuples? How tuples are different from strings? Write a program to count and display unique characters of a string.\n3. What are the rules to follow to make functions? Describe some benefits of functions. In how many ways can we define functions?\nSECTION: C\n(Long Answer Type Questions)\n2×6= 12\n1. Distinguish between indirect and tree recursion. Explain both types of recursion with program and tree representation.\n2. What are sets? Discuss about some benefits and limitations of sets. Write a program to find the second largest and second smallest element of the set.",
+  "exam_year": "2025",
+  "semester": "IInd Semester",
   "integrity": {
     "verdict": "clean",
     "score": 100,
@@ -107,5 +152,15 @@
     "declared_max_marks": 30,
     "header_errata": [],
     "warnings": []
-  }
+  },
+  "ocr_revision": 2,
+  "source_sha256": "78ed8e979218b73b29008cb48ccf6469ffa9cce26fee4e5292b6f44084b70467",
+  "review_flags": [],
+  "verified": false,
+  "id": "efde56e0e179",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 02/Programming Using Python [B.Sc. Computer Science Hons 2nd Sem].pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2027-01-02T09:20:16",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, IInd Semester 2025\nAcademic Year 2024-25 (Even Semester)\nSchool of Technology, Department of Computer Science\nB.Sc. (Hons. / With Research) Generic\nCSG153\nProgramming Using Python\n1.5 Hours\n30\nSECTION: A\n(Very Short Answer Type Questions)\n3x2=6\n1. What is the final result of the given expression : 42 >> 4 ?\n2. What is the use of extend function in the list?\n3. Which method is used to store unique values?\nSECTION: B\n(Short Answer Type Questions)\n3x4=12\n1. Difference between mutable and immutable data types.\n2. What is Recursion? How is head recursion different from tail recursion? Distinguish with the help of a program.\n3. What are strings? Write a program to count the numbers of characters and words from the string. ( Note: String is input by user )\nSECTION: C\n(Long Answer Type Questions)\n2x6=12\n1. Discuss about logical, bitwise, comparison, identity and membership operators.\n2. Use a match statement to allow the user to choose and execute one of these functions.\na. FACT() for calculating the factorial of a number\nb. PER() for computing the percentage\nc. SUM1() for finding the sum of the first N natural numbers\nd. DISDUP() for displaying duplicate values in a list L1 = [1,1,2,3,3,3,4,1,5,1,5,5,6,6]"
 }

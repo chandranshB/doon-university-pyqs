@@ -1,9 +1,9 @@
 {
   "revision": 2,
   "total_pdfs": 2345,
-  "transcribed_pdfs": 26,
-  "questions": 268,
-  "flagged_questions": 216,
+  "transcribed_pdfs": 32,
+  "questions": 328,
+  "flagged_questions": 263,
   "papers": {
     "01_Question_Papers (PYQs)/AECC and Value Added Courses/Computer Science/Semester 01/IOT [CSS-101].pdf": {
       "status": "pending",
@@ -1636,9 +1636,9 @@
       "flagged": 0
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 02/Discrete Mathematics [CEC-152].pdf": {
-      "status": "pending",
-      "questions": 0,
-      "flagged": 0
+      "status": "draft",
+      "questions": 13,
+      "flagged": 13
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 02/Generic Mathematics (Econometrics) [MAG-151 2ND SEM].pdf": {
       "status": "pending",
@@ -1651,9 +1651,9 @@
       "flagged": 0
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 02/Programming Using Python [B.Sc. Computer Science Hons 2nd Sem].pdf": {
-      "status": "pending",
-      "questions": 0,
-      "flagged": 0
+      "status": "draft",
+      "questions": 8,
+      "flagged": 8
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 02/Programming Using Python [B.Sc. Computer Science Hons 2nd Sem]_1c64b7f7bcfc.pdf": {
       "status": "draft",
@@ -1681,14 +1681,14 @@
       "flagged": 3
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 04/Introduction to Data Science [CSG-111].pdf": {
-      "status": "pending",
-      "questions": 0,
-      "flagged": 0
+      "status": "draft",
+      "questions": 8,
+      "flagged": 8
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 04/Introduction to Data [B.Sc Generic Computer Science 4th S].pdf": {
-      "status": "pending",
-      "questions": 0,
-      "flagged": 0
+      "status": "draft",
+      "questions": 14,
+      "flagged": 1
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 04/Introduction to Data science [B.Tech B.Sc Hons Computer Science 4].pdf": {
       "status": "pending",
@@ -1771,14 +1771,14 @@
       "flagged": 0
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Tech. Computer Science & Engineering/Semester 02/Electrical Circuit Analysis [B.Tech Computer Science 2nd Sem 202]_3406.pdf": {
-      "status": "pending",
-      "questions": 0,
-      "flagged": 0
+      "status": "draft",
+      "questions": 9,
+      "flagged": 9
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Tech. Computer Science & Engineering/Semester 02/Fundamentals of Electronics [B.Tech. Computer Science and Engine].pdf": {
-      "status": "pending",
-      "questions": 0,
-      "flagged": 0
+      "status": "draft",
+      "questions": 8,
+      "flagged": 8
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Tech. Computer Science & Engineering/Semester 02/Introduction to Data science [B.Tech B.Sc Hons Computer Science 4].pdf": {
       "status": "pending",
