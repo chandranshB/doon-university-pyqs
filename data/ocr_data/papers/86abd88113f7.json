@@ -1,10 +1,11 @@
 {
   "has_university_crest": true,
+  "page_order_repaired": null,
   "university": "DOON UNIVERSITY, DEHRADUN",
   "exam_title": "End Semester Examination, 6th Semester 2025",
-  "academic_year": "Academic Year 2024-25 (Even Semester)",
+  "academic_year": "2024-25 (Even Semester)",
   "school_department": "School of Technology, Department of Computer Science",
-  "program": "Programme Name B.Sc. (Hons. / With Research) Computer Science",
+  "program": "B.Sc. (Hons. / With Research) Computer Science",
   "course_code": "CSC-351",
   "course_title": "Computer Networks",
   "time_allowed": "2 Hours",
@@ -14,62 +15,92 @@
     {
       "heading": "SECTION: A",
       "subheading": "(Very Short Answer Type Questions)",
-      "instructions": "3×2= 6",
+      "instructions": "3x2=6",
       "questions": [
         {
           "num": "1.",
           "text": "A network on the internet has a subnet mask of 255.255.240.0. What is the maximum number of hosts it can handle?",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         },
         {
           "num": "2.",
           "text": "Differentiate between the Static and Dynamic routing with their pros and cons.",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         },
         {
           "num": "3.",
           "text": "Write a note on a) Standard Ethernet b) Fast Ethernet",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [
+            {
+              "label": "a)",
+              "text": "Standard Ethernet",
+              "marks": null
+            },
+            {
+              "label": "b)",
+              "text": "Fast Ethernet",
+              "marks": null
+            }
+          ],
+          "pdf_page": 1,
+          "printed_page": null
         }
       ]
     },
     {
       "heading": "SECTION: B",
       "subheading": "(Short Answer Type Questions)",
-      "instructions": "4×3= 12",
+      "instructions": "4x3=12",
       "questions": [
         {
           "num": "4.",
           "text": "Compare and distinguish in detail the concept of Virtual-Circuit and Datagram Networks.",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         },
         {
           "num": "5.",
           "text": "How transport layer provides congestion control? Differentiate between leaky bucket and token bucket algorithm.",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         },
         {
           "num": "6.",
           "text": "Explain the working of Go-Back N protocol and compare it with selective repeat protocol.",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         },
         {
           "num": "7.",
-          "text": "A bit stream 10011101 is transmitted using the standard CRC method. The generator polynomial is x³+1.\n1. What is the actual bit string transmitted?\n2. Suppose the third bit from the left is inverted during transmission. How will receiver detect this error?",
+          "text": "A bit stream 10011101 is transmitted using the standard CRC method. The generator polynomial is x³+1.",
           "marks": null,
           "table_markdown": null,
+          "source_regions": [],
           "subquestions": [
             {
               "label": "1.",
@@ -81,44 +112,61 @@
               "text": "Suppose the third bit from the left is inverted during transmission. How will receiver detect this error?",
               "marks": null
             }
-          ]
+          ],
+          "pdf_page": 1,
+          "printed_page": null
         }
       ]
     },
     {
       "heading": "SECTION: C",
       "subheading": "(Long Answer Type Questions)",
-      "instructions": "2×6= 12",
+      "instructions": "2x6=12",
       "questions": [
         {
           "num": "8.",
           "text": "Explain the IPv4 header format with the help of a labeled diagram and also compare IPv4 and IPv6.",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
         },
         {
           "num": "9.",
           "text": "(a) What is DNS. Explain how DNS works.\n(b) Discuss the features of HTTP and also discuss how HTTP works.",
           "marks": null,
           "table_markdown": null,
-          "subquestions": []
+          "source_regions": [],
+          "subquestions": [
+            {
+              "label": "(a)",
+              "text": "What is DNS. Explain how DNS works.",
+              "marks": null
+            },
+            {
+              "label": "(b)",
+              "text": "Discuss the features of HTTP and also discuss how HTTP works.",
+              "marks": null
+            }
+          ],
+          "pdf_page": 1,
+          "printed_page": null
         }
       ]
     }
   ],
+  "corrections": [],
   "has_diagrams": false,
   "diagram_notes": [],
+  "unplaced_figures": [],
   "handwritten_notes": [
     "26/5/25"
   ],
   "page_count": 1,
-  "id": "86abd88113f7",
-  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 06/Computer Networks [B.Sc Computer Science Hons 6th Sem].pdf",
-  "backend": "ollama",
-  "model": "qwen3.5:4b",
-  "processed_at": "2026-12-03T22:12:13",
-  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, 6th Semester 2025\nAcademic Year 2024-25 (Even Semester)\nSchool of Technology, Department of Computer Science\nProgramme Name B.Sc. (Hons. / With Research) Computer Science\nCSC-351\nComputer Networks\n2 Hours\n30\nSECTION: A\n(Very Short Answer Type Questions)\n3×2= 6\n1. A network on the internet has a subnet mask of 255.255.240.0. What is the maximum number of hosts it can handle?\n2. Differentiate between the Static and Dynamic routing with their pros and cons.\n3. Write a note on a) Standard Ethernet b) Fast Ethernet\nSECTION: B\n(Short Answer Type Questions)\n4×3= 12\n4. Compare and distinguish in detail the concept of Virtual-Circuit and Datagram Networks.\n5. How transport layer provides congestion control? Differentiate between leaky bucket and token bucket algorithm.\n6. Explain the working of Go-Back N protocol and compare it with selective repeat protocol.\n7. A bit stream 10011101 is transmitted using the standard CRC method. The generator polynomial is x³+1.\n1. What is the actual bit string transmitted?\n2. Suppose the third bit from the left is inverted during transmission. How will receiver detect this error?\n1. What is the actual bit string transmitted?\n2. Suppose the third bit from the left is inverted during transmission. How will receiver detect this error?\nSECTION: C\n(Long Answer Type Questions)\n2×6= 12\n8. Explain the IPv4 header format with the help of a labeled diagram and also compare IPv4 and IPv6.\n9. (a) What is DNS. Explain how DNS works.\n(b) Discuss the features of HTTP and also discuss how HTTP works.",
+  "exam_year": "2025",
+  "semester": "6th Semester",
   "integrity": {
     "verdict": "clean",
     "score": 100,
@@ -126,5 +174,15 @@
     "declared_max_marks": 30,
     "header_errata": [],
     "warnings": []
-  }
+  },
+  "ocr_revision": 2,
+  "source_sha256": "5c2a9cc43cf5897d1fe6d5ed8c4c2e08b31e35535d06411863b0ba5463a73768",
+  "review_flags": [],
+  "verified": false,
+  "id": "86abd88113f7",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 06/Computer Networks [B.Sc Computer Science Hons 6th Sem].pdf",
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "processed_at": "2027-01-02T02:26:17",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nEnd Semester Examination, 6th Semester 2025\n2024-25 (Even Semester)\nSchool of Technology, Department of Computer Science\nB.Sc. (Hons. / With Research) Computer Science\nCSC-351\nComputer Networks\n2 Hours\n30\nSECTION: A\n(Very Short Answer Type Questions)\n3x2=6\n1. A network on the internet has a subnet mask of 255.255.240.0. What is the maximum number of hosts it can handle?\n2. Differentiate between the Static and Dynamic routing with their pros and cons.\n3. Write a note on\na) Standard Ethernet\nb) Fast Ethernet\nSECTION: B\n(Short Answer Type Questions)\n4x3=12\n4. Compare and distinguish in detail the concept of Virtual-Circuit and Datagram Networks.\n5. How transport layer provides congestion control? Differentiate between leaky bucket and token bucket algorithm.\n6. Explain the working of Go-Back N protocol and compare it with selective repeat protocol.\n7. A bit stream 10011101 is transmitted using the standard CRC method. The generator polynomial is x³+1.\n1. What is the actual bit string transmitted?\n2. Suppose the third bit from the left is inverted during transmission. How will receiver detect this error?\nSECTION: C\n(Long Answer Type Questions)\n2x6=12\n8. Explain the IPv4 header format with the help of a labeled diagram and also compare IPv4 and IPv6.\n9.\n(a) What is DNS. Explain how DNS works.\n(b) Discuss the features of HTTP and also discuss how HTTP works."
 }

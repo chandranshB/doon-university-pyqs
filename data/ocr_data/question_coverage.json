@@ -1,9 +1,9 @@
 {
   "revision": 2,
   "total_pdfs": 2345,
-  "transcribed_pdfs": 22,
-  "questions": 240,
-  "flagged_questions": 196,
+  "transcribed_pdfs": 26,
+  "questions": 268,
+  "flagged_questions": 216,
   "papers": {
     "01_Question_Papers (PYQs)/AECC and Value Added Courses/Computer Science/Semester 01/IOT [CSS-101].pdf": {
       "status": "pending",
@@ -1656,9 +1656,9 @@
       "flagged": 0
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 02/Programming Using Python [B.Sc. Computer Science Hons 2nd Sem]_1c64b7f7bcfc.pdf": {
-      "status": "pending",
-      "questions": 0,
-      "flagged": 0
+      "status": "draft",
+      "questions": 8,
+      "flagged": 8
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 04/Database Management System [B.Sc. Computer Science 4th Sem 2025].pdf": {
       "status": "draft",
@@ -1731,9 +1731,9 @@
       "flagged": 9
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 06/Computer Networks [B.Sc Computer Science Hons 6th Sem].pdf": {
-      "status": "pending",
-      "questions": 0,
-      "flagged": 0
+      "status": "draft",
+      "questions": 9,
+      "flagged": 3
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 06/Programming in Java [B.Sc. Computer Science 6th Sem 2025].pdf": {
       "status": "pending",
@@ -1959,9 +1959,9 @@
       "flagged": 0
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 06/Computer Graphics [CSC-352].pdf": {
-      "status": "pending",
-      "questions": 0,
-      "flagged": 0
+      "status": "draft",
+      "questions": 3,
+      "flagged": 3
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 06/Computer Networks [CSC-253].pdf": {
       "status": "pending",
@@ -1969,9 +1969,9 @@
       "flagged": 0
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 06/Optimization Techniques [CSC-353].pdf": {
-      "status": "pending",
-      "questions": 0,
-      "flagged": 0
+      "status": "draft",
+      "questions": 8,
+      "flagged": 6
     },
     "01_Question_Papers (PYQs)/Department of Economics/M.A. Economics/Semester 01/Advanced Microeconomics-I [sse-510].pdf": {
       "status": "pending",

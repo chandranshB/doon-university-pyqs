@@ -205,15 +205,17 @@
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 06/Computer Networks [B.Sc Computer Science Hons 6th Sem].pdf": {
       "id": "86abd88113f7",
+      "ocr_revision": 2,
       "sha256": "5c2a9cc43cf5897d",
       "status": "done",
-      "attempts": 2,
-      "backend": "ollama",
-      "model": "qwen3.5:4b",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "review_flags": [],
       "pages": 1,
       "questions": 9,
-      "duration_sec": 29.1,
-      "updated_at": "2026-12-03T22:12:13"
+      "duration_sec": 495.6,
+      "updated_at": "2027-01-02T02:26:17"
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Tech. Computer Science & Engineering/Semester 04/Introduction to Data science [B.Tech Computer Science 4th Sem 202].pdf": {
       "id": "c46a3dc03fa8",
@@ -707,27 +709,31 @@
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 06/Optimization Techniques [CSC-353].pdf": {
       "id": "3afc515a2389",
+      "ocr_revision": 2,
       "sha256": "cdcd5a76d5f438c7",
       "status": "done",
       "attempts": 1,
       "backend": "gemini",
       "model": "gemini-2.5-pro",
+      "review_flags": [],
       "pages": 1,
       "questions": 8,
-      "duration_sec": 93.7,
-      "updated_at": "2026-12-04T17:19:30"
+      "duration_sec": 571.8,
+      "updated_at": "2027-01-02T02:10:37"
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 06/Computer Graphics [CSC-352].pdf": {
       "id": "6af8b7f6a370",
+      "ocr_revision": 2,
       "sha256": "5e9a34eed21d2113",
       "status": "done",
       "attempts": 1,
       "backend": "gemini",
       "model": "gemini-2.5-pro",
+      "review_flags": [],
       "pages": 1,
       "questions": 3,
-      "duration_sec": 36.9,
-      "updated_at": "2026-12-04T17:20:07"
+      "duration_sec": 445.1,
+      "updated_at": "2027-01-02T02:18:02"
     },
     "01_Question_Papers (PYQs)/Department of Computer Science/B.Tech. Computer Science & Engineering/Semester 02/Fundamentals of Electronics [B.Tech. Computer Science and Engine].pdf": {
       "id": "e08430f0ea66",
@@ -12248,6 +12254,20 @@
       "questions": 7,
       "duration_sec": 1470.4,
       "updated_at": "2026-12-29T20:02:10"
+    },
+    "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 02/Programming Using Python [B.Sc. Computer Science Hons 2nd Sem]_1c64b7f7bcfc.pdf": {
+      "id": "e72b6d8e208f",
+      "ocr_revision": 2,
+      "sha256": "66c3c2b5eb3004ff",
+      "status": "done",
+      "attempts": 1,
+      "backend": "gemini",
+      "model": "gemini-2.5-pro",
+      "review_flags": [],
+      "pages": 1,
+      "questions": 8,
+      "duration_sec": 455.2,
+      "updated_at": "2027-01-02T02:33:53"
     }
   }
 }

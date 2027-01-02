@@ -1,0 +1,155 @@
+{
+  "has_university_crest": true,
+  "page_order_repaired": null,
+  "university": "DOON UNIVERSITY, DEHRADUN",
+  "exam_title": "Mid Semester Examination, IInd Semester 2025",
+  "academic_year": "2024-25 (Even Semester)",
+  "school_department": "School of Technology, Department of Computer Science",
+  "program": "B.Sc. (Hons. / With Research) Computer Science",
+  "course_code": "CSC153",
+  "course_title": "Programming Using Python",
+  "time_allowed": "1.5 Hours",
+  "max_marks": "30",
+  "general_instructions": [],
+  "sections": [
+    {
+      "heading": "SECTION: A",
+      "subheading": "(Very Short Answer Type Questions)",
+      "instructions": "3×2= 6",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "What is the bitwise OR of 42 and 21 ?",
+          "marks": null,
+          "table_markdown": null,
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
+        },
+        {
+          "num": "2.",
+          "text": "Why do we use the strip() function in strings?",
+          "marks": null,
+          "table_markdown": null,
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
+        },
+        {
+          "num": "3.",
+          "text": "Discuss about different types of insert methods of list.",
+          "marks": null,
+          "table_markdown": null,
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: B",
+      "subheading": "(Short Answer Type Questions)",
+      "instructions": "3×4= 12",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Why do we use dictionary data types rather than other data types? Also discuss different types of methods used in the dictionary.",
+          "marks": null,
+          "table_markdown": null,
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
+        },
+        {
+          "num": "2.",
+          "text": "What are tuples? How tuples are different from strings? Write a program to count and display unique characters of a string.",
+          "marks": null,
+          "table_markdown": null,
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
+        },
+        {
+          "num": "3.",
+          "text": "What are the rules to follow to make functions? Describe some benefits of functions. In how many ways can we define functions?",
+          "marks": null,
+          "table_markdown": null,
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
+        }
+      ]
+    },
+    {
+      "heading": "SECTION: C",
+      "subheading": "(Long Answer Type Questions)",
+      "instructions": "2×6= 12",
+      "questions": [
+        {
+          "num": "1.",
+          "text": "Distinguish between indirect and tree recursion. Explain both types of recursion with program and tree representation.",
+          "marks": null,
+          "table_markdown": null,
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
+        },
+        {
+          "num": "2.",
+          "text": "What are sets? Discuss about some benefits and limitations of sets. Write a program to find the second largest and second smallest element of the set.",
+          "marks": null,
+          "table_markdown": null,
+          "source_regions": [],
+          "subquestions": [],
+          "pdf_page": 1,
+          "printed_page": null
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "location": "header",
+      "printed_text": "22/3/25~",
+      "corrected_text": null,
+      "kind": "handwritten_override",
+      "likely_intent": "genuine_correction"
+    }
+  ],
+  "has_diagrams": false,
+  "diagram_notes": [],
+  "unplaced_figures": [],
+  "handwritten_notes": [
+    "22/3/25~"
+  ],
+  "page_count": 1,
+  "exam_year": "2025",
+  "semester": "IInd Semester",
+  "integrity": {
+    "verdict": "minor_errata",
+    "score": 94,
+    "accounted_marks": 30,
+    "declared_max_marks": 30,
+    "header_errata": [
+      "'22/3/25~' struck out in scan (header)"
+    ],
+    "warnings": []
+  },
+  "ocr_revision": 2,
+  "source_sha256": "66c3c2b5eb3004ffadfcb3a43865547966ed2c6202f57058e277301ba1f2abe5",
+  "review_flags": [],
+  "verified": false,
+  "id": "e72b6d8e208f",
+  "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/B.Sc. Computer Science/Semester 02/Programming Using Python [B.Sc. Computer Science Hons 2nd Sem]_1c64b7f7bcfc.pdf",
+  "backend": "nvidia",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "processed_at": "2027-01-02T02:33:53",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, IInd Semester 2025\n2024-25 (Even Semester)\nSchool of Technology, Department of Computer Science\nB.Sc. (Hons. / With Research) Computer Science\nCSC153\nProgramming Using Python\n1.5 Hours\n30\nSECTION: A\n(Very Short Answer Type Questions)\n3×2= 6\n1. What is the bitwise OR of 42 and 21 ?\n2. Why do we use the strip() function in strings?\n3. Discuss about different types of insert methods of list.\nSECTION: B\n(Short Answer Type Questions)\n3×4= 12\n1. Why do we use dictionary data types rather than other data types? Also discuss different types of methods used in the dictionary.\n2. What are tuples? How tuples are different from strings? Write a program to count and display unique characters of a string.\n3. What are the rules to follow to make functions? Describe some benefits of functions. In how many ways can we define functions?\nSECTION: C\n(Long Answer Type Questions)\n2×6= 12\n1. Distinguish between indirect and tree recursion. Explain both types of recursion with program and tree representation.\n2. What are sets? Discuss about some benefits and limitations of sets. Write a program to find the second largest and second smallest element of the set."
+}

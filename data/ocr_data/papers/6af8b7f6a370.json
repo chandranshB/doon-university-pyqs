@@ -5,7 +5,7 @@
   "exam_title": "Mid Semester Examination, 2018",
   "academic_year": null,
   "school_department": "Department of Computer Science, School of Physical Sciences",
-  "program": "Integrated M.Sc., Sixth Semester",
+  "program": "Integrated M.Sc.",
   "course_code": "CSC-352",
   "course_title": "Computer Graphics",
   "time_allowed": "2 Hours",
@@ -22,6 +22,7 @@
           "text": "Attempt any three questions.",
           "marks": null,
           "table_markdown": null,
+          "source_regions": [],
           "subquestions": [
             {
               "label": "a)",
@@ -43,7 +44,9 @@
               "text": "Suppose we have a video monitor with a display area that measures 12 inches across and 9.6 inches high. If the resolution is 1280 by 1024 and the aspect ratio is 1. What is the diameter of each screen point?",
               "marks": null
             }
-          ]
+          ],
+          "pdf_page": 1,
+          "printed_page": null
         }
       ]
     },
@@ -57,6 +60,7 @@
           "text": "Attempt all questions.",
           "marks": null,
           "table_markdown": null,
+          "source_regions": [],
           "subquestions": [
             {
               "label": "a)",
@@ -73,7 +77,9 @@
               "text": "Discuss two-dimensional geometric transformation.",
               "marks": null
             }
-          ]
+          ],
+          "pdf_page": 1,
+          "printed_page": null
         }
       ]
     },
@@ -87,6 +93,7 @@
           "text": "Attempt all questions.",
           "marks": null,
           "table_markdown": null,
+          "source_regions": [],
           "subquestions": [
             {
               "label": "a)",
@@ -98,7 +105,9 @@
               "text": "Write down and explain the midpoint circle drawing algorithm. Assume 10 cm as the radius and co-ordinate origin as the centre of the circle.",
               "marks": null
             }
-          ]
+          ],
+          "pdf_page": 1,
+          "printed_page": null
         }
       ]
     }
@@ -111,6 +120,8 @@
     "23/3/2018"
   ],
   "page_count": 1,
+  "exam_year": "2018",
+  "semester": "Sixth Semester",
   "integrity": {
     "verdict": "clean",
     "score": 100,
@@ -119,10 +130,14 @@
     "header_errata": [],
     "warnings": []
   },
+  "ocr_revision": 2,
+  "source_sha256": "5e9a34eed21d21133a1bb707fabf3bd511c84995ed7edeb6885cbdda0d56a2a6",
+  "review_flags": [],
+  "verified": false,
   "id": "6af8b7f6a370",
   "source_path": "01_Question_Papers (PYQs)/Department of Computer Science/M.Sc- Computer Science/Semester 06/Computer Graphics [CSC-352].pdf",
   "backend": "nvidia",
   "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-  "processed_at": "2026-12-04T17:20:07",
-  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2018\nDepartment of Computer Science, School of Physical Sciences\nIntegrated M.Sc., Sixth Semester\nCSC-352\nComputer Graphics\n2 Hours\n30\nSECTION: A (Short Answer Type Questions)\n(Total Marks: 3X2=6)\nQ.1 Attempt any three questions.\na) What are homogeneous coordinates?\nb) Differentiate window and viewport.\nc) Differentiate random scan and raster scan techniques.\nd) Suppose we have a video monitor with a display area that measures 12 inches across and 9.6 inches high. If the resolution is 1280 by 1024 and the aspect ratio is 1. What is the diameter of each screen point?\nSECTION: B (Long Answer Type Questions)\n(Total Marks: 3X4=12)\nQ.2 Attempt all questions.\na) List the different input and output components that are typically used with virtual reality systems.\nb) Explain DDA algorithm.\nc) Discuss two-dimensional geometric transformation.\nSECTION: C (Very Long Answer Type Questions)\n(Total Marks: 2X6=12)\nQ.3 Attempt all questions.\na) Explain in detail the Cohen-Sutherland line clipping algorithm with an example.\nb) Write down and explain the midpoint circle drawing algorithm. Assume 10 cm as the radius and co-ordinate origin as the centre of the circle."
+  "processed_at": "2027-01-02T02:18:02",
+  "plain_text": "DOON UNIVERSITY, DEHRADUN\nMid Semester Examination, 2018\nDepartment of Computer Science, School of Physical Sciences\nIntegrated M.Sc.\nCSC-352\nComputer Graphics\n2 Hours\n30\nSECTION: A (Short Answer Type Questions)\n(Total Marks: 3X2=6)\nQ.1 Attempt any three questions.\na) What are homogeneous coordinates?\nb) Differentiate window and viewport.\nc) Differentiate random scan and raster scan techniques.\nd) Suppose we have a video monitor with a display area that measures 12 inches across and 9.6 inches high. If the resolution is 1280 by 1024 and the aspect ratio is 1. What is the diameter of each screen point?\nSECTION: B (Long Answer Type Questions)\n(Total Marks: 3X4=12)\nQ.2 Attempt all questions.\na) List the different input and output components that are typically used with virtual reality systems.\nb) Explain DDA algorithm.\nc) Discuss two-dimensional geometric transformation.\nSECTION: C (Very Long Answer Type Questions)\n(Total Marks: 2X6=12)\nQ.3 Attempt all questions.\na) Explain in detail the Cohen-Sutherland line clipping algorithm with an example.\nb) Write down and explain the midpoint circle drawing algorithm. Assume 10 cm as the radius and co-ordinate origin as the centre of the circle."
 }
